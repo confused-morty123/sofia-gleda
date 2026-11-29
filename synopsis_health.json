@@ -1,12 +1,12 @@
 {
- "date": "2026-11-28",
+ "date": "2026-11-29",
  "threshold": 280,
  "shows": {
-  "titles": 476,
-  "thin": 108,
-  "empty": 72,
-  "thin_en": 132,
-  "linked": 95,
+  "titles": 470,
+  "thin": 107,
+  "empty": 71,
+  "thin_en": 131,
+  "linked": 94,
   "by_theatre": {
    "artvent": {
     "titles": 22,
@@ -17,7 +17,7 @@
     "name": "Театър ARTVENT"
    },
    "atelie313": {
-    "titles": 12,
+    "titles": 11,
     "thin": 5,
     "empty": 4,
     "thin_en": 4,
@@ -41,7 +41,7 @@
     "name": "I AM Studio"
    },
    "kuklen": {
-    "titles": 13,
+    "titles": 12,
     "thin": 3,
     "empty": 3,
     "thin_en": 3,
@@ -89,7 +89,7 @@
     "name": "Сатиричен театър „Алеко Константинов“"
    },
    "sfumato": {
-    "titles": 23,
+    "titles": 22,
     "thin": 4,
     "empty": 3,
     "thin_en": 7,
@@ -113,7 +113,7 @@
     "name": "Театър „Българска армия“"
    },
    "th199": {
-    "titles": 33,
+    "titles": 32,
     "thin": 8,
     "empty": 3,
     "thin_en": 11,
@@ -121,11 +121,11 @@
     "name": "Театър 199 „Валентин Стойчев“"
    },
    "toplo": {
-    "titles": 48,
-    "thin": 4,
-    "empty": 1,
-    "thin_en": 4,
-    "linked": 4,
+    "titles": 46,
+    "thin": 3,
+    "empty": 0,
+    "thin_en": 3,
+    "linked": 3,
     "name": "Топлоцентрала"
    },
    "vazrazhdane": {
@@ -154,18 +154,18 @@
   "linked": 14
  },
  "films": {
-  "titles": 169,
-  "thin": 77,
-  "empty": 42,
-  "thin_en": 102
+  "titles": 157,
+  "thin": 70,
+  "empty": 37,
+  "thin_en": 93
  },
  "routes": {
   "overrides": 0,
-  "theatre_art_fills": 85,
-  "own_page_fills": 328,
-  "link_to_theatre": 95,
+  "theatre_art_fills": 82,
+  "own_page_fills": 326,
+  "link_to_theatre": 94,
   "own_page_misses": {
-   "cast / credits / practical lines only": 31,
+   "cast / credits / practical lines only": 30,
    "the text is about another listed production": 10,
    "no description paragraph": 8,
    "biography / interview / reviews, no description before it": 7,

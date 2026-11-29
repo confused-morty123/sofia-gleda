@@ -8428,7 +8428,13 @@
    "duration": "3:00 Антракти 1",
    "language": "Изпълнява се на френски език, с български и английски субтитри",
    "conductor": "Жорж Димитров",
-   "director": "Пламен Карталов"
+   "director": "Пламен Карталов",
+   "prices_url": "https://www.operasofia.bg/buy-tickets/3529",
+   "prices_read": "2026-11-29",
+   "prices_eur": [
+    "25",
+    "20"
+   ]
   }
  },
  "karnavalat-na-zhivotnite": {
@@ -8482,7 +8488,13 @@
   "source": "opera",
   "source_id": "1108",
   "subtitle": "Детски спектакъл по музика на Камий Сен-Санс /Спектакъл за деца/",
-  "subtitleEn": "Children's performance to the music of Camille Saint-Saëns /The performance is for children/"
+  "subtitleEn": "Children's performance to the music of Camille Saint-Saëns /The performance is for children/",
+  "facts": {
+   "duration": "01:00",
+   "age": "Подходящо за деца над 3 годишна възраст!",
+   "director": "Юлия Кръстева",
+   "prices": "Цени за възрастен 8 €, дете над една година 8 €."
+  }
  },
  "koleden-kontsert-nuti": {
   "id": "koleden-kontsert-nuti",
@@ -8505,7 +8517,14 @@
   "source": "opera",
   "source_id": "1072",
   "subtitle": "Националното училище за танцово изкуство",
-  "subtitleEn": "Christmas Concert of the National School of Dance Art (NUTI)"
+  "subtitleEn": "Christmas Concert of the National School of Dance Art (NUTI)",
+  "facts": {
+   "prices_url": "https://www.operasofia.bg/buy-tickets/3681",
+   "prices_read": "2026-11-29",
+   "prices_eur": [
+    "15"
+   ]
+  }
  },
  "kontsert-gala-rosini-svetlina-stoyanova": {
   "id": "kontsert-gala-rosini-svetlina-stoyanova",
@@ -8880,7 +8899,12 @@
   "source": "opera",
   "source_id": "1104",
   "subtitle": "Опера от Джоакино Росини /Спектакъл на Държавна опера – Пловдив/",
-  "subtitleEn": "Opera by Gioachino Rossini /A production by State Opera – Plovdiv/"
+  "subtitleEn": "Opera by Gioachino Rossini /A production by State Opera – Plovdiv/",
+  "facts": {
+   "duration": "- 3:00 Антракти 1",
+   "language": "Изпълнява се на италиански, с български и английски субтитри",
+   "conductor": "Диан Чобанов"
+  }
  },
  "snezhanka": {
   "id": "snezhanka",
@@ -8926,7 +8950,14 @@
   "source": "opera",
   "source_id": "1102",
   "subtitle": "Оперен концерт",
-  "subtitleEn": "Opera concert"
+  "subtitleEn": "Opera concert",
+  "facts": {
+   "prices_url": "https://www.operasofia.bg/buy-tickets/3680",
+   "prices_read": "2026-11-29",
+   "prices_eur": [
+    "15"
+   ]
+  }
  },
  "traviata": {
   "id": "traviata",
@@ -8972,7 +9003,13 @@
   "source": "opera",
   "source_id": "1109",
   "subtitle": "Мюзикъл от Александър Райчев /Спектакъл за деца/",
-  "subtitleEn": "Musical by Alexandar Raichev /The performance is for children/"
+  "subtitleEn": "Musical by Alexandar Raichev /The performance is for children/",
+  "facts": {
+   "age": "Подходящо за деца над 3 годишна възраст!",
+   "conductor": "Стефан Недялков",
+   "director": "Юлия Кръстева",
+   "prices": "Цени за възрастен 8 €, дете над една година 8 €."
+  }
  },
  "chervenata-shapchitsa-4": {
   "id": "chervenata-shapchitsa-4",
@@ -9210,5 +9247,54 @@
   "source_id": "1063",
   "subtitle": "Балет по музика на Микис Теодоракис",
   "subtitleEn": "Ballet by Mikis Theodorakis"
+ },
+ "bulgarian-beatbox-championship-2026": {
+  "id": "bulgarian-beatbox-championship-2026",
+  "title": "Bulgarian Beatbox Championship 2026",
+  "titleEn": "",
+  "theatre": "toplo",
+  "author": "",
+  "director": "",
+  "cast": "",
+  "genres": [],
+  "g": [
+   "#1B2733",
+   "#27485F"
+  ],
+  "duration": null,
+  "synBg": "",
+  "synEn": "",
+  "source": "toplo"
+ },
+ "shegobishko-na-ostrova-na-chudesata": {
+  "id": "shegobishko-na-ostrova-na-chudesata",
+  "title": "ШЕГОБИШКО НА ОСТРОВА НА ЧУДЕСАТА",
+  "titleEn": "SHEGOBISHKO OF THE ISLAND OF MIRACLES",
+  "theatre": "opera",
+  "author": "",
+  "director": "",
+  "cast": "",
+  "genres": [
+   "Детски"
+  ],
+  "g": [
+   "#241B33",
+   "#45275F"
+  ],
+  "duration": null,
+  "synBg": "",
+  "synEn": "",
+  "source": "opera",
+  "source_id": "1090",
+  "subtitle": "Мюзикъл от Георги Костов /Спектакъл за деца/",
+  "subtitleEn": "Musical Georgi Kostov /The performance is for children/",
+  "facts": {
+   "duration": "60 минути",
+   "language": "Изпълнява се на български език",
+   "age": "Подходящо за деца над 3 годишна възраст!",
+   "conductor": "Жорж Димитров",
+   "director": "Юлия Кръстева",
+   "prices": "Цени за възрастен 8 €., дете над една година 8 €."
+  }
  }
 }

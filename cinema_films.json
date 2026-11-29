@@ -5370,5 +5370,27 @@
   ],
   "source": "dom-kino",
   "runtime": 89
+ },
+ "bulevard-tsar-osvoboditel-2-sabitie-beseda-ot-poreditsata-so": {
+  "id": "bulevard-tsar-osvoboditel-2-sabitie-beseda-ot-poreditsata-so",
+  "bg": "БУЛЕВАРД ЦАР ОСВОБОДИТЕЛ: 2 събитие-беседа от поредицата „СОФИЯ РАЗКАЗВА – ХОРА И УЛИЦИ, ЧИТАЛИЩЕ И КИНО“",
+  "en": "",
+  "genres": [],
+  "g": [
+   "#241B33",
+   "#45275F"
+  ],
+  "source": "vlaikova"
+ },
+ "kinoklasiki-ah-tozi-dzhaz-1979": {
+  "id": "kinoklasiki-ah-tozi-dzhaz-1979",
+  "bg": "КИНОКЛАСИКИ: АХ, ТОЗИ ДЖАЗ І 1979 І",
+  "en": "",
+  "genres": [],
+  "g": [
+   "#332A1B",
+   "#5F4527"
+  ],
+  "source": "vlaikova"
  }
 }

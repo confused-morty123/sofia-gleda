@@ -1,56 +1,56 @@
 {
  "dokato-chakame-godo-dobrich": {
   "first_missing": "2026-11-13",
-  "last_try": "2026-11-28",
+  "last_try": "2026-11-29",
   "link": "https://iamstudio.bg/produkt/dokato-chakame-godo-dobrich/",
-  "tries": 16
+  "tries": 17
  },
  "dokato-chakame-godo-smolyan": {
   "first_missing": "2026-11-13",
-  "last_try": "2026-11-28",
+  "last_try": "2026-11-29",
   "link": "https://iamstudio.bg/produkt/dokato-chakame-godo-smolyan/",
-  "tries": 16
+  "tries": 17
  },
  "dokato-smartta": {
   "first_missing": "2026-11-14",
-  "last_try": "2026-11-28",
+  "last_try": "2026-11-29",
   "link": "https://satirata.bg/show/dokato-smurtta",
-  "tries": 15
+  "tries": 16
  },
  "kontsert-na-pim-pam": {
   "first_missing": "2026-11-13",
-  "last_try": "2026-11-28",
+  "last_try": "2026-11-29",
   "link": "https://satirata.bg/program",
-  "tries": 16
+  "tries": 17
  },
  "mechka-hamletmashina": {
   "first_missing": "2026-11-13",
-  "last_try": "2026-11-28",
+  "last_try": "2026-11-29",
   "link": "http://sfumato.info/мечка-хамлетмашина___8099",
-  "tries": 16
+  "tries": 17
  },
  "predi-da-otletim": {
   "first_missing": "2026-11-28",
-  "last_try": "2026-11-28",
+  "last_try": "2026-11-29",
   "link": null,
-  "tries": 1
+  "tries": 2
  },
  "punctum-atelie-spektakal": {
   "first_missing": "2026-11-28",
-  "last_try": "2026-11-28",
+  "last_try": "2026-11-29",
   "link": "http://sfumato.info/punctum-ателие-спектакъл___8110",
-  "tries": 1
+  "tries": 2
  },
  "vanyo-sonya-masha-i-spayk": {
   "first_missing": "2026-11-14",
-  "last_try": "2026-11-28",
+  "last_try": "2026-11-29",
   "link": "https://satirata.bg/show/vanio-sonia-masha-i-spaik",
-  "tries": 15
+  "tries": 16
  },
  "vsichko-za-zhenite": {
   "first_missing": "2026-11-14",
-  "last_try": "2026-11-28",
+  "last_try": "2026-11-29",
   "link": "https://satirata.bg/show/vsichko-za-zhenite",
-  "tries": 15
+  "tries": 16
  }
 }

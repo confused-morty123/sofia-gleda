@@ -1,39 +1,55 @@
 {
  "before": {
-  "films": 94.7,
-  "shows": 93.5
+  "films": 94.3,
+  "shows": 93.4
  },
  "below_target": [
+  "films",
   "shows"
  ],
- "date": "2026-11-28",
+ "date": "2026-11-29",
  "errors": [],
  "films": {
   "how": {
-   "TMDB poster": 123,
+   "TMDB poster": 114,
    "own page: poster": 16,
-   "the film's programme page": 22
+   "the film's programme page": 18
   },
-  "pct": 95.3,
-  "upcoming": 169,
-  "with": 161
+  "pct": 94.3,
+  "upcoming": 157,
+  "with": 148
  },
  "fix": {
   "after": {
-   "films": 95.3,
-   "shows": 93.7
+   "films": 94.3,
+   "shows": 93.6
   },
-  "attached": 1,
-  "attempted": 39,
+  "attached": 34,
+  "attempted": 62,
   "before": {
-   "films": 95.3,
-   "shows": 93.5
+   "films": 94.3,
+   "shows": 93.6
   },
   "broken_parsers": [],
   "causes": {
    "films": {
-    "only a ticket page linked, not the title's page": 3,
-    "only an aggregator's image (the film does not link that page)": 3,
+    "only a ticket page linked, not the title's page": 5,
+    "only an aggregator's image (the film does not link that page)": 2,
+    "own page has no usable image": 2
+   },
+   "shows": {
+    "no own page linked": 2,
+    "own page blocked (robots.txt or a bot challenge; not bypassed)": 8,
+    "own page has no usable image": 16,
+    "own page or its image could not be fetched": 1,
+    "own page's images rejected by the poster policy": 2,
+    "the linked page is not the title's (redirect, home page or another title)": 1
+   }
+  },
+  "causes_before": {
+   "films": {
+    "only a ticket page linked, not the title's page": 5,
+    "only an aggregator's image (the film does not link that page)": 2,
     "own page has no usable image": 1,
     "the linked page is not the title's (redirect, home page or another title)": 1
    },
@@ -46,44 +62,29 @@
     "the linked page is not the title's (redirect, home page or another title)": 8
    }
   },
-  "causes_before": {
-   "films": {
-    "only a ticket page linked, not the title's page": 3,
-    "only an aggregator's image (the film does not link that page)": 3,
-    "own page has no usable image": 1,
-    "the linked page is not the title's (redirect, home page or another title)": 1
-   },
-   "shows": {
-    "no own page linked": 2,
-    "own page blocked (robots.txt or a bot challenge; not bypassed)": 8,
-    "own page has no usable image": 10,
-    "own page or its image could not be fetched": 1,
-    "own page's images rejected by the poster policy": 2,
-    "the linked page is not the title's (redirect, home page or another title)": 8
-   }
-  },
   "counts": {
    "films": {
-    "after": "161/169",
-    "before": "161/169"
+    "after": "148/157",
+    "before": "148/157"
    },
    "shows": {
-    "after": "446/476",
-    "before": "445/476"
+    "after": "440/470",
+    "before": "440/470"
    }
   },
-  "date": "2026-11-28",
+  "date": "2026-11-29",
   "errors": [],
   "network": "ok",
   "refused": 0,
-  "requests": 43,
+  "requests": 106,
   "retried": [],
-  "seconds": 48.0,
+  "seconds": 80.5,
   "summary": {
    "film nothing": 2,
-   "show kept (page has nothing now)": 9,
-   "show key": 1,
-   "show nothing": 27
+   "show key": 9,
+   "show nothing": 28,
+   "show poster": 23,
+   "show replaced on recheck": 2
   },
   "titles": {
    "films": {
@@ -91,13 +92,17 @@
      "only an aggregator's image (the film does not link that page)",
      "unverified: an aggregator's image, and the film does not link its page"
     ],
+    "bulevard-tsar-osvoboditel-2-sabitie-beseda-ot-poreditsata-so": [
+     "only a ticket page linked, not the title's page",
+     "embed.urboapp.com is a ticket page, not the title's page"
+    ],
     "hroniki-za-neudobnata-istina-istinata-za-balgarskiyat-cherno": [
      "only an aggregator's image (the film does not link that page)",
      "unverified: an aggregator's image, and the film does not link its page"
     ],
-    "kina-i-yuk-lisitsite-ot-dalechniya-sever": [
-     "only an aggregator's image (the film does not link that page)",
-     "unverified: an aggregator's image, and the film does not link its page"
+    "kinoklasiki-ah-tozi-dzhaz-1979": [
+     "only a ticket page linked, not the title's page",
+     "embed.urboapp.com is a ticket page, not the title's page"
     ],
     "polyusi": [
      "own page has no usable image",
@@ -112,8 +117,8 @@
      "embed.urboapp.com is a ticket page, not the title's page"
     ],
     "velopohodat-kam-cop30": [
-     "the linked page is not the title's (redirect, home page or another title)",
-     "the page's headings do not name the title: not used (https://vlaikovacinema.com/screening/%d0%b2%d0%b5%d0%bb%d0%be%d0%bf%d0)"
+     "own page has no usable image",
+     "no usable image on the page"
     ],
     "vnimavayte-detsa": [
      "only a ticket page linked, not the title's page",
@@ -142,24 +147,24 @@
      "mlt.bg not read (Cloudflare challenge): the same production on theatre.art.bg; that page has no usable image"
     ],
     "danceperimental-your-story-moves-us-na-angliyski-ezik": [
-     "the linked page is not the title's (redirect, home page or another title)",
-     "the page's headings do not name the title: not used (https://toplocentrala.bg/program/performance/danceperimental-define-yo)"
+     "own page has no usable image",
+     "no usable image on the page"
     ],
     "dekameron-lyubov-i-smart-po-bokacho": [
      "own page has no usable image",
      "no usable image on the page"
     ],
     "dokato-chakame-godo": [
-     "the linked page is not the title's (redirect, home page or another title)",
-     "the page's headings do not name the title: not used (https://iamstudio.bg/produkt/dokato-chakame-godo/)"
+     "own page has no usable image",
+     "no usable image on the page"
     ],
     "dokato-chakame-godo-dobrich": [
-     "the linked page is not the title's (redirect, home page or another title)",
-     "the page's headings do not name the title: not used (https://iamstudio.bg/produkt/dokato-chakame-godo-dobrich/)"
+     "own page has no usable image",
+     "no usable image on the page"
     ],
     "dokato-chakame-godo-smolyan": [
-     "the linked page is not the title's (redirect, home page or another title)",
-     "the page's headings do not name the title: not used (https://iamstudio.bg/produkt/dokato-chakame-godo-smolyan/)"
+     "own page has no usable image",
+     "no usable image on the page"
     ],
     "dokato-smartta": [
      "own page has no usable image",
@@ -174,12 +179,12 @@
      "no usable image on the page"
     ],
     "gradskiyat-tovaren-transport-v-sofiya-potentsialat-za-transf": [
-     "the linked page is not the title's (redirect, home page or another title)",
-     "the page's headings do not name the title: not used (https://toplocentrala.bg/program/performance/gradskiyat-tovaren-transp)"
+     "own page has no usable image",
+     "no usable image on the page"
     ],
     "insert-coin-player-one": [
-     "the linked page is not the title's (redirect, home page or another title)",
-     "the page's headings do not name the title: not used (https://toplocentrala.bg/program/performance/insert-coin-player-one)"
+     "own page has no usable image",
+     "no usable image on the page"
     ],
     "kiki-i-bozo": [
      "own page or its image could not be fetched",
@@ -206,8 +211,8 @@
      "no usable image on the page"
     ],
     "otgore-hahaha-impro-otbelyazva-17-godini-ot-parvoto-si-shou-": [
-     "the linked page is not the title's (redirect, home page or another title)",
-     "the page's headings do not name the title: not used (https://toplocentrala.bg/program/performance/hahaha-otgore)"
+     "own page has no usable image",
+     "no usable image on the page"
     ],
     "pepelyashka": [
      "own page blocked (robots.txt or a bot challenge; not bypassed)",
@@ -245,27 +250,28 @@
   },
   "trigger": 95.0,
   "triggered_by": [
-   "shows"
+   "shows",
+   "films"
   ]
  },
  "fixed_this_run": {
-  "film already has a poster": 3,
-  "film poster": 1,
+  "film already has a poster": 2,
+  "film nothing": 6,
   "poster fix: film nothing": 2,
-  "poster fix: show kept (page has nothing now)": 9,
-  "poster fix: show key": 1,
-  "poster fix: show nothing": 27,
-  "show kept (page has nothing now)": 8,
-  "show key": 6,
-  "show nothing": 3,
-  "show poster": 19,
-  "show replacement held for review": 6
+  "poster fix: show key": 9,
+  "poster fix: show nothing": 28,
+  "poster fix: show poster": 23,
+  "poster fix: show replaced on recheck": 2,
+  "show key": 21,
+  "show poster": 20,
+  "show replaced on recheck": 3
  },
  "missing": {
   "films": {
    "actually-it-is-rocket-science": "unverified: an aggregator's image, and the film does not link its page",
+   "bulevard-tsar-osvoboditel-2-sabitie-beseda-ot-poreditsata-so": "no image: the generated art shows",
    "hroniki-za-neudobnata-istina-istinata-za-balgarskiyat-cherno": "unverified: an aggregator's image, and the film does not link its page",
-   "kina-i-yuk-lisitsite-ot-dalechniya-sever": "unverified: an aggregator's image, and the film does not link its page",
+   "kinoklasiki-ah-tozi-dzhaz-1979": "no image: the generated art shows",
    "polyusi": "no image: the generated art shows",
    "posledniyat-prometey-na-donbas": "no image: the generated art shows",
    "tya": "no image: the generated art shows",
@@ -316,34 +322,34 @@
  },
  "per_theatre": {
   "artvent": "22/22",
-  "atelie313": "12/12",
+  "atelie313": "11/11",
   "citymark": "7/7",
   "iam": "11/14",
-  "kuklen": "13/13",
+  "kuklen": "12/12",
   "mladezhki": "37/46",
   "natfiz": "12/13",
   "national": "61/61",
   "salzaismyah": "45/45",
   "satira": "40/44",
-  "sfumato": "21/23",
+  "sfumato": "20/22",
   "sofia-th": "16/16",
   "tba": "30/35",
-  "th199": "31/33",
-  "toplo": "44/48",
+  "th199": "30/32",
+  "toplo": "42/46",
   "vazrazhdane": "22/22",
   "zad-kanala": "22/22"
  },
  "shows": {
   "how": {
    "TMDB poster": 1,
-   "own page: key": 183,
+   "own page: key": 177,
    "own page: photo": 2,
    "own page: poster": 260
   },
-  "pct": 93.7,
-  "upcoming": 476,
-  "with": 446
+  "pct": 93.6,
+  "upcoming": 470,
+  "with": 440
  },
- "shows_displayed": 467,
+ "shows_displayed": 461,
  "target": 95.0
 }

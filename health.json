@@ -1,21 +1,6 @@
 [
  {
   "level": "warning",
-  "venue": "vlaikova",
-  "message": "official source unreachable (Влайкова: no dated grid parsed); last read 2026-11-26, 2 days ago — 34 screenings kept and shown as preliminary (removed after 14 days)"
- },
- {
-  "level": "warning",
-  "venue": "vazrazhdane",
-  "message": "official source unreachable (no performances parsed (implausibly empty)); last read 2026-11-26, 2 days ago — 53 performances kept and shown as preliminary (removed after 14 days)"
- },
- {
-  "level": "warning",
-  "venue": "toplo",
-  "message": "official source unreachable (no performances parsed (implausibly empty)); last read 2026-11-26, 2 days ago — 56 performances kept and shown as preliminary (removed after 14 days)"
- },
- {
-  "level": "warning",
   "venue": "new-ndk",
   "message": "no listings: no official programme, and theatre.art.bg lists nothing for it"
  },
@@ -26,13 +11,8 @@
  },
  {
   "level": "warning",
-  "venue": "iam",
-  "message": "official source unreachable (no performances parsed (implausibly empty)); last read 2026-11-26, 2 days ago — 21 performances kept and shown as preliminary (removed after 14 days)"
- },
- {
-  "level": "warning",
   "venue": "atelie313",
-  "message": "no official programme: all 14 performances are preliminary, from theatre.art.bg"
+  "message": "no official programme: all 13 performances are preliminary, from theatre.art.bg"
  },
  {
   "level": "warn",
@@ -42,16 +22,21 @@
  {
   "level": "warning",
   "venue": "theatre-posters",
-  "message": "theatre posters: 495/504 upcoming shows have a poster; missing for more than 7 days: dokato-chakame-godo-dobrich (15 days), dokato-chakame-godo-smolyan (15 days), dokato-smartta (14 days), kontsert-na-pim-pam (15 days), mechka-hamletmashina (15 days), vanyo-sonya-masha-i-spayk (14 days), vsichko-za-zhenite (14 days)"
+  "message": "theatre posters: 489/498 upcoming shows have a poster; missing for more than 7 days: dokato-chakame-godo-dobrich (16 days), dokato-chakame-godo-smolyan (16 days), dokato-smartta (15 days), kontsert-na-pim-pam (16 days), mechka-hamletmashina (16 days), vanyo-sonya-masha-i-spayk (15 days), vsichko-za-zhenite (15 days)"
  },
  {
   "level": "warning",
   "venue": "poster-fix",
-  "message": "poster diagnostic and fix pass (own-image coverage under 95 %): plays 93.5 % -> 93.7 %, films 95.3 % -> 95.3 %; attached 1; causes: own page has no usable image 10, the linked page is not the title's (redirect, home page or another title) 9, own page blocked (robots.txt or a bot challenge; not bypassed) 8, only an aggregator's image (the film does not link that page) 3 (poster_health.md)"
+  "message": "poster diagnostic and fix pass (own-image coverage under 95 %): plays 93.6 % -> 93.6 %, films 94.3 % -> 94.3 %; attached 34; causes: own page has no usable image 18, own page blocked (robots.txt or a bot challenge; not bypassed) 8, only a ticket page linked, not the title's page 5, own page's images rejected by the poster policy 2 (poster_health.md)"
  },
  {
   "level": "warning",
   "venue": "publish-gate",
-  "message": "5c2 poster coverage (plays, own image): 446/476 (93.7 %); missing: 100-godini-zhiva-svetlina-nch-petar-beron-1926, az-foyerbah, bai-ganyo, brak-po-italianski, buratino-2, danceperimental-your-story-moves-us-na-angliyski-ezik, dekameron-lyubov-i-smart-po-bokacho, dokato-chakame-godo, dokato-chakame-godo-dobrich, dokato-chakame-godo-smolyan, dokato-smartta, ekaterina-karavelova-vik-ot-istoriyata; 495/504 display some image — below 95 %: a poster source has probably stopped working (poster_health.md lists every title and its cause)"
+  "message": "5c2 poster coverage (plays, own image): 440/470 (93.6 %); missing: 100-godini-zhiva-svetlina-nch-petar-beron-1926, az-foyerbah, bai-ganyo, brak-po-italianski, buratino-2, danceperimental-your-story-moves-us-na-angliyski-ezik, dekameron-lyubov-i-smart-po-bokacho, dokato-chakame-godo, dokato-chakame-godo-dobrich, dokato-chakame-godo-smolyan, dokato-smartta, ekaterina-karavelova-vik-ot-istoriyata; 489/498 display some image — below 95 %: a poster source has probably stopped working (poster_health.md lists every title and its cause)"
+ },
+ {
+  "level": "warning",
+  "venue": "publish-gate",
+  "message": "5c2 poster coverage (films, own image): 148/157 (94.3 %); missing: actually-it-is-rocket-science, bulevard-tsar-osvoboditel-2-sabitie-beseda-ot-poreditsata-so, hroniki-za-neudobnata-istina-istinata-za-balgarskiyat-cherno, kinoklasiki-ah-tozi-dzhaz-1979, polyusi, posledniyat-prometey-na-donbas, tya, velopohodat-kam-cop30, vnimavayte-detsa — below 95 %: a poster source has probably stopped working (poster_health.md lists every title and its cause)"
  }
 ]
