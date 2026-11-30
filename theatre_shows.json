@@ -8251,14 +8251,14 @@
    "language": "Изпълнява се на италиански език, с български и английски субтитри",
    "conductor": "Константин Тринкс",
    "director": "Уолтър Сътклиф",
-   "prices_url": "https://www.operasofia.bg/buy-tickets/3547",
-   "prices_read": "2026-11-28",
+   "prices_url": "https://www.operasofia.bg/buy-tickets/3549",
+   "prices_read": "2026-11-30",
    "prices_eur": [
     "40",
     "50",
     "30",
-    "22",
     "25",
+    "22",
     "20"
    ]
   },
@@ -8285,7 +8285,11 @@
   "source": "opera",
   "source_id": "1106",
   "subtitle": "Балет по музика на Пьотр Илич Чайковски /Спектакъл за възрастни/",
-  "subtitleEn": "Ballet by Pyotr Ilyich Tchaikovsky /Performance for adults/"
+  "subtitleEn": "Ballet by Pyotr Ilyich Tchaikovsky /Performance for adults/",
+  "facts": {
+   "duration": "1:45 Антракти 1",
+   "conductor": "Андрей Галанов"
+  }
  },
  "valshebnata-fleyta": {
   "id": "valshebnata-fleyta",
@@ -8713,7 +8717,14 @@
   "source": "opera",
   "source_id": "1092",
   "subtitle": "Мюзикъл от Андрей Дреников /Спектакъл за деца/",
-  "subtitleEn": "Musical by Andrey Drenikov /The performance is for children/"
+  "subtitleEn": "Musical by Andrey Drenikov /The performance is for children/",
+  "facts": {
+   "language": "Изпълнява са на български език",
+   "age": "Подходящо за деца над 3 годишна възраст!",
+   "conductor": "Жорж Димитров",
+   "director": "Юлия Кръстева",
+   "prices": "Цени за възрастен 8 €., дете над една година 8 €."
+  }
  },
  "norma": {
   "id": "norma",
@@ -8736,7 +8747,13 @@
   "source": "opera",
   "source_id": "1107",
   "subtitle": "Опера от Винченцо Белини",
-  "subtitleEn": "Opera by Vincenzo Bellini"
+  "subtitleEn": "Opera by Vincenzo Bellini",
+  "facts": {
+   "duration": "3:00 Антракти 1",
+   "language": "Изпълнява се на италиански език, с български и английски субтитри",
+   "conductor": "Франческо Иван Чампа",
+   "director": "Уго Де Ана"
+  }
  },
  "novogodishen-gala-kontsert": {
   "id": "novogodishen-gala-kontsert",
@@ -8903,7 +8920,18 @@
   "facts": {
    "duration": "- 3:00 Антракти 1",
    "language": "Изпълнява се на италиански, с български и английски субтитри",
-   "conductor": "Диан Чобанов"
+   "conductor": "Диан Чобанов",
+   "prices_url": "https://www.operasofia.bg/buy-tickets/3622",
+   "prices_read": "2026-11-30",
+   "prices_eur": [
+    "50",
+    "60",
+    "40",
+    "35",
+    "30",
+    "25",
+    "20"
+   ]
   }
  },
  "snezhanka": {
@@ -8980,7 +9008,24 @@
   "source": "opera",
   "source_id": "1062",
   "subtitle": "Опера от Джузепе Верди",
-  "subtitleEn": "Opera by Giuseppe Verdi"
+  "subtitleEn": "Opera by Giuseppe Verdi",
+  "facts": {
+   "duration": "3:00 Антракти 2",
+   "language": "Изпълнява се на италиански със субтитри на български и английски език",
+   "conductor": "Велизар Генчев",
+   "director": "Пламен Карталов",
+   "prices_url": "https://www.operasofia.bg/buy-tickets/3625",
+   "prices_read": "2026-11-30",
+   "prices_eur": [
+    "50",
+    "35",
+    "40",
+    "30",
+    "60",
+    "25",
+    "20"
+   ]
+  }
  },
  "trite-prasentsa-4": {
   "id": "trite-prasentsa-4",
@@ -9151,7 +9196,12 @@
   "source": "opera",
   "source_id": "1112",
   "subtitle": "Опера от Джакомо Пучини",
-  "subtitleEn": "Opera by Giacomo Puccini"
+  "subtitleEn": "Opera by Giacomo Puccini",
+  "facts": {
+   "duration": "2:30 с антракт",
+   "language": "Изпълнява се на италиански със субтитри на български и английски език",
+   "director": "Пламен Карталов"
+  }
  },
  "pri-zakriti-vrati": {
   "id": "pri-zakriti-vrati",

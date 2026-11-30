@@ -1,29 +1,29 @@
-# Poster health, 2026-11-29
+# Poster health, 2026-11-30
 
-- Films: 148/157 (94.3 %) show their own poster.
-- Plays: 440/470 (93.6 %) show their own poster or a production photo from their own page (461 display some image).
-- Opera (Софийска опера и балет, its own count): 28/28 (100.0 %) show their own poster or a production photo.
-- Target: 95 % each. This run attached: film already has a poster 2, film nothing 6, poster fix: film nothing 2, poster fix: show key 9, poster fix: show nothing 28, poster fix: show poster 23, poster fix: show replaced on recheck 2, show key 21, show poster 20, show replaced on recheck 3.
+- Films: 130/138 (94.2 %) show their own poster.
+- Plays: 430/460 (93.5 %) show their own poster or a production photo from their own page (451 display some image).
+- Opera (Софийска опера и балет, its own count): 27/27 (100.0 %) show their own poster or a production photo.
+- Target: 95 % each. This run attached: film already has a poster 2, poster fix: film nothing 2, poster fix: show nothing 28, show kept (page has nothing now) 2, show key 4, show poster 5, show replaced on recheck 1, show replacement held for review 28.
 
 ## Plays per theatre
 
 | theatre | own image | missing |
 |---|---|---|
 | artvent | 22/22 | 0 |
-| atelie313 | 11/11 | 0 |
-| citymark | 7/7 | 0 |
+| atelie313 | 10/10 | 0 |
+| citymark | 6/6 | 0 |
 | iam | 11/14 | 3 |
-| kuklen | 12/12 | 0 |
-| mladezhki | 37/46 | 9 |
+| kuklen | 10/10 | 0 |
+| mladezhki | 36/45 | 9 |
 | natfiz | 12/13 | 1 |
-| national | 61/61 | 0 |
-| salzaismyah | 45/45 | 0 |
+| national | 60/60 | 0 |
+| salzaismyah | 44/44 | 0 |
 | satira | 40/44 | 4 |
 | sfumato | 20/22 | 2 |
 | sofia-th | 16/16 | 0 |
 | tba | 30/35 | 5 |
 | th199 | 30/32 | 2 |
-| toplo | 42/46 | 4 |
+| toplo | 39/43 | 4 |
 | vazrazhdane | 22/22 | 0 |
 | zad-kanala | 22/22 | 0 |
 
@@ -66,9 +66,8 @@
 
 ## Films without their own image
 
-### no image: the generated art shows (7)
+### no image: the generated art shows (6)
 - `bulevard-tsar-osvoboditel-2-sabitie-beseda-ot-poreditsata-so`: tried no own page linked (embed.urboapp.com is a ticket page, not the title's page)
-- `kinoklasiki-ah-tozi-dzhaz-1979`: tried no own page linked (embed.urboapp.com is a ticket page, not the title's page)
 - `polyusi`: tried https://domnakinoto.com/polyusi-movie7436.html?a= (no usable image on the page)
 - `posledniyat-prometey-na-donbas`: tried no own page linked (embed.urboapp.com is a ticket page, not the title's page)
 - `tya`: tried no own page linked (embed.urboapp.com is a ticket page, not the title's page)
@@ -82,8 +81,8 @@
 ## Diagnostic and fix pass
 
 - Triggered by: shows, films under 95 %.
-- Coverage before -> after: shows 93.6 % -> 93.6 %; films 94.3 % -> 94.3 %.
-- Read 62 title(s), attached 34, retried 0; 106 request(s), 0 refused by robots.txt, 80.5 s.
+- Coverage before -> after: shows 93.5 % -> 93.5 %; films 94.2 % -> 94.2 %.
+- Read 30 title(s), attached 0, retried 0; 41 request(s), 0 refused by robots.txt, 50.0 s.
 - Network: ok.
 
 ### Missing titles by cause
@@ -92,12 +91,12 @@
 |---|---|---|
 | own page has no usable image | 16 | 2 |
 | own page blocked (robots.txt or a bot challenge; not bypassed) | 8 | 0 |
-| only a ticket page linked, not the title's page | 0 | 5 |
-| only an aggregator's image (the film does not link that page) | 0 | 2 |
+| only a ticket page linked, not the title's page | 0 | 4 |
 | own page's images rejected by the poster policy | 2 | 0 |
 | no own page linked | 2 | 0 |
-| the linked page is not the title's (redirect, home page or another title) | 1 | 0 |
+| only an aggregator's image (the film does not link that page) | 0 | 2 |
 | own page or its image could not be fetched | 1 | 0 |
+| the linked page is not the title's (redirect, home page or another title) | 1 | 0 |
 
 - `show:brak-po-italianski`: no own page linked (the programme links no page for this title)
 - `show:predi-da-otletim`: no own page linked (the programme links no page for this title)
@@ -130,7 +129,6 @@
 - `show:kotarakat-v-chizmi`: own page's images rejected by the poster policy (https://theatre.peakview.bg/theatre/photos/BIG13235023561kotarak.png: 310x213, not usable as a key image)
 - `show:kontsert-na-pim-pam`: the linked page is not the title's (redirect, home page or another title) (the page's headings do not name the title: not used (https://satirata.bg/program))
 - `film:bulevard-tsar-osvoboditel-2-sabitie-beseda-ot-poreditsata-so`: only a ticket page linked, not the title's page (embed.urboapp.com is a ticket page, not the title's page)
-- `film:kinoklasiki-ah-tozi-dzhaz-1979`: only a ticket page linked, not the title's page (embed.urboapp.com is a ticket page, not the title's page)
 - `film:posledniyat-prometey-na-donbas`: only a ticket page linked, not the title's page (embed.urboapp.com is a ticket page, not the title's page)
 - `film:tya`: only a ticket page linked, not the title's page (embed.urboapp.com is a ticket page, not the title's page)
 - `film:vnimavayte-detsa`: only a ticket page linked, not the title's page (embed.urboapp.com is a ticket page, not the title's page)

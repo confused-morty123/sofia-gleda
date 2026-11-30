@@ -17,8 +17,8 @@
    "post": 189284,
    "scope": "cinema",
    "source": "programata.bg",
-   "status": "upcoming",
-   "tag": "СЛЕД 1 ДЕН",
+   "status": "active",
+   "tag": "СЛЕД 0 ДНИ",
    "title": "Родопският международен документален филмов фестивал RIFE гостува за първи път в София със специално издание",
    "titleEn": "The RIFE Rhodope International Documentary Film Festival is coming to Sofia for the first time with a special edition",
    "titles": [
@@ -50,64 +50,9 @@
    "to": "2026-12-07",
    "url": "https://programata.bg/kino/rodopskiyat-mezhdunaroden-dokumentalen-filmov-festival-rife-gostuva-za-parvi-pat-v-sofiya-sas-speczialno-izdanie/",
    "venues": []
-  },
-  {
-   "auto": true,
-   "blurbBg": "Фестивал, 12–29 ноември 2026. Сред местата: НДК (Зала 1).",
-   "blurbEn": "Festival, 12–29 November 2026. Venues include NDK (Hall 1).",
-   "dates_from": "date field",
-   "from": "2026-11-12",
-   "g": [
-    "#953423",
-    "#230A06"
-   ],
-   "id": "kinomaniya-p186611",
-   "kind": "festival",
-   "missed": 0,
-   "modified": "2026-09-24T16:49:22",
-   "post": 186611,
-   "scope": "cinema",
-   "source": "programata.bg",
-   "status": "active",
-   "tag": "СЛЕД 0 ДНИ",
-   "title": "Киномания",
-   "titleEn": "Cinema Mania",
-   "titles": [
-    {
-     "t": "от Кан, Венеция, Торонто и Карлови Вари",
-     "v": []
-    },
-    {
-     "t": "Специален документален филм за историята на фестивала",
-     "v": []
-    },
-    {
-     "t": "а тепърва ще бъдат обявени международните гости и още изненади",
-     "v": []
-    },
-    {
-     "t": "Официално начало",
-     "v": []
-    },
-    {
-     "t": "Див кон девет",
-     "v": []
-    },
-    {
-     "t": "Фантомът на операта",
-     "v": [
-      "ndk1"
-     ]
-    }
-   ],
-   "to": "2026-11-29",
-   "url": "https://programata.bg/kino/40-izdanie-na-kinomaniya/",
-   "venues": [
-    "ndk1"
-   ]
   }
  ],
- "generated": "2026-11-29T01:43:05+00:00",
+ "generated": "2026-11-30T01:41:13+00:00",
  "ok": true,
  "posts": {
   "182222": {

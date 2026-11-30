@@ -1,39 +1,39 @@
 {
  "before": {
-  "films": 94.3,
-  "shows": 93.4
+  "films": 94.2,
+  "shows": 93.5
  },
  "below_target": [
   "films",
   "shows"
  ],
- "date": "2026-11-29",
+ "date": "2026-11-30",
  "errors": [],
  "films": {
   "how": {
-   "TMDB poster": 114,
+   "TMDB poster": 101,
    "own page: poster": 16,
-   "the film's programme page": 18
+   "the film's programme page": 13
   },
-  "pct": 94.3,
-  "upcoming": 157,
-  "with": 148
+  "pct": 94.2,
+  "upcoming": 138,
+  "with": 130
  },
  "fix": {
   "after": {
-   "films": 94.3,
-   "shows": 93.6
+   "films": 94.2,
+   "shows": 93.5
   },
-  "attached": 34,
-  "attempted": 62,
+  "attached": 0,
+  "attempted": 30,
   "before": {
-   "films": 94.3,
-   "shows": 93.6
+   "films": 94.2,
+   "shows": 93.5
   },
   "broken_parsers": [],
   "causes": {
    "films": {
-    "only a ticket page linked, not the title's page": 5,
+    "only a ticket page linked, not the title's page": 4,
     "only an aggregator's image (the film does not link that page)": 2,
     "own page has no usable image": 2
    },
@@ -48,43 +48,39 @@
   },
   "causes_before": {
    "films": {
-    "only a ticket page linked, not the title's page": 5,
+    "only a ticket page linked, not the title's page": 4,
     "only an aggregator's image (the film does not link that page)": 2,
-    "own page has no usable image": 1,
-    "the linked page is not the title's (redirect, home page or another title)": 1
+    "own page has no usable image": 2
    },
    "shows": {
     "no own page linked": 2,
     "own page blocked (robots.txt or a bot challenge; not bypassed)": 8,
-    "own page has no usable image": 9,
+    "own page has no usable image": 16,
     "own page or its image could not be fetched": 1,
     "own page's images rejected by the poster policy": 2,
-    "the linked page is not the title's (redirect, home page or another title)": 8
+    "the linked page is not the title's (redirect, home page or another title)": 1
    }
   },
   "counts": {
    "films": {
-    "after": "148/157",
-    "before": "148/157"
+    "after": "130/138",
+    "before": "130/138"
    },
    "shows": {
-    "after": "440/470",
-    "before": "440/470"
+    "after": "430/460",
+    "before": "430/460"
    }
   },
-  "date": "2026-11-29",
+  "date": "2026-11-30",
   "errors": [],
   "network": "ok",
   "refused": 0,
-  "requests": 106,
+  "requests": 41,
   "retried": [],
-  "seconds": 80.5,
+  "seconds": 50.0,
   "summary": {
    "film nothing": 2,
-   "show key": 9,
-   "show nothing": 28,
-   "show poster": 23,
-   "show replaced on recheck": 2
+   "show nothing": 28
   },
   "titles": {
    "films": {
@@ -99,10 +95,6 @@
     "hroniki-za-neudobnata-istina-istinata-za-balgarskiyat-cherno": [
      "only an aggregator's image (the film does not link that page)",
      "unverified: an aggregator's image, and the film does not link its page"
-    ],
-    "kinoklasiki-ah-tozi-dzhaz-1979": [
-     "only a ticket page linked, not the title's page",
-     "embed.urboapp.com is a ticket page, not the title's page"
     ],
     "polyusi": [
      "own page has no usable image",
@@ -256,22 +248,19 @@
  },
  "fixed_this_run": {
   "film already has a poster": 2,
-  "film nothing": 6,
   "poster fix: film nothing": 2,
-  "poster fix: show key": 9,
   "poster fix: show nothing": 28,
-  "poster fix: show poster": 23,
-  "poster fix: show replaced on recheck": 2,
-  "show key": 21,
-  "show poster": 20,
-  "show replaced on recheck": 3
+  "show kept (page has nothing now)": 2,
+  "show key": 4,
+  "show poster": 5,
+  "show replaced on recheck": 1,
+  "show replacement held for review": 28
  },
  "missing": {
   "films": {
    "actually-it-is-rocket-science": "unverified: an aggregator's image, and the film does not link its page",
    "bulevard-tsar-osvoboditel-2-sabitie-beseda-ot-poreditsata-so": "no image: the generated art shows",
    "hroniki-za-neudobnata-istina-istinata-za-balgarskiyat-cherno": "unverified: an aggregator's image, and the film does not link its page",
-   "kinoklasiki-ah-tozi-dzhaz-1979": "no image: the generated art shows",
    "polyusi": "no image: the generated art shows",
    "posledniyat-prometey-na-donbas": "no image: the generated art shows",
    "tya": "no image: the generated art shows",
@@ -314,42 +303,42 @@
  },
  "opera": {
   "how": {
-   "own page: key": 28
+   "own page: key": 27
   },
   "pct": 100.0,
-  "upcoming": 28,
-  "with": 28
+  "upcoming": 27,
+  "with": 27
  },
  "per_theatre": {
   "artvent": "22/22",
-  "atelie313": "11/11",
-  "citymark": "7/7",
+  "atelie313": "10/10",
+  "citymark": "6/6",
   "iam": "11/14",
-  "kuklen": "12/12",
-  "mladezhki": "37/46",
+  "kuklen": "10/10",
+  "mladezhki": "36/45",
   "natfiz": "12/13",
-  "national": "61/61",
-  "salzaismyah": "45/45",
+  "national": "60/60",
+  "salzaismyah": "44/44",
   "satira": "40/44",
   "sfumato": "20/22",
   "sofia-th": "16/16",
   "tba": "30/35",
   "th199": "30/32",
-  "toplo": "42/46",
+  "toplo": "39/43",
   "vazrazhdane": "22/22",
   "zad-kanala": "22/22"
  },
  "shows": {
   "how": {
    "TMDB poster": 1,
-   "own page: key": 177,
+   "own page: key": 171,
    "own page: photo": 2,
-   "own page: poster": 260
+   "own page: poster": 256
   },
-  "pct": 93.6,
-  "upcoming": 470,
-  "with": 440
+  "pct": 93.5,
+  "upcoming": 460,
+  "with": 430
  },
- "shows_displayed": 461,
+ "shows_displayed": 451,
  "target": 95.0
 }
