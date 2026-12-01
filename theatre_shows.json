@@ -7021,7 +7021,7 @@
  },
  "lyubov-vav-voyna-multimedien-spektakal-po-romana-az-oshte-br": {
   "id": "lyubov-vav-voyna-multimedien-spektakal-po-romana-az-oshte-br",
-  "title": "\"ЛЮБОВ ВЪВ ВОЙНА\" - МУЛТИМЕДИЕН СПЕКТАКЪЛ ПО РОМАНА \"АЗ ОЩЕ БРОЯ ДНИТЕ\"",
+  "title": "\"Любов във война\" - мултимедиен спектакъл по романа \"Аз още броя дните\"",
   "titleEn": "",
   "theatre": "citymark",
   "author": "",
@@ -7975,7 +7975,7 @@
  },
  "moyat-svyat-koleden-spektakal": {
   "id": "moyat-svyat-koleden-spektakal",
-  "title": "\"МОЯТ СВЯТ\" | КОЛЕДЕН СПЕКТАКЪЛ",
+  "title": "\"Моят свят\" | Коледен спектакъл",
   "titleEn": "",
   "theatre": "citymark",
   "author": "",
@@ -7993,7 +7993,7 @@
  },
  "meko-kazano": {
   "id": "meko-kazano",
-  "title": "МЕКО КАЗАНО",
+  "title": "Меко казано",
   "titleEn": "",
   "theatre": "citymark",
   "author": "",
@@ -8288,7 +8288,18 @@
   "subtitleEn": "Ballet by Pyotr Ilyich Tchaikovsky /Performance for adults/",
   "facts": {
    "duration": "1:45 Антракти 1",
-   "conductor": "Андрей Галанов"
+   "conductor": "Андрей Галанов",
+   "prices_url": "https://www.operasofia.bg/buy-tickets/3628",
+   "prices_read": "2026-12-01",
+   "prices_eur": [
+    "50",
+    "60",
+    "35",
+    "40",
+    "30",
+    "25",
+    "20"
+   ]
   }
  },
  "valshebnata-fleyta": {
@@ -8752,7 +8763,18 @@
    "duration": "3:00 Антракти 1",
    "language": "Изпълнява се на италиански език, с български и английски субтитри",
    "conductor": "Франческо Иван Чампа",
-   "director": "Уго Де Ана"
+   "director": "Уго Де Ана",
+   "prices_url": "https://www.operasofia.bg/buy-tickets/3631",
+   "prices_read": "2026-12-01",
+   "prices_eur": [
+    "50",
+    "35",
+    "30",
+    "40",
+    "25",
+    "60",
+    "20"
+   ]
   }
  },
  "novogodishen-gala-kontsert": {
@@ -9126,7 +9148,12 @@
   "source": "opera",
   "source_id": "1126",
   "subtitle": "Опера от Джузепе Верди",
-  "subtitleEn": "Opera by Giuseppe Verdi"
+  "subtitleEn": "Opera by Giuseppe Verdi",
+  "facts": {
+   "duration": "3:00 с един антракт",
+   "language": "Изпълнява се на италиански език, с български и английски субтитри",
+   "director": "Уго Де Ана"
+  }
  },
  "don-kihot-2": {
   "id": "don-kihot-2",
@@ -9149,7 +9176,10 @@
   "source": "opera",
   "source_id": "1113",
   "subtitle": "Балет от Лудвиг Минкус /Спектакъл за възрастни/",
-  "subtitleEn": "Ballet by Ludwig Minkus /Performance for adults/"
+  "subtitleEn": "Ballet by Ludwig Minkus /Performance for adults/",
+  "facts": {
+   "duration": "- 2:30 Антракти - 1"
+  }
  },
  "matilda": {
   "id": "matilda",
@@ -9173,7 +9203,12 @@
   "source_id": "1114",
   "subtitle": "Семеен мюзикъл",
   "subtitleEn": "Family Musical",
-  "baked": true
+  "baked": true,
+  "facts": {
+   "duration": "3:00 с 1 антракт",
+   "conductor": "Светослав Лазаров",
+   "director": "Юлия Кръстева"
+  }
  },
  "medeya-2": {
   "id": "medeya-2",
@@ -9200,7 +9235,18 @@
   "facts": {
    "duration": "2:30 с антракт",
    "language": "Изпълнява се на италиански със субтитри на български и английски език",
-   "director": "Пламен Карталов"
+   "director": "Пламен Карталов",
+   "prices_url": "https://www.operasofia.bg/buy-tickets/3658",
+   "prices_read": "2026-12-01",
+   "prices_eur": [
+    "100",
+    "120",
+    "90",
+    "80",
+    "70",
+    "60",
+    "50"
+   ]
   }
  },
  "pri-zakriti-vrati": {

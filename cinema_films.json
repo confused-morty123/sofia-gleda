@@ -5392,5 +5392,44 @@
    "#5F4527"
   ],
   "source": "vlaikova"
+ },
+ "az-sam-roki": {
+  "id": "az-sam-roki",
+  "bg": "Аз съм Роки",
+  "en": "",
+  "genres": [
+   "Биографичен"
+  ],
+  "g": [
+   "#241B33",
+   "#45275F"
+  ],
+  "source": "dom-kino",
+  "runtime": 128
+ },
+ "evropeyski-kinoklasiki-v-kino-vlaykova-shepot-i-vikove-1972": {
+  "id": "evropeyski-kinoklasiki-v-kino-vlaykova-shepot-i-vikove-1972",
+  "bg": "ЕВРОПЕЙСКИ КИНОКЛАСИКИ В КИНО ВЛАЙКОВА: Шепот и викове (1972)",
+  "en": "",
+  "genres": [],
+  "g": [
+   "#1B3330",
+   "#275F57"
+  ],
+  "source": "vlaikova"
+ },
+ "viki-kristina-barselona": {
+  "id": "viki-kristina-barselona",
+  "bg": "Вики Кристина Барселона",
+  "en": "",
+  "genres": [
+   "Драма"
+  ],
+  "g": [
+   "#332A1B",
+   "#5F4527"
+  ],
+  "source": "dom-kino",
+  "runtime": 97
  }
 }

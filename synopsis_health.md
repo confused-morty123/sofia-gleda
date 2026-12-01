@@ -1,30 +1,30 @@
-# Synopsis health — 2026-11-30
+# Synopsis health — 2026-12-01
 
 Thin = Bulgarian synopsis shorter than 280 characters (or none).
 
-- Plays: 103 of 460 thin (68 with none); 92 of them link the theatre's own page under the text.
-- Opera (Софийска опера и балет, its own count): 13 of 27 thin (9 with none).
-- Films: 56 of 138 thin (28 with none).
-- Routes: 0 owner override(s) (scripts/synopsis_overrides.json), 322 fill(s) from the plays' own production pages, 79 fill(s) from theatre.art.bg production pages.
-- Own pages read that gave no text: 69 (30 cast / credits / practical lines only; 10 the text is about another listed production; 8 no description paragraph; 6 biography / interview / reviews, no description before it; 5 description under 120 characters; 4 reviews / interview only; 4 the page's headings do not name the play; 2 no description block on the page).
+- Plays: 102 of 457 thin (67 with none); 92 of them link the theatre's own page under the text.
+- Opera (Софийска опера и балет, its own count): 14 of 28 thin (10 with none).
+- Films: 56 of 134 thin (29 with none).
+- Routes: 0 owner override(s) (scripts/synopsis_overrides.json), 321 fill(s) from the plays' own production pages, 78 fill(s) from theatre.art.bg production pages.
+- Own pages read that gave no text: 70 (30 cast / credits / practical lines only; 10 the text is about another listed production; 8 no description paragraph; 6 biography / interview / reviews, no description before it; 5 description under 120 characters; 5 the page's headings do not name the play; 4 reviews / interview only; 2 no description block on the page).
 
 | Theatre | Plays | Thin | None | Own-page link |
 |---|---:|---:|---:|---:|
 | Театър ARTVENT | 22 | 3 | 1 | 3 |
 | Театър „Ателие 313“ | 10 | 4 | 3 | 0 |
-| Артцентър Сити Марк | 6 | 2 | 1 | 2 |
+| Артцентър Сити Марк | 5 | 2 | 1 | 2 |
 | I AM Studio | 14 | 4 | 2 | 4 |
 | Столичен куклен театър | 10 | 2 | 2 | 2 |
 | Младежки театър „Николай Бинев“ | 45 | 8 | 2 | 8 |
 | Учебен театър на НАТФИЗ „Кръстьо Сарафов“ | 13 | 6 | 5 | 6 |
-| Народен театър „Иван Вазов“ | 60 | 10 | 3 | 10 |
+| Народен театър „Иван Вазов“ | 61 | 10 | 3 | 10 |
 | Театър „Сълза и смях“ | 44 | 13 | 9 | 13 |
 | Сатиричен театър „Алеко Константинов“ | 44 | 21 | 21 | 21 |
-| Театрална работилница „Сфумато“ | 22 | 4 | 3 | 4 |
+| Театрална работилница „Сфумато“ | 21 | 4 | 3 | 4 |
 | Театър „София“ | 16 | 3 | 1 | 3 |
-| Театър „Българска армия“ | 35 | 5 | 5 | 3 |
-| Театър 199 „Валентин Стойчев“ | 32 | 7 | 3 | 2 |
-| Топлоцентрала | 43 | 3 | 0 | 3 |
+| Театър „Българска армия“ | 34 | 4 | 4 | 2 |
+| Театър 199 „Валентин Стойчев“ | 32 | 7 | 3 | 3 |
+| Топлоцентрала | 42 | 3 | 0 | 3 |
 | Театър „Възраждане“ | 22 | 1 | 1 | 1 |
 | МГТ „Зад канала“ | 22 | 7 | 6 | 7 |
 
@@ -32,7 +32,6 @@ Thin = Bulgarian synopsis shorter than 280 characters (or none).
 
 - `10-godini-chernoto-pile` (salzaismyah) 10 ГОДИНИ ЧЕРНОТО ПИЛЕ '' — 0 chars — https://www.salzaismyah.bg/site/play/227
 - `100-godini-georgi-parcalev` (satira) 100 ГОДИНИ ГЕОРГИ ПАРЦАЛЕВ — 0 chars — https://satirata.bg/show/100-godini-georgi-parcalev
-- `100-godini-zhiva-svetlina-nch-petar-beron-1926` (tba) 100 години ЖИВА СВЕТЛИНА - НЧ "Петър Берон" 1926 — 0 chars — https://www.tba.art.bg/100-години-жива-светлина-нч-петър-берон-1926___8105
 - `aktyori-sreshtu-poeti` (sfumato) Актьори срещу поети — 242 chars — http://sfumato.info/актьори-срещу-поети___2972
 - `albion` (mladezhki) АЛБИОН — 177 chars — https://mlt.bg/албион___7891
 - `avenyu-q` (kuklen) Авеню Q — 0 chars — https://sofiapuppet.com/авеню-q___3853
@@ -81,7 +80,7 @@ Thin = Bulgarian synopsis shorter than 280 characters (or none).
 - `izvnredno-lyubovno` (artvent) Извънредно ЛЮБОВНО — 253 chars — https://artvent.bg/event/izvnredno-lyubovno
 - `kak-hubavo-losho-zhivyahme` (atelie313) КАК ХУБАВО ЛОШО ЖИВЯХМЕ — 0 chars
 - `kake-live-friends-the-be-positives` (toplo) КАКЕ? LIVE! & FRIENDS + THE BE POSITIVES — 197 chars — https://toplocentrala.bg/program/performance/kake-live-friends-the-be-positives
-- `kakvoto-napravi-dyado` (th199) КАКВОТО НАПРАВИ ДЯДО... — 0 chars
+- `kakvoto-napravi-dyado` (th199) КАКВОТО НАПРАВИ ДЯДО... — 0 chars — https://theatre199.org/bg/plays/p/423-kakvoto-napravi-dyado
 - `kapan-za-samoten-mazh` (zad-kanala) Капан за самотен мъж — 0 chars — https://zadkanala.bg/spektakli/kapan-za-samoten-myzh-0
 - `kavkazkiyat-tebeshiren-krag` (natfiz) Кавказкият тебеширен кръг — 0 chars — https://natfiz.bg/event/
 - `kolko-e-vazhno` (national) Колко е важно да бъдеш сериозен (Години по-късно) — 40 chars — https://www.nationaltheatre.bg/bg/predstavlenie/kolko-e-vazhno-da-bdesh-seriozen-godini-po-ksno
@@ -96,7 +95,7 @@ Thin = Bulgarian synopsis shorter than 280 characters (or none).
 - `mazhat-na-zhena-mi` (salzaismyah) МЪЖЪТ НА ЖЕНА МИ — 0 chars — https://www.salzaismyah.bg/site/play/168
 - `mazhatmievinoven` (satira) #мъжътмиевиновен — 0 chars — https://satirata.bg/show/mazhatmievinoven
 - `moskva-petushki` (atelie313) МОСКВА-ПЕТУШКИ — 0 chars
-- `moyat-svyat-koleden-spektakal` (citymark) "МОЯТ СВЯТ" | КОЛЕДЕН СПЕКТАКЪЛ — 0 chars — https://theatre.art.bg/моят-свят-|-коледен-спектакъл_6434_173_20
+- `moyat-svyat-koleden-spektakal` (citymark) "Моят свят" | Коледен спектакъл — 0 chars — https://theatre.art.bg/моят-свят-|-коледен-спектакъл_6434_173_20
 - `neobvarzani` (mladezhki) Необвързани — 277 chars — https://mlt.bg/необвързани___7846
 - `neodachnitsi` (national) Neoдачници — 0 chars — https://www.nationaltheatre.bg/bg/predstavlenie/neodachnici
 - `nevinno-malko-ubiystvo` (sofia-th) Невинно малко убийство — 258 chars — https://sofiatheatre.eu/repertoires/3/nevinno-malko-ubiistvo
@@ -146,12 +145,14 @@ Thin = Bulgarian synopsis shorter than 280 characters (or none).
 - `kontsert-gala-rosini-svetlina-stoyanova` (opera) КОНЦЕРТ ГАЛА РОСИНИ – СВЕТЛИНА СТОЯНОВА — 178 chars — https://www.operasofia.bg/repertoire/1069
 - `kontsert-za-bebotsi` (opera) КОНЦЕРТ ЗА БЕБОЦИ — 0 chars — https://www.operasofia.bg/repertoire/1086
 - `mecho-puh` (opera) МЕЧО ПУХ — 177 chars — https://www.operasofia.bg/repertoire/1092
+- `medeya-2` (opera) МЕДЕЯ — 0 chars — https://www.operasofia.bg/repertoire/1112
 - `novogodishen-gala-kontsert` (opera) Новогодишен гала концерт — 0 chars — https://www.operasofia.bg/repertoire/1110
 - `salon-rosini` (opera) САЛОН РОСИНИ — 0 chars — https://www.operasofia.bg/repertoire/1103
 - `sapernitsi` (opera) СЪПЕРНИЦИ — 0 chars — https://www.operasofia.bg/repertoire/1102
 
 ## Thin films
 
+- `az-sam-roki` Аз съм Роки — 184 chars
 - `benzinostantsiya-za-zheni` Бензиностанция за жени — 0 chars
 - `best-of-annecy-2026` BEST OF ANNECY 2026 — 0 chars
 - `bez-stsenariy` Без сценарий — 0 chars
@@ -169,13 +170,13 @@ Thin = Bulgarian synopsis shorter than 280 characters (or none).
 - `dyun-re-reliyz` Дюн Ре-релийз — 177 chars
 - `ekstremna-kinovecher-nay-dobroto-ot-bansko-film-fest-2026` Екстремна киновечер - най-доброто от Банско филм фест 2026 — 0 chars
 - `estestven-film` Естествен филм — 0 chars
+- `evropeyski-kinoklasiki-v-kino-vlaykova-shepot-i-vikove-1972` ЕВРОПЕЙСКИ КИНОКЛАСИКИ В КИНО ВЛАЙКОВА: Шепот и викове (1972) — 0 chars
 - `kashta-bez-badeshte` Къща без бъдеще — 0 chars
 - `koleden-kontsert-na-andre-riyo-2026-let-it-snow` КОЛЕДЕН КОНЦЕРТ НА АНДРЕ РИЙО 2026: LET IT SNOW — 0 chars
 - `kosa` Коса — 105 chars
 - `kratak-film-za-ubiystvoto` Кратък филм за убийството — 0 chars
 - `kupe-nomer-6` Купе номер 6 — 0 chars
 - `legendi-za-strastta` Легенди за страстта — 101 chars
-- `lyubovta-e-ludost` Любовта е лудост — 274 chars
 - `magiyata-na-gorata` Магията на гората — 272 chars
 - `maraton-dyun-1-i-2` Маратон Дюн 1 и 2 — 0 chars
 - `menar-glasat-na-kongo` Менар: Гласът на Конго — 0 chars
@@ -197,7 +198,6 @@ Thin = Bulgarian synopsis shorter than 280 characters (or none).
 - `pochivkata-2-re-release` Почивката 2 (re-release) — 100 chars
 - `pol-bouls-i-dzheyn-v-tanzher` Пол Боулс и Джейн в Танжер — 0 chars
 - `polyusi` Полюси — 0 chars
-- `posledniyat-viking` Последният викинг — 119 chars
 - `predstavyane-na-sbornik-strasti-po-kinoto-i-negovite-shedyov` Представяне на сборник „Страсти по киното и неговите шедьоври“ — 0 chars
 - `prestori-se-na-umryal` Престори се на умрял — 279 chars
 - `sentimentalna` Сантиментална стойност — 187 chars

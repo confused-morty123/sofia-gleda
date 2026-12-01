@@ -1,11 +1,11 @@
 {
- "date": "2026-11-30",
+ "date": "2026-12-01",
  "threshold": 280,
  "shows": {
-  "titles": 460,
-  "thin": 103,
-  "empty": 68,
-  "thin_en": 128,
+  "titles": 457,
+  "thin": 102,
+  "empty": 67,
+  "thin_en": 127,
   "linked": 92,
   "by_theatre": {
    "artvent": {
@@ -25,7 +25,7 @@
     "name": "Театър „Ателие 313“"
    },
    "citymark": {
-    "titles": 6,
+    "titles": 5,
     "thin": 2,
     "empty": 1,
     "thin_en": 2,
@@ -65,7 +65,7 @@
     "name": "Учебен театър на НАТФИЗ „Кръстьо Сарафов“"
    },
    "national": {
-    "titles": 60,
+    "titles": 61,
     "thin": 10,
     "empty": 3,
     "thin_en": 19,
@@ -89,7 +89,7 @@
     "name": "Сатиричен театър „Алеко Константинов“"
    },
    "sfumato": {
-    "titles": 22,
+    "titles": 21,
     "thin": 4,
     "empty": 3,
     "thin_en": 7,
@@ -105,11 +105,11 @@
     "name": "Театър „София“"
    },
    "tba": {
-    "titles": 35,
-    "thin": 5,
-    "empty": 5,
-    "thin_en": 9,
-    "linked": 3,
+    "titles": 34,
+    "thin": 4,
+    "empty": 4,
+    "thin_en": 8,
+    "linked": 2,
     "name": "Театър „Българска армия“"
    },
    "th199": {
@@ -117,11 +117,11 @@
     "thin": 7,
     "empty": 3,
     "thin_en": 11,
-    "linked": 2,
+    "linked": 3,
     "name": "Театър 199 „Валентин Стойчев“"
    },
    "toplo": {
-    "titles": 43,
+    "titles": 42,
     "thin": 3,
     "empty": 0,
     "thin_en": 3,
@@ -147,22 +147,22 @@
   }
  },
  "opera": {
-  "titles": 27,
-  "thin": 13,
-  "empty": 9,
-  "thin_en": 13,
-  "linked": 13
+  "titles": 28,
+  "thin": 14,
+  "empty": 10,
+  "thin_en": 14,
+  "linked": 14
  },
  "films": {
-  "titles": 138,
+  "titles": 134,
   "thin": 56,
-  "empty": 28,
-  "thin_en": 81
+  "empty": 29,
+  "thin_en": 78
  },
  "routes": {
   "overrides": 0,
-  "theatre_art_fills": 79,
-  "own_page_fills": 322,
+  "theatre_art_fills": 78,
+  "own_page_fills": 321,
   "link_to_theatre": 92,
   "own_page_misses": {
    "cast / credits / practical lines only": 30,
@@ -170,8 +170,8 @@
    "no description paragraph": 8,
    "biography / interview / reviews, no description before it": 6,
    "description under 120 characters": 5,
+   "the page's headings do not name the play": 5,
    "reviews / interview only": 4,
-   "the page's headings do not name the play": 4,
    "no description block on the page": 2
   }
  }

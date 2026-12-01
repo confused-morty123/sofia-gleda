@@ -52,7 +52,7 @@
    "venues": []
   }
  ],
- "generated": "2026-11-30T01:41:13+00:00",
+ "generated": "2026-12-01T05:18:15+00:00",
  "ok": true,
  "posts": {
   "182222": {
@@ -122,9 +122,8 @@
   },
   "186611": {
    "date": "2026-09-24T16:49:22",
-   "id": "kinomaniya-p186611",
    "modified": "2026-09-24T16:49:22",
-   "verdict": "event"
+   "verdict": "skip: ended 2026-11-29"
   },
   "186736": {
    "date": "2026-09-24T18:00:00",
@@ -185,7 +184,7 @@
  },
  "read": {
   "listed": 25,
-  "pages": 0,
+  "pages": 1,
   "unreadable": 0
  },
  "source": "programata.bg"

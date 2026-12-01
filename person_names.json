@@ -264,6 +264,11 @@
 "bg": "Робърт Де Ниро",
 "t": "2026-11-24"
 },
+"403": {
+"n": "Javier Aguirresarobe",
+"bg": null,
+"t": "2026-12-01"
+},
 "405": {
 "n": "Alberto Iglesias",
 "bg": null,
@@ -719,6 +724,11 @@
 "bg": "Джулиан Мур",
 "t": "2026-11-04"
 },
+"1243": {
+"n": "Woody Allen",
+"bg": "Уди Алън",
+"t": "2026-12-01"
+},
 "1245": {
 "n": "Scarlett Johansson",
 "bg": "Скарлет Йохансон",
@@ -728,6 +738,11 @@
 "n": "Ennio Morricone",
 "bg": null,
 "t": "2026-11-23"
+},
+"1285": {
+"n": "AnnaSophia Robb",
+"bg": "Анасофия Роб",
+"t": "2026-12-01"
 },
 "1301": {
 "n": "Philippe Rousselot",
@@ -1112,7 +1127,7 @@
 "2307": {
 "n": "Henri Alekan",
 "bg": null,
-"t": "2026-10-31"
+"t": "2026-12-01"
 },
 "2314": {
 "n": "Peter Falk",
@@ -1167,7 +1182,7 @@
 "2578": {
 "n": "Georges Auric",
 "bg": null,
-"t": "2026-10-31"
+"t": "2026-12-01"
 },
 "2589": {
 "n": "Terry George",
@@ -1984,6 +1999,11 @@
 "bg": null,
 "t": "2026-11-04"
 },
+"7396": {
+"n": "Peter Farrelly",
+"bg": null,
+"t": "2026-12-01"
+},
 "7399": {
 "n": "Ben Stiller",
 "bg": "Бен Стилър",
@@ -2317,32 +2337,32 @@
 "9730": {
 "n": "Jean Cocteau",
 "bg": null,
-"t": "2026-10-31"
+"t": "2026-12-01"
 },
 "9741": {
 "n": "Jean Marais",
 "bg": null,
-"t": "2026-10-31"
+"t": "2026-12-01"
 },
 "9742": {
 "n": "Josette Day",
 "bg": null,
-"t": "2026-10-31"
+"t": "2026-12-01"
 },
 "9743": {
 "n": "Marcel André",
 "bg": null,
-"t": "2026-10-31"
+"t": "2026-12-01"
 },
 "9744": {
 "n": "Mila Parély",
 "bg": null,
-"t": "2026-10-31"
+"t": "2026-12-01"
 },
 "9745": {
 "n": "Nane Germon",
 "bg": null,
-"t": "2026-10-31"
+"t": "2026-12-01"
 },
 "9747": {
 "n": "Jean-Claude Carrière",
@@ -3298,6 +3318,11 @@
 "n": "Don McKellar",
 "bg": null,
 "t": "2026-11-23"
+},
+"20286": {
+"n": "Toby Kebbell",
+"bg": null,
+"t": "2026-12-01"
 },
 "20561": {
 "n": "James Gray",
@@ -4638,6 +4663,11 @@
 "n": "Checco Varese",
 "bg": null,
 "t": "2026-11-11"
+},
+"60021": {
+"n": "Christopher Evan Welch",
+"bg": null,
+"t": "2026-12-01"
 },
 "60085": {
 "n": "Dick Pope",
@@ -6549,6 +6579,11 @@
 "bg": null,
 "t": "2026-11-21"
 },
+"161074": {
+"n": "Dave Palmer",
+"bg": null,
+"t": "2026-12-01"
+},
 "167640": {
 "n": "Mayim Bialik",
 "bg": null,
@@ -7504,6 +7539,11 @@
 "bg": null,
 "t": "2026-11-26"
 },
+"1010024": {
+"n": "Sean Porter",
+"bg": null,
+"t": "2026-12-01"
+},
 "1010033": {
 "n": "Carlos Rios",
 "bg": null,
@@ -8448,6 +8488,11 @@
 "n": "Nobunaga Shimazaki",
 "bg": null,
 "t": "2026-11-24"
+},
+"1211946": {
+"n": "P.J. Byrne",
+"bg": null,
+"t": "2026-12-01"
 },
 "1212667": {
 "n": "Nathan Fielder",
@@ -9624,6 +9669,11 @@
 "bg": null,
 "t": "2026-11-30"
 },
+"1496755": {
+"n": "Anthony Ippolito",
+"bg": null,
+"t": "2026-12-01"
+},
 "1497778": {
 "n": "Emmanuel Garijo",
 "bg": null,
@@ -9959,6 +10009,11 @@
 "bg": null,
 "t": "2026-11-25"
 },
+"1572538": {
+"n": "Peter Gamble",
+"bg": null,
+"t": "2026-12-01"
+},
 "1572541": {
 "n": "Martha Kelly",
 "bg": null,
@@ -9983,6 +10038,11 @@
 "n": "Oulaya Amamra",
 "bg": null,
 "t": "2026-11-04"
+},
+"1578644": {
+"n": "Adolph Lusinsky",
+"bg": null,
+"t": "2026-12-01"
 },
 "1578866": {
 "n": "Gris Jordana",
@@ -10594,6 +10654,11 @@
 "bg": null,
 "t": "2026-11-25"
 },
+"1785903": {
+"n": "Nathan Warner",
+"bg": null,
+"t": "2026-12-01"
+},
 "1789141": {
 "n": "Vincent Dedienne",
 "bg": null,
@@ -10983,6 +11048,11 @@
 "n": "Adam Demos",
 "bg": null,
 "t": "2026-11-25"
+},
+"1995037": {
+"n": "Amol Sathe",
+"bg": null,
+"t": "2026-12-01"
 },
 "2003695": {
 "n": "Constantin Lieb",
@@ -11378,6 +11448,11 @@
 "n": "Martin Gonda",
 "bg": null,
 "t": "2026-10-25"
+},
+"2294474": {
+"n": "Vincent Munier",
+"bg": null,
+"t": "2026-12-01"
 },
 "2304906": {
 "n": "Nikolai Bolshakov",
@@ -12639,6 +12714,11 @@
 "bg": null,
 "t": "2026-10-25"
 },
+"3971986": {
+"n": "Dom La Nena",
+"bg": null,
+"t": "2026-12-01"
+},
 "3981236": {
 "n": "Nathan Elston",
 "bg": null,
@@ -13368,6 +13448,16 @@
 "n": "Milo Quifes",
 "bg": null,
 "t": "2026-11-25"
+},
+"5925997": {
+"n": "Michel Munier",
+"bg": null,
+"t": "2026-12-01"
+},
+"5925998": {
+"n": "Simon Munier",
+"bg": null,
+"t": "2026-12-01"
 },
 "5974398": {
 "n": "Владлен Пупков",
