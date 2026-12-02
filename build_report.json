@@ -1,5 +1,5 @@
 {
-  "ran": "2026-12-01T05:21:42+00:00",
+  "ran": "2026-12-02T13:12:57+00:00",
   "ok": true,
   "publishable": true,
   "steps": [
@@ -8,24 +8,24 @@
       "script": "dev_build.py",
       "ok": true,
       "code": 0,
-      "seconds": 1.9,
-      "tail": "dev_build: src/ + listings from index.html -> index.html\n  scripts/build_index.py --out /home/runner/work/sofia-gleda/s ok  wrote /home/runner/work/sofia-gleda/sofia-gleda/index.html.building (753,514 bytes), Googl\n  transplanted: SNAPSHOT (merged films mapped), SNAPSHOT, SHOWTIMES (merged films mapped), SHOWTIMES, PERFORMANCES, LINKS (merged films mapped), LINKS, VLINKS (merged films mapped), VLINKS, PRELIM_FROM, PRELIM_ROWS, BOXONLY, PLINKS, FESTROWS, AGGLINKS, SHOWATTR (merged films mapped), SHOWATTR, PREMIERES (merged films mapped), PREMIERES, FESTMARK\n  scripts/inject_films.py                                      ok  merged 395 arthouse film(s); filled 422 empty year/runtime/country field(s) from film_info\n  scripts/inject_shows.py                                      ok  merged 497 theatre show(s) into SHOWS (765 total; 497 synthesised); synopses: 0 override(s\n  scripts/inject_data.py                                       ok    EVENTS_AUTO: 1 event(s), EVENT_MEMBERS: 0 title(s) in 0 event(s), EVENTART: 1 event(s) w\nwrote /home/runner/work/sofia-gleda/sofia-gleda/index.html (3,435,383 bytes) — preview with: open index.html"
+      "seconds": 1.5,
+      "tail": "dev_build: src/ + listings from index.html -> index.html\n  scripts/build_index.py --out /home/runner/work/sofia-gleda/s ok  wrote /home/runner/work/sofia-gleda/sofia-gleda/index.html.building (753,514 bytes), Googl\n  transplanted: SNAPSHOT (merged films mapped), SNAPSHOT, SHOWTIMES (merged films mapped), SHOWTIMES, PERFORMANCES, LINKS (merged films mapped), LINKS, VLINKS (merged films mapped), VLINKS, PRELIM_FROM, PRELIM_ROWS, BOXONLY, PLINKS, FESTROWS, AGGLINKS, SHOWATTR (merged films mapped), SHOWATTR, PREMIERES (merged films mapped), PREMIERES, FESTMARK\n  scripts/inject_films.py                                      ok  merged 398 arthouse film(s); filled 422 empty year/runtime/country field(s) from film_info\n  scripts/inject_shows.py                                      ok  merged 497 theatre show(s) into SHOWS (765 total; 497 synthesised); synopses: 0 override(s\n  scripts/inject_data.py                                       ok    EVENTS_AUTO: 1 event(s), EVENT_MEMBERS: 0 title(s) in 0 event(s), EVENTART: 1 event(s) w\nwrote /home/runner/work/sofia-gleda/sofia-gleda/index.html (3,440,034 bytes) — preview with: open index.html"
     },
     {
       "step": "programmes",
       "script": "scrape_programs.py",
       "ok": true,
       "code": 0,
-      "seconds": 897.5,
-      "tail": "wrote index.html, changes.json, cinema_films.json (398 arthouse films) and theatre_shows.json (497 theatre shows)\nfestival details -> film_info.json: title_bg 6, title_en 5\ncinema programmes: 13 official, 0 kept-previous, 0 aggregator-only (—)\ntheatre programmes: 17 official, 0 kept-previous, 3 aggregator-only (new-ndk, derida, atelie313)\n3 film(s) and 0 show(s) minted (0 show(s) from theatre.art.bg preliminary rows), 3 minted show title(s) respelled; 0 film(s) and 0 show(s) retired; 7 + 13 suspected duplicate(s); 0 film title(s) held back as ambiguous\nfestivals: cinelibri official (0 confirmed, 0 preliminary per row, 0 by date, 0 contradicted); kinomania official (0 confirmed, 1 preliminary per row, 1 by date, 0 contradicted); PRELIM_ROWS 1\nPRELIM_FROM {\"arena-mall\": \"2026-12-24\", \"arena-mega\": \"2026-12-24\", \"arena-serdika\": \"2026-12-04\", \"artvent\": \"2027-02-06\", \"atelie313\": \"2026-12-01\", \"casa-libri\": \"2026-10-12\", \"cc-paradise\": \"2026-12-07\", \"cc-sofia\": \"2026-12-05\", \"cg-park\": \"2026-12-08\", \"cg-ring\": \"2026-12-08\", \"cineland\": \"2026-12-04\", \"citymark\": \"2026-12-21\", \"derida\": \"2026-12-01\", \"dom-kino\": \"2026-12-02\", \"euro-cinema\": \"2026-12-10\", \"frenski-institut\": \"2026-12-10\", \"g8\": \"2026-12-04\", \"iam\": \"2026-12-29\", \"kuklen\": \"2026-12-28\", \"lumiere\": \"2026-12-23\", \"mladezhki\": \"2027-02-06\", \"natfiz\": \"2026-12-23\", \"national\": \"2027-02-06\", \"ndk1\": \"2026-12-10\", \"new-ndk\": \"2026-12-01\", \"odeon\": \"2026-12-04\", \"opera\": \"2027-01-01\", \"salzaismyah\": \"2026-12-31\", \"satira\": \"2026-12-24\", \"sfumato\": \"2026-12-31\", \"sofia-th\": \"2027-02-01\", \"tba\": \"2027-02-06\", \"th199\": \"2026-12-13\", \"toplo\": \"2026-12-24\", \"toplo-film\": \"2026-12-10\", \"tsentralni-hali\": \"2026-12-10\", \"vazrazhdane\": \"2027-02-01\", \"vlaikova\": \"2026-12-19\", \"zad-kanala\": \"2027-02-01\"}\n  ! https://satirata.bg/show/pim-pam-koleda: HTTP 404"
+      "seconds": 974.8,
+      "tail": "wrote index.html, changes.json, cinema_films.json (427 arthouse films) and theatre_shows.json (506 theatre shows)\nfestival details -> film_info.json: title_bg 5, title_en 4\ncinema programmes: 13 official, 0 kept-previous, 0 aggregator-only (—)\ntheatre programmes: 17 official, 0 kept-previous, 3 aggregator-only (new-ndk, derida, atelie313)\n29 film(s) and 9 show(s) minted (0 show(s) from theatre.art.bg preliminary rows), 0 minted show title(s) respelled; 0 film(s) and 0 show(s) retired; 11 + 12 suspected duplicate(s); 0 film title(s) held back as ambiguous\nfestivals: cinelibri official (0 confirmed, 0 preliminary per row, 0 by date, 0 contradicted); kinomania official (0 confirmed, 2 preliminary per row, 0 by date, 0 contradicted); PRELIM_ROWS 1\nPRELIM_FROM {\"arena-mall\": \"2026-12-11\", \"arena-mega\": \"2026-12-11\", \"arena-serdika\": \"2026-12-11\", \"artvent\": \"2027-02-07\", \"atelie313\": \"2026-12-02\", \"casa-libri\": \"2026-10-12\", \"cc-paradise\": \"2026-12-11\", \"cc-sofia\": \"2026-12-11\", \"cg-park\": \"2026-12-09\", \"cg-ring\": \"2026-12-09\", \"cineland\": \"2026-12-11\", \"citymark\": \"2026-12-29\", \"derida\": \"2026-12-02\", \"dom-kino\": \"2026-12-13\", \"euro-cinema\": \"2026-12-10\", \"frenski-institut\": \"2026-12-10\", \"g8\": \"2026-12-04\", \"iam\": \"2026-12-29\", \"kuklen\": \"2026-12-28\", \"lumiere\": \"2027-01-30\", \"mladezhki\": \"2027-02-07\", \"natfiz\": \"2026-12-23\", \"national\": \"2027-02-07\", \"ndk1\": \"2026-12-10\", \"new-ndk\": \"2026-12-02\", \"odeon\": \"2026-12-11\", \"opera\": \"2027-01-01\", \"salzaismyah\": \"2026-12-31\", \"satira\": \"2027-02-01\", \"sfumato\": \"2027-01-31\", \"sofia-th\": \"2027-02-07\", \"tba\": \"2027-02-07\", \"th199\": \"2026-12-13\", \"toplo\": \"2026-12-24\", \"toplo-film\": \"2026-12-10\", \"tsentralni-hali\": \"2026-12-10\", \"vazrazhdane\": \"2027-02-01\", \"vlaikova\": \"2026-12-19\", \"zad-kanala\": \"2027-02-01\"}\n  ! https://satirata.bg/show/pim-pam-koleda: HTTP 404"
     },
     {
       "step": "film info",
       "script": "fetch_film_info.py",
       "ok": true,
       "code": 0,
-      "seconds": 88.8,
-      "tail": "  director:  36 new\n  cast:      10 new\n  genres:    41 new\n  img:       0 new poster images harvested\n  credits:   0 stored dir/cast value(s) cleaned of a label\n  353 total entries in film_info.json\n  ! https://www.ndk.bg/en/event/40-kinomaniia-i-ledena-zemia: HTTP 404\n  ! https://www.ndk.bg/en/event/40-kinomaniia-i-cerni-pari-za-beli-noshhi: HTTP 404"
+      "seconds": 121.3,
+      "tail": "  director:  41 new\n  cast:      15 new\n  genres:    46 new\n  img:       0 new poster images harvested\n  credits:   0 stored dir/cast value(s) cleaned of a label\n  364 total entries in film_info.json\n  ! https://www.ndk.bg/en/event/40-kinomaniia-i-ledena-zemia: HTTP 404\n  ! https://www.ndk.bg/en/event/40-kinomaniia-i-cerni-pari-za-beli-noshhi: HTTP 404"
     },
     {
       "step": "arthouse films",
@@ -33,7 +33,7 @@
       "ok": true,
       "code": 0,
       "seconds": 0.1,
-      "tail": "merged 3 arthouse film(s) (495 total; 398 synthesised)"
+      "tail": "merged 29 arthouse film(s); patched genres on 1 existing synthesised film(s); filled 11 empty year/runtime/country field(s) from film_info.json (524 total; 427 synthesised)"
     },
     {
       "step": "theatre shows",
@@ -41,22 +41,22 @@
       "ok": true,
       "code": 0,
       "seconds": 0.1,
-      "tail": "SHOWS already carries all 497 theatre shows — no change"
+      "tail": "merged 9 theatre show(s) into SHOWS (774 total; 506 synthesised); synopses: 0 override(s), 391 own-page fill(s), 110 theatre.art.bg fill(s)"
     },
     {
       "step": "synopses",
       "script": "synopses.py",
       "ok": true,
       "code": 0,
-      "seconds": 48.3,
-      "tail": "SYNOPSES {\"candidates\": 23, \"read\": 0, \"filled\": 0, \"no_match\": 0, \"unreadable\": 0, \"own_page\": {\"candidates\": 396, \"due\": 16, \"read\": 16, \"filled\": 13, \"no_match\": 3, \"unreadable\": 0, \"skipped_budget\": 0, \"by_theatre\": {\"national\": {\"read\": 13, \"filled\": 13, \"rejected\": {}}, \"opera\": {\"read\": 1, \"filled\": 0, \"rejected\": {\"the page's headings do not name the play\": 1}}, \"kuklen\": {\"read\": 1, \"filled\": 0, \"rejected\": {\"description under 120 characters\": 1}}, \"th199\": {\"read\": 1, \"filled\": 0, \"rejected\": {\"description under 120 characters\": 1}}}, \"requests\": 20, \"from_run_cache\": 0, \"robots_refused\": 0}}\napplied {\"override\": 0, \"fill\": 110, \"own_page\": 391}"
+      "seconds": 45.2,
+      "tail": "SYNOPSES {\"candidates\": 24, \"read\": 1, \"filled\": 1, \"no_match\": 0, \"unreadable\": 0, \"own_page\": {\"candidates\": 409, \"due\": 25, \"read\": 25, \"filled\": 13, \"no_match\": 12, \"unreadable\": 0, \"skipped_budget\": 0, \"by_theatre\": {\"natfiz\": {\"read\": 5, \"filled\": 0, \"rejected\": {\"the text is about another listed production\": 5}}, \"national\": {\"read\": 1, \"filled\": 0, \"rejected\": {\"cast / credits / practical lines only\": 1}}, \"opera\": {\"read\": 2, \"filled\": 1, \"rejected\": {\"cast / credits / practical lines only\": 1}}, \"salzaismyah\": {\"read\": 1, \"filled\": 0, \"rejected\": {\"cast / credits / practical lines only\": 1}}, \"satira\": {\"read\": 3, \"filled\": 2, \"rejected\": {\"cast / credits / practical lines only\": 1}}, \"sfumato\": {\"read\": 7, \"filled\": 4, \"rejected\": {\"biography / interview / reviews, no description before it\": 1, \"cast / credits / practical lines only\": 2}}, \"toplo\": {\"read\": 6, \"filled\": 6, \"rejected\": {}}}, \"requests\": 32, \"from_run_cache\": 0, \"robots_refused\": 0}}\napplied {\"override\": 0, \"fill\": 111, \"own_page\": 399}"
     },
     {
       "step": "film posters",
       "script": "fetch_tmdb.py",
       "ok": true,
       "code": 0,
-      "seconds": 214.4,
+      "seconds": 437.0,
       "tail": "    ! og fetch error HTTP Error 404: Not Found\n    ! og fetch error HTTP Error 404: Not Found\n    ! og fetch error HTTP Error 404: Not Found\n    ! omdb api error tt30632284: Error getting data.\n    ! og fetch error HTTP Error 404: Not Found\n    ! og fetch error HTTP Error 404: Not Found\n    ! og fetch error HTTP Error 404: Not Found\n    ! og fetch error HTTP Error 404: Not Found"
     },
     {
@@ -64,7 +64,7 @@
       "script": "harvest_cinema_posters.py",
       "ok": true,
       "code": 0,
-      "seconds": 436.4,
+      "seconds": 442.5,
       "tail": "  fevruari | Февруари\n  gadni-kopileta | Гадни копилета\n  golyamoto-pliskane | Голямото плискане\n  gradat-na-zhivite | Градът на живите\n  harry-gruyaert-a-sense-of-place-prozhektsiya-i-sreshta-s-har | Harry Gruyaert: A Sense of Place - прожекция и среща с Хари \n  ida-peeshe-tolkova-zle-che-dori-martvite-y-priglasyat | Ида пееше толкова зле, че дори мъртвите й пригласят\n  improduce-me-theatre-predstavya-v-noshtta-na-teatrite-koy-e- | Improduce Me theatre представя в Нощта на театрите „КОЙ Е УБ\n  istoriya-na-dokumentalniya-film-80-te | История на документалния филм, 80-те"
     },
     {
@@ -72,56 +72,56 @@
       "script": "fetch_theatre_posters.py",
       "ok": true,
       "code": 0,
-      "seconds": 185.2,
-      "tail": "  category 'postanovki' = 143 (1731 posts)\n  [programata] medeya-2                 Медея                             1620x1080\n\n--- theatre.art.bg (7 still missing) ---\n  [art.bg]     punctum-atelie-spektakal art.bg has no poster for this production (site logo)\n  [art.bg]     mechka-hamletmashina     art.bg has no poster for this production (site logo)\n\n--- per-show detail links (7 still missing) ---\n\nposter policy:\n  dropped 'dokato-chakame-godo' from SEED: filename 'fb_img_1779533222091-thegem-blog-timelin' looks like site chrome (logo / template image), not production art\n  dropped 'dokato-chakame-godo-dobrich' from this run's scrape: filename 'fb_img_1779533222091-thegem-blog-timelin' looks like site chrome (logo / template image), not production art\n  dropped 'dokato-chakame-godo-smolyan' from this run's scrape: filename 'fb_img_1779533222091-thegem-blog-timelin' looks like site chrome (logo / template image), not production art\n\n=== network report ===\n  host                                 ok  fail  skip  total s  notes\n  iamstudio.bg                          3     0     0      4.8  \n  programata.bg                        17     0     0     27.5  \n  theatre.art.bg                       70     0     0    146.3  \n\nnew this run: 1   rejected by policy: 3   total: 744/765 shows with art\nre-hosted 744/744 posters under posters/\nwrote theatre_posters.json\nwrote theatre_posters_state.json (9 entries)\nposter coverage: 476/485 upcoming shows; missing: dokato-chakame-godo-dobrich, dokato-chakame-godo-smolyan, dokato-smartta, kontsert-na-pim-pam, mechka-hamletmashina, predi-da-otletim, punctum-atelie-spektakal, vanyo-sonya-masha-i-spayk, vsichko-za-zhenite"
+      "seconds": 229.0,
+      "tail": "\n--- per-show detail links (11 still missing) ---\n  [links]      kapoeyra-za-nachinaeshti-capoeira-for-beginners Capoeira-website.jpg\n  [links]      otmenya-se-chayka-sled-samoubiystvoto Chaika-FB-cover-01.png\n  [links]      otmenya-se-prazna-e-stayata-na-udovolstvieto empty-is-the-room-premiere-01-blue-blurred-chair-2\n\nposter policy:\n  dropped 'dokato-chakame-godo' from SEED: filename 'fb_img_1779533222091-thegem-blog-timelin' looks like site chrome (logo / template image), not production art\n  dropped 'dokato-chakame-godo-dobrich' from this run's scrape: filename 'fb_img_1779533222091-thegem-blog-timelin' looks like site chrome (logo / template image), not production art\n  dropped 'dokato-chakame-godo-smolyan' from this run's scrape: filename 'fb_img_1779533222091-thegem-blog-timelin' looks like site chrome (logo / template image), not production art\n\n=== network report ===\n  host                                 ok  fail  skip  total s  notes\n  iamstudio.bg                          3     0     0      4.8  \n  natfiz.bg                             2     0     0      3.4  \n  programata.bg                        23     0     0     41.8  \n  theatre.art.bg                       71     0     0    150.7  \n  toplocentrala.bg                      4     0     0      6.3  \n  www.nationaltheatre.bg                2     0     0      3.0  \n\nnew this run: 9   rejected by policy: 3   total: 754/774 shows with art\nre-hosted 754/754 posters under posters/\nwrote theatre_posters.json\nwrote theatre_posters_state.json (10 entries)\nposter coverage: 492/502 upcoming shows; missing: 100-godini-nch-p-beron-kontsert, dokato-chakame-godo-dobrich, dokato-chakame-godo-smolyan, dokato-smartta, don-kihot-2, hitar-petar-i-nastradin-hodzha-spasiteli-na-savremenna-balga, kontsert-na-pim-pam, predi-da-otletim, punctum-atelie-spektakal, vanyo-sonya-masha-i-spayk"
     },
     {
       "step": "translations",
       "script": "translate.py",
       "ok": true,
       "code": 0,
-      "seconds": 2.1,
-      "tail": "texts needing translation: film syn 51, film title 182, show syn 480, show title 676\n  total characters to translate: 387326\n  new synopsis text this run: 1 text(s), 1502 characters (cap 40000); waiting for the next runs: 0 text(s), 0 characters\n  cache now covers SYN_EN: 531 ids, TITLE_EN: 858 ids"
+      "seconds": 3.7,
+      "tail": "texts needing translation: film syn 51, film title 194, show syn 489, show title 684\n  total characters to translate: 396127\n  new synopsis text this run: 7 text(s), 6340 characters (cap 40000); waiting for the next runs: 0 text(s), 0 characters\n  cache now covers SYN_EN: 540 ids, TITLE_EN: 878 ids"
     },
     {
       "step": "events",
       "script": "fetch_events.py",
       "ok": true,
       "code": 0,
-      "seconds": 3.3,
-      "tail": "  - post 188286: skip: ended 2026-11-14\n  - post 188611: skip: no dates (the post's date field is empty and the title has none)\n  - post 189984: skip: no dates (the post's date field is empty and the title has none)\n  - post 190015: skip: no dates (the post's date field is empty and the title has none)\n\n=== network report ===\n  host                                 ok  fail  skip  total s  notes\n  programata.bg                         2     0     0      2.7"
+      "seconds": 1.6,
+      "tail": "  - post 188286: skip: ended 2026-11-14\n  - post 188611: skip: no dates (the post's date field is empty and the title has none)\n  - post 189984: skip: no dates (the post's date field is empty and the title has none)\n  - post 190015: skip: no dates (the post's date field is empty and the title has none)\n\n=== network report ===\n  host                                 ok  fail  skip  total s  notes\n  programata.bg                         1     0     0      1.3"
     },
     {
       "step": "event posters",
       "script": "fetch_event_posters.py",
       "ok": true,
       "code": 0,
-      "seconds": 3.5,
-      "tail": "event_posters.json: art for 1 event(s), 1 shown and not ended\n  rodopskiyat-mezhdunaroden-dokumentalen-p189284 programata 2560x1690  https://programata.bg/wp-content/uploads/2026/11/261105_rife_pressfacebook-scaled.jpg\n\n=== network report ===\n  host                                 ok  fail  skip  total s  notes\n  programata.bg                         1     0     0      0.7  \n  rife.bg                               1     0     0      2.2"
+      "seconds": 3.9,
+      "tail": "event_posters.json: art for 1 event(s), 1 shown and not ended\n  rodopskiyat-mezhdunaroden-dokumentalen-p189284 programata 2560x1690  https://programata.bg/wp-content/uploads/2026/11/261105_rife_pressfacebook-scaled.jpg\n\n=== network report ===\n  host                                 ok  fail  skip  total s  notes\n  programata.bg                         1     0     0      2.4  \n  rife.bg                               1     0     0      1.0"
     },
     {
       "step": "inline posters",
       "script": "inject_data.py",
       "ok": true,
       "code": 0,
-      "seconds": 1.1,
-      "tail": "  FILMINFO: dropped 'kukla-sinelibri' — no film, show or event has this id\n  FILMINFO: dropped 'magyosnika-ot-kremal' — no film, show or event has this id\n  FILMINFO: dropped 'razum-i-chuvstva-sinelibri' — no film, show or event has this id\n  FILMINFO: dropped 'sinelibri-2026-tseluvka-za-leka-nosht' — no film, show or event has this id\n  FILMINFO: dropped 'taksi-za-raya-sinelibri' — no film, show or event has this id\ninjected TMDBART: 348 films (344 with posters), POSTERS: 114 entries (69 og:image + 45 film_info-img fallbacks), SHOWART: 744 shows, SHOWALIAS: 1 mirrored events (oasis-screening->oasis)\n  SYN_EN: 531 ids, TITLE_EN: 858 ids (auto-translated)\n  EVENTS_AUTO: 1 event(s), EVENT_MEMBERS: 0 title(s) in 0 event(s), EVENTART: 1 event(s) with key art (rodopskiyat-mezhdunaroden-dokumentalen-p189284)"
+      "seconds": 0.9,
+      "tail": "  FILMINFO: dropped 'kukla-sinelibri' — no film, show or event has this id\n  FILMINFO: dropped 'magyosnika-ot-kremal' — no film, show or event has this id\n  FILMINFO: dropped 'razum-i-chuvstva-sinelibri' — no film, show or event has this id\n  FILMINFO: dropped 'sinelibri-2026-tseluvka-za-leka-nosht' — no film, show or event has this id\n  FILMINFO: dropped 'taksi-za-raya-sinelibri' — no film, show or event has this id\ninjected TMDBART: 364 films (361 with posters), POSTERS: 115 entries (70 og:image + 45 film_info-img fallbacks), SHOWART: 754 shows, SHOWALIAS: 1 mirrored events (oasis-screening->oasis)\n  SYN_EN: 540 ids, TITLE_EN: 878 ids (auto-translated)\n  EVENTS_AUTO: 1 event(s), EVENT_MEMBERS: 0 title(s) in 0 event(s), EVENTART: 1 event(s) with key art (rodopskiyat-mezhdunaroden-dokumentalen-p189284)"
     },
     {
       "step": "poster health",
       "script": "poster_health.py",
       "ok": true,
       "code": 0,
-      "seconds": 117.5,
-      "tail": "poster health: 46 title(s) without their own image are due for a retry\nPOSTER_HEALTH {\"below_target\": [\"films\", \"shows\"], \"errors\": [], \"films\": \"126/134 (94.0 %)\", \"fixed_this_run\": {\"film already has a poster\": 1, \"film nothing\": 1, \"show kept (page has nothing now)\": 5, \"show key\": 2, \"show nothing\": 3, \"show poster\": 5, \"show replacement held for review\": 29}, \"shows\": \"428/457 (93.7 %)\"}"
+      "seconds": 152.5,
+      "tail": "poster health: 69 title(s) without their own image are due for a retry\nPOSTER_HEALTH {\"below_target\": [\"films\", \"shows\"], \"errors\": [], \"films\": \"161/172 (93.6 %)\", \"fixed_this_run\": {\"film already has a poster\": 3, \"film key\": 2, \"film nothing\": 7, \"film poster\": 5, \"show kept (page has nothing now)\": 2, \"show kept (recheck found only a key)\": 1, \"show key\": 5, \"show nothing\": 3, \"show photo\": 1, \"show poster\": 5, \"show replacement held for review\": 35}, \"shows\": \"442/471 (93.8 %)\"}"
     },
     {
       "step": "poster fix",
       "script": "poster_fix.py",
       "ok": true,
       "code": 0,
-      "seconds": 64.0,
-      "tail": "poster fix: 29 title(s) to read (under 95 %: shows, films)\nPOSTER_FIX {\"after\": {\"films\": 94.0, \"shows\": 93.9}, \"attached\": 1, \"attempted\": 29, \"before\": {\"films\": 94.0, \"shows\": 93.7}, \"broken_parsers\": [], \"causes\": {\"films\": {\"only a ticket page linked, not the title's page\": 3, \"only an aggregator's image (the film does not link that page)\": 2, \"own page has no usable image\": 3}, \"shows\": {\"no own page linked\": 2, \"own page blocked (robots.txt or a bot challenge; not bypassed)\": 8, \"own page has no usable image\": 14, \"own page or its image could not be fetched\": 1, \"own page's images rejected by the poster policy\": 2, \"the linked page is not the title's (redirect, home page or another title)\": 1}}, \"errors\": [], \"network\": \"ok\"}"
+      "seconds": 53.0,
+      "tail": "poster fix: 27 title(s) to read (under 95 %: shows, films)\nPOSTER_FIX {\"after\": {\"films\": 93.6, \"shows\": 94.3}, \"attached\": 2, \"attempted\": 27, \"before\": {\"films\": 93.6, \"shows\": 93.8}, \"broken_parsers\": [], \"causes\": {\"films\": {\"only a ticket page linked, not the title's page\": 2, \"only an aggregator's image (the film does not link that page)\": 2, \"own page has no usable image\": 7}, \"shows\": {\"no own page linked\": 3, \"own page blocked (robots.txt or a bot challenge; not bypassed)\": 8, \"own page has no usable image\": 13, \"own page's images rejected by the poster policy\": 2, \"the linked page is not the title's (redirect, home page or another title)\": 1}}, \"errors\": [], \"network\": \"ok\"}"
     },
     {
       "step": "synopsis health",
@@ -129,38 +129,38 @@
       "ok": true,
       "code": 0,
       "seconds": 0.2,
-      "tail": "SYNOPSIS_HEALTH {\"shows\": {\"titles\": 457, \"thin\": 102, \"empty\": 67, \"linked\": 92}, \"opera\": {\"titles\": 28, \"thin\": 14, \"empty\": 10, \"linked\": 14}, \"films\": {\"titles\": 134, \"thin\": 56, \"empty\": 29, \"thin_en\": 78}, \"routes\": {\"overrides\": 0, \"theatre_art_fills\": 78, \"own_page_fills\": 321, \"link_to_theatre\": 92, \"own_page_misses\": {\"cast / credits / practical lines only\": 30, \"the text is about another listed production\": 10, \"no description paragraph\": 8, \"biography / interview / reviews, no description before it\": 6, \"description under 120 characters\": 5, \"the page's headings do not name the play\": 5, \"reviews / interview only\": 4, \"no description block on the page\": 2}}}"
+      "tail": "SYNOPSIS_HEALTH {\"shows\": {\"titles\": 471, \"thin\": 108, \"empty\": 71, \"linked\": 97}, \"opera\": {\"titles\": 31, \"thin\": 15, \"empty\": 11, \"linked\": 15}, \"films\": {\"titles\": 172, \"thin\": 87, \"empty\": 43, \"thin_en\": 105}, \"routes\": {\"overrides\": 0, \"theatre_art_fills\": 81, \"own_page_fills\": 329, \"link_to_theatre\": 97, \"own_page_misses\": {\"cast / credits / practical lines only\": 34, \"the text is about another listed production\": 11, \"biography / interview / reviews, no description before it\": 7, \"no description paragraph\": 7, \"description under 120 characters\": 5, \"the page's headings do not name the play\": 5, \"reviews / interview only\": 4, \"no description block on the page\": 2}}}"
     },
     {
       "step": "share pages",
       "script": "gen_share_pages.py",
       "ok": true,
       "code": 0,
-      "seconds": 1.0,
-      "tail": "gen_share_pages: wrote 1322 share pages (495 films, 765 shows, 12 events), kept 5 pages for unlisted titles"
+      "seconds": 0.8,
+      "tail": "gen_share_pages: wrote 1360 share pages (524 films, 774 shows, 12 events), kept 5 pages for unlisted titles"
     },
     {
       "step": "csp",
       "script": "csp.py",
       "ok": true,
       "code": 0,
-      "seconds": 0.8,
-      "tail": "csp: stamped 10 page(s) and 1327 share page(s), 0 changed"
+      "seconds": 0.6,
+      "tail": "csp: stamped 10 page(s) and 1365 share page(s), 0 changed"
     },
     {
       "step": "verify",
       "script": "verify_build.py",
       "ok": true,
       "code": 0,
-      "seconds": 17.6,
-      "tail": "  note: 5c2 poster coverage (opera, own image): 27/28 (96.4 %); missing: medeya-2\n  note: 5c3 BG mode: 15 title(s) shown without a Bulgarian form (3 film, 12 show): Actually, It Is Rocket Science (film); BEST OF ANNECY 2026 (film); BTS WORLD TOUR 'ARIRANG' IN JAKARTA: LIVE VIEWING (film); Bai Ganyo (show); Bulgarian Beatbox Championship 2026 (show); Bulgarian Beatbox Championship 2026 | Grand Final (show); E.E. (show); ERASERHEAD XIU XIU Liminal/Tetza (show)\n  note: 5c4 ratings: 80/124 films (64.5 %) show a genuine score (target 95 %): IMDb 61, TMDB 78, RT 38, MC 51; not films: 3 live, 0 event, 0 shorts; 95.2 % of the 84 films rated anywhere\n  note: FILM_REDIRECT: 49 merged film id(s) open the film they were merged into\n  note: share pages: 1327 checked, all carry their tags and no meta refresh\n  warning: 5c2 poster coverage (plays, own image): 429/457 (93.9 %); missing: az-foyerbah, bai-ganyo, brak-po-italianski, buratino-2, danceperimental-your-story-moves-us-na-angliyski-ezik, dekameron-lyubov-i-smart-po-bokacho, dokato-chakame-godo, dokato-chakame-godo-dobrich, dokato-chakame-godo-smolyan, dokato-smartta, ekaterina-karavelova-vik-ot-istoriyata, gnyav-po-stivan-king; 477/485 display some image — below 95 %: a poster source has probably stopped working (poster_health.md lists every title and its cause)\n  warning: 5c2 poster coverage (films, own image): 126/134 (94.0 %); missing: actually-it-is-rocket-science, bulevard-tsar-osvoboditel-2-sabitie-beseda-ot-poreditsata-so, evropeyski-kinoklasiki-v-kino-vlaykova-shepot-i-vikove-1972, hroniki-za-neudobnata-istina-istinata-za-balgarskiyat-cherno, polyusi, tya, velopohodat-kam-cop30, vnimavayte-detsa — below 95 %: a poster source has probably stopped working (poster_health.md lists every title and its cause)\n  all checks passed — safe to publish"
+      "seconds": 16.2,
+      "tail": "  note: 5c2 poster coverage (opera, own image): 30/31 (96.8 %); missing: medeya-2\n  note: 5c3 BG mode: 14 title(s) shown without a Bulgarian form (3 film, 11 show): Actually, It Is Rocket Science (film); BEST OF ANNECY 2026 (film); BTS WORLD TOUR 'ARIRANG' IN JAKARTA: LIVE VIEWING (film); Bai Ganyo (show); Bulgarian Beatbox Championship 2026 (show); Bulgarian Beatbox Championship 2026 | Grand Final (show); E.E. (show); ERASERHEAD XIU XIU Liminal/Tetza (show)\n  note: 5c4 ratings: 97/159 films (61.0 %) show a genuine score (target 95 %): IMDb 77, TMDB 95, RT 41, MC 63; not films: 4 live, 1 event, 0 shorts; 93.3 % of the 104 films rated anywhere\n  note: FILM_REDIRECT: 49 merged film id(s) open the film they were merged into\n  note: share pages: 1365 checked, all carry their tags and no meta refresh\n  warning: 5c2 poster coverage (plays, own image): 444/471 (94.3 %); missing: 100-godini-nch-p-beron-kontsert, az-foyerbah, bai-ganyo, brak-po-italianski, buratino-2, danceperimental-your-story-moves-us-na-angliyski-ezik, dekameron-lyubov-i-smart-po-bokacho, dokato-chakame-godo, dokato-chakame-godo-dobrich, dokato-chakame-godo-smolyan, dokato-smartta, ekaterina-karavelova-vik-ot-istoriyata; 494/502 display some image — below 95 %: a poster source has probably stopped working (poster_health.md lists every title and its cause)\n  warning: 5c2 poster coverage (films, own image): 161/172 (93.6 %); missing: bulevard-tsar-osvoboditel-2-sabitie-beseda-ot-poreditsata-so, hroniki-za-neudobnata-istina-istinata-za-balgarskiyat-cherno, kucheto-na-zlatyu, polyusi, rodopi-film-fest-2026-betina, rodopi-film-fest-2026-petra-keli-deystvay-sega, rodopi-film-fest-2026-prah-ot-zvezdite, rodopi-film-fest-2026-vsashtnost-ne-iskah-da-ostana-dalgo-hr, taxi-za-raya-2, tya, velopohodat-kam-cop30 — below 95 %: a poster source has probably stopped working (poster_health.md lists every title and its cause)\n  all checks passed — safe to publish"
     },
     {
       "step": "page source",
       "script": "check_page_source.py",
       "ok": true,
       "code": 0,
-      "seconds": 0.5,
+      "seconds": 0.4,
       "tail": "page source: index.html and the home pages carry the code src/ builds"
     }
   ],
@@ -170,16 +170,20 @@
       "status": "official",
       "source": "cinemacity.bg quickbook API",
       "covered": [
-        "2026-12-01",
-        "2026-12-04"
+        "2026-12-02",
+        "2026-12-10"
       ],
-      "days": 4,
-      "screenings": 142,
-      "written_screenings": 281,
-      "prelim_from": "2026-12-05",
-      "prelim_screenings": 140,
-      "discarded_aggregator": 13,
-      "minted": [],
+      "days": 9,
+      "screenings": 449,
+      "written_screenings": 602,
+      "prelim_from": "2026-12-11",
+      "prelim_screenings": 154,
+      "discarded_aggregator": 11,
+      "minted": [
+        "brutalna-nosht-2",
+        "podzemiya-i-kotatsi-da-zhivee-kralyat",
+        "taxi-za-raya"
+      ],
       "error": null
     },
     "cc-paradise": {
@@ -187,15 +191,15 @@
       "status": "official",
       "source": "cinemacity.bg quickbook API",
       "covered": [
-        "2026-12-01",
-        "2026-12-06"
+        "2026-12-02",
+        "2026-12-10"
       ],
-      "days": 6,
-      "screenings": 185,
-      "written_screenings": 356,
-      "prelim_from": "2026-12-07",
-      "prelim_screenings": 172,
-      "discarded_aggregator": 13,
+      "days": 9,
+      "screenings": 512,
+      "written_screenings": 731,
+      "prelim_from": "2026-12-11",
+      "prelim_screenings": 220,
+      "discarded_aggregator": 15,
       "minted": [],
       "error": null
     },
@@ -204,15 +208,15 @@
       "status": "official",
       "source": "kinoarena.com programme pages",
       "covered": [
-        "2026-12-01",
-        "2026-12-23"
+        "2026-12-02",
+        "2026-12-10"
       ],
-      "days": 23,
-      "screenings": 309,
-      "written_screenings": 309,
-      "prelim_from": "2026-12-24",
-      "prelim_screenings": 0,
-      "discarded_aggregator": 13,
+      "days": 9,
+      "screenings": 418,
+      "written_screenings": 583,
+      "prelim_from": "2026-12-11",
+      "prelim_screenings": 165,
+      "discarded_aggregator": 9,
       "minted": [],
       "error": null
     },
@@ -221,15 +225,15 @@
       "status": "official",
       "source": "kinoarena.com programme pages",
       "covered": [
-        "2026-12-01",
-        "2026-12-23"
+        "2026-12-02",
+        "2026-12-10"
       ],
-      "days": 23,
-      "screenings": 311,
-      "written_screenings": 311,
-      "prelim_from": "2026-12-24",
-      "prelim_screenings": 0,
-      "discarded_aggregator": 8,
+      "days": 9,
+      "screenings": 414,
+      "written_screenings": 579,
+      "prelim_from": "2026-12-11",
+      "prelim_screenings": 165,
+      "discarded_aggregator": 6,
       "minted": [],
       "error": null
     },
@@ -238,15 +242,15 @@
       "status": "official",
       "source": "kinoarena.com programme pages",
       "covered": [
-        "2026-12-01",
-        "2026-12-03"
+        "2026-12-02",
+        "2026-12-10"
       ],
-      "days": 3,
-      "screenings": 63,
-      "written_screenings": 174,
-      "prelim_from": "2026-12-04",
-      "prelim_screenings": 111,
-      "discarded_aggregator": 0,
+      "days": 9,
+      "screenings": 203,
+      "written_screenings": 306,
+      "prelim_from": "2026-12-11",
+      "prelim_screenings": 103,
+      "discarded_aggregator": 1,
       "minted": [],
       "error": null
     },
@@ -255,16 +259,18 @@
       "status": "official",
       "source": "cinegrand.bg schedule pages",
       "covered": [
-        "2026-12-01",
-        "2026-12-07"
+        "2026-12-02",
+        "2026-12-08"
       ],
       "days": 7,
-      "screenings": 144,
-      "written_screenings": 345,
-      "prelim_from": "2026-12-08",
-      "prelim_screenings": 201,
-      "discarded_aggregator": 0,
-      "minted": [],
+      "screenings": 87,
+      "written_screenings": 314,
+      "prelim_from": "2026-12-09",
+      "prelim_screenings": 227,
+      "discarded_aggregator": 13,
+      "minted": [
+        "dzhumandzhi-bez-granitsi"
+      ],
       "error": null
     },
     "cg-park": {
@@ -272,15 +278,15 @@
       "status": "official",
       "source": "cinegrand.bg schedule pages",
       "covered": [
-        "2026-12-01",
-        "2026-12-07"
+        "2026-12-02",
+        "2026-12-08"
       ],
       "days": 7,
-      "screenings": 97,
-      "written_screenings": 227,
-      "prelim_from": "2026-12-08",
-      "prelim_screenings": 130,
-      "discarded_aggregator": 2,
+      "screenings": 61,
+      "written_screenings": 215,
+      "prelim_from": "2026-12-09",
+      "prelim_screenings": 154,
+      "discarded_aggregator": 11,
       "minted": [],
       "error": null
     },
@@ -289,16 +295,19 @@
       "status": "official",
       "source": "cineland.bg programme API (restapi.cineland.bg)",
       "covered": [
-        "2026-12-01",
-        "2026-12-03"
+        "2026-12-02",
+        "2026-12-10"
       ],
-      "days": 3,
-      "screenings": 99,
-      "written_screenings": 334,
-      "prelim_from": "2026-12-04",
+      "days": 9,
+      "screenings": 342,
+      "written_screenings": 577,
+      "prelim_from": "2026-12-11",
       "prelim_screenings": 235,
-      "discarded_aggregator": 17,
-      "minted": [],
+      "discarded_aggregator": 1,
+      "minted": [
+        "spaydar-men-nov-nov-den",
+        "taxi-za-raya-2"
+      ],
       "error": null
     },
     "vlaikova": {
@@ -306,35 +315,46 @@
       "status": "official",
       "source": "vlaikovacinema.com weekly grid",
       "covered": [
-        "2026-12-01",
+        "2026-12-02",
         "2026-12-18"
       ],
-      "days": 18,
-      "screenings": 24,
-      "written_screenings": 24,
+      "days": 17,
+      "screenings": 41,
+      "written_screenings": 41,
       "prelim_from": "2026-12-19",
       "prelim_screenings": 0,
       "discarded_aggregator": 0,
       "minted": [
-        "evropeyski-kinoklasiki-v-kino-vlaykova-shepot-i-vikove-1972"
+        "rodopi-film-fest-2026-betina",
+        "rodopi-film-fest-2026-petra-keli-deystvay-sega",
+        "rodopi-film-fest-2026-prah-ot-zvezdite",
+        "rodopi-film-fest-2026-vsashtnost-ne-iskah-da-ostana-dalgo-hr"
       ],
       "error": null
     },
     "odeon": {
       "kind": null,
       "status": "official",
-      "source": "bnf.bg Одеон programme (923)",
+      "source": "bnf.bg Одеон programme (923, 924)",
       "covered": [
-        "2026-12-01",
-        "2026-12-03"
+        "2026-12-02",
+        "2026-12-10"
       ],
-      "days": 3,
-      "screenings": 13,
-      "written_screenings": 13,
-      "prelim_from": "2026-12-04",
+      "days": 9,
+      "screenings": 43,
+      "written_screenings": 43,
+      "prelim_from": "2026-12-11",
       "prelim_screenings": 0,
       "discarded_aggregator": 0,
-      "minted": [],
+      "minted": [
+        "125-godini-sofiya-v-dvizhenie",
+        "kam-nepoznatata-zemya",
+        "kuche-v-chekmedzhe",
+        "pakostnik",
+        "parviyat",
+        "predstavyane-na-knigata-sinyo-i-prozhektsiya-na-filma",
+        "sinyo"
+      ],
       "error": null
     },
     "dom-kino": {
@@ -342,18 +362,20 @@
       "status": "official",
       "source": "domnakinoto.com day programme",
       "covered": [
-        "2026-12-01",
-        "2026-12-01"
+        "2026-12-02",
+        "2026-12-12"
       ],
-      "days": 1,
-      "screenings": 2,
-      "written_screenings": 76,
-      "prelim_from": "2026-12-02",
-      "prelim_screenings": 74,
-      "discarded_aggregator": 0,
+      "days": 11,
+      "screenings": 35,
+      "written_screenings": 79,
+      "prelim_from": "2026-12-13",
+      "prelim_screenings": 44,
+      "discarded_aggregator": 2,
       "minted": [
-        "az-sam-roki",
-        "viki-kristina-barselona"
+        "shemet",
+        "v-pamet-na-maykal-keyn-perfektniyat-obir",
+        "v-pamet-na-maykal-keyn-velikiyat-beglets",
+        "vsichki-mazhe-sa-loshi"
       ],
       "error": null
     },
@@ -362,15 +384,15 @@
       "status": "official",
       "source": "g8cinema.com weekly programme",
       "covered": [
-        "2026-12-01",
+        "2026-12-02",
         "2026-12-03"
       ],
-      "days": 3,
-      "screenings": 43,
-      "written_screenings": 43,
+      "days": 2,
+      "screenings": 29,
+      "written_screenings": 150,
       "prelim_from": "2026-12-04",
-      "prelim_screenings": 0,
-      "discarded_aggregator": 4,
+      "prelim_screenings": 121,
+      "discarded_aggregator": 3,
       "minted": [],
       "error": null
     },
@@ -379,16 +401,25 @@
       "status": "official",
       "source": "ndk.bg programme + KinoCult (Sanity) API",
       "covered": [
-        "2026-12-01",
-        "2026-12-22"
+        "2026-12-02",
+        "2027-01-29"
       ],
-      "days": 22,
-      "screenings": 7,
-      "written_screenings": 7,
-      "prelim_from": "2026-12-23",
+      "days": 59,
+      "screenings": 15,
+      "written_screenings": 15,
+      "prelim_from": "2027-01-30",
       "prelim_screenings": 0,
       "discarded_aggregator": 0,
-      "minted": [],
+      "minted": [
+        "24-chasa-parti-hora",
+        "da-umresh-za-kauzata",
+        "grogi-ot-lyubov",
+        "kucheshki-zab",
+        "labirint",
+        "perfektno-sinyo",
+        "pet-lesni-piesi",
+        "sedmiyat-pechat"
+      ],
       "error": null
     },
     "ndk1": {
@@ -481,13 +512,13 @@
       "status": "official",
       "source": "nationaltheatre.bg/bg/programa (month pages)",
       "covered": [
-        "2026-12-01",
-        "2027-02-05"
+        "2026-12-02",
+        "2027-02-06"
       ],
       "days": 67,
       "screenings": 115,
       "written_screenings": 115,
-      "prelim_from": "2027-02-06",
+      "prelim_from": "2027-02-07",
       "prelim_screenings": 0,
       "discarded_aggregator": 0,
       "minted": [],
@@ -498,13 +529,13 @@
       "status": "official",
       "source": "sofiatheatre.eu/program (month pages)",
       "covered": [
-        "2026-12-01",
-        "2027-01-31"
+        "2026-12-02",
+        "2027-02-06"
       ],
-      "days": 62,
-      "screenings": 46,
-      "written_screenings": 46,
-      "prelim_from": "2027-02-01",
+      "days": 67,
+      "screenings": 52,
+      "written_screenings": 52,
+      "prelim_from": "2027-02-07",
       "prelim_screenings": 0,
       "discarded_aggregator": 0,
       "minted": [],
@@ -515,12 +546,12 @@
       "status": "official",
       "source": "theatre199.org/bg/schedule (GET window)",
       "covered": [
-        "2026-12-02",
+        "2026-12-03",
         "2026-12-12"
       ],
-      "days": 11,
-      "screenings": 15,
-      "written_screenings": 40,
+      "days": 10,
+      "screenings": 14,
+      "written_screenings": 39,
       "prelim_from": "2026-12-13",
       "prelim_screenings": 24,
       "discarded_aggregator": 1,
@@ -532,13 +563,13 @@
       "status": "official",
       "source": "sfumato.info (own programme, HTTP only)",
       "covered": [
-        "2026-12-01",
-        "2026-12-30"
+        "2026-12-02",
+        "2027-01-30"
       ],
-      "days": 30,
-      "screenings": 23,
-      "written_screenings": 23,
-      "prelim_from": "2026-12-31",
+      "days": 60,
+      "screenings": 48,
+      "written_screenings": 48,
+      "prelim_from": "2027-01-31",
       "prelim_screenings": 0,
       "discarded_aggregator": 1,
       "minted": [],
@@ -549,16 +580,18 @@
       "status": "official",
       "source": "tba.art.bg/programabg.php + tickets.tba.bg public list",
       "covered": [
-        "2026-12-01",
-        "2027-02-05"
+        "2026-12-02",
+        "2027-02-06"
       ],
       "days": 67,
-      "screenings": 107,
-      "written_screenings": 107,
-      "prelim_from": "2027-02-06",
+      "screenings": 109,
+      "written_screenings": 109,
+      "prelim_from": "2027-02-07",
       "prelim_screenings": 0,
       "discarded_aggregator": 0,
-      "minted": [],
+      "minted": [
+        "100-godini-nch-p-beron-kontsert"
+      ],
       "error": null
     },
     "zad-kanala": {
@@ -566,12 +599,12 @@
       "status": "official",
       "source": "zadkanala.bg/programa/YYYY-MM",
       "covered": [
-        "2026-12-01",
+        "2026-12-02",
         "2027-01-31"
       ],
-      "days": 62,
-      "screenings": 49,
-      "written_screenings": 49,
+      "days": 61,
+      "screenings": 50,
+      "written_screenings": 50,
       "prelim_from": "2027-02-01",
       "prelim_screenings": 0,
       "discarded_aggregator": 0,
@@ -583,12 +616,12 @@
       "status": "official",
       "source": "theatrevazrajdane.bg/programa/",
       "covered": [
-        "2026-12-01",
+        "2026-12-02",
         "2027-01-31"
       ],
-      "days": 62,
-      "screenings": 46,
-      "written_screenings": 47,
+      "days": 61,
+      "screenings": 47,
+      "written_screenings": 48,
       "prelim_from": "2027-02-01",
       "prelim_screenings": 1,
       "discarded_aggregator": 3,
@@ -600,13 +633,13 @@
       "status": "official",
       "source": "mlt.bg/programa.php (month pages)",
       "covered": [
-        "2026-12-01",
-        "2027-02-05"
+        "2026-12-02",
+        "2027-02-06"
       ],
       "days": 67,
-      "screenings": 120,
-      "written_screenings": 120,
-      "prelim_from": "2027-02-06",
+      "screenings": 123,
+      "written_screenings": 123,
+      "prelim_from": "2027-02-07",
       "prelim_screenings": 0,
       "discarded_aggregator": 0,
       "minted": [],
@@ -617,10 +650,10 @@
       "status": "official",
       "source": "sofiapuppet.com/programa.php (month pages)",
       "covered": [
-        "2026-12-01",
+        "2026-12-02",
         "2026-12-27"
       ],
-      "days": 27,
+      "days": 26,
       "screenings": 26,
       "written_screenings": 27,
       "prelim_from": "2026-12-28",
@@ -634,16 +667,20 @@
       "status": "official",
       "source": "toplocentrala.bg/program/performance (+ /YYYY/MM month pages, schema.org)",
       "covered": [
-        "2026-12-01",
+        "2026-12-02",
         "2026-12-23"
       ],
-      "days": 23,
-      "screenings": 40,
-      "written_screenings": 48,
+      "days": 22,
+      "screenings": 37,
+      "written_screenings": 47,
       "prelim_from": "2026-12-24",
-      "prelim_screenings": 8,
+      "prelim_screenings": 10,
       "discarded_aggregator": 0,
-      "minted": [],
+      "minted": [
+        "kapoeyra-za-nachinaeshti-capoeira-for-beginners",
+        "otmenya-se-chayka-sled-samoubiystvoto",
+        "otmenya-se-prazna-e-stayata-na-udovolstvieto"
+      ],
       "error": null
     },
     "citymark": {
@@ -651,16 +688,18 @@
       "status": "official",
       "source": "theatre.art.bg (official channel)",
       "covered": [
-        "2026-12-01",
-        "2026-12-20"
+        "2026-12-02",
+        "2026-12-28"
       ],
-      "days": 20,
-      "screenings": 5,
-      "written_screenings": 5,
-      "prelim_from": "2026-12-21",
+      "days": 27,
+      "screenings": 8,
+      "written_screenings": 8,
+      "prelim_from": "2026-12-29",
       "prelim_screenings": 0,
       "discarded_aggregator": 0,
-      "minted": [],
+      "minted": [
+        "glezenitsite-na-dzhudzheto-dobri-kontsert-za-nay-malkite-i-t"
+      ],
       "error": null
     },
     "satira": {
@@ -668,16 +707,19 @@
       "status": "official",
       "source": "satirata.bg/program (__NEXT_DATA__)",
       "covered": [
-        "2026-12-01",
-        "2026-12-23"
+        "2026-12-02",
+        "2027-01-31"
       ],
-      "days": 23,
-      "screenings": 53,
-      "written_screenings": 53,
-      "prelim_from": "2026-12-24",
+      "days": 61,
+      "screenings": 100,
+      "written_screenings": 100,
+      "prelim_from": "2027-02-01",
       "prelim_screenings": 0,
       "discarded_aggregator": 0,
-      "minted": [],
+      "minted": [
+        "hitar-petar-i-nastradin-hodzha-spasiteli-na-savremenna-balga",
+        "lyubov-do-kray"
+      ],
       "error": null
     },
     "natfiz": {
@@ -685,16 +727,18 @@
       "status": "official",
       "source": "natfiz.bg/event/ (event list + each event's own page)",
       "covered": [
-        "2026-12-01",
+        "2026-12-02",
         "2026-12-22"
       ],
-      "days": 22,
+      "days": 21,
       "screenings": 15,
       "written_screenings": 15,
       "prelim_from": "2026-12-23",
       "prelim_screenings": 0,
       "discarded_aggregator": 0,
-      "minted": [],
+      "minted": [
+        "puh"
+      ],
       "error": null
     },
     "new-ndk": {
@@ -705,7 +749,7 @@
       "days": 0,
       "screenings": 0,
       "written_screenings": 0,
-      "prelim_from": "2026-12-01",
+      "prelim_from": "2026-12-02",
       "prelim_screenings": 0,
       "discarded_aggregator": 0,
       "minted": [],
@@ -719,7 +763,7 @@
       "days": 0,
       "screenings": 0,
       "written_screenings": 0,
-      "prelim_from": "2026-12-01",
+      "prelim_from": "2026-12-02",
       "prelim_screenings": 0,
       "discarded_aggregator": 0,
       "minted": [],
@@ -730,10 +774,10 @@
       "status": "official",
       "source": "iamstudio.bg/programa/",
       "covered": [
-        "2026-12-01",
+        "2026-12-02",
         "2026-12-28"
       ],
-      "days": 28,
+      "days": 27,
       "screenings": 14,
       "written_screenings": 20,
       "prelim_from": "2026-12-29",
@@ -750,7 +794,7 @@
       "days": 0,
       "screenings": 0,
       "written_screenings": 12,
-      "prelim_from": "2026-12-01",
+      "prelim_from": "2026-12-02",
       "prelim_screenings": 12,
       "discarded_aggregator": 0,
       "minted": [],
@@ -761,13 +805,13 @@
       "status": "official",
       "source": "artvent.bg per-show pages (София, Театър ARTVENT only)",
       "covered": [
-        "2026-12-01",
-        "2027-02-05"
+        "2026-12-02",
+        "2027-02-06"
       ],
       "days": 67,
-      "screenings": 41,
-      "written_screenings": 41,
-      "prelim_from": "2027-02-06",
+      "screenings": 40,
+      "written_screenings": 40,
+      "prelim_from": "2027-02-07",
       "prelim_screenings": 0,
       "discarded_aggregator": 0,
       "minted": [],
@@ -778,12 +822,12 @@
       "status": "official",
       "source": "salzaismyah.bg/site/calendar (month grid) + /site/events/N (stages)",
       "covered": [
-        "2026-12-01",
+        "2026-12-02",
         "2026-12-30"
       ],
-      "days": 30,
-      "screenings": 40,
-      "written_screenings": 61,
+      "days": 29,
+      "screenings": 39,
+      "written_screenings": 60,
       "prelim_from": "2026-12-31",
       "prelim_screenings": 21,
       "discarded_aggregator": 0,
@@ -795,16 +839,18 @@
       "status": "official",
       "source": "operasofia.bg/calendar (month pages: default + children's view; English titles)",
       "covered": [
-        "2026-12-01",
+        "2026-12-02",
         "2026-12-31"
       ],
-      "days": 31,
+      "days": 30,
       "screenings": 40,
-      "written_screenings": 49,
+      "written_screenings": 55,
       "prelim_from": "2027-01-01",
-      "prelim_screenings": 9,
+      "prelim_screenings": 15,
       "discarded_aggregator": 0,
-      "minted": [],
+      "minted": [
+        "groznoto-patentse-2"
+      ],
       "error": null
     }
   },
@@ -819,9 +865,9 @@
       "unknown_venues": {},
       "outside_sofia": {},
       "requests": 1,
-      "seconds": 1.2,
+      "seconds": 1.7,
       "blocked": [],
-      "last_ok": "2026-12-01",
+      "last_ok": "2026-12-02",
       "failing_since": null,
       "covered": null,
       "films_at_app_venues": 0,
@@ -843,52 +889,52 @@
       "source": "https://www.kinomania.bg/bg_BG/programa-tablica.html",
       "error": null,
       "notes": [],
-      "films": 6,
+      "films": 5,
       "sofia_screenings": 6,
       "unknown_venues": {},
       "outside_sofia": {},
-      "requests": 7,
-      "seconds": 10.0,
+      "requests": 6,
+      "seconds": 7.7,
       "blocked": [],
-      "last_ok": "2026-12-01",
+      "last_ok": "2026-12-02",
       "failing_since": null,
       "covered": [
         "2026-11-09",
         "2026-12-09"
       ],
-      "films_at_app_venues": 6,
-      "matched": 6,
+      "films_at_app_venues": 5,
+      "matched": 5,
       "minted": [],
       "kept_tail": 0,
       "confirmed": 0,
-      "prelim_row": 1,
-      "prelim_date": 1,
+      "prelim_row": 2,
+      "prelim_date": 0,
       "listed": 4,
       "contradicted": [],
       "clash": [],
       "by_venue": {
         "cc-paradise": {
-          "listed": 4
+          "listed": 3
         },
         "lumiere": {
-          "prelim_row": 1
+          "prelim_row": 2
         },
         "odeon": {
-          "prelim_date": 1
+          "listed": 1
         }
       },
       "rows": [
         "bez-stsenariy|odeon|2026-12-04|18:00",
         "debyutat|lumiere|2026-12-09|18:30",
-        "mazhat-kogoto-obicham|cc-paradise|2026-12-01|19:30",
+        "debyutat|lumiere|2026-12-09|20:45",
         "minotavar|cc-paradise|2026-12-04|19:30",
         "pogledni-nazad|cc-paradise|2026-12-03|19:30",
         "sladko-ot-peperudi|cc-paradise|2026-12-02|19:30"
       ],
       "unsure": [],
       "gained": {
-        "title_bg": 6,
-        "title_en": 5
+        "title_bg": 5,
+        "title_en": 4
       }
     }
   },
@@ -904,7 +950,7 @@
       },
       "citymark": {
         "missing": [],
-        "upcoming": 5
+        "upcoming": 8
       },
       "iam": {
         "missing": [
@@ -940,7 +986,7 @@
       },
       "national": {
         "missing": [],
-        "upcoming": 61
+        "upcoming": 62
       },
       "salzaismyah": {
         "missing": [],
@@ -952,14 +998,13 @@
           "kontsert-na-pim-pam",
           "vanyo-sonya-masha-i-spayk"
         ],
-        "upcoming": 44
+        "upcoming": 46
       },
       "sfumato": {
         "missing": [
-          "mechka-hamletmashina",
           "punctum-atelie-spektakal"
         ],
-        "upcoming": 21
+        "upcoming": 29
       },
       "sofia-th": {
         "missing": [],
@@ -967,16 +1012,16 @@
       },
       "tba": {
         "missing": [
+          "100-godini-nch-p-beron-kontsert",
           "brak-po-italianski",
           "ekaterina-karavelova-vik-ot-istoriyata",
           "gnyav-po-stivan-king",
           "predi-da-otletim"
         ],
-        "upcoming": 34
+        "upcoming": 35
       },
       "th199": {
         "missing": [
-          "kiki-i-bozo",
           "kotarakat-v-chizmi"
         ],
         "upcoming": 32
@@ -984,11 +1029,11 @@
       "toplo": {
         "missing": [
           "danceperimental-your-story-moves-us-na-angliyski-ezik",
-          "gradskiyat-tovaren-transport-v-sofiya-potentsialat-za-transf",
-          "insert-coin-player-one",
-          "otgore-hahaha-impro-otbelyazva-17-godini-ot-parvoto-si-shou-"
+          "otgore-hahaha-impro-otbelyazva-17-godini-ot-parvoto-si-shou-",
+          "otmenya-se-chayka-sled-samoubiystvoto",
+          "otmenya-se-prazna-e-stayata-na-udovolstvieto"
         ],
-        "upcoming": 42
+        "upcoming": 41
       },
       "vazrazhdane": {
         "missing": [],
@@ -1000,6 +1045,7 @@
       }
     },
     "causes": {
+      "100-godini-nch-p-beron-kontsert": "no image: the generated art shows",
       "az-foyerbah": "unverified: no record of the page this file came from",
       "bai-ganyo": "unverified: no record of the page this file came from",
       "brak-po-italianski": "unverified: no record of the page this file came from",
@@ -1012,15 +1058,13 @@
       "dokato-smartta": "no image: the generated art shows",
       "ekaterina-karavelova-vik-ot-istoriyata": "unverified: no record of the page this file came from",
       "gnyav-po-stivan-king": "unverified: no record of the page this file came from",
-      "gradskiyat-tovaren-transport-v-sofiya-potentsialat-za-transf": "unverified: no record of the page this file came from",
-      "insert-coin-player-one": "unverified: no record of the page this file came from",
-      "kiki-i-bozo": "unverified: no record of the page this file came from",
       "kontsert-na-pim-pam": "no image: the generated art shows",
       "kotarakat-v-chizmi": "unverified: no record of the page this file came from",
       "malkata-rusalka": "unverified: no record of the page this file came from",
       "maystora-i-margarita": "unverified: no record of the page this file came from",
-      "mechka-hamletmashina": "no image: the generated art shows",
       "otgore-hahaha-impro-otbelyazva-17-godini-ot-parvoto-si-shou-": "unverified: no record of the page this file came from",
+      "otmenya-se-chayka-sled-samoubiystvoto": "unverified: no record of the page this file came from",
+      "otmenya-se-prazna-e-stayata-na-udovolstvieto": "unverified: no record of the page this file came from",
       "pepelyashka": "unverified: no record of the page this file came from",
       "predi-da-otletim": "no image: the generated art shows",
       "punctum-atelie-spektakal": "no image: the generated art shows",
@@ -1030,41 +1074,48 @@
       "vanyo-sonya-masha-i-spayk": "no image: the generated art shows"
     },
     "displayed": {
-      "upcoming": 485,
-      "with": 477
+      "upcoming": 502,
+      "with": 494
     },
     "films": {
       "causes": {
-        "actually-it-is-rocket-science": "unverified: an aggregator's image, and the film does not link its page",
         "bulevard-tsar-osvoboditel-2-sabitie-beseda-ot-poreditsata-so": "no image: the generated art shows",
-        "evropeyski-kinoklasiki-v-kino-vlaykova-shepot-i-vikove-1972": "no image: the generated art shows",
         "hroniki-za-neudobnata-istina-istinata-za-balgarskiyat-cherno": "unverified: an aggregator's image, and the film does not link its page",
+        "kucheto-na-zlatyu": "unverified: an aggregator's image, and the film does not link its page",
         "polyusi": "no image: the generated art shows",
+        "rodopi-film-fest-2026-betina": "no image: the generated art shows",
+        "rodopi-film-fest-2026-petra-keli-deystvay-sega": "no image: the generated art shows",
+        "rodopi-film-fest-2026-prah-ot-zvezdite": "no image: the generated art shows",
+        "rodopi-film-fest-2026-vsashtnost-ne-iskah-da-ostana-dalgo-hr": "no image: the generated art shows",
+        "taxi-za-raya-2": "no image: the generated art shows",
         "tya": "no image: the generated art shows",
-        "velopohodat-kam-cop30": "no image: the generated art shows",
-        "vnimavayte-detsa": "no image: the generated art shows"
+        "velopohodat-kam-cop30": "no image: the generated art shows"
       },
       "missing": [
-        "actually-it-is-rocket-science",
         "bulevard-tsar-osvoboditel-2-sabitie-beseda-ot-poreditsata-so",
-        "evropeyski-kinoklasiki-v-kino-vlaykova-shepot-i-vikove-1972",
         "hroniki-za-neudobnata-istina-istinata-za-balgarskiyat-cherno",
+        "kucheto-na-zlatyu",
         "polyusi",
+        "rodopi-film-fest-2026-betina",
+        "rodopi-film-fest-2026-petra-keli-deystvay-sega",
+        "rodopi-film-fest-2026-prah-ot-zvezdite",
+        "rodopi-film-fest-2026-vsashtnost-ne-iskah-da-ostana-dalgo-hr",
+        "taxi-za-raya-2",
         "tya",
-        "velopohodat-kam-cop30",
-        "vnimavayte-detsa"
+        "velopohodat-kam-cop30"
       ],
-      "upcoming": 134,
-      "with": 126
+      "upcoming": 172,
+      "with": 161
     },
     "how": {
       "TMDB poster": 1,
-      "own page: key": 170,
-      "own page: photo": 2,
-      "own page: poster": 256
+      "own page: key": 175,
+      "own page: photo": 3,
+      "own page: poster": 265
     },
     "metric": "own-page",
     "missing": [
+      "100-godini-nch-p-beron-kontsert",
       "az-foyerbah",
       "bai-ganyo",
       "brak-po-italianski",
@@ -1077,15 +1128,13 @@
       "dokato-smartta",
       "ekaterina-karavelova-vik-ot-istoriyata",
       "gnyav-po-stivan-king",
-      "gradskiyat-tovaren-transport-v-sofiya-potentsialat-za-transf",
-      "insert-coin-player-one",
-      "kiki-i-bozo",
       "kontsert-na-pim-pam",
       "kotarakat-v-chizmi",
       "malkata-rusalka",
       "maystora-i-margarita",
-      "mechka-hamletmashina",
       "otgore-hahaha-impro-otbelyazva-17-godini-ot-parvoto-si-shou-",
+      "otmenya-se-chayka-sled-samoubiystvoto",
+      "otmenya-se-prazna-e-stayata-na-udovolstvieto",
       "pepelyashka",
       "predi-da-otletim",
       "punctum-atelie-spektakal",
@@ -1098,57 +1147,72 @@
       "missing": [
         "medeya-2"
       ],
-      "upcoming": 28,
-      "with": 27
+      "upcoming": 31,
+      "with": 30
     },
-    "upcoming": 457,
-    "with": 429,
+    "upcoming": 471,
+    "with": 444,
     "baseline": {
-      "plays": 93.87,
-      "films": 94.03
+      "plays": 94.27,
+      "films": 93.6
     }
   },
   "poster_health": {
     "before": {
-      "films": 94.0,
-      "shows": 93.4
+      "films": 89.5,
+      "shows": 92.1
     },
     "below_target": [
       "films",
       "shows"
     ],
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "errors": [],
     "films": {
       "how": {
-        "TMDB poster": 99,
-        "own page: poster": 14,
-        "the film's programme page": 13
+        "TMDB poster": 124,
+        "own page: key": 2,
+        "own page: poster": 19,
+        "the film's programme page": 16
       },
-      "pct": 94.0,
-      "upcoming": 134,
-      "with": 126
+      "pct": 93.6,
+      "upcoming": 172,
+      "with": 161
     },
     "fix": {
       "after": {
-        "films": 94.0,
-        "shows": 93.9
+        "films": 93.6,
+        "shows": 94.3
       },
-      "attached": 1,
-      "attempted": 29,
+      "attached": 2,
+      "attempted": 27,
       "before": {
-        "films": 94.0,
-        "shows": 93.7
+        "films": 93.6,
+        "shows": 93.8
       },
       "broken_parsers": [],
       "causes": {
         "films": {
-          "only a ticket page linked, not the title's page": 3,
+          "only a ticket page linked, not the title's page": 2,
           "only an aggregator's image (the film does not link that page)": 2,
-          "own page has no usable image": 3
+          "own page has no usable image": 7
         },
         "shows": {
-          "no own page linked": 2,
+          "no own page linked": 3,
+          "own page blocked (robots.txt or a bot challenge; not bypassed)": 8,
+          "own page has no usable image": 13,
+          "own page's images rejected by the poster policy": 2,
+          "the linked page is not the title's (redirect, home page or another title)": 1
+        }
+      },
+      "causes_before": {
+        "films": {
+          "only a ticket page linked, not the title's page": 2,
+          "only an aggregator's image (the film does not link that page)": 2,
+          "own page has no usable image": 7
+        },
+        "shows": {
+          "no own page linked": 3,
           "own page blocked (robots.txt or a bot challenge; not bypassed)": 8,
           "own page has no usable image": 14,
           "own page or its image could not be fetched": 1,
@@ -1156,62 +1220,63 @@
           "the linked page is not the title's (redirect, home page or another title)": 1
         }
       },
-      "causes_before": {
-        "films": {
-          "only a ticket page linked, not the title's page": 3,
-          "only an aggregator's image (the film does not link that page)": 2,
-          "own page has no usable image": 3
-        },
-        "shows": {
-          "no own page linked": 2,
-          "own page blocked (robots.txt or a bot challenge; not bypassed)": 8,
-          "own page has no usable image": 15,
-          "own page or its image could not be fetched": 1,
-          "own page's images rejected by the poster policy": 2,
-          "the linked page is not the title's (redirect, home page or another title)": 1
-        }
-      },
       "counts": {
         "films": {
-          "after": "126/134",
-          "before": "126/134"
+          "after": "161/172",
+          "before": "161/172"
         },
         "shows": {
-          "after": "429/457",
-          "before": "428/457"
+          "after": "444/471",
+          "before": "442/471"
         }
       },
-      "date": "2026-12-01",
+      "date": "2026-12-02",
       "errors": [],
       "network": "ok",
       "refused": 0,
       "requests": 44,
       "retried": [],
-      "seconds": 63.8,
+      "seconds": 52.9,
       "summary": {
         "film nothing": 2,
-        "show nothing": 26,
-        "show poster": 1
+        "show key": 2,
+        "show nothing": 23
       },
       "titles": {
         "films": {
-          "actually-it-is-rocket-science": [
-            "only an aggregator's image (the film does not link that page)",
-            "unverified: an aggregator's image, and the film does not link its page"
-          ],
           "bulevard-tsar-osvoboditel-2-sabitie-beseda-ot-poreditsata-so": [
             "only a ticket page linked, not the title's page",
             "embed.urboapp.com is a ticket page, not the title's page"
-          ],
-          "evropeyski-kinoklasiki-v-kino-vlaykova-shepot-i-vikove-1972": [
-            "own page has no usable image",
-            "no usable image on the page"
           ],
           "hroniki-za-neudobnata-istina-istinata-za-balgarskiyat-cherno": [
             "only an aggregator's image (the film does not link that page)",
             "unverified: an aggregator's image, and the film does not link its page"
           ],
+          "kucheto-na-zlatyu": [
+            "only an aggregator's image (the film does not link that page)",
+            "unverified: an aggregator's image, and the film does not link its page"
+          ],
           "polyusi": [
+            "own page has no usable image",
+            "no usable image on the page"
+          ],
+          "rodopi-film-fest-2026-betina": [
+            "own page has no usable image",
+            "no usable image on the page"
+          ],
+          "rodopi-film-fest-2026-petra-keli-deystvay-sega": [
+            "own page has no usable image",
+            "no usable image on the page"
+          ],
+          "rodopi-film-fest-2026-prah-ot-zvezdite": [
+            "own page has no usable image",
+            "no usable image on the page"
+          ],
+          "rodopi-film-fest-2026-vsashtnost-ne-iskah-da-ostana-dalgo-hr": [
+            "own page has no usable image",
+            "no usable image on the page"
+          ],
+          "taxi-za-raya-2": [
             "own page has no usable image",
             "no usable image on the page"
           ],
@@ -1222,13 +1287,13 @@
           "velopohodat-kam-cop30": [
             "own page has no usable image",
             "no usable image on the page"
-          ],
-          "vnimavayte-detsa": [
-            "only a ticket page linked, not the title's page",
-            "embed.urboapp.com is a ticket page, not the title's page"
           ]
         },
         "shows": {
+          "100-godini-nch-p-beron-kontsert": [
+            "no own page linked",
+            "the programme links no page for this title"
+          ],
           "az-foyerbah": [
             "own page blocked (robots.txt or a bot challenge; not bypassed)",
             "mlt.bg not read (Cloudflare challenge): the same production on theatre.art.bg; that page has no usable image"
@@ -1277,18 +1342,6 @@
             "own page has no usable image",
             "no usable image on the page"
           ],
-          "gradskiyat-tovaren-transport-v-sofiya-potentsialat-za-transf": [
-            "own page has no usable image",
-            "no usable image on the page"
-          ],
-          "insert-coin-player-one": [
-            "own page has no usable image",
-            "no usable image on the page"
-          ],
-          "kiki-i-bozo": [
-            "own page or its image could not be fetched",
-            "https://theatre.peakview.bg/theatre/photos/BIG17086295041kiki.jpg: not fetched (gone: HTTP 404)"
-          ],
           "kontsert-na-pim-pam": [
             "the linked page is not the title's (redirect, home page or another title)",
             "the page's headings do not name the title: not used (https://satirata.bg/program)"
@@ -1305,11 +1358,15 @@
             "own page blocked (robots.txt or a bot challenge; not bypassed)",
             "mlt.bg not read (Cloudflare challenge): the same production on theatre.art.bg; that page has no usable image"
           ],
-          "mechka-hamletmashina": [
+          "otgore-hahaha-impro-otbelyazva-17-godini-ot-parvoto-si-shou-": [
             "own page has no usable image",
             "no usable image on the page"
           ],
-          "otgore-hahaha-impro-otbelyazva-17-godini-ot-parvoto-si-shou-": [
+          "otmenya-se-chayka-sled-samoubiystvoto": [
+            "own page has no usable image",
+            "no usable image on the page"
+          ],
+          "otmenya-se-prazna-e-stayata-na-udovolstvieto": [
             "own page has no usable image",
             "no usable image on the page"
           ],
@@ -1350,32 +1407,40 @@
       ]
     },
     "fixed_this_run": {
-      "film already has a poster": 1,
-      "film nothing": 1,
+      "film already has a poster": 3,
+      "film key": 2,
+      "film nothing": 7,
+      "film poster": 5,
       "poster fix: film nothing": 2,
-      "poster fix: show nothing": 26,
-      "poster fix: show poster": 1,
-      "show kept (page has nothing now)": 5,
-      "show key": 2,
+      "poster fix: show key": 2,
+      "poster fix: show nothing": 23,
+      "show kept (page has nothing now)": 2,
+      "show kept (recheck found only a key)": 1,
+      "show key": 5,
       "show nothing": 3,
+      "show photo": 1,
       "show poster": 5,
-      "show replacement held for review": 29
+      "show replacement held for review": 35
     },
     "missing": {
       "films": {
-        "actually-it-is-rocket-science": "unverified: an aggregator's image, and the film does not link its page",
         "bulevard-tsar-osvoboditel-2-sabitie-beseda-ot-poreditsata-so": "no image: the generated art shows",
-        "evropeyski-kinoklasiki-v-kino-vlaykova-shepot-i-vikove-1972": "no image: the generated art shows",
         "hroniki-za-neudobnata-istina-istinata-za-balgarskiyat-cherno": "unverified: an aggregator's image, and the film does not link its page",
+        "kucheto-na-zlatyu": "unverified: an aggregator's image, and the film does not link its page",
         "polyusi": "no image: the generated art shows",
+        "rodopi-film-fest-2026-betina": "no image: the generated art shows",
+        "rodopi-film-fest-2026-petra-keli-deystvay-sega": "no image: the generated art shows",
+        "rodopi-film-fest-2026-prah-ot-zvezdite": "no image: the generated art shows",
+        "rodopi-film-fest-2026-vsashtnost-ne-iskah-da-ostana-dalgo-hr": "no image: the generated art shows",
+        "taxi-za-raya-2": "no image: the generated art shows",
         "tya": "no image: the generated art shows",
-        "velopohodat-kam-cop30": "no image: the generated art shows",
-        "vnimavayte-detsa": "no image: the generated art shows"
+        "velopohodat-kam-cop30": "no image: the generated art shows"
       },
       "opera": {
         "medeya-2": "unverified: no record of the page this file came from"
       },
       "shows": {
+        "100-godini-nch-p-beron-kontsert": "no image: the generated art shows",
         "az-foyerbah": "unverified: no record of the page this file came from",
         "bai-ganyo": "unverified: no record of the page this file came from",
         "brak-po-italianski": "unverified: no record of the page this file came from",
@@ -1388,15 +1453,13 @@
         "dokato-smartta": "no image: the generated art shows",
         "ekaterina-karavelova-vik-ot-istoriyata": "unverified: no record of the page this file came from",
         "gnyav-po-stivan-king": "unverified: no record of the page this file came from",
-        "gradskiyat-tovaren-transport-v-sofiya-potentsialat-za-transf": "unverified: no record of the page this file came from",
-        "insert-coin-player-one": "unverified: no record of the page this file came from",
-        "kiki-i-bozo": "unverified: no record of the page this file came from",
         "kontsert-na-pim-pam": "no image: the generated art shows",
         "kotarakat-v-chizmi": "unverified: no record of the page this file came from",
         "malkata-rusalka": "unverified: no record of the page this file came from",
         "maystora-i-margarita": "unverified: no record of the page this file came from",
-        "mechka-hamletmashina": "no image: the generated art shows",
         "otgore-hahaha-impro-otbelyazva-17-godini-ot-parvoto-si-shou-": "unverified: no record of the page this file came from",
+        "otmenya-se-chayka-sled-samoubiystvoto": "unverified: no record of the page this file came from",
+        "otmenya-se-prazna-e-stayata-na-udovolstvieto": "unverified: no record of the page this file came from",
         "pepelyashka": "unverified: no record of the page this file came from",
         "predi-da-otletim": "no image: the generated art shows",
         "punctum-atelie-spektakal": "no image: the generated art shows",
@@ -1408,65 +1471,79 @@
     },
     "opera": {
       "how": {
-        "own page: key": 27
+        "own page: key": 30
       },
-      "pct": 96.4,
-      "upcoming": 28,
-      "with": 27
+      "pct": 96.8,
+      "upcoming": 31,
+      "with": 30
     },
     "per_theatre": {
       "artvent": "22/22",
       "atelie313": "10/10",
-      "citymark": "5/5",
+      "citymark": "8/8",
       "iam": "11/14",
       "kuklen": "10/10",
       "mladezhki": "36/45",
       "natfiz": "12/13",
-      "national": "61/61",
+      "national": "62/62",
       "salzaismyah": "44/44",
-      "satira": "41/44",
-      "sfumato": "19/21",
+      "satira": "43/46",
+      "sfumato": "28/29",
       "sofia-th": "16/16",
-      "tba": "30/34",
-      "th199": "30/32",
-      "toplo": "38/42",
+      "tba": "30/35",
+      "th199": "31/32",
+      "toplo": "37/41",
       "vazrazhdane": "22/22",
       "zad-kanala": "22/22"
     },
     "shows": {
       "how": {
         "TMDB poster": 1,
-        "own page: key": 170,
-        "own page: photo": 2,
-        "own page: poster": 256
+        "own page: key": 175,
+        "own page: photo": 3,
+        "own page: poster": 265
       },
-      "pct": 93.9,
-      "upcoming": 457,
-      "with": 429
+      "pct": 94.3,
+      "upcoming": 471,
+      "with": 444
     },
-    "shows_displayed": 449,
+    "shows_displayed": 463,
     "target": 95.0
   },
   "poster_fix": {
     "after": {
-      "films": 94.0,
-      "shows": 93.9
+      "films": 93.6,
+      "shows": 94.3
     },
-    "attached": 1,
-    "attempted": 29,
+    "attached": 2,
+    "attempted": 27,
     "before": {
-      "films": 94.0,
-      "shows": 93.7
+      "films": 93.6,
+      "shows": 93.8
     },
     "broken_parsers": [],
     "causes": {
       "films": {
-        "only a ticket page linked, not the title's page": 3,
+        "only a ticket page linked, not the title's page": 2,
         "only an aggregator's image (the film does not link that page)": 2,
-        "own page has no usable image": 3
+        "own page has no usable image": 7
       },
       "shows": {
-        "no own page linked": 2,
+        "no own page linked": 3,
+        "own page blocked (robots.txt or a bot challenge; not bypassed)": 8,
+        "own page has no usable image": 13,
+        "own page's images rejected by the poster policy": 2,
+        "the linked page is not the title's (redirect, home page or another title)": 1
+      }
+    },
+    "causes_before": {
+      "films": {
+        "only a ticket page linked, not the title's page": 2,
+        "only an aggregator's image (the film does not link that page)": 2,
+        "own page has no usable image": 7
+      },
+      "shows": {
+        "no own page linked": 3,
         "own page blocked (robots.txt or a bot challenge; not bypassed)": 8,
         "own page has no usable image": 14,
         "own page or its image could not be fetched": 1,
@@ -1474,62 +1551,63 @@
         "the linked page is not the title's (redirect, home page or another title)": 1
       }
     },
-    "causes_before": {
-      "films": {
-        "only a ticket page linked, not the title's page": 3,
-        "only an aggregator's image (the film does not link that page)": 2,
-        "own page has no usable image": 3
-      },
-      "shows": {
-        "no own page linked": 2,
-        "own page blocked (robots.txt or a bot challenge; not bypassed)": 8,
-        "own page has no usable image": 15,
-        "own page or its image could not be fetched": 1,
-        "own page's images rejected by the poster policy": 2,
-        "the linked page is not the title's (redirect, home page or another title)": 1
-      }
-    },
     "counts": {
       "films": {
-        "after": "126/134",
-        "before": "126/134"
+        "after": "161/172",
+        "before": "161/172"
       },
       "shows": {
-        "after": "429/457",
-        "before": "428/457"
+        "after": "444/471",
+        "before": "442/471"
       }
     },
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "errors": [],
     "network": "ok",
     "refused": 0,
     "requests": 44,
     "retried": [],
-    "seconds": 63.8,
+    "seconds": 52.9,
     "summary": {
       "film nothing": 2,
-      "show nothing": 26,
-      "show poster": 1
+      "show key": 2,
+      "show nothing": 23
     },
     "titles": {
       "films": {
-        "actually-it-is-rocket-science": [
-          "only an aggregator's image (the film does not link that page)",
-          "unverified: an aggregator's image, and the film does not link its page"
-        ],
         "bulevard-tsar-osvoboditel-2-sabitie-beseda-ot-poreditsata-so": [
           "only a ticket page linked, not the title's page",
           "embed.urboapp.com is a ticket page, not the title's page"
-        ],
-        "evropeyski-kinoklasiki-v-kino-vlaykova-shepot-i-vikove-1972": [
-          "own page has no usable image",
-          "no usable image on the page"
         ],
         "hroniki-za-neudobnata-istina-istinata-za-balgarskiyat-cherno": [
           "only an aggregator's image (the film does not link that page)",
           "unverified: an aggregator's image, and the film does not link its page"
         ],
+        "kucheto-na-zlatyu": [
+          "only an aggregator's image (the film does not link that page)",
+          "unverified: an aggregator's image, and the film does not link its page"
+        ],
         "polyusi": [
+          "own page has no usable image",
+          "no usable image on the page"
+        ],
+        "rodopi-film-fest-2026-betina": [
+          "own page has no usable image",
+          "no usable image on the page"
+        ],
+        "rodopi-film-fest-2026-petra-keli-deystvay-sega": [
+          "own page has no usable image",
+          "no usable image on the page"
+        ],
+        "rodopi-film-fest-2026-prah-ot-zvezdite": [
+          "own page has no usable image",
+          "no usable image on the page"
+        ],
+        "rodopi-film-fest-2026-vsashtnost-ne-iskah-da-ostana-dalgo-hr": [
+          "own page has no usable image",
+          "no usable image on the page"
+        ],
+        "taxi-za-raya-2": [
           "own page has no usable image",
           "no usable image on the page"
         ],
@@ -1540,13 +1618,13 @@
         "velopohodat-kam-cop30": [
           "own page has no usable image",
           "no usable image on the page"
-        ],
-        "vnimavayte-detsa": [
-          "only a ticket page linked, not the title's page",
-          "embed.urboapp.com is a ticket page, not the title's page"
         ]
       },
       "shows": {
+        "100-godini-nch-p-beron-kontsert": [
+          "no own page linked",
+          "the programme links no page for this title"
+        ],
         "az-foyerbah": [
           "own page blocked (robots.txt or a bot challenge; not bypassed)",
           "mlt.bg not read (Cloudflare challenge): the same production on theatre.art.bg; that page has no usable image"
@@ -1595,18 +1673,6 @@
           "own page has no usable image",
           "no usable image on the page"
         ],
-        "gradskiyat-tovaren-transport-v-sofiya-potentsialat-za-transf": [
-          "own page has no usable image",
-          "no usable image on the page"
-        ],
-        "insert-coin-player-one": [
-          "own page has no usable image",
-          "no usable image on the page"
-        ],
-        "kiki-i-bozo": [
-          "own page or its image could not be fetched",
-          "https://theatre.peakview.bg/theatre/photos/BIG17086295041kiki.jpg: not fetched (gone: HTTP 404)"
-        ],
         "kontsert-na-pim-pam": [
           "the linked page is not the title's (redirect, home page or another title)",
           "the page's headings do not name the title: not used (https://satirata.bg/program)"
@@ -1623,11 +1689,15 @@
           "own page blocked (robots.txt or a bot challenge; not bypassed)",
           "mlt.bg not read (Cloudflare challenge): the same production on theatre.art.bg; that page has no usable image"
         ],
-        "mechka-hamletmashina": [
+        "otgore-hahaha-impro-otbelyazva-17-godini-ot-parvoto-si-shou-": [
           "own page has no usable image",
           "no usable image on the page"
         ],
-        "otgore-hahaha-impro-otbelyazva-17-godini-ot-parvoto-si-shou-": [
+        "otmenya-se-chayka-sled-samoubiystvoto": [
+          "own page has no usable image",
+          "no usable image on the page"
+        ],
+        "otmenya-se-prazna-e-stayata-na-udovolstvieto": [
           "own page has no usable image",
           "no usable image on the page"
         ],
@@ -1668,14 +1738,14 @@
     ]
   },
   "synopsis_health": {
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "threshold": 280,
     "shows": {
-      "titles": 457,
-      "thin": 102,
-      "empty": 67,
-      "thin_en": 127,
-      "linked": 92,
+      "titles": 471,
+      "thin": 108,
+      "empty": 71,
+      "thin_en": 134,
+      "linked": 97,
       "by_theatre": {
         "artvent": {
           "titles": 22,
@@ -1694,11 +1764,11 @@
           "name": "Театър „Ателие 313“"
         },
         "citymark": {
-          "titles": 5,
-          "thin": 2,
+          "titles": 8,
+          "thin": 4,
           "empty": 1,
-          "thin_en": 2,
-          "linked": 2,
+          "thin_en": 4,
+          "linked": 4,
           "name": "Артцентър Сити Марк"
         },
         "iam": {
@@ -1727,18 +1797,18 @@
         },
         "natfiz": {
           "titles": 13,
-          "thin": 6,
-          "empty": 5,
-          "thin_en": 6,
-          "linked": 6,
+          "thin": 7,
+          "empty": 6,
+          "thin_en": 7,
+          "linked": 7,
           "name": "Учебен театър на НАТФИЗ „Кръстьо Сарафов“"
         },
         "national": {
-          "titles": 61,
-          "thin": 10,
-          "empty": 3,
-          "thin_en": 19,
-          "linked": 10,
+          "titles": 62,
+          "thin": 11,
+          "empty": 4,
+          "thin_en": 20,
+          "linked": 11,
           "name": "Народен театър „Иван Вазов“"
         },
         "salzaismyah": {
@@ -1750,7 +1820,7 @@
           "name": "Театър „Сълза и смях“"
         },
         "satira": {
-          "titles": 44,
+          "titles": 46,
           "thin": 21,
           "empty": 21,
           "thin_en": 21,
@@ -1758,11 +1828,11 @@
           "name": "Сатиричен театър „Алеко Константинов“"
         },
         "sfumato": {
-          "titles": 21,
-          "thin": 4,
-          "empty": 3,
-          "thin_en": 7,
-          "linked": 4,
+          "titles": 29,
+          "thin": 6,
+          "empty": 4,
+          "thin_en": 10,
+          "linked": 6,
           "name": "Театрална работилница „Сфумато“"
         },
         "sofia-th": {
@@ -1774,10 +1844,10 @@
           "name": "Театър „София“"
         },
         "tba": {
-          "titles": 34,
-          "thin": 4,
-          "empty": 4,
-          "thin_en": 8,
+          "titles": 35,
+          "thin": 5,
+          "empty": 5,
+          "thin_en": 9,
           "linked": 2,
           "name": "Театър „Българска армия“"
         },
@@ -1790,11 +1860,11 @@
           "name": "Театър 199 „Валентин Стойчев“"
         },
         "toplo": {
-          "titles": 42,
-          "thin": 3,
+          "titles": 41,
+          "thin": 2,
           "empty": 0,
-          "thin_en": 3,
-          "linked": 3,
+          "thin_en": 2,
+          "linked": 2,
           "name": "Топлоцентрала"
         },
         "vazrazhdane": {
@@ -1816,28 +1886,28 @@
       }
     },
     "opera": {
-      "titles": 28,
-      "thin": 14,
-      "empty": 10,
-      "thin_en": 14,
-      "linked": 14
+      "titles": 31,
+      "thin": 15,
+      "empty": 11,
+      "thin_en": 15,
+      "linked": 15
     },
     "films": {
-      "titles": 134,
-      "thin": 56,
-      "empty": 29,
-      "thin_en": 78
+      "titles": 172,
+      "thin": 87,
+      "empty": 43,
+      "thin_en": 105
     },
     "routes": {
       "overrides": 0,
-      "theatre_art_fills": 78,
-      "own_page_fills": 321,
-      "link_to_theatre": 92,
+      "theatre_art_fills": 81,
+      "own_page_fills": 329,
+      "link_to_theatre": 97,
       "own_page_misses": {
-        "cast / credits / practical lines only": 30,
-        "the text is about another listed production": 10,
-        "no description paragraph": 8,
-        "biography / interview / reviews, no description before it": 6,
+        "cast / credits / practical lines only": 34,
+        "the text is about another listed production": 11,
+        "biography / interview / reviews, no description before it": 7,
+        "no description paragraph": 7,
         "description under 120 characters": 5,
         "the page's headings do not name the play": 5,
         "reviews / interview only": 4,
@@ -1846,15 +1916,15 @@
     }
   },
   "gate_warnings": [
-    "5c2 poster coverage (plays, own image): 429/457 (93.9 %); missing: az-foyerbah, bai-ganyo, brak-po-italianski, buratino-2, danceperimental-your-story-moves-us-na-angliyski-ezik, dekameron-lyubov-i-smart-po-bokacho, dokato-chakame-godo, dokato-chakame-godo-dobrich, dokato-chakame-godo-smolyan, dokato-smartta, ekaterina-karavelova-vik-ot-istoriyata, gnyav-po-stivan-king; 477/485 display some image — below 95 %: a poster source has probably stopped working (poster_health.md lists every title and its cause)",
-    "5c2 poster coverage (films, own image): 126/134 (94.0 %); missing: actually-it-is-rocket-science, bulevard-tsar-osvoboditel-2-sabitie-beseda-ot-poreditsata-so, evropeyski-kinoklasiki-v-kino-vlaykova-shepot-i-vikove-1972, hroniki-za-neudobnata-istina-istinata-za-balgarskiyat-cherno, polyusi, tya, velopohodat-kam-cop30, vnimavayte-detsa — below 95 %: a poster source has probably stopped working (poster_health.md lists every title and its cause)"
+    "5c2 poster coverage (plays, own image): 444/471 (94.3 %); missing: 100-godini-nch-p-beron-kontsert, az-foyerbah, bai-ganyo, brak-po-italianski, buratino-2, danceperimental-your-story-moves-us-na-angliyski-ezik, dekameron-lyubov-i-smart-po-bokacho, dokato-chakame-godo, dokato-chakame-godo-dobrich, dokato-chakame-godo-smolyan, dokato-smartta, ekaterina-karavelova-vik-ot-istoriyata; 494/502 display some image — below 95 %: a poster source has probably stopped working (poster_health.md lists every title and its cause)",
+    "5c2 poster coverage (films, own image): 161/172 (93.6 %); missing: bulevard-tsar-osvoboditel-2-sabitie-beseda-ot-poreditsata-so, hroniki-za-neudobnata-istina-istinata-za-balgarskiyat-cherno, kucheto-na-zlatyu, polyusi, rodopi-film-fest-2026-betina, rodopi-film-fest-2026-petra-keli-deystvay-sega, rodopi-film-fest-2026-prah-ot-zvezdite, rodopi-film-fest-2026-vsashtnost-ne-iskah-da-ostana-dalgo-hr, taxi-za-raya-2, tya, velopohodat-kam-cop30 — below 95 %: a poster source has probably stopped working (poster_health.md lists every title and its cause)"
   ],
   "bg_titles": {
     "by_kind": {
       "film": 3,
-      "show": 12
+      "show": 11
     },
-    "count": 15,
+    "count": 14,
     "titles": [
       "film:actually-it-is-rocket-science|Actually, It Is Rocket Science|cc-sofia",
       "film:best-of-annecy-2026|BEST OF ANNECY 2026|dom-kino",
@@ -1865,7 +1935,6 @@
       "show:ee|E.E.|mladezhki",
       "show:eraserhead-xiu-xiu-liminal-tetza|ERASERHEAD XIU XIU Liminal/Tetza|toplo",
       "show:icc-shows-phantom|ICC Shows: PHANTOM|toplo",
-      "show:insert-coin-player-one|INSERT COIN / PLAYER ONE|toplo",
       "show:inter-alia|Inter Alia|artvent",
       "show:l-addition|L'addition|toplo",
       "show:nordost|Nordost|mladezhki",
@@ -1875,47 +1944,58 @@
   },
   "ratings_coverage": {
     "any": {
-      "pct": 64.5,
-      "with": 80
+      "pct": 61.0,
+      "with": 97
     },
-    "films": 124,
+    "films": 159,
     "imdb_min_votes": 100,
     "metric": "films-any-genuine-score",
     "non_films": {
-      "event": [],
+      "event": [
+        "predstavyane-na-knigata-sinyo-i-prozhektsiya-na-filma"
+      ],
       "live": [
         "bts-world-tour-arirang-in-jakarta-live-viewing",
         "cs2-pgl-major-singapore-final-na-zhivo",
-        "koleden-kontsert-na-andre-riyo-2026-let-it-snow"
+        "koleden-kontsert-na-andre-riyo-2026-let-it-snow",
+        "podzemiya-i-kotatsi-da-zhivee-kralyat"
       ],
       "shorts": []
     },
     "per_source": {
       "imdb": {
-        "pct": 49.2,
-        "with": 61
+        "pct": 48.4,
+        "with": 77
       },
       "mc": {
-        "pct": 41.1,
-        "with": 51
+        "pct": 39.6,
+        "with": 63
       },
       "rt": {
-        "pct": 30.6,
-        "with": 38
+        "pct": 25.8,
+        "with": 41
       },
       "tmdb": {
-        "pct": 62.9,
-        "with": 78
+        "pct": 59.7,
+        "with": 95
       }
     },
     "ratable": {
-      "films": 84,
-      "pct": 95.2,
-      "with": 80
+      "films": 104,
+      "pct": 93.3,
+      "with": 97
     },
-    "records": 131,
+    "records": 167,
     "rules": "imdb>=100;stale<1000:tmdb>=20:gap>=2;tmdb>=10",
     "scored": {
+      "125-godini-sofiya-v-dvizhenie": [
+        "",
+        null
+      ],
+      "24-chasa-parti-hora": [
+        "itm",
+        2750
+      ],
       "actually-it-is-rocket-science": [
         "",
         1795979
@@ -1952,9 +2032,17 @@
         "",
         null
       ],
+      "bezsmartniyat-i-krasavitsata-2-eliksir-na-zhivota": [
+        "",
+        1504150
+      ],
       "bolni-mozatsi": [
         "",
         null
+      ],
+      "brutalna-nosht-2": [
+        "",
+        1078446
       ],
       "bulevard-tsar-osvoboditel-2-sabitie-beseda-ot-poreditsata-so": [
         "",
@@ -1979,6 +2067,10 @@
       "cvetovete-na-vremeto": [
         "itrm",
         1235304
+      ],
+      "da-umresh-za-kauzata": [
+        "itm",
+        577
       ],
       "debyutat": [
         "",
@@ -2028,9 +2120,9 @@
         "itrm",
         438631
       ],
-      "dzhambo-magicheskoto-priklyuchenie": [
+      "dzhumandzhi-bez-granitsi": [
         "",
-        null
+        1260649
       ],
       "ebenizar-koledna-pesen": [
         "t",
@@ -2053,8 +2145,8 @@
         4837
       ],
       "evropeyski-kinoklasiki-v-kino-vlaykova-shepot-i-vikove-1972": [
-        "",
-        null
+        "it",
+        10238
       ],
       "evropeyski-kinoklasiki-v-kino-vlaykova-strukturata-na-krista": [
         "it",
@@ -2080,6 +2172,10 @@
         "tr",
         1381071
       ],
+      "grogi-ot-lyubov": [
+        "itm",
+        8051
+      ],
       "hroniki-za-neudobnata-istina-istinata-za-balgarskiyat-cherno": [
         "",
         null
@@ -2088,9 +2184,17 @@
         "itm",
         1300968
       ],
+      "istorii-kojto-ne-sa": [
+        "itr",
+        801860
+      ],
       "kak-da-oberesh-banka": [
         "t",
         1437511
+      ],
+      "kam-nepoznatata-zemya": [
+        "",
+        null
       ],
       "kashta-bez-badeshte": [
         "",
@@ -2100,13 +2204,25 @@
         "it",
         1493123
       ],
+      "kina-i-yuk-lisitsite-ot-dalechniya-sever": [
+        "",
+        null
+      ],
       "kinoklasiki-ah-tozi-dzhaz-1979": [
         "itm",
         16858
       ],
+      "kitovete-paziteli-na-planetata": [
+        "t",
+        977021
+      ],
       "kleyfeys": [
         "itm",
         1400940
+      ],
+      "kodat-na-balgarite": [
+        "",
+        null
       ],
       "koledni-agenti": [
         "",
@@ -2120,6 +2236,10 @@
         "tm",
         1117898
       ],
+      "kotki-v-muzeya-2-sakrovishtata-na-egipet": [
+        "",
+        1264821
+      ],
       "krastnitsite-ot-tokio": [
         "itrm",
         13398
@@ -2132,17 +2252,41 @@
         "itr",
         10754
       ],
+      "kuche-v-chekmedzhe": [
+        "it",
+        276766
+      ],
+      "kucheshki-zab": [
+        "itm",
+        38810
+      ],
+      "kucheto-na-zlatyu": [
+        "",
+        null
+      ],
       "kupe-nomer-6": [
         "",
         null
+      ],
+      "labirint": [
+        "itm",
+        13597
       ],
       "legendi-za-strastta": [
         "itm",
         4476
       ],
+      "lyubovta-e-ludost": [
+        "itr",
+        1312157
+      ],
       "magiyata-na-gorata": [
         "it",
         1309373
+      ],
+      "malkata-ameli": [
+        "itrm",
+        682012
       ],
       "maraton-dyun-1-i-2": [
         "",
@@ -2159,10 +2303,6 @@
       "mayami-vays": [
         "itm",
         82
-      ],
-      "mazhat-kogoto-obicham": [
-        "",
-        null
       ],
       "menar-glasat-na-kongo": [
         "",
@@ -2252,6 +2392,10 @@
         "itrm",
         11220
       ],
+      "pakostnik": [
+        "itm",
+        244536
+      ],
       "palestina-36": [
         "itrm",
         1432596
@@ -2260,9 +2404,21 @@
         "itrm",
         329865
       ],
+      "parviyat": [
+        "",
+        1299600
+      ],
       "pastir": [
         "",
         1849015
+      ],
+      "perfektno-sinyo": [
+        "itm",
+        10494
+      ],
+      "pet-lesni-piesi": [
+        "itm",
+        26617
       ],
       "piperlivi-lazhi": [
         "",
@@ -2280,6 +2436,10 @@
         "",
         1779780
       ],
+      "pochivkata-re-release": [
+        "",
+        1385028
+      ],
       "pogledni-nazad": [
         "itm",
         1591675
@@ -2296,9 +2456,9 @@
         "",
         null
       ],
-      "predstavyane-na-sbornik-strasti-po-kinoto-i-negovite-shedyov": [
-        "",
-        null
+      "posledniyat-viking": [
+        "itm",
+        1295400
       ],
       "prestori-se-na-umryal": [
         "t",
@@ -2308,6 +2468,22 @@
         "t",
         1562642
       ],
+      "rodopi-film-fest-2026-betina": [
+        "",
+        null
+      ],
+      "rodopi-film-fest-2026-petra-keli-deystvay-sega": [
+        "",
+        null
+      ],
+      "rodopi-film-fest-2026-prah-ot-zvezdite": [
+        "",
+        null
+      ],
+      "rodopi-film-fest-2026-vsashtnost-ne-iskah-da-ostana-dalgo-hr": [
+        "",
+        null
+      ],
       "samo-lyubovnitsite-ostavat-zhivi": [
         "itrm",
         152603
@@ -2316,9 +2492,13 @@
         "itm",
         1263337
       ],
-      "sentimentalna": [
-        "itrm",
-        1124566
+      "sedmiyat-pechat": [
+        "itm",
+        490
+      ],
+      "shemet": [
+        "itm",
+        426
       ],
       "shopen": [
         "it",
@@ -2328,13 +2508,29 @@
         "",
         null
       ],
+      "sinelibri-2026-metropolis": [
+        "itrm",
+        19
+      ],
       "sinelibri-chernoto-topche": [
         "itm",
         1422041
       ],
+      "sinyo": [
+        "",
+        null
+      ],
+      "skoti": [
+        "",
+        null
+      ],
       "sladko-ot-peperudi": [
         "m",
         920647
+      ],
+      "spaydar-men-nov-nov-den": [
+        "itm",
+        969681
       ],
       "spaydar-men-nov-nov-den-re-release": [
         "itm",
@@ -2344,9 +2540,21 @@
         "it",
         1146058
       ],
+      "taksi-za-raya": [
+        "",
+        null
+      ],
       "tatko-sled-polunosht": [
         "itm",
         1585239
+      ],
+      "taxi-za-raya": [
+        "",
+        null
+      ],
+      "taxi-za-raya-2": [
+        "",
+        null
       ],
       "toni": [
         "itm",
@@ -2384,6 +2592,14 @@
         "itrm",
         562
       ],
+      "v-pamet-na-maykal-keyn-perfektniyat-obir": [
+        "",
+        null
+      ],
+      "v-pamet-na-maykal-keyn-velikiyat-beglets": [
+        "",
+        null
+      ],
       "velopohodat-kam-cop30": [
         "",
         null
@@ -2416,7 +2632,7 @@
         "itrm",
         120
       ],
-      "vnimavayte-detsa": [
+      "vsichki-mazhe-sa-loshi": [
         "",
         null
       ],
@@ -2442,10 +2658,16 @@
       ]
     },
     "target": 95.0,
-    "titles": 134,
+    "titles": 172,
     "tmdb_min_votes": 10,
-    "today": "2026-12-01",
+    "today": "2026-12-02",
     "without": [
+      {
+        "also": [],
+        "id": "125-godini-sofiya-v-dvizhenie",
+        "title": "125 години София в движение",
+        "why": "no match: title search: '125 години София в движение'; no director to look up; no runtime to confirm a near title"
+      },
       {
         "also": [],
         "id": "benzinostantsiya-za-zheni",
@@ -2490,27 +2712,21 @@
       },
       {
         "also": [],
-        "id": "dzhambo-magicheskoto-priklyuchenie",
-        "title": "ДЖЪМБО: Магическото приключение",
-        "why": "no match: title search: 'ДЖЪМБО: Магическото приключение'; director Райън Адрианди: not on TMDB; no near title with that runtime"
-      },
-      {
-        "also": [],
         "id": "ekstremna-kinovecher-nay-dobroto-ot-bansko-film-fest-2026",
         "title": "Екстремна киновечер - най-доброто от Банско филм фест 2026",
         "why": "no match: title search: 'Екстремна киновечер - най-доброто от Банско филм фест 2026'; no director to look up; no near title with that runtime"
       },
       {
         "also": [],
-        "id": "evropeyski-kinoklasiki-v-kino-vlaykova-shepot-i-vikove-1972",
-        "title": "ЕВРОПЕЙСКИ КИНОКЛАСИКИ В КИНО ВЛАЙКОВА: Шепот и викове (1972)",
-        "why": "no match: title search: 'Шепот и викове (1972)'; no director to look up; no runtime to confirm a near title"
+        "id": "hroniki-za-neudobnata-istina-istinata-za-balgarskiyat-cherno",
+        "title": "Хроники за неудобната истина – истината за Българският Чернобил",
+        "why": "no match: title search: 'Хроники за неудобната истина – истината за Българският Чернобил'; director Калоян Николов: no film of 2026 among 0; no near title with that runtime"
       },
       {
         "also": [],
-        "id": "hroniki-za-neudobnata-istina-istinata-za-balgarskiyat-cherno",
-        "title": "Хроники за неудобната истина – истината за Българският Чернобил",
-        "why": "no TMDB match; OMDb film found: IMDb 66 vote(s), below 100"
+        "id": "kam-nepoznatata-zemya",
+        "title": "Към непознатата земя",
+        "why": "no match: title search: 'Към непознатата земя'; no director to look up; no runtime to confirm a near title"
       },
       {
         "also": [],
@@ -2520,9 +2736,27 @@
       },
       {
         "also": [],
+        "id": "kina-i-yuk-lisitsite-ot-dalechniya-sever",
+        "title": "Кина и Юк, лисиците от далечния север",
+        "why": "no match: title search: 'Кина и Юк, лисиците от далечния север'; director Гийом Майдачевски: not on TMDB; no near title with that runtime"
+      },
+      {
+        "also": [],
+        "id": "kodat-na-balgarite",
+        "title": "Кодът на българите",
+        "why": "no match: title search: 'Кодът на българите'; director Йордан Симеонов: no film of 2026 among 0; no near title with that runtime"
+      },
+      {
+        "also": [],
         "id": "koledni-agenti",
         "title": "КОЛЕДНИ АГЕНТИ",
         "why": "no match: title search: 'КОЛЕДНИ АГЕНТИ'; director Тодор Чапкънов: no film of that title among 21; no near title with that runtime"
+      },
+      {
+        "also": [],
+        "id": "kucheto-na-zlatyu",
+        "title": "Кучето на Златю",
+        "why": "no match: no TMDB or OMDb film agrees with the venue's"
       },
       {
         "also": [],
@@ -2541,12 +2775,6 @@
         "id": "marsupilami",
         "title": "МАРСУПИЛАМИ",
         "why": "no match: title search: 'МАРСУПИЛАМИ'; director Филип Лашо: no film of that title among 0; a one-word title with no year"
-      },
-      {
-        "also": [],
-        "id": "mazhat-kogoto-obicham",
-        "title": "Мъжът, когото обичам",
-        "why": "no match: no TMDB or OMDb film agrees with the venue's"
       },
       {
         "also": [],
@@ -2598,9 +2826,27 @@
       },
       {
         "also": [],
-        "id": "predstavyane-na-sbornik-strasti-po-kinoto-i-negovite-shedyov",
-        "title": "Представяне на сборник „Страсти по киното и неговите шедьоври“",
-        "why": "no match: title search: 'Представяне на сборник „Страсти по киното и неговите шедьоври“'; no director to look up; no runtime to confirm a near title"
+        "id": "rodopi-film-fest-2026-betina",
+        "title": "Родопи Филм Фест 2026 – БЕТИНА",
+        "why": "no match: title search: 'Родопи Филм Фест 2026 – БЕТИНА'; no director to look up; no runtime to confirm a near title"
+      },
+      {
+        "also": [],
+        "id": "rodopi-film-fest-2026-petra-keli-deystvay-sega",
+        "title": "Родопи Филм Фест 2026 – ПЕТРА КЕЛИ-ДЕЙСТВАЙ СЕГА",
+        "why": "no match: title search: 'Родопи Филм Фест 2026 – ПЕТРА КЕЛИ-ДЕЙСТВАЙ СЕГА'; no director to look up; no runtime to confirm a near title"
+      },
+      {
+        "also": [],
+        "id": "rodopi-film-fest-2026-prah-ot-zvezdite",
+        "title": "Родопи Филм Фест 2026 – ПРАХ ОТ ЗВЕЗДИТЕ",
+        "why": "no match: title search: 'Родопи Филм Фест 2026 – ПРАХ ОТ ЗВЕЗДИТЕ'; no director to look up; no runtime to confirm a near title"
+      },
+      {
+        "also": [],
+        "id": "rodopi-film-fest-2026-vsashtnost-ne-iskah-da-ostana-dalgo-hr",
+        "title": "Родопи Филм Фест 2026 – „ВСЪЩНОСТ НЕ ИСКАХ ДА ОСТАНА ДЪЛГО“ & „ХРИСТО В МАШИНАТА НА ВРЕМЕТО-БЕРЛИН 93″",
+        "why": "no match: title search: 'Родопи Филм Фест 2026 – „ВСЪЩНОСТ НЕ ИСКАХ ДА ОСТАНА ДЪЛГО“ & „ХРИСТО В МАШИНАТА НА ВРЕМЕТО-БЕРЛИН 93″'; no director to look up; no runtime to confirm a near title"
       },
       {
         "also": [],
@@ -2610,9 +2856,51 @@
       },
       {
         "also": [],
+        "id": "sinyo",
+        "title": "Синьо",
+        "why": "no match: title search: 'Синьо'; no director to look up; no runtime to confirm a near title"
+      },
+      {
+        "also": [],
+        "id": "skoti",
+        "title": "СКОТИ",
+        "why": "no match: title search: 'СКОТИ'; director Мохамад Пирзади: TMDB 1425552 no title in common (director, year and runtime alone do not confirm it); no near title with that runtime"
+      },
+      {
+        "also": [],
+        "id": "taksi-za-raya",
+        "title": "Такси за рая",
+        "why": "no match: title search: 'A Taxi to Heaven'/'Такси за рая'; director Тодор Чапкънов: TMDB 1380638 no title in common (director, year and runtime alone do not confirm it); director Иван Ничев: no film of 2026 among 14; no near title with that runtime"
+      },
+      {
+        "also": [],
+        "id": "taxi-za-raya",
+        "title": "Таxi за рая",
+        "why": "no match: title search: 'Таxi за рая'; no director to look up; no near title with that runtime"
+      },
+      {
+        "also": [],
+        "id": "taxi-za-raya-2",
+        "title": "TAXI ЗА РАЯ",
+        "why": "no match: title search: 'A TAXI FOR PARADISE'/'TAXI ЗА РАЯ'; no director to look up; no near title with that runtime"
+      },
+      {
+        "also": [],
         "id": "tya",
         "title": "ТЯ",
         "why": "no match: no TMDB or OMDb film agrees with the venue's"
+      },
+      {
+        "also": [],
+        "id": "v-pamet-na-maykal-keyn-perfektniyat-obir",
+        "title": "В памет на Майкъл Кейн: Перфектният обир",
+        "why": "no match: title search: 'В памет на Майкъл Кейн: Перфектният обир'; no director to look up; no near title with that runtime"
+      },
+      {
+        "also": [],
+        "id": "v-pamet-na-maykal-keyn-velikiyat-beglets",
+        "title": "В памет на Майкъл Кейн: Великият беглец",
+        "why": "no match: title search: 'В памет на Майкъл Кейн: Великият беглец'; no director to look up; no near title with that runtime"
       },
       {
         "also": [],
@@ -2622,15 +2910,21 @@
       },
       {
         "also": [],
-        "id": "vnimavayte-detsa",
-        "title": "ВНИМАВАЙТЕ: ДЕЦА!",
-        "why": "no match: title search: 'ВНИМАВАЙТЕ: ДЕЦА!'; director Светлана Рудюк: no film of that title among 4; no near title with that runtime"
+        "id": "vsichki-mazhe-sa-loshi",
+        "title": "Всички мъже са лоши",
+        "why": "no match: title search: 'Всички мъже са лоши'; no director to look up; no near title with that runtime"
       },
       {
         "also": [],
         "id": "otmastitelite-vazhodat-na-doktor-duum",
         "title": "Отмъстителите: Възходът на Доктор Дуум",
         "why": "matched, no votes yet (unreleased or brand new)"
+      },
+      {
+        "also": [],
+        "id": "brutalna-nosht-2",
+        "title": "Брутална нощ 2",
+        "why": "matched, below the floor: TMDB 8 vote(s), below 10"
       },
       {
         "also": [],
@@ -2646,15 +2940,45 @@
       },
       {
         "also": [],
+        "id": "dzhumandzhi-bez-granitsi",
+        "title": "ДЖУМАНДЖИ: БЕЗ ГРАНИЦИ",
+        "why": "matched, no votes yet (unreleased or brand new)"
+      },
+      {
+        "also": [],
+        "id": "kotki-v-muzeya-2-sakrovishtata-na-egipet",
+        "title": "Котки в музея 2: Съкровищата на Египет",
+        "why": "matched, below the floor: TMDB 4 vote(s), below 10"
+      },
+      {
+        "also": [],
+        "id": "parviyat",
+        "title": "Първият",
+        "why": "matched (TMDB, no IMDb id), no votes yet"
+      },
+      {
+        "also": [],
         "id": "menar-uikend-prorokat",
         "title": "МЕНАР уикенд: Пророкът",
         "why": "matched, below the floor: IMDb 89 vote(s), below 100, TMDB 5 vote(s), below 10"
       },
       {
         "also": [],
+        "id": "pochivkata-re-release",
+        "title": "Почивката (re-release)",
+        "why": "matched, below the floor: TMDB 2 vote(s), below 10"
+      },
+      {
+        "also": [],
         "id": "debyutat",
         "title": "Дебютът",
         "why": "matched, no votes yet (unreleased or brand new)"
+      },
+      {
+        "also": [],
+        "id": "bezsmartniyat-i-krasavitsata-2-eliksir-na-zhivota",
+        "title": "Безсмъртният и красавицата 2: Еликсир на живота",
+        "why": "matched, below the floor: IMDb 40 vote(s), below 100"
       },
       {
         "also": [],

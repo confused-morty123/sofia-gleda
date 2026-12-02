@@ -52,7 +52,7 @@
    "venues": []
   }
  ],
- "generated": "2026-12-01T05:18:15+00:00",
+ "generated": "2026-12-02T13:09:08+00:00",
  "ok": true,
  "posts": {
   "182222": {
@@ -184,7 +184,7 @@
  },
  "read": {
   "listed": 25,
-  "pages": 1,
+  "pages": 0,
   "unreadable": 0
  },
  "source": "programata.bg"

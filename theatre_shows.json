@@ -9178,7 +9178,17 @@
   "subtitle": "Балет от Лудвиг Минкус /Спектакъл за възрастни/",
   "subtitleEn": "Ballet by Ludwig Minkus /Performance for adults/",
   "facts": {
-   "duration": "- 2:30 Антракти - 1"
+   "duration": "- 2:30 Антракти - 1",
+   "prices_url": "https://www.operasofia.bg/buy-tickets/3659",
+   "prices_read": "2026-12-02",
+   "prices_eur": [
+    "22",
+    "20",
+    "25",
+    "60",
+    "40",
+    "30"
+   ]
   }
  },
  "matilda": {
@@ -9207,7 +9217,16 @@
   "facts": {
    "duration": "3:00 с 1 антракт",
    "conductor": "Светослав Лазаров",
-   "director": "Юлия Кръстева"
+   "director": "Юлия Кръстева",
+   "prices_url": "https://www.operasofia.bg/buy-tickets/3661",
+   "prices_read": "2026-12-02",
+   "prices_eur": [
+    "35",
+    "40",
+    "30",
+    "25",
+    "20"
+   ]
   }
  },
  "medeya-2": {
@@ -9342,7 +9361,19 @@
   "source": "opera",
   "source_id": "1063",
   "subtitle": "Балет по музика на Микис Теодоракис",
-  "subtitleEn": "Ballet by Mikis Theodorakis"
+  "subtitleEn": "Ballet by Mikis Theodorakis",
+  "facts": {
+   "prices_url": "https://www.operasofia.bg/buy-tickets/3710",
+   "prices_read": "2026-12-02",
+   "prices_eur": [
+    "35",
+    "40",
+    "30",
+    "25",
+    "22",
+    "20"
+   ]
+  }
  },
  "bulgarian-beatbox-championship-2026": {
   "id": "bulgarian-beatbox-championship-2026",
@@ -9391,6 +9422,178 @@
    "conductor": "Жорж Димитров",
    "director": "Юлия Кръстева",
    "prices": "Цени за възрастен 8 €., дете над една година 8 €."
+  }
+ },
+ "100-godini-nch-p-beron-kontsert": {
+  "id": "100-godini-nch-p-beron-kontsert",
+  "title": "100 години НЧ П. БЕРОН - КОНЦЕРТ",
+  "titleEn": "",
+  "theatre": "tba",
+  "author": "",
+  "director": "",
+  "cast": "",
+  "genres": [],
+  "g": [
+   "#2B1B33",
+   "#50275F"
+  ],
+  "duration": null,
+  "synBg": "",
+  "synEn": "",
+  "source": "tba"
+ },
+ "kapoeyra-za-nachinaeshti-capoeira-for-beginners": {
+  "id": "kapoeyra-za-nachinaeshti-capoeira-for-beginners",
+  "title": "Капоейра за начинаещи / Capoeira for beginners",
+  "titleEn": "",
+  "theatre": "toplo",
+  "author": "",
+  "director": "",
+  "cast": "",
+  "genres": [],
+  "g": [
+   "#2B1B33",
+   "#50275F"
+  ],
+  "duration": null,
+  "synBg": "",
+  "synEn": "",
+  "source": "toplo"
+ },
+ "otmenya-se-prazna-e-stayata-na-udovolstvieto": {
+  "id": "otmenya-se-prazna-e-stayata-na-udovolstvieto",
+  "title": "ОТМЕНЯ СЕ! Празна е стаята на удоволствието",
+  "titleEn": "",
+  "theatre": "toplo",
+  "author": "",
+  "director": "",
+  "cast": "",
+  "genres": [],
+  "g": [
+   "#331B24",
+   "#5F2745"
+  ],
+  "duration": null,
+  "synBg": "",
+  "synEn": "",
+  "source": "toplo"
+ },
+ "otmenya-se-chayka-sled-samoubiystvoto": {
+  "id": "otmenya-se-chayka-sled-samoubiystvoto",
+  "title": "ОТМЕНЯ СЕ! „ЧАЙКА“ СЛЕД САМОУБИЙСТВОТО",
+  "titleEn": "",
+  "theatre": "toplo",
+  "author": "",
+  "director": "",
+  "cast": "",
+  "genres": [],
+  "g": [
+   "#1B331F",
+   "#275F3A"
+  ],
+  "duration": null,
+  "synBg": "",
+  "synEn": "",
+  "source": "toplo"
+ },
+ "glezenitsite-na-dzhudzheto-dobri-kontsert-za-nay-malkite-i-t": {
+  "id": "glezenitsite-na-dzhudzheto-dobri-kontsert-za-nay-malkite-i-t",
+  "title": "\"Глезениците на джуджето Добри\" - концерт за най-малките и техните родители",
+  "titleEn": "",
+  "theatre": "citymark",
+  "author": "",
+  "director": "",
+  "cast": "",
+  "genres": [],
+  "g": [
+   "#241B33",
+   "#45275F"
+  ],
+  "duration": null,
+  "synBg": "",
+  "synEn": "",
+  "source": "citymark"
+ },
+ "lyubov-do-kray": {
+  "id": "lyubov-do-kray",
+  "title": "Любов до край",
+  "titleEn": "",
+  "theatre": "satira",
+  "author": "",
+  "director": "",
+  "cast": "",
+  "genres": [],
+  "g": [
+   "#331B1B",
+   "#5F2727"
+  ],
+  "duration": null,
+  "synBg": "",
+  "synEn": "",
+  "source": "satira"
+ },
+ "hitar-petar-i-nastradin-hodzha-spasiteli-na-savremenna-balga": {
+  "id": "hitar-petar-i-nastradin-hodzha-spasiteli-na-savremenna-balga",
+  "title": "Хитър Петър и Настрадин Ходжа, спасители на съвременна България - гост ДТ \"Йордан Йовков\", Добрич",
+  "titleEn": "",
+  "theatre": "satira",
+  "author": "",
+  "director": "",
+  "cast": "",
+  "genres": [],
+  "g": [
+   "#1B2733",
+   "#27485F"
+  ],
+  "duration": null,
+  "synBg": "",
+  "synEn": "",
+  "source": "satira"
+ },
+ "puh": {
+  "id": "puh",
+  "title": "ПУХ",
+  "titleEn": "",
+  "theatre": "natfiz",
+  "author": "",
+  "director": "",
+  "cast": "",
+  "genres": [],
+  "g": [
+   "#1B331F",
+   "#275F3A"
+  ],
+  "duration": null,
+  "synBg": "",
+  "synEn": "",
+  "source": "natfiz"
+ },
+ "groznoto-patentse-2": {
+  "id": "groznoto-patentse-2",
+  "title": "ГРОЗНОТО ПАТЕНЦЕ",
+  "titleEn": "THE UGLY DUCKLING",
+  "theatre": "opera",
+  "author": "",
+  "director": "",
+  "cast": "",
+  "genres": [
+   "Детски"
+  ],
+  "g": [
+   "#1B2733",
+   "#27485F"
+  ],
+  "duration": null,
+  "synBg": "",
+  "synEn": "",
+  "source": "opera",
+  "source_id": "1099",
+  "subtitle": "Музикална приказка от Жул Леви /Спектакъл за деца/",
+  "subtitleEn": "Musical fairy tale by Jules Levy /The performance is for children/",
+  "facts": {
+   "age": "Подходящо за деца над 3 годишна възраст!",
+   "conductor": "Жорж Димитров",
+   "prices": "Цени за възрастен 8 €, дете над една година 8 €."
   }
  }
 }

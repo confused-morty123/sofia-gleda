@@ -1,44 +1,59 @@
 {
  "before": {
-  "films": 94.0,
-  "shows": 93.4
+  "films": 89.5,
+  "shows": 92.1
  },
  "below_target": [
   "films",
   "shows"
  ],
- "date": "2026-12-01",
+ "date": "2026-12-02",
  "errors": [],
  "films": {
   "how": {
-   "TMDB poster": 99,
-   "own page: poster": 14,
-   "the film's programme page": 13
+   "TMDB poster": 124,
+   "own page: key": 2,
+   "own page: poster": 19,
+   "the film's programme page": 16
   },
-  "pct": 94.0,
-  "upcoming": 134,
-  "with": 126
+  "pct": 93.6,
+  "upcoming": 172,
+  "with": 161
  },
  "fix": {
   "after": {
-   "films": 94.0,
-   "shows": 93.9
+   "films": 93.6,
+   "shows": 94.3
   },
-  "attached": 1,
-  "attempted": 29,
+  "attached": 2,
+  "attempted": 27,
   "before": {
-   "films": 94.0,
-   "shows": 93.7
+   "films": 93.6,
+   "shows": 93.8
   },
   "broken_parsers": [],
   "causes": {
    "films": {
-    "only a ticket page linked, not the title's page": 3,
+    "only a ticket page linked, not the title's page": 2,
     "only an aggregator's image (the film does not link that page)": 2,
-    "own page has no usable image": 3
+    "own page has no usable image": 7
    },
    "shows": {
-    "no own page linked": 2,
+    "no own page linked": 3,
+    "own page blocked (robots.txt or a bot challenge; not bypassed)": 8,
+    "own page has no usable image": 13,
+    "own page's images rejected by the poster policy": 2,
+    "the linked page is not the title's (redirect, home page or another title)": 1
+   }
+  },
+  "causes_before": {
+   "films": {
+    "only a ticket page linked, not the title's page": 2,
+    "only an aggregator's image (the film does not link that page)": 2,
+    "own page has no usable image": 7
+   },
+   "shows": {
+    "no own page linked": 3,
     "own page blocked (robots.txt or a bot challenge; not bypassed)": 8,
     "own page has no usable image": 14,
     "own page or its image could not be fetched": 1,
@@ -46,62 +61,63 @@
     "the linked page is not the title's (redirect, home page or another title)": 1
    }
   },
-  "causes_before": {
-   "films": {
-    "only a ticket page linked, not the title's page": 3,
-    "only an aggregator's image (the film does not link that page)": 2,
-    "own page has no usable image": 3
-   },
-   "shows": {
-    "no own page linked": 2,
-    "own page blocked (robots.txt or a bot challenge; not bypassed)": 8,
-    "own page has no usable image": 15,
-    "own page or its image could not be fetched": 1,
-    "own page's images rejected by the poster policy": 2,
-    "the linked page is not the title's (redirect, home page or another title)": 1
-   }
-  },
   "counts": {
    "films": {
-    "after": "126/134",
-    "before": "126/134"
+    "after": "161/172",
+    "before": "161/172"
    },
    "shows": {
-    "after": "429/457",
-    "before": "428/457"
+    "after": "444/471",
+    "before": "442/471"
    }
   },
-  "date": "2026-12-01",
+  "date": "2026-12-02",
   "errors": [],
   "network": "ok",
   "refused": 0,
   "requests": 44,
   "retried": [],
-  "seconds": 63.8,
+  "seconds": 52.9,
   "summary": {
    "film nothing": 2,
-   "show nothing": 26,
-   "show poster": 1
+   "show key": 2,
+   "show nothing": 23
   },
   "titles": {
    "films": {
-    "actually-it-is-rocket-science": [
-     "only an aggregator's image (the film does not link that page)",
-     "unverified: an aggregator's image, and the film does not link its page"
-    ],
     "bulevard-tsar-osvoboditel-2-sabitie-beseda-ot-poreditsata-so": [
      "only a ticket page linked, not the title's page",
      "embed.urboapp.com is a ticket page, not the title's page"
-    ],
-    "evropeyski-kinoklasiki-v-kino-vlaykova-shepot-i-vikove-1972": [
-     "own page has no usable image",
-     "no usable image on the page"
     ],
     "hroniki-za-neudobnata-istina-istinata-za-balgarskiyat-cherno": [
      "only an aggregator's image (the film does not link that page)",
      "unverified: an aggregator's image, and the film does not link its page"
     ],
+    "kucheto-na-zlatyu": [
+     "only an aggregator's image (the film does not link that page)",
+     "unverified: an aggregator's image, and the film does not link its page"
+    ],
     "polyusi": [
+     "own page has no usable image",
+     "no usable image on the page"
+    ],
+    "rodopi-film-fest-2026-betina": [
+     "own page has no usable image",
+     "no usable image on the page"
+    ],
+    "rodopi-film-fest-2026-petra-keli-deystvay-sega": [
+     "own page has no usable image",
+     "no usable image on the page"
+    ],
+    "rodopi-film-fest-2026-prah-ot-zvezdite": [
+     "own page has no usable image",
+     "no usable image on the page"
+    ],
+    "rodopi-film-fest-2026-vsashtnost-ne-iskah-da-ostana-dalgo-hr": [
+     "own page has no usable image",
+     "no usable image on the page"
+    ],
+    "taxi-za-raya-2": [
      "own page has no usable image",
      "no usable image on the page"
     ],
@@ -112,13 +128,13 @@
     "velopohodat-kam-cop30": [
      "own page has no usable image",
      "no usable image on the page"
-    ],
-    "vnimavayte-detsa": [
-     "only a ticket page linked, not the title's page",
-     "embed.urboapp.com is a ticket page, not the title's page"
     ]
    },
    "shows": {
+    "100-godini-nch-p-beron-kontsert": [
+     "no own page linked",
+     "the programme links no page for this title"
+    ],
     "az-foyerbah": [
      "own page blocked (robots.txt or a bot challenge; not bypassed)",
      "mlt.bg not read (Cloudflare challenge): the same production on theatre.art.bg; that page has no usable image"
@@ -167,18 +183,6 @@
      "own page has no usable image",
      "no usable image on the page"
     ],
-    "gradskiyat-tovaren-transport-v-sofiya-potentsialat-za-transf": [
-     "own page has no usable image",
-     "no usable image on the page"
-    ],
-    "insert-coin-player-one": [
-     "own page has no usable image",
-     "no usable image on the page"
-    ],
-    "kiki-i-bozo": [
-     "own page or its image could not be fetched",
-     "https://theatre.peakview.bg/theatre/photos/BIG17086295041kiki.jpg: not fetched (gone: HTTP 404)"
-    ],
     "kontsert-na-pim-pam": [
      "the linked page is not the title's (redirect, home page or another title)",
      "the page's headings do not name the title: not used (https://satirata.bg/program)"
@@ -195,11 +199,15 @@
      "own page blocked (robots.txt or a bot challenge; not bypassed)",
      "mlt.bg not read (Cloudflare challenge): the same production on theatre.art.bg; that page has no usable image"
     ],
-    "mechka-hamletmashina": [
+    "otgore-hahaha-impro-otbelyazva-17-godini-ot-parvoto-si-shou-": [
      "own page has no usable image",
      "no usable image on the page"
     ],
-    "otgore-hahaha-impro-otbelyazva-17-godini-ot-parvoto-si-shou-": [
+    "otmenya-se-chayka-sled-samoubiystvoto": [
+     "own page has no usable image",
+     "no usable image on the page"
+    ],
+    "otmenya-se-prazna-e-stayata-na-udovolstvieto": [
      "own page has no usable image",
      "no usable image on the page"
     ],
@@ -240,32 +248,40 @@
   ]
  },
  "fixed_this_run": {
-  "film already has a poster": 1,
-  "film nothing": 1,
+  "film already has a poster": 3,
+  "film key": 2,
+  "film nothing": 7,
+  "film poster": 5,
   "poster fix: film nothing": 2,
-  "poster fix: show nothing": 26,
-  "poster fix: show poster": 1,
-  "show kept (page has nothing now)": 5,
-  "show key": 2,
+  "poster fix: show key": 2,
+  "poster fix: show nothing": 23,
+  "show kept (page has nothing now)": 2,
+  "show kept (recheck found only a key)": 1,
+  "show key": 5,
   "show nothing": 3,
+  "show photo": 1,
   "show poster": 5,
-  "show replacement held for review": 29
+  "show replacement held for review": 35
  },
  "missing": {
   "films": {
-   "actually-it-is-rocket-science": "unverified: an aggregator's image, and the film does not link its page",
    "bulevard-tsar-osvoboditel-2-sabitie-beseda-ot-poreditsata-so": "no image: the generated art shows",
-   "evropeyski-kinoklasiki-v-kino-vlaykova-shepot-i-vikove-1972": "no image: the generated art shows",
    "hroniki-za-neudobnata-istina-istinata-za-balgarskiyat-cherno": "unverified: an aggregator's image, and the film does not link its page",
+   "kucheto-na-zlatyu": "unverified: an aggregator's image, and the film does not link its page",
    "polyusi": "no image: the generated art shows",
+   "rodopi-film-fest-2026-betina": "no image: the generated art shows",
+   "rodopi-film-fest-2026-petra-keli-deystvay-sega": "no image: the generated art shows",
+   "rodopi-film-fest-2026-prah-ot-zvezdite": "no image: the generated art shows",
+   "rodopi-film-fest-2026-vsashtnost-ne-iskah-da-ostana-dalgo-hr": "no image: the generated art shows",
+   "taxi-za-raya-2": "no image: the generated art shows",
    "tya": "no image: the generated art shows",
-   "velopohodat-kam-cop30": "no image: the generated art shows",
-   "vnimavayte-detsa": "no image: the generated art shows"
+   "velopohodat-kam-cop30": "no image: the generated art shows"
   },
   "opera": {
    "medeya-2": "unverified: no record of the page this file came from"
   },
   "shows": {
+   "100-godini-nch-p-beron-kontsert": "no image: the generated art shows",
    "az-foyerbah": "unverified: no record of the page this file came from",
    "bai-ganyo": "unverified: no record of the page this file came from",
    "brak-po-italianski": "unverified: no record of the page this file came from",
@@ -278,15 +294,13 @@
    "dokato-smartta": "no image: the generated art shows",
    "ekaterina-karavelova-vik-ot-istoriyata": "unverified: no record of the page this file came from",
    "gnyav-po-stivan-king": "unverified: no record of the page this file came from",
-   "gradskiyat-tovaren-transport-v-sofiya-potentsialat-za-transf": "unverified: no record of the page this file came from",
-   "insert-coin-player-one": "unverified: no record of the page this file came from",
-   "kiki-i-bozo": "unverified: no record of the page this file came from",
    "kontsert-na-pim-pam": "no image: the generated art shows",
    "kotarakat-v-chizmi": "unverified: no record of the page this file came from",
    "malkata-rusalka": "unverified: no record of the page this file came from",
    "maystora-i-margarita": "unverified: no record of the page this file came from",
-   "mechka-hamletmashina": "no image: the generated art shows",
    "otgore-hahaha-impro-otbelyazva-17-godini-ot-parvoto-si-shou-": "unverified: no record of the page this file came from",
+   "otmenya-se-chayka-sled-samoubiystvoto": "unverified: no record of the page this file came from",
+   "otmenya-se-prazna-e-stayata-na-udovolstvieto": "unverified: no record of the page this file came from",
    "pepelyashka": "unverified: no record of the page this file came from",
    "predi-da-otletim": "no image: the generated art shows",
    "punctum-atelie-spektakal": "no image: the generated art shows",
@@ -298,42 +312,42 @@
  },
  "opera": {
   "how": {
-   "own page: key": 27
+   "own page: key": 30
   },
-  "pct": 96.4,
-  "upcoming": 28,
-  "with": 27
+  "pct": 96.8,
+  "upcoming": 31,
+  "with": 30
  },
  "per_theatre": {
   "artvent": "22/22",
   "atelie313": "10/10",
-  "citymark": "5/5",
+  "citymark": "8/8",
   "iam": "11/14",
   "kuklen": "10/10",
   "mladezhki": "36/45",
   "natfiz": "12/13",
-  "national": "61/61",
+  "national": "62/62",
   "salzaismyah": "44/44",
-  "satira": "41/44",
-  "sfumato": "19/21",
+  "satira": "43/46",
+  "sfumato": "28/29",
   "sofia-th": "16/16",
-  "tba": "30/34",
-  "th199": "30/32",
-  "toplo": "38/42",
+  "tba": "30/35",
+  "th199": "31/32",
+  "toplo": "37/41",
   "vazrazhdane": "22/22",
   "zad-kanala": "22/22"
  },
  "shows": {
   "how": {
    "TMDB poster": 1,
-   "own page: key": 170,
-   "own page: photo": 2,
-   "own page: poster": 256
+   "own page: key": 175,
+   "own page: photo": 3,
+   "own page: poster": 265
   },
-  "pct": 93.9,
-  "upcoming": 457,
-  "with": 429
+  "pct": 94.3,
+  "upcoming": 471,
+  "with": 444
  },
- "shows_displayed": 449,
+ "shows_displayed": 463,
  "target": 95.0
 }

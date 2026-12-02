@@ -179,6 +179,11 @@
 "bg": null,
 "t": "2026-11-23"
 },
+"172": {
+"n": "Michael Winterbottom",
+"bg": null,
+"t": "2026-12-02"
+},
 "183": {
 "n": "Koji Morimoto",
 "bg": null,
@@ -248,6 +253,11 @@
 "n": "Pedro Almodóvar",
 "bg": "Педро Алмодовар",
 "t": "2026-10-23"
+},
+"312": {
+"n": "Jon Brion",
+"bg": null,
+"t": "2026-12-02"
 },
 "313": {
 "n": "Ellen Kuras",
@@ -333,6 +343,11 @@
 "n": "Danny Elfman",
 "bg": "Дани Елфман",
 "t": "2026-10-23"
+},
+"532": {
+"n": "Joe Pantoliano",
+"bg": null,
+"t": "2026-12-02"
 },
 "559": {
 "n": "Wally Pfister",
@@ -438,6 +453,11 @@
 "n": "Beverly D'Angelo",
 "bg": null,
 "t": "2026-11-23"
+},
+"854": {
+"n": "James Stewart",
+"bg": "Джеймс Стюарт",
+"t": "2026-12-02"
 },
 "884": {
 "n": "Steve Buscemi",
@@ -549,6 +569,11 @@
 "bg": "Джоди Фостър",
 "t": "2026-10-23"
 },
+"1045": {
+"n": "Bernard Herrmann",
+"bg": null,
+"t": "2026-12-02"
+},
 "1060": {
 "n": "Dean Cundey",
 "bg": null,
@@ -598,6 +623,11 @@
 "n": "Dennis Farina",
 "bg": null,
 "t": "2026-11-23"
+},
+"1120": {
+"n": "Lennie James",
+"bg": null,
+"t": "2026-12-02"
 },
 "1121": {
 "n": "Benicio del Toro",
@@ -723,6 +753,11 @@
 "n": "Julianne Moore",
 "bg": "Джулиан Мур",
 "t": "2026-11-04"
+},
+"1233": {
+"n": "Philip Seymour Hoffman",
+"bg": "Филип Сиймур Хофман",
+"t": "2026-12-02"
 },
 "1243": {
 "n": "Woody Allen",
@@ -879,6 +914,11 @@
 "bg": null,
 "t": "2026-11-23"
 },
+"1639": {
+"n": "Emily Watson",
+"bg": "Емили Уотсън",
+"t": "2026-12-02"
+},
 "1640": {
 "n": "Stellan Skarsgård",
 "bg": "Стелан Скарсгорд",
@@ -893,6 +933,11 @@
 "n": "Eddie Marsan",
 "bg": null,
 "t": "2026-11-23"
+},
+"1685": {
+"n": "Masaaki Okura",
+"bg": null,
+"t": "2026-12-02"
 },
 "1705": {
 "n": "Ted Elliott",
@@ -933,6 +978,11 @@
 "n": "Anne Hathaway",
 "bg": "Ан Хатауей",
 "t": "2026-10-23"
+},
+"1834": {
+"n": "Shirley Henderson",
+"bg": null,
+"t": "2026-12-02"
 },
 "1846": {
 "n": "André Hennicke",
@@ -1053,6 +1103,16 @@
 "n": "Lambert Wilson",
 "bg": "Ламбер Уилсън",
 "t": "2026-10-23"
+},
+"2201": {
+"n": "Max von Sydow",
+"bg": null,
+"t": "2026-12-02"
+},
+"2207": {
+"n": "Lois Smith",
+"bg": null,
+"t": "2026-12-02"
 },
 "2209": {
 "n": "Jan de Bont",
@@ -1194,6 +1254,16 @@
 "bg": null,
 "t": "2026-11-23"
 },
+"2636": {
+"n": "Alfred Hitchcock",
+"bg": "Алфред Хичкок",
+"t": "2026-12-02"
+},
+"2654": {
+"n": "Robert Burks",
+"bg": null,
+"t": "2026-12-02"
+},
 "2690": {
 "n": "Peter Weir",
 "bg": null,
@@ -1309,6 +1379,11 @@
 "bg": "Том Уейтс",
 "t": "2026-10-23"
 },
+"2950": {
+"n": "Robert Elswit",
+"bg": null,
+"t": "2026-12-02"
+},
 "2954": {
 "n": "Jeffrey Wright",
 "bg": "Джефри Райт",
@@ -1339,10 +1414,20 @@
 "bg": "Антонио Бандерас",
 "t": "2026-11-18"
 },
+"3196": {
+"n": "Juliette Lewis",
+"bg": "Джулиет Люис",
+"t": "2026-12-02"
+},
 "3223": {
 "n": "Robert Downey Jr.",
 "bg": "Робърт Дауни Джуниър",
 "t": "2026-10-23"
+},
+"3228": {
+"n": "Scott Rosenberg",
+"bg": null,
+"t": "2026-12-02"
 },
 "3234": {
 "n": "Joan Cusack",
@@ -1579,6 +1664,11 @@
 "bg": "Алън Рикман",
 "t": "2026-10-23"
 },
+"4581": {
+"n": "Steve Coogan",
+"bg": null,
+"t": "2026-12-02"
+},
 "4687": {
 "n": "Patricia Arquette",
 "bg": "Патриша Аркет",
@@ -1588,6 +1678,11 @@
 "n": "Emmy Rossum",
 "bg": "Еми Росъм",
 "t": "2026-11-18"
+},
+"4762": {
+"n": "Paul Thomas Anderson",
+"bg": "Пол Томас Андерсън",
+"t": "2026-12-02"
 },
 "4764": {
 "n": "John C. Reilly",
@@ -1789,6 +1884,36 @@
 "bg": "Горан Вишнич",
 "t": "2026-10-23"
 },
+"5729": {
+"n": "Kim Novak",
+"bg": "Ким Новак",
+"t": "2026-12-02"
+},
+"5730": {
+"n": "Barbara Bel Geddes",
+"bg": "Барбара Бел Гедес",
+"t": "2026-12-02"
+},
+"5731": {
+"n": "Tom Helmore",
+"bg": "Том Хелмор",
+"t": "2026-12-02"
+},
+"5732": {
+"n": "Henry Jones",
+"bg": null,
+"t": "2026-12-02"
+},
+"5735": {
+"n": "Alec Coppel",
+"bg": null,
+"t": "2026-12-02"
+},
+"5736": {
+"n": "Samuel A. Taylor",
+"bg": null,
+"t": "2026-12-02"
+},
 "5953": {
 "n": "Spike Jonze",
 "bg": null,
@@ -1824,6 +1949,11 @@
 "bg": null,
 "t": "2026-11-04"
 },
+"6161": {
+"n": "Jennifer Connelly",
+"bg": "Дженифър Конъли",
+"t": "2026-12-02"
+},
 "6193": {
 "n": "Leonardo DiCaprio",
 "bg": "Леонардо ди Каприо",
@@ -1838,6 +1968,11 @@
 "n": "Keanu Reeves",
 "bg": "Киану Рийвс",
 "t": "2026-11-14"
+},
+"6389": {
+"n": "Eric Alan Edwards",
+"bg": null,
+"t": "2026-12-02"
 },
 "6405": {
 "n": "Chiara Caselli",
@@ -1894,10 +2029,20 @@
 "bg": null,
 "t": "2026-11-23"
 },
+"6656": {
+"n": "Bengt Ekerot",
+"bg": null,
+"t": "2026-12-02"
+},
 "6657": {
 "n": "Bibi Andersson",
 "bg": null,
 "t": "2026-11-23"
+},
+"6658": {
+"n": "Nils Poppe",
+"bg": null,
+"t": "2026-12-02"
 },
 "6677": {
 "n": "Kyle MacLachlan",
@@ -2089,6 +2234,11 @@
 "bg": null,
 "t": "2026-11-04"
 },
+"7569": {
+"n": "Harriet Andersson",
+"bg": null,
+"t": "2026-12-02"
+},
 "7671": {
 "n": "Jeb Stuart",
 "bg": null,
@@ -2118,6 +2268,16 @@
 "n": "Anthony Shaffer",
 "bg": null,
 "t": "2026-11-23"
+},
+"7795": {
+"n": "Buck Henry",
+"bg": null,
+"t": "2026-12-02"
+},
+"7796": {
+"n": "Illeana Douglas",
+"bg": null,
+"t": "2026-12-02"
 },
 "7828": {
 "n": "André Jung",
@@ -2224,6 +2384,16 @@
 "bg": "Лорънс Каздън",
 "t": "2026-10-30"
 },
+"8853": {
+"n": "Ralph Waite",
+"bg": null,
+"t": "2026-12-02"
+},
+"8862": {
+"n": "László Kovács",
+"bg": null,
+"t": "2026-12-02"
+},
 "8893": {
 "n": "Stockard Channing",
 "bg": "Стокард Чанинг",
@@ -2233,6 +2403,11 @@
 "n": "Kevin Kline",
 "bg": "Кевин Клайн",
 "t": "2026-10-29"
+},
+"8963": {
+"n": "Karen Black",
+"bg": "Карън Блек",
+"t": "2026-12-02"
 },
 "8969": {
 "n": "Chris Menges",
@@ -2524,6 +2699,11 @@
 "bg": null,
 "t": "2026-11-18"
 },
+"10707": {
+"n": "Terry Jones",
+"bg": null,
+"t": "2026-12-02"
+},
 "10717": {
 "n": "Peter Biziou",
 "bg": null,
@@ -2674,6 +2854,16 @@
 "bg": "Даниъл Дей-Люис",
 "t": "2026-10-23"
 },
+"11905": {
+"n": "Sven Nykvist",
+"bg": null,
+"t": "2026-12-02"
+},
+"11916": {
+"n": "Liv Ullmann",
+"bg": "Лив Улман",
+"t": "2026-12-02"
+},
 "11953": {
 "n": "Benno Fürmann",
 "bg": null,
@@ -2713,6 +2903,11 @@
 "n": "Amy Sedaris",
 "bg": null,
 "t": "2026-11-23"
+},
+"12186": {
+"n": "Hisao Shirai",
+"bg": null,
+"t": "2026-12-02"
 },
 "12238": {
 "n": "David Lean",
@@ -2849,6 +3044,11 @@
 "bg": null,
 "t": "2026-11-23"
 },
+"14887": {
+"n": "Paddy Considine",
+"bg": null,
+"t": "2026-12-02"
+},
 "14893": {
 "n": "Linda Kash",
 "bg": null,
@@ -2928,6 +3128,11 @@
 "n": "David Clennon",
 "bg": null,
 "t": "2026-11-23"
+},
+"15440": {
+"n": "Jared Harris",
+"bg": "Джаред Харис",
+"t": "2026-12-02"
 },
 "15486": {
 "n": "Peter Kurth",
@@ -3114,6 +3319,11 @@
 "bg": null,
 "t": "2026-11-29"
 },
+"17587": {
+"n": "Michele Valley",
+"bg": null,
+"t": "2026-12-02"
+},
 "17604": {
 "n": "Jeremy Renner",
 "bg": "Джереми Ренър",
@@ -3269,10 +3479,20 @@
 "bg": "Бил Хадър",
 "t": "2026-11-04"
 },
+"19292": {
+"n": "Adam Sandler",
+"bg": "Адам Сандлър",
+"t": "2026-12-02"
+},
 "19311": {
 "n": "Stephen Chbosky",
 "bg": null,
 "t": "2026-10-29"
+},
+"19450": {
+"n": "Bob Rafelson",
+"bg": null,
+"t": "2026-12-02"
 },
 "19596": {
 "n": "Atsushi Okui",
@@ -3373,6 +3593,11 @@
 "n": "Pamela Adlon",
 "bg": "Памела Адлън",
 "t": "2026-11-14"
+},
+"21516": {
+"n": "Alex Thomson",
+"bg": null,
+"t": "2026-12-02"
 },
 "21678": {
 "n": "Olivier Assayas",
@@ -3584,6 +3809,11 @@
 "bg": null,
 "t": "2026-11-04"
 },
+"25884": {
+"n": "Mary Lynn Rajskub",
+"bg": null,
+"t": "2026-12-02"
+},
 "26097": {
 "n": "Jeanne Lapoirie",
 "bg": null,
@@ -3598,6 +3828,11 @@
 "n": "Marie Rivière",
 "bg": null,
 "t": "2026-11-23"
+},
+"26190": {
+"n": "Frank Cottrell Boyce",
+"bg": null,
+"t": "2026-12-02"
 },
 "26192": {
 "n": "Alwin H. Küchler",
@@ -3834,6 +4069,11 @@
 "bg": null,
 "t": "2026-11-23"
 },
+"35029": {
+"n": "David Harbour",
+"bg": "Дейвид Харбър",
+"t": "2026-12-02"
+},
 "35102": {
 "n": "Donatella Finocchiaro",
 "bg": null,
@@ -3919,6 +4159,11 @@
 "bg": null,
 "t": "2026-11-23"
 },
+"38127": {
+"n": "Erland Josephson",
+"bg": null,
+"t": "2026-12-02"
+},
 "38312": {
 "n": "Wolfram Koch",
 "bg": null,
@@ -4003,6 +4248,11 @@
 "n": "Mitsunori Isaki",
 "bg": null,
 "t": "2026-11-23"
+},
+"40462": {
+"n": "Kristen Bell",
+"bg": null,
+"t": "2026-12-02"
 },
 "40481": {
 "n": "Luis Guzmán",
@@ -4189,6 +4439,11 @@
 "bg": null,
 "t": "2026-11-30"
 },
+"47808": {
+"n": "Christopher Malcolm",
+"bg": null,
+"t": "2026-12-02"
+},
 "47879": {
 "n": "John Savage",
 "bg": null,
@@ -4228,6 +4483,11 @@
 "n": "Will Keen",
 "bg": null,
 "t": "2026-11-23"
+},
+"51851": {
+"n": "Jake Kasdan",
+"bg": null,
+"t": "2026-12-02"
 },
 "52114": {
 "n": "Jon Lucas",
@@ -4399,6 +4659,11 @@
 "bg": null,
 "t": "2026-11-23"
 },
+"55638": {
+"n": "Kevin Hart",
+"bg": "Кевин Харт",
+"t": "2026-12-02"
+},
 "55805": {
 "n": "André Marcon",
 "bg": null,
@@ -4423,6 +4688,11 @@
 "n": "Krzysztof Penderecki",
 "bg": null,
 "t": "2026-11-30"
+},
+"55983": {
+"n": "Jim Henson",
+"bg": "Джим Хенсън",
+"t": "2026-12-02"
 },
 "56021": {
 "n": "Danny Cohen",
@@ -4584,6 +4854,11 @@
 "bg": null,
 "t": "2026-11-24"
 },
+"57069": {
+"n": "Grégoire Hetzel",
+"bg": null,
+"t": "2026-12-02"
+},
 "57377": {
 "n": "Randall Jahnson",
 "bg": null,
@@ -4618,6 +4893,11 @@
 "n": "Hugh Hudson",
 "bg": null,
 "t": "2026-10-24"
+},
+"58251": {
+"n": "Elaine May",
+"bg": null,
+"t": "2026-12-02"
 },
 "58324": {
 "n": "Jean-François Richet",
@@ -4729,6 +5009,16 @@
 "bg": null,
 "t": "2026-11-24"
 },
+"63449": {
+"n": "Josh Miller",
+"bg": null,
+"t": "2026-12-02"
+},
+"63453": {
+"n": "Pat Casey",
+"bg": null,
+"t": "2026-12-02"
+},
 "63606": {
 "n": "Meredith MacNeill",
 "bg": null,
@@ -4783,6 +5073,31 @@
 "n": "Andrew Lloyd Webber",
 "bg": null,
 "t": "2026-11-18"
+},
+"65424": {
+"n": "Rica Matsumoto",
+"bg": null,
+"t": "2026-12-02"
+},
+"65437": {
+"n": "Junko Iwao",
+"bg": null,
+"t": "2026-12-02"
+},
+"65438": {
+"n": "Shinpachi Tsuji",
+"bg": null,
+"t": "2026-12-02"
+},
+"65441": {
+"n": "Sadayuki Murai",
+"bg": null,
+"t": "2026-12-02"
+},
+"65442": {
+"n": "Masahiro Ikumi",
+"bg": null,
+"t": "2026-12-02"
 },
 "65452": {
 "n": "Mike Leigh",
@@ -4899,6 +5214,11 @@
 "bg": null,
 "t": "2026-11-24"
 },
+"67521": {
+"n": "Kari Sylwan",
+"bg": null,
+"t": "2026-12-02"
+},
 "67813": {
 "n": "Baltasar Kormákur",
 "bg": null,
@@ -4943,6 +5263,16 @@
 "n": "Salvatore Cascio",
 "bg": null,
 "t": "2026-11-08"
+},
+"68794": {
+"n": "Toby Froud",
+"bg": null,
+"t": "2026-12-02"
+},
+"68795": {
+"n": "Shelley Thompson",
+"bg": null,
+"t": "2026-12-02"
 },
 "68903": {
 "n": "Hwang Jung-min",
@@ -5018,6 +5348,11 @@
 "n": "Emilia Schüle",
 "bg": null,
 "t": "2026-11-24"
+},
+"70851": {
+"n": "Jack Black",
+"bg": "Джак Блек",
+"t": "2026-12-02"
 },
 "71029": {
 "n": "Shinichiro Ikebe",
@@ -5288,6 +5623,11 @@
 "n": "Alex Beaupain",
 "bg": null,
 "t": "2026-11-24"
+},
+"76927": {
+"n": "Tommy Wirkola",
+"bg": null,
+"t": "2026-12-02"
 },
 "77008": {
 "n": "Fred Cavayé",
@@ -5599,6 +5939,16 @@
 "bg": null,
 "t": "2026-11-09"
 },
+"84497": {
+"n": "Aaron Paul",
+"bg": "Арън Пол",
+"t": "2026-12-02"
+},
+"84509": {
+"n": "Yosuke Akimoto",
+"bg": null,
+"t": "2026-12-02"
+},
 "84833": {
 "n": "Zach Cregger",
 "bg": null,
@@ -5808,6 +6158,16 @@
 "n": "Javier Ambrossi",
 "bg": null,
 "t": "2026-11-24"
+},
+"95782": {
+"n": "Carole Eastman",
+"bg": null,
+"t": "2026-12-02"
+},
+"95788": {
+"n": "Susan Anspach",
+"bg": null,
+"t": "2026-12-02"
 },
 "95902": {
 "n": "Carlo Chionetti",
@@ -6108,6 +6468,26 @@
 "n": "Yorgos Lanthimos",
 "bg": "Йоргос Лантимос",
 "t": "2026-11-27"
+},
+"122424": {
+"n": "Hristos Passalis",
+"bg": null,
+"t": "2026-12-02"
+},
+"122425": {
+"n": "Mary Tsoni",
+"bg": null,
+"t": "2026-12-02"
+},
+"122426": {
+"n": "Angeliki Papoulia",
+"bg": null,
+"t": "2026-12-02"
+},
+"122428": {
+"n": "Christos Stergioglou",
+"bg": null,
+"t": "2026-12-02"
 },
 "123150": {
 "n": "Mike van Diem",
@@ -6539,6 +6919,11 @@
 "bg": null,
 "t": "2026-11-24"
 },
+"147802": {
+"n": "Michalis Iatropoulos",
+"bg": null,
+"t": "2026-12-02"
+},
 "148012": {
 "n": "Jorma Tommila",
 "bg": null,
@@ -6588,6 +6973,11 @@
 "n": "Mayim Bialik",
 "bg": null,
 "t": "2026-11-24"
+},
+"168309": {
+"n": "Jeff Pinkner",
+"bg": null,
+"t": "2026-12-02"
 },
 "176148": {
 "n": "Steve Ball",
@@ -6763,6 +7153,11 @@
 "n": "Antti J. Jokinen",
 "bg": null,
 "t": "2026-11-24"
+},
+"227440": {
+"n": "Henry Jackman",
+"bg": null,
+"t": "2026-12-02"
 },
 "227454": {
 "n": "Alicia Vikander",
@@ -6978,6 +7373,11 @@
 "n": "Jane Levy",
 "bg": null,
 "t": "2026-11-24"
+},
+"543261": {
+"n": "Karen Gillan",
+"bg": "Карън Гилън",
+"t": "2026-12-02"
 },
 "543576": {
 "n": "Michele D'Attanasio",
@@ -7379,6 +7779,11 @@
 "bg": "Ребека Фъргюсън",
 "t": "2026-10-24"
 },
+"934281": {
+"n": "Alex Wolff",
+"bg": null,
+"t": "2026-12-02"
+},
 "935235": {
 "n": "Marwan Kenzari",
 "bg": null,
@@ -7744,6 +8149,11 @@
 "bg": null,
 "t": "2026-11-04"
 },
+"1069665": {
+"n": "Curtis Heath",
+"bg": null,
+"t": "2026-12-02"
+},
 "1070105": {
 "n": "Bertrand Burgalat",
 "bg": null,
@@ -7822,7 +8232,7 @@
 "1083266": {
 "n": "Herbert Nordrum",
 "bg": null,
-"t": "2026-11-01"
+"t": "2026-12-02"
 },
 "1084249": {
 "n": "Roman Kachanov",
@@ -8039,6 +8449,11 @@
 "bg": null,
 "t": "2026-11-26"
 },
+"1122389": {
+"n": "Jonny Mars",
+"bg": null,
+"t": "2026-12-02"
+},
 "1122547": {
 "n": "Hans Ingemansson",
 "bg": null,
@@ -8088,6 +8503,11 @@
 "n": "Tom Holland",
 "bg": "Том Холанд",
 "t": "2026-10-24"
+},
+"1136502": {
+"n": "Kat Candler",
+"bg": null,
+"t": "2026-12-02"
 },
 "1137867": {
 "n": "Barbara Wrzesińska",
@@ -8228,6 +8648,11 @@
 "n": "Laetitia Dosch",
 "bg": null,
 "t": "2026-11-04"
+},
+"1166071": {
+"n": "Deke Garner",
+"bg": null,
+"t": "2026-12-02"
 },
 "1166085": {
 "n": "Piotr Sobociński Jr.",
@@ -8733,6 +9158,11 @@
 "n": "Brando Quilici",
 "bg": null,
 "t": "2026-10-24"
+},
+"1279814": {
+"n": "Josh Wiggins",
+"bg": null,
+"t": "2026-12-02"
 },
 "1281196": {
 "n": "Alexander Dinelaris",
@@ -9949,6 +10379,11 @@
 "bg": null,
 "t": "2026-11-25"
 },
+"1558163": {
+"n": "Veselin Prahov",
+"bg": null,
+"t": "2026-12-02"
+},
 "1559387": {
 "n": "Colin Morgan",
 "bg": null,
@@ -10529,6 +10964,31 @@
 "bg": null,
 "t": "2026-11-25"
 },
+"1729263": {
+"n": "Rada Moskova",
+"bg": null,
+"t": "2026-12-02"
+},
+"1729264": {
+"n": "Martin Stoyanov",
+"bg": null,
+"t": "2026-12-02"
+},
+"1729265": {
+"n": "Emil Dimitrov",
+"bg": null,
+"t": "2026-12-02"
+},
+"1729266": {
+"n": "Lyudmila Filipova",
+"bg": null,
+"t": "2026-12-02"
+},
+"1729267": {
+"n": "Evgeniya Genova",
+"bg": null,
+"t": "2026-12-02"
+},
 "1731588": {
 "n": "Santiago Fillol",
 "bg": null,
@@ -10653,6 +11113,11 @@
 "n": "Tomasz Naumiuk",
 "bg": null,
 "t": "2026-11-25"
+},
+"1784612": {
+"n": "Daniela Melchior",
+"bg": null,
+"t": "2026-12-02"
 },
 "1785903": {
 "n": "Nathan Warner",
@@ -12409,6 +12874,11 @@
 "bg": null,
 "t": "2026-11-25"
 },
+"3450214": {
+"n": "Jérémy Guiter",
+"bg": null,
+"t": "2026-12-02"
+},
 "3462141": {
 "n": "Maximilian Pittner",
 "bg": null,
@@ -13309,6 +13779,11 @@
 "bg": null,
 "t": "2026-11-04"
 },
+"5600706": {
+"n": "Ivan Popov",
+"bg": null,
+"t": "2026-12-02"
+},
 "5602131": {
 "n": "Ekaterina Lazarevska",
 "bg": "Екатерина Лазаревска",
@@ -13797,7 +14272,7 @@
 "6589591": {
 "n": "Lyubomir Pechev",
 "bg": null,
-"t": "2026-11-01"
+"t": "2026-12-02"
 },
 "6706826": {
 "n": "Moyes Lucas",

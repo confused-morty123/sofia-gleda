@@ -1,12 +1,12 @@
 {
- "date": "2026-12-01",
+ "date": "2026-12-02",
  "threshold": 280,
  "shows": {
-  "titles": 457,
-  "thin": 102,
-  "empty": 67,
-  "thin_en": 127,
-  "linked": 92,
+  "titles": 471,
+  "thin": 108,
+  "empty": 71,
+  "thin_en": 134,
+  "linked": 97,
   "by_theatre": {
    "artvent": {
     "titles": 22,
@@ -25,11 +25,11 @@
     "name": "Театър „Ателие 313“"
    },
    "citymark": {
-    "titles": 5,
-    "thin": 2,
+    "titles": 8,
+    "thin": 4,
     "empty": 1,
-    "thin_en": 2,
-    "linked": 2,
+    "thin_en": 4,
+    "linked": 4,
     "name": "Артцентър Сити Марк"
    },
    "iam": {
@@ -58,18 +58,18 @@
    },
    "natfiz": {
     "titles": 13,
-    "thin": 6,
-    "empty": 5,
-    "thin_en": 6,
-    "linked": 6,
+    "thin": 7,
+    "empty": 6,
+    "thin_en": 7,
+    "linked": 7,
     "name": "Учебен театър на НАТФИЗ „Кръстьо Сарафов“"
    },
    "national": {
-    "titles": 61,
-    "thin": 10,
-    "empty": 3,
-    "thin_en": 19,
-    "linked": 10,
+    "titles": 62,
+    "thin": 11,
+    "empty": 4,
+    "thin_en": 20,
+    "linked": 11,
     "name": "Народен театър „Иван Вазов“"
    },
    "salzaismyah": {
@@ -81,7 +81,7 @@
     "name": "Театър „Сълза и смях“"
    },
    "satira": {
-    "titles": 44,
+    "titles": 46,
     "thin": 21,
     "empty": 21,
     "thin_en": 21,
@@ -89,11 +89,11 @@
     "name": "Сатиричен театър „Алеко Константинов“"
    },
    "sfumato": {
-    "titles": 21,
-    "thin": 4,
-    "empty": 3,
-    "thin_en": 7,
-    "linked": 4,
+    "titles": 29,
+    "thin": 6,
+    "empty": 4,
+    "thin_en": 10,
+    "linked": 6,
     "name": "Театрална работилница „Сфумато“"
    },
    "sofia-th": {
@@ -105,10 +105,10 @@
     "name": "Театър „София“"
    },
    "tba": {
-    "titles": 34,
-    "thin": 4,
-    "empty": 4,
-    "thin_en": 8,
+    "titles": 35,
+    "thin": 5,
+    "empty": 5,
+    "thin_en": 9,
     "linked": 2,
     "name": "Театър „Българска армия“"
    },
@@ -121,11 +121,11 @@
     "name": "Театър 199 „Валентин Стойчев“"
    },
    "toplo": {
-    "titles": 42,
-    "thin": 3,
+    "titles": 41,
+    "thin": 2,
     "empty": 0,
-    "thin_en": 3,
-    "linked": 3,
+    "thin_en": 2,
+    "linked": 2,
     "name": "Топлоцентрала"
    },
    "vazrazhdane": {
@@ -147,28 +147,28 @@
   }
  },
  "opera": {
-  "titles": 28,
-  "thin": 14,
-  "empty": 10,
-  "thin_en": 14,
-  "linked": 14
+  "titles": 31,
+  "thin": 15,
+  "empty": 11,
+  "thin_en": 15,
+  "linked": 15
  },
  "films": {
-  "titles": 134,
-  "thin": 56,
-  "empty": 29,
-  "thin_en": 78
+  "titles": 172,
+  "thin": 87,
+  "empty": 43,
+  "thin_en": 105
  },
  "routes": {
   "overrides": 0,
-  "theatre_art_fills": 78,
-  "own_page_fills": 321,
-  "link_to_theatre": 92,
+  "theatre_art_fills": 81,
+  "own_page_fills": 329,
+  "link_to_theatre": 97,
   "own_page_misses": {
-   "cast / credits / practical lines only": 30,
-   "the text is about another listed production": 10,
-   "no description paragraph": 8,
-   "biography / interview / reviews, no description before it": 6,
+   "cast / credits / practical lines only": 34,
+   "the text is about another listed production": 11,
+   "biography / interview / reviews, no description before it": 7,
+   "no description paragraph": 7,
    "description under 120 characters": 5,
    "the page's headings do not name the play": 5,
    "reviews / interview only": 4,

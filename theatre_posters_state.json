@@ -1,56 +1,62 @@
 {
+ "100-godini-nch-p-beron-kontsert": {
+  "first_missing": "2026-12-02",
+  "last_try": "2026-12-02",
+  "link": null,
+  "tries": 1
+ },
  "dokato-chakame-godo-dobrich": {
   "first_missing": "2026-11-13",
-  "last_try": "2026-12-01",
+  "last_try": "2026-12-02",
   "link": "https://iamstudio.bg/produkt/dokato-chakame-godo-dobrich/",
-  "tries": 19
+  "tries": 20
  },
  "dokato-chakame-godo-smolyan": {
   "first_missing": "2026-11-13",
-  "last_try": "2026-12-01",
+  "last_try": "2026-12-02",
   "link": "https://iamstudio.bg/produkt/dokato-chakame-godo-smolyan/",
-  "tries": 19
+  "tries": 20
  },
  "dokato-smartta": {
   "first_missing": "2026-11-14",
-  "last_try": "2026-12-01",
+  "last_try": "2026-12-02",
   "link": "https://satirata.bg/show/dokato-smurtta",
-  "tries": 18
+  "tries": 19
+ },
+ "don-kihot-2": {
+  "first_missing": "2026-12-02",
+  "last_try": "2026-12-02",
+  "link": "https://www.operasofia.bg/repertoire/1113",
+  "tries": 1
+ },
+ "hitar-petar-i-nastradin-hodzha-spasiteli-na-savremenna-balga": {
+  "first_missing": "2026-12-02",
+  "last_try": "2026-12-02",
+  "link": "https://satirata.bg/show/hitar-petar-nastradin-hodzha",
+  "tries": 1
  },
  "kontsert-na-pim-pam": {
   "first_missing": "2026-11-13",
-  "last_try": "2026-12-01",
+  "last_try": "2026-12-02",
   "link": "https://satirata.bg/program",
-  "tries": 19
- },
- "mechka-hamletmashina": {
-  "first_missing": "2026-11-13",
-  "last_try": "2026-12-01",
-  "link": "http://sfumato.info/мечка-хамлетмашина___8099",
-  "tries": 19
+  "tries": 20
  },
  "predi-da-otletim": {
   "first_missing": "2026-11-28",
-  "last_try": "2026-12-01",
+  "last_try": "2026-12-02",
   "link": null,
-  "tries": 4
+  "tries": 5
  },
  "punctum-atelie-spektakal": {
   "first_missing": "2026-11-28",
-  "last_try": "2026-12-01",
-  "link": "http://sfumato.info/punctum-ателие-спектакъл___8110",
-  "tries": 4
+  "last_try": "2026-12-02",
+  "link": "http://sfumato.info/punctum-ателие-спектакъл-премиера___8110",
+  "tries": 5
  },
  "vanyo-sonya-masha-i-spayk": {
   "first_missing": "2026-11-14",
-  "last_try": "2026-12-01",
+  "last_try": "2026-12-02",
   "link": "https://satirata.bg/show/vanio-sonia-masha-i-spaik",
-  "tries": 18
- },
- "vsichko-za-zhenite": {
-  "first_missing": "2026-11-14",
-  "last_try": "2026-12-01",
-  "link": "https://satirata.bg/show/vsichko-za-zhenite",
-  "tries": 18
+  "tries": 19
  }
 }

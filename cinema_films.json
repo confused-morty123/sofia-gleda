@@ -2611,7 +2611,8 @@
    "#2A331B",
    "#4A5F27"
   ],
-  "source": "arena-mega"
+  "source": "arena-mega",
+  "runtime": 113
  },
  "pochivkata-1": {
   "id": "pochivkata-1",
@@ -5431,5 +5432,393 @@
   ],
   "source": "dom-kino",
   "runtime": 97
+ },
+ "brutalna-nosht-2": {
+  "id": "brutalna-nosht-2",
+  "bg": "Брутална нощ 2",
+  "en": "",
+  "genres": [
+   "Екшън",
+   "Комедия"
+  ],
+  "g": [
+   "#1B3330",
+   "#275F57"
+  ],
+  "source": "cc-sofia",
+  "runtime": 110,
+  "year": 2026,
+  "originalTitle": "VIOLENT NIGHT 2"
+ },
+ "podzemiya-i-kotatsi-da-zhivee-kralyat": {
+  "id": "podzemiya-i-kotatsi-da-zhivee-kralyat",
+  "bg": "Подземия и котаци: Да живее кралят",
+  "en": "",
+  "genres": [
+   "Приключенски",
+   "Анимация",
+   "Семеен",
+   "Фентъзи"
+  ],
+  "g": [
+   "#332A1B",
+   "#5F4527"
+  ],
+  "source": "cc-sofia",
+  "runtime": 85,
+  "year": 2026,
+  "originalTitle": "DUNGEONS & KITTENS: LONG LIVE THE KING"
+ },
+ "dzhumandzhi-bez-granitsi": {
+  "id": "dzhumandzhi-bez-granitsi",
+  "bg": "ДЖУМАНДЖИ: БЕЗ ГРАНИЦИ",
+  "en": "",
+  "genres": [
+   "Екшън",
+   "Комедия",
+   "Приключенски",
+   "Фентъзи"
+  ],
+  "g": [
+   "#241B33",
+   "#45275F"
+  ],
+  "source": "cg-ring",
+  "runtime": 126
+ },
+ "taxi-za-raya": {
+  "id": "taxi-za-raya",
+  "bg": "Таxi за рая",
+  "en": "",
+  "genres": [],
+  "g": [
+   "#331B24",
+   "#5F2745"
+  ],
+  "source": "cc-sofia",
+  "runtime": 95,
+  "year": 2026
+ },
+ "taxi-za-raya-2": {
+  "id": "taxi-za-raya-2",
+  "bg": "TAXI ЗА РАЯ",
+  "en": "",
+  "genres": [
+   "Комедия"
+  ],
+  "g": [
+   "#1B2733",
+   "#27485F"
+  ],
+  "source": "cineland",
+  "runtime": 95,
+  "year": 2026,
+  "originalTitle": "A TAXI FOR PARADISE"
+ },
+ "spaydar-men-nov-nov-den": {
+  "id": "spaydar-men-nov-nov-den",
+  "bg": "СПАЙДЪР-МЕН: (НОВ) НОВ ДЕН",
+  "en": "",
+  "genres": [
+   "Екшън",
+   "Приключенски"
+  ],
+  "g": [
+   "#1B3330",
+   "#275F57"
+  ],
+  "source": "cineland",
+  "runtime": 154,
+  "year": 2026,
+  "originalTitle": "SPIDER-MAN: (BRAND NEW) BRAND NEW DAY"
+ },
+ "shemet": {
+  "id": "shemet",
+  "bg": "Шемет",
+  "en": "",
+  "genres": [
+   "Трилър"
+  ],
+  "g": [
+   "#331B24",
+   "#5F2745"
+  ],
+  "source": "dom-kino",
+  "runtime": 128
+ },
+ "sinyo": {
+  "id": "sinyo",
+  "bg": "Синьо",
+  "en": "",
+  "genres": [],
+  "g": [
+   "#2A331B",
+   "#4A5F27"
+  ],
+  "source": "odeon"
+ },
+ "sedmiyat-pechat": {
+  "id": "sedmiyat-pechat",
+  "bg": "Седмият печат",
+  "en": "",
+  "genres": [],
+  "g": [
+   "#1B2733",
+   "#27485F"
+  ],
+  "source": "lumiere",
+  "runtime": 96,
+  "year": 1957,
+  "originalTitle": "The Seventh Seal"
+ },
+ "rodopi-film-fest-2026-prah-ot-zvezdite": {
+  "id": "rodopi-film-fest-2026-prah-ot-zvezdite",
+  "bg": "Родопи Филм Фест 2026 – ПРАХ ОТ ЗВЕЗДИТЕ",
+  "en": "",
+  "genres": [],
+  "g": [
+   "#332A1B",
+   "#5F4527"
+  ],
+  "source": "vlaikova"
+ },
+ "rodopi-film-fest-2026-petra-keli-deystvay-sega": {
+  "id": "rodopi-film-fest-2026-petra-keli-deystvay-sega",
+  "bg": "Родопи Филм Фест 2026 – ПЕТРА КЕЛИ-ДЕЙСТВАЙ СЕГА",
+  "en": "",
+  "genres": [],
+  "g": [
+   "#1B331F",
+   "#275F3A"
+  ],
+  "source": "vlaikova"
+ },
+ "rodopi-film-fest-2026-vsashtnost-ne-iskah-da-ostana-dalgo-hr": {
+  "id": "rodopi-film-fest-2026-vsashtnost-ne-iskah-da-ostana-dalgo-hr",
+  "bg": "Родопи Филм Фест 2026 – „ВСЪЩНОСТ НЕ ИСКАХ ДА ОСТАНА ДЪЛГО“ & „ХРИСТО В МАШИНАТА НА ВРЕМЕТО-БЕРЛИН 93″",
+  "en": "",
+  "genres": [],
+  "g": [
+   "#241B33",
+   "#45275F"
+  ],
+  "source": "vlaikova"
+ },
+ "rodopi-film-fest-2026-betina": {
+  "id": "rodopi-film-fest-2026-betina",
+  "bg": "Родопи Филм Фест 2026 – БЕТИНА",
+  "en": "",
+  "genres": [],
+  "g": [
+   "#241B33",
+   "#45275F"
+  ],
+  "source": "vlaikova"
+ },
+ "parviyat": {
+  "id": "parviyat",
+  "bg": "Първият",
+  "en": "",
+  "genres": [],
+  "g": [
+   "#331B1B",
+   "#5F2727"
+  ],
+  "source": "odeon"
+ },
+ "predstavyane-na-knigata-sinyo-i-prozhektsiya-na-filma": {
+  "id": "predstavyane-na-knigata-sinyo-i-prozhektsiya-na-filma",
+  "bg": "Представяне на книгата \"Синьо\" и прожекция на филма",
+  "en": "",
+  "genres": [],
+  "g": [
+   "#2A331B",
+   "#4A5F27"
+  ],
+  "source": "odeon"
+ },
+ "pet-lesni-piesi": {
+  "id": "pet-lesni-piesi",
+  "bg": "Пет лесни пиеси",
+  "en": "",
+  "genres": [],
+  "g": [
+   "#2B1B33",
+   "#50275F"
+  ],
+  "source": "lumiere",
+  "runtime": 98,
+  "year": 1970,
+  "originalTitle": "Five Easy Pieces"
+ },
+ "perfektno-sinyo": {
+  "id": "perfektno-sinyo",
+  "bg": "Перфектно синьо",
+  "en": "",
+  "genres": [],
+  "g": [
+   "#1B3330",
+   "#275F57"
+  ],
+  "source": "lumiere",
+  "runtime": 81,
+  "year": 1997,
+  "originalTitle": "Perfect Blue"
+ },
+ "pakostnik": {
+  "id": "pakostnik",
+  "bg": "Пакостник",
+  "en": "",
+  "genres": [],
+  "g": [
+   "#332A1B",
+   "#5F4527"
+  ],
+  "source": "odeon"
+ },
+ "labirint": {
+  "id": "labirint",
+  "bg": "Лабиринт",
+  "en": "",
+  "genres": [],
+  "g": [
+   "#331B1B",
+   "#5F2727"
+  ],
+  "source": "lumiere",
+  "runtime": 101,
+  "year": 1986,
+  "originalTitle": "Labyrinth"
+ },
+ "kam-nepoznatata-zemya": {
+  "id": "kam-nepoznatata-zemya",
+  "bg": "Към непознатата земя",
+  "en": "",
+  "genres": [],
+  "g": [
+   "#1B3330",
+   "#275F57"
+  ],
+  "source": "odeon"
+ },
+ "kucheshki-zab": {
+  "id": "kucheshki-zab",
+  "bg": "Кучешки зъб",
+  "en": "",
+  "genres": [],
+  "g": [
+   "#1B331F",
+   "#275F3A"
+  ],
+  "source": "lumiere",
+  "runtime": 94,
+  "year": 2009,
+  "originalTitle": "Dogtooth"
+ },
+ "kuche-v-chekmedzhe": {
+  "id": "kuche-v-chekmedzhe",
+  "bg": "Куче в чекмедже",
+  "en": "",
+  "genres": [],
+  "g": [
+   "#1B2733",
+   "#27485F"
+  ],
+  "source": "odeon"
+ },
+ "da-umresh-za-kauzata": {
+  "id": "da-umresh-za-kauzata",
+  "bg": "Да умреш за каузата",
+  "en": "",
+  "genres": [],
+  "g": [
+   "#1B2733",
+   "#27485F"
+  ],
+  "source": "lumiere",
+  "runtime": 96,
+  "year": 1995,
+  "originalTitle": "To Die For"
+ },
+ "grogi-ot-lyubov": {
+  "id": "grogi-ot-lyubov",
+  "bg": "Гроги от любов",
+  "en": "",
+  "genres": [],
+  "g": [
+   "#1B3330",
+   "#275F57"
+  ],
+  "source": "lumiere",
+  "runtime": 95,
+  "year": 2002,
+  "originalTitle": "Punch-Drunk Love"
+ },
+ "vsichki-mazhe-sa-loshi": {
+  "id": "vsichki-mazhe-sa-loshi",
+  "bg": "Всички мъже са лоши",
+  "en": "",
+  "genres": [
+   "Биографичен"
+  ],
+  "g": [
+   "#241B33",
+   "#45275F"
+  ],
+  "source": "dom-kino",
+  "runtime": 103
+ },
+ "v-pamet-na-maykal-keyn-perfektniyat-obir": {
+  "id": "v-pamet-na-maykal-keyn-perfektniyat-obir",
+  "bg": "В памет на Майкъл Кейн: Перфектният обир",
+  "en": "",
+  "genres": [
+   "Криминален"
+  ],
+  "g": [
+   "#1B3330",
+   "#275F57"
+  ],
+  "source": "dom-kino",
+  "runtime": 108
+ },
+ "v-pamet-na-maykal-keyn-velikiyat-beglets": {
+  "id": "v-pamet-na-maykal-keyn-velikiyat-beglets",
+  "bg": "В памет на Майкъл Кейн: Великият беглец",
+  "en": "",
+  "genres": [
+   "Драма"
+  ],
+  "g": [
+   "#1B331F",
+   "#275F3A"
+  ],
+  "source": "dom-kino",
+  "runtime": 96
+ },
+ "24-chasa-parti-hora": {
+  "id": "24-chasa-parti-hora",
+  "bg": "24 часа парти хора",
+  "en": "",
+  "genres": [],
+  "g": [
+   "#332A1B",
+   "#5F4527"
+  ],
+  "source": "lumiere",
+  "runtime": 117,
+  "year": 2002,
+  "originalTitle": "24 Hour Party People"
+ },
+ "125-godini-sofiya-v-dvizhenie": {
+  "id": "125-godini-sofiya-v-dvizhenie",
+  "bg": "125 години София в движение",
+  "en": "",
+  "genres": [],
+  "g": [
+   "#1B3330",
+   "#275F57"
+  ],
+  "source": "odeon"
  }
 }

@@ -17,26 +17,26 @@
  {
   "level": "warn",
   "venue": "omdb",
-  "message": "OMDb: 250/336 films with an IMDb rating (86 have none, mostly new films without votes yet); 165 call(s), 183 cached, 1 OMDb error(s) with nothing cached"
+  "message": "OMDb: 262/350 films with an IMDb rating (88 have none, mostly new films without votes yet); 178 call(s), 185 cached, 1 OMDb error(s) with nothing cached"
  },
  {
   "level": "warning",
   "venue": "theatre-posters",
-  "message": "theatre posters: 476/485 upcoming shows have a poster; missing for more than 7 days: dokato-chakame-godo-dobrich (18 days), dokato-chakame-godo-smolyan (18 days), dokato-smartta (17 days), kontsert-na-pim-pam (18 days), mechka-hamletmashina (18 days), vanyo-sonya-masha-i-spayk (17 days), vsichko-za-zhenite (17 days)"
+  "message": "theatre posters: 492/502 upcoming shows have a poster; missing for more than 7 days: dokato-chakame-godo-dobrich (19 days), dokato-chakame-godo-smolyan (19 days), dokato-smartta (18 days), kontsert-na-pim-pam (19 days), vanyo-sonya-masha-i-spayk (18 days)"
  },
  {
   "level": "warning",
   "venue": "poster-fix",
-  "message": "poster diagnostic and fix pass (own-image coverage under 95 %): plays 93.7 % -> 93.9 %, films 94.0 % -> 94.0 %; attached 1; causes: own page has no usable image 17, own page blocked (robots.txt or a bot challenge; not bypassed) 8, only a ticket page linked, not the title's page 3, own page's images rejected by the poster policy 2 (poster_health.md)"
+  "message": "poster diagnostic and fix pass (own-image coverage under 95 %): plays 93.8 % -> 94.3 %, films 93.6 % -> 93.6 %; attached 2; causes: own page has no usable image 20, own page blocked (robots.txt or a bot challenge; not bypassed) 8, no own page linked 3, own page's images rejected by the poster policy 2 (poster_health.md)"
  },
  {
   "level": "warning",
   "venue": "publish-gate",
-  "message": "5c2 poster coverage (plays, own image): 429/457 (93.9 %); missing: az-foyerbah, bai-ganyo, brak-po-italianski, buratino-2, danceperimental-your-story-moves-us-na-angliyski-ezik, dekameron-lyubov-i-smart-po-bokacho, dokato-chakame-godo, dokato-chakame-godo-dobrich, dokato-chakame-godo-smolyan, dokato-smartta, ekaterina-karavelova-vik-ot-istoriyata, gnyav-po-stivan-king; 477/485 display some image — below 95 %: a poster source has probably stopped working (poster_health.md lists every title and its cause)"
+  "message": "5c2 poster coverage (plays, own image): 444/471 (94.3 %); missing: 100-godini-nch-p-beron-kontsert, az-foyerbah, bai-ganyo, brak-po-italianski, buratino-2, danceperimental-your-story-moves-us-na-angliyski-ezik, dekameron-lyubov-i-smart-po-bokacho, dokato-chakame-godo, dokato-chakame-godo-dobrich, dokato-chakame-godo-smolyan, dokato-smartta, ekaterina-karavelova-vik-ot-istoriyata; 494/502 display some image — below 95 %: a poster source has probably stopped working (poster_health.md lists every title and its cause)"
  },
  {
   "level": "warning",
   "venue": "publish-gate",
-  "message": "5c2 poster coverage (films, own image): 126/134 (94.0 %); missing: actually-it-is-rocket-science, bulevard-tsar-osvoboditel-2-sabitie-beseda-ot-poreditsata-so, evropeyski-kinoklasiki-v-kino-vlaykova-shepot-i-vikove-1972, hroniki-za-neudobnata-istina-istinata-za-balgarskiyat-cherno, polyusi, tya, velopohodat-kam-cop30, vnimavayte-detsa — below 95 %: a poster source has probably stopped working (poster_health.md lists every title and its cause)"
+  "message": "5c2 poster coverage (films, own image): 161/172 (93.6 %); missing: bulevard-tsar-osvoboditel-2-sabitie-beseda-ot-poreditsata-so, hroniki-za-neudobnata-istina-istinata-za-balgarskiyat-cherno, kucheto-na-zlatyu, polyusi, rodopi-film-fest-2026-betina, rodopi-film-fest-2026-petra-keli-deystvay-sega, rodopi-film-fest-2026-prah-ot-zvezdite, rodopi-film-fest-2026-vsashtnost-ne-iskah-da-ostana-dalgo-hr, taxi-za-raya-2, tya, velopohodat-kam-cop30 — below 95 %: a poster source has probably stopped working (poster_health.md lists every title and its cause)"
  }
 ]
