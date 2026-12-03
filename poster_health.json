@@ -1,54 +1,40 @@
 {
  "before": {
-  "films": 89.5,
-  "shows": 92.1
+  "films": 92.8,
+  "shows": 93.5
  },
  "below_target": [
   "films",
   "shows"
  ],
- "date": "2026-12-02",
+ "date": "2026-12-03",
  "errors": [],
  "films": {
   "how": {
-   "TMDB poster": 124,
+   "TMDB poster": 119,
    "own page: key": 2,
-   "own page: poster": 19,
+   "own page: poster": 20,
    "the film's programme page": 16
   },
-  "pct": 93.6,
-  "upcoming": 172,
-  "with": 161
+  "pct": 94.0,
+  "upcoming": 167,
+  "with": 157
  },
  "fix": {
   "after": {
-   "films": 93.6,
-   "shows": 94.3
+   "films": 94.0,
+   "shows": 94.2
   },
-  "attached": 2,
-  "attempted": 27,
+  "attached": 0,
+  "attempted": 30,
   "before": {
-   "films": 93.6,
-   "shows": 93.8
+   "films": 94.0,
+   "shows": 94.2
   },
   "broken_parsers": [],
   "causes": {
    "films": {
-    "only a ticket page linked, not the title's page": 2,
-    "only an aggregator's image (the film does not link that page)": 2,
-    "own page has no usable image": 7
-   },
-   "shows": {
-    "no own page linked": 3,
-    "own page blocked (robots.txt or a bot challenge; not bypassed)": 8,
-    "own page has no usable image": 13,
-    "own page's images rejected by the poster policy": 2,
-    "the linked page is not the title's (redirect, home page or another title)": 1
-   }
-  },
-  "causes_before": {
-   "films": {
-    "only a ticket page linked, not the title's page": 2,
+    "only a ticket page linked, not the title's page": 1,
     "only an aggregator's image (the film does not link that page)": 2,
     "own page has no usable image": 7
    },
@@ -56,32 +42,44 @@
     "no own page linked": 3,
     "own page blocked (robots.txt or a bot challenge; not bypassed)": 8,
     "own page has no usable image": 14,
-    "own page or its image could not be fetched": 1,
+    "own page's images rejected by the poster policy": 2,
+    "the linked page is not the title's (redirect, home page or another title)": 1
+   }
+  },
+  "causes_before": {
+   "films": {
+    "only a ticket page linked, not the title's page": 1,
+    "only an aggregator's image (the film does not link that page)": 2,
+    "own page has no usable image": 7
+   },
+   "shows": {
+    "no own page linked": 3,
+    "own page blocked (robots.txt or a bot challenge; not bypassed)": 8,
+    "own page has no usable image": 14,
     "own page's images rejected by the poster policy": 2,
     "the linked page is not the title's (redirect, home page or another title)": 1
    }
   },
   "counts": {
    "films": {
-    "after": "161/172",
-    "before": "161/172"
+    "after": "157/167",
+    "before": "157/167"
    },
    "shows": {
-    "after": "444/471",
-    "before": "442/471"
+    "after": "451/479",
+    "before": "451/479"
    }
   },
-  "date": "2026-12-02",
+  "date": "2026-12-03",
   "errors": [],
   "network": "ok",
   "refused": 0,
-  "requests": 44,
+  "requests": 43,
   "retried": [],
-  "seconds": 52.9,
+  "seconds": 54.6,
   "summary": {
-   "film nothing": 2,
-   "show key": 2,
-   "show nothing": 23
+   "film nothing": 6,
+   "show nothing": 24
   },
   "titles": {
    "films": {
@@ -117,15 +115,11 @@
      "own page has no usable image",
      "no usable image on the page"
     ],
-    "taxi-za-raya-2": [
+    "svetetsat-svetkavitsa": [
      "own page has no usable image",
      "no usable image on the page"
     ],
-    "tya": [
-     "only a ticket page linked, not the title's page",
-     "embed.urboapp.com is a ticket page, not the title's page"
-    ],
-    "velopohodat-kam-cop30": [
+    "taxi-za-raya-2": [
      "own page has no usable image",
      "no usable image on the page"
     ]
@@ -150,6 +144,10 @@
     "buratino-2": [
      "own page blocked (robots.txt or a bot challenge; not bypassed)",
      "mlt.bg not read (Cloudflare challenge): the same production on theatre.art.bg; that page has no usable image"
+    ],
+    "da-piem-chay-ili-da-se-obesim-komediya-v-2-deystviya": [
+     "own page has no usable image",
+     "no usable image on the page"
     ],
     "danceperimental-your-story-moves-us-na-angliyski-ezik": [
      "own page has no usable image",
@@ -235,7 +233,7 @@
      "own page blocked (robots.txt or a bot challenge; not bypassed)",
      "mlt.bg not read (Cloudflare challenge): the same production on theatre.art.bg; that page has no usable image"
     ],
-    "vanyo-sonya-masha-i-spayk": [
+    "v-polite-na-vitosha": [
      "own page has no usable image",
      "no usable image on the page"
     ]
@@ -249,19 +247,16 @@
  },
  "fixed_this_run": {
   "film already has a poster": 3,
-  "film key": 2,
-  "film nothing": 7,
-  "film poster": 5,
-  "poster fix: film nothing": 2,
-  "poster fix: show key": 2,
-  "poster fix: show nothing": 23,
-  "show kept (page has nothing now)": 2,
+  "film nothing": 1,
+  "film poster": 2,
+  "poster fix: film nothing": 6,
+  "poster fix: show nothing": 24,
   "show kept (recheck found only a key)": 1,
-  "show key": 5,
-  "show nothing": 3,
-  "show photo": 1,
-  "show poster": 5,
-  "show replacement held for review": 35
+  "show key": 20,
+  "show nothing": 2,
+  "show poster": 14,
+  "show replaced on recheck": 3,
+  "show replacement held for review": 12
  },
  "missing": {
   "films": {
@@ -273,9 +268,8 @@
    "rodopi-film-fest-2026-petra-keli-deystvay-sega": "no image: the generated art shows",
    "rodopi-film-fest-2026-prah-ot-zvezdite": "no image: the generated art shows",
    "rodopi-film-fest-2026-vsashtnost-ne-iskah-da-ostana-dalgo-hr": "no image: the generated art shows",
-   "taxi-za-raya-2": "no image: the generated art shows",
-   "tya": "no image: the generated art shows",
-   "velopohodat-kam-cop30": "no image: the generated art shows"
+   "svetetsat-svetkavitsa": "no image: the generated art shows",
+   "taxi-za-raya-2": "no image: the generated art shows"
   },
   "opera": {
    "medeya-2": "unverified: no record of the page this file came from"
@@ -286,6 +280,7 @@
    "bai-ganyo": "unverified: no record of the page this file came from",
    "brak-po-italianski": "unverified: no record of the page this file came from",
    "buratino-2": "unverified: no record of the page this file came from",
+   "da-piem-chay-ili-da-se-obesim-komediya-v-2-deystviya": "no image: the generated art shows",
    "danceperimental-your-story-moves-us-na-angliyski-ezik": "unverified: no record of the page this file came from",
    "dekameron-lyubov-i-smart-po-bokacho": "unverified: no record of the page this file came from",
    "dokato-chakame-godo": "unverified: no record of the page this file came from",
@@ -307,47 +302,47 @@
    "razdelyam-dvoyki-po-domovete": "unverified: no record of the page this file came from",
    "sablechi-se-za-vecherya": "unverified: no record of the page this file came from",
    "spetsialni-povodi": "unverified: no record of the page this file came from",
-   "vanyo-sonya-masha-i-spayk": "no image: the generated art shows"
+   "v-polite-na-vitosha": "unverified: no record of the page this file came from"
   }
  },
  "opera": {
   "how": {
-   "own page: key": 30
+   "own page: key": 34
   },
-  "pct": 96.8,
-  "upcoming": 31,
-  "with": 30
+  "pct": 97.1,
+  "upcoming": 35,
+  "with": 34
  },
  "per_theatre": {
   "artvent": "22/22",
   "atelie313": "10/10",
   "citymark": "8/8",
   "iam": "11/14",
-  "kuklen": "10/10",
-  "mladezhki": "36/45",
+  "kuklen": "24/24",
+  "mladezhki": "35/44",
   "natfiz": "12/13",
   "national": "62/62",
-  "salzaismyah": "44/44",
-  "satira": "43/46",
+  "salzaismyah": "43/43",
+  "satira": "42/45",
   "sfumato": "28/29",
   "sofia-th": "16/16",
-  "tba": "30/35",
-  "th199": "31/32",
-  "toplo": "37/41",
-  "vazrazhdane": "22/22",
+  "tba": "30/36",
+  "th199": "30/31",
+  "toplo": "35/39",
+  "vazrazhdane": "21/21",
   "zad-kanala": "22/22"
  },
  "shows": {
   "how": {
    "TMDB poster": 1,
-   "own page: key": 175,
+   "own page: key": 184,
    "own page: photo": 3,
-   "own page: poster": 265
+   "own page: poster": 263
   },
-  "pct": 94.3,
-  "upcoming": 471,
-  "with": 444
+  "pct": 94.2,
+  "upcoming": 479,
+  "with": 451
  },
- "shows_displayed": 463,
+ "shows_displayed": 471,
  "target": 95.0
 }

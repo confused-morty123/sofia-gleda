@@ -9152,7 +9152,18 @@
   "facts": {
    "duration": "3:00 с един антракт",
    "language": "Изпълнява се на италиански език, с български и английски субтитри",
-   "director": "Уго Де Ана"
+   "director": "Уго Де Ана",
+   "prices_url": "https://www.operasofia.bg/buy-tickets/3677",
+   "prices_read": "2026-12-03",
+   "prices_eur": [
+    "50",
+    "60",
+    "40",
+    "22",
+    "30",
+    "25",
+    "20"
+   ]
   }
  },
  "don-kihot-2": {
@@ -9595,5 +9606,205 @@
    "conductor": "Жорж Димитров",
    "prices": "Цени за възрастен 8 €, дете над една година 8 €."
   }
+ },
+ "v-polite-na-vitosha": {
+  "id": "v-polite-na-vitosha",
+  "title": "В полите на витоша",
+  "titleEn": "",
+  "theatre": "tba",
+  "author": "",
+  "director": "",
+  "cast": "",
+  "genres": [],
+  "g": [
+   "#331B24",
+   "#5F2745"
+  ],
+  "duration": null,
+  "synBg": "",
+  "synEn": "",
+  "source": "tba"
+ },
+ "shtastieto": {
+  "id": "shtastieto",
+  "title": "Щастието",
+  "titleEn": "",
+  "theatre": "tba",
+  "author": "",
+  "director": "",
+  "cast": "",
+  "genres": [],
+  "g": [
+   "#2B1B33",
+   "#50275F"
+  ],
+  "duration": null,
+  "synBg": "",
+  "synEn": "",
+  "source": "tba"
+ },
+ "nebivalitsi-s-bukvi": {
+  "id": "nebivalitsi-s-bukvi",
+  "title": "НЕБИВАЛИЦИ С БУКВИ",
+  "titleEn": "",
+  "theatre": "kuklen",
+  "author": "",
+  "director": "",
+  "cast": "",
+  "genres": [],
+  "g": [
+   "#2A331B",
+   "#4A5F27"
+  ],
+  "duration": null,
+  "synBg": "",
+  "synEn": "",
+  "source": "kuklen"
+ },
+ "svetlinka": {
+  "id": "svetlinka",
+  "title": "СВЕТЛИНКА",
+  "titleEn": "",
+  "theatre": "kuklen",
+  "author": "",
+  "director": "",
+  "cast": "",
+  "genres": [],
+  "g": [
+   "#1B2733",
+   "#27485F"
+  ],
+  "duration": null,
+  "synBg": "",
+  "synEn": "",
+  "source": "kuklen"
+ },
+ "snezhanka-i-sedemte-dzhudzheta-2": {
+  "id": "snezhanka-i-sedemte-dzhudzheta-2",
+  "title": "Снежанка и седемте джуджета",
+  "titleEn": "",
+  "theatre": "kuklen",
+  "author": "",
+  "director": "",
+  "cast": "",
+  "genres": [],
+  "g": [
+   "#331B1B",
+   "#5F2727"
+  ],
+  "duration": null,
+  "synBg": "",
+  "synEn": "",
+  "source": "kuklen"
+ },
+ "da-piem-chay-ili-da-se-obesim-komediya-v-2-deystviya": {
+  "id": "da-piem-chay-ili-da-se-obesim-komediya-v-2-deystviya",
+  "title": "Да пием чай или да се обесим (комедия в 2 действия)",
+  "titleEn": "",
+  "theatre": "satira",
+  "author": "",
+  "director": "",
+  "cast": "",
+  "genres": [],
+  "g": [
+   "#1B3330",
+   "#275F57"
+  ],
+  "duration": null,
+  "synBg": "",
+  "synEn": "",
+  "source": "satira"
+ },
+ "zabranenata-melodiya": {
+  "id": "zabranenata-melodiya",
+  "title": "ЗАБРАНЕНАТА МЕЛОДИЯ",
+  "titleEn": "THE FORBIDDEN MELODY",
+  "theatre": "opera",
+  "author": "",
+  "director": "",
+  "cast": "",
+  "genres": [
+   "Концерт"
+  ],
+  "g": [
+   "#2B1B33",
+   "#50275F"
+  ],
+  "duration": null,
+  "synBg": "",
+  "synEn": "",
+  "source": "opera",
+  "source_id": "1136",
+  "subtitle": "Musica proibita - камерен концерт",
+  "subtitleEn": "Musica proibita - chamber concert"
+ },
+ "novorozhdenie": {
+  "id": "novorozhdenie",
+  "title": "НОВОРОЖДЕНИЕ",
+  "titleEn": "NATIVITY",
+  "theatre": "opera",
+  "author": "",
+  "director": "",
+  "cast": "",
+  "genres": [
+   "Концерт"
+  ],
+  "g": [
+   "#2A331B",
+   "#4A5F27"
+  ],
+  "duration": null,
+  "synBg": "",
+  "synEn": "",
+  "source": "opera",
+  "source_id": "1137",
+  "subtitle": "ТЪРЖЕСТВЕН РОЖДЕСТВЕНСКИ КОНЦЕРТ",
+  "subtitleEn": "SOLEMN CHRISTMAS CONCERT"
+ },
+ "spyashtata-krasavitsa": {
+  "id": "spyashtata-krasavitsa",
+  "title": "СПЯЩАТА КРАСАВИЦА",
+  "titleEn": "THE SLEEPING BEAUTY",
+  "theatre": "opera",
+  "author": "",
+  "director": "",
+  "cast": "",
+  "genres": [
+   "Детски"
+  ],
+  "g": [
+   "#1B331F",
+   "#275F3A"
+  ],
+  "duration": null,
+  "synBg": "",
+  "synEn": "",
+  "source": "opera",
+  "source_id": "1134",
+  "subtitle": "Балет - приказка от Пьотър Илич Чайкoвски / Адаптация за деца",
+  "subtitleEn": "Ballet adapted for children after the music by Pyotr Ilyich Tchaikovsky"
+ },
+ "cherveniyat-velikan-oni": {
+  "id": "cherveniyat-velikan-oni",
+  "title": "ЧЕРВЕНИЯТ ВЕЛИКАН ОНИ",
+  "titleEn": "THE RED GIANT ONI",
+  "theatre": "opera",
+  "author": "",
+  "director": "",
+  "cast": "",
+  "genres": [
+   "Детски"
+  ],
+  "g": [
+   "#332A1B",
+   "#5F4527"
+  ],
+  "duration": null,
+  "synBg": "",
+  "synEn": "",
+  "source": "opera",
+  "source_id": "1135",
+  "subtitle": "Спектакъл за деца /ПРЕМИЕРА/",
+  "subtitleEn": "Performance for children /PREMIERE/"
  }
 }

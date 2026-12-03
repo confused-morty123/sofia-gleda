@@ -1,12 +1,12 @@
-# Synopsis health — 2026-12-02
+# Synopsis health — 2026-12-03
 
 Thin = Bulgarian synopsis shorter than 280 characters (or none).
 
-- Plays: 108 of 471 thin (71 with none); 97 of them link the theatre's own page under the text.
-- Opera (Софийска опера и балет, its own count): 15 of 31 thin (11 with none).
-- Films: 87 of 172 thin (43 with none).
-- Routes: 0 owner override(s) (scripts/synopsis_overrides.json), 329 fill(s) from the plays' own production pages, 81 fill(s) from theatre.art.bg production pages.
-- Own pages read that gave no text: 75 (34 cast / credits / practical lines only; 11 the text is about another listed production; 7 biography / interview / reviews, no description before it; 7 no description paragraph; 5 description under 120 characters; 5 the page's headings do not name the play; 4 reviews / interview only; 2 no description block on the page).
+- Plays: 108 of 479 thin (70 with none); 97 of them link the theatre's own page under the text.
+- Opera (Софийска опера и балет, its own count): 17 of 35 thin (14 with none).
+- Films: 83 of 167 thin (42 with none).
+- Routes: 0 owner override(s) (scripts/synopsis_overrides.json), 327 fill(s) from the plays' own production pages, 93 fill(s) from theatre.art.bg production pages.
+- Own pages read that gave no text: 77 (33 cast / credits / practical lines only; 11 the text is about another listed production; 8 no description paragraph; 7 biography / interview / reviews, no description before it; 5 description under 120 characters; 5 the page's headings do not name the play; 4 no description block on the page; 4 reviews / interview only).
 
 | Theatre | Plays | Thin | None | Own-page link |
 |---|---:|---:|---:|---:|
@@ -14,18 +14,18 @@ Thin = Bulgarian synopsis shorter than 280 characters (or none).
 | Театър „Ателие 313“ | 10 | 4 | 3 | 0 |
 | Артцентър Сити Марк | 8 | 4 | 1 | 4 |
 | I AM Studio | 14 | 4 | 2 | 4 |
-| Столичен куклен театър | 10 | 2 | 2 | 2 |
-| Младежки театър „Николай Бинев“ | 45 | 8 | 2 | 8 |
+| Столичен куклен театър | 24 | 3 | 2 | 3 |
+| Младежки театър „Николай Бинев“ | 44 | 8 | 2 | 8 |
 | Учебен театър на НАТФИЗ „Кръстьо Сарафов“ | 13 | 7 | 6 | 7 |
 | Народен театър „Иван Вазов“ | 62 | 11 | 4 | 11 |
-| Театър „Сълза и смях“ | 44 | 13 | 9 | 13 |
-| Сатиричен театър „Алеко Константинов“ | 46 | 21 | 21 | 21 |
+| Театър „Сълза и смях“ | 43 | 13 | 9 | 13 |
+| Сатиричен театър „Алеко Константинов“ | 45 | 20 | 20 | 20 |
 | Театрална работилница „Сфумато“ | 29 | 6 | 4 | 6 |
 | Театър „София“ | 16 | 3 | 1 | 3 |
-| Театър „Българска армия“ | 35 | 5 | 5 | 2 |
-| Театър 199 „Валентин Стойчев“ | 32 | 7 | 3 | 3 |
-| Топлоцентрала | 41 | 2 | 0 | 2 |
-| Театър „Възраждане“ | 22 | 1 | 1 | 1 |
+| Театър „Българска армия“ | 36 | 5 | 5 | 2 |
+| Театър 199 „Валентин Стойчев“ | 31 | 7 | 3 | 3 |
+| Топлоцентрала | 39 | 2 | 0 | 2 |
+| Театър „Възраждане“ | 21 | 1 | 1 | 1 |
 | МГТ „Зад канала“ | 22 | 7 | 6 | 7 |
 
 ## Thin plays
@@ -55,6 +55,7 @@ Thin = Bulgarian synopsis shorter than 280 characters (or none).
 - `chamokria` (artvent) Чамкория — 0 chars — https://artvent.bg/event/chamokria
 - `chastici-zhena` (national) Частици жена — 219 chars — https://www.nationaltheatre.bg/bg/predstavlenie/chastici-zhena
 - `da-ostanem-samo-priyateli-16` (satira) Да останем само приятели 16+ — 0 chars — https://satirata.bg/profile/da-ostanem-priateli
+- `da-piem-chay-ili-da-se-obesim-komediya-v-2-deystviya` (satira) Да пием чай или да се обесим (комедия в 2 действия) — 0 chars — https://satirata.bg/show/da-piem-chai-ili-da-se-obesim
 - `daskal` (citymark) Даскал — 186 chars — https://theatre.art.bg/даскал_7938_173_20
 - `dekameron-lyubov-i-smart-po-bokacho` (natfiz) Декамерон Любов и Смърт по Бокачо — 0 chars — https://natfiz.bg/event/
 - `diagnoza-krokodil` (salzaismyah) ДИАГНОЗА КРОКОДИЛ — 0 chars — https://www.salzaismyah.bg/site/play/703
@@ -130,32 +131,33 @@ Thin = Bulgarian synopsis shorter than 280 characters (or none).
 - `tom-soyer-i-hak-fin` (satira) Том Сойер и Хък Фин — 0 chars — https://satirata.bg/show/tom-i-huk
 - `tya-spi-gola` (artvent) Тя спи гола — 258 chars — https://artvent.bg/event/tia-spi-gola
 - `vaal` (natfiz) ВААЛ — 0 chars — https://natfiz.bg/event/
-- `vanyo-sonya-masha-i-spayk` (satira) Ваньо, Соня, Маша и Спайк — 0 chars — https://satirata.bg/show/vanio-sonia-masha-i-spaik
 - `vecherya-za-tapaci` (satira) Вечеря за тъпаци — 0 chars — https://satirata.bg/show/vecherya-za-tapatsi
 - `venecianskiyat` (national) Венецианският търговец — 269 chars — https://www.nationaltheatre.bg/bg/predstavlenie/venecianskiyat-trgovec
 - `vrazhalec` (salzaismyah) Вражалец — 216 chars — https://www.salzaismyah.bg/site/play/170
-- `vsichki-obichat-gari` (satira) Всички обичат Гари — 0 chars — https://satirata.bg/show/vsichki-obichat-gari
 - `vsichko-za-zhenite` (satira) Всичко за жените — 0 chars — https://satirata.bg/show/vsichko-za-zhenite
 - `za-grahovoto-zarno-i-edna-printsesa` (kuklen) За граховото зърно и една принцеса — 0 chars — https://sofiapuppet.com/за-граховото-зърно-и-една-принцеса___446
 - `zhenata-pita-chatgpt` (satira) Жената пита ChatGPT — 0 chars — https://satirata.bg/show/zhenata-pita-chatgpt
+- `zlatka-zlatnoto-momiche` (kuklen) Златка, златното момиче — 236 chars — https://sofiapuppet.com/златка-златното-момиче___7782
 
 ## Thin opera productions
 
 - `agripina` (opera) АГРИПИНА — 141 chars — https://www.operasofia.bg/repertoire/1067
 - `ana-karenina` (opera) АНА КАРЕНИНА — 231 chars — https://www.operasofia.bg/repertoire/1106
 - `chervenata-shapchitsa-4` (opera) ЧЕРВЕНАТА ШАПЧИЦА — 0 chars — https://www.operasofia.bg/repertoire/1091
+- `cherveniyat-velikan-oni` (opera) ЧЕРВЕНИЯТ ВЕЛИКАН ОНИ — 0 chars — https://www.operasofia.bg/repertoire/1135
 - `groznoto-patentse` (opera) ГРОЗНОТО ПАТЕНЦЕ — 0 chars — https://www.operasofia.bg/repertoire/1083
 - `groznoto-patentse-2` (opera) ГРОЗНОТО ПАТЕНЦЕ — 0 chars — https://www.operasofia.bg/repertoire/1099
 - `izgubenata-printsesa` (opera) ИЗГУБЕНАТА ПРИНЦЕСА — 0 chars — https://www.operasofia.bg/repertoire/1094
 - `koleden-kontsert-na-italianskata-targovska-kamara` (opera) Коледен концерт на Италианската търговска камара — 0 chars — https://www.operasofia.bg/repertoire/1070
 - `koleden-kontsert-nuti` (opera) КОЛЕДЕН КОНЦЕРТ НУТИ — 0 chars — https://www.operasofia.bg/repertoire/1072
-- `kontsert-gala-rosini-svetlina-stoyanova` (opera) КОНЦЕРТ ГАЛА РОСИНИ – СВЕТЛИНА СТОЯНОВА — 178 chars — https://www.operasofia.bg/repertoire/1069
 - `kontsert-za-bebotsi` (opera) КОНЦЕРТ ЗА БЕБОЦИ — 0 chars — https://www.operasofia.bg/repertoire/1086
 - `mecho-puh` (opera) МЕЧО ПУХ — 177 chars — https://www.operasofia.bg/repertoire/1092
 - `medeya-2` (opera) МЕДЕЯ — 0 chars — https://www.operasofia.bg/repertoire/1112
 - `novogodishen-gala-kontsert` (opera) Новогодишен гала концерт — 0 chars — https://www.operasofia.bg/repertoire/1110
+- `novorozhdenie` (opera) НОВОРОЖДЕНИЕ — 0 chars — https://www.operasofia.bg/repertoire/1137
 - `salon-rosini` (opera) САЛОН РОСИНИ — 0 chars — https://www.operasofia.bg/repertoire/1103
 - `sapernitsi` (opera) СЪПЕРНИЦИ — 0 chars — https://www.operasofia.bg/repertoire/1102
+- `zabranenata-melodiya` (opera) ЗАБРАНЕНАТА МЕЛОДИЯ — 0 chars — https://www.operasofia.bg/repertoire/1136
 
 ## Thin films
 
@@ -178,17 +180,17 @@ Thin = Bulgarian synopsis shorter than 280 characters (or none).
 - `dyun-re-reliyz` Дюн Ре-релийз — 177 chars
 - `dzhumandzhi-bez-granitsi` ДЖУМАНДЖИ: БЕЗ ГРАНИЦИ — 201 chars
 - `ekstremna-kinovecher-nay-dobroto-ot-bansko-film-fest-2026` Екстремна киновечер - най-доброто от Банско филм фест 2026 — 0 chars
-- `estestven-film` Естествен филм — 0 chars
-- `kam-nepoznatata-zemya` Към непознатата земя — 0 chars
+- `gladat` Гладът — 0 chars
 - `kashta-bez-badeshte` Къща без бъдеще — 0 chars
 - `kina-i-yuk-lisitsite-ot-dalechniya-sever` Кина и Юк, лисиците от далечния север — 170 chars
+- `kinoklas-2026` КиноКлас 2026 — 0 chars
 - `koleden-kontsert-na-andre-riyo-2026-let-it-snow` КОЛЕДЕН КОНЦЕРТ НА АНДРЕ РИЙО 2026: LET IT SNOW — 0 chars
 - `kosa` Коса — 105 chars
 - `kotki-v-muzeya-2-sakrovishtata-na-egipet` Котки в музея 2: Съкровищата на Египет — 258 chars
 - `krastnitsite-ot-tokio` Кръстниците от Токио — 109 chars
 - `kratak-film-za-ubiystvoto` Кратък филм за убийството — 0 chars
+- `kuche-v-chekmedzhe` Куче в чекмедже — 260 chars
 - `kucheto-na-zlatyu` Кучето на Златю — 221 chars
-- `kupe-nomer-6` Купе номер 6 — 0 chars
 - `legendi-za-strastta` Легенди за страстта — 101 chars
 - `lyubovta-e-ludost` Любовта е лудост — 274 chars
 - `magiyata-na-gorata` Магията на гората — 272 chars
@@ -200,11 +202,11 @@ Thin = Bulgarian synopsis shorter than 280 characters (or none).
 - `menar-uikend-priroda` МЕНАР уикенд: Природа — 0 chars
 - `minoni` Миньони и чудовища — 61 chars
 - `minotavar` Минотавър — 242 chars
+- `mis-moksi` МИС МОКСИ — 223 chars
 - `naza` НАЗА — 173 chars
 - `nebesa` Небеса — 183 chars
 - `novo-kino-paradizo` Ново кино "Парадизо" — 231 chars
 - `nyama-myasto-za-starite-kucheta` Няма място за старите кучета — 177 chars
-- `odiseya` Одисея — 162 chars
 - `opasni-zemi` Опасни земи — 277 chars
 - `padnali-angeli` Паднали ангели — 260 chars
 - `palestina-36` Палестина 36 — 91 chars
@@ -214,8 +216,6 @@ Thin = Bulgarian synopsis shorter than 280 characters (or none).
 - `perfektno-sinyo` Перфектно синьо — 0 chars
 - `piperlivi-lazhi` Пиперливи лъжи — 0 chars
 - `pochivkata-1` Почивката 1 — 0 chars
-- `pochivkata-2-re-release` Почивката 2 (re-release) — 100 chars
-- `podzemiya-i-kotatsi-da-zhivee-kralyat` Подземия и котаци: Да живее кралят — 171 chars
 - `pol-bouls-i-dzheyn-v-tanzher` Пол Боулс и Джейн в Танжер — 0 chars
 - `polyusi` Полюси — 0 chars
 - `posledniyat-viking` Последният викинг — 119 chars
@@ -230,10 +230,9 @@ Thin = Bulgarian synopsis shorter than 280 characters (or none).
 - `sinelibri-2026-metropolis` СИНЕЛИБРИ 2026 – МЕТРОПОЛИС — 213 chars
 - `sinyo` Синьо — 0 chars
 - `skoti` СКОТИ — 270 chars
-- `sladko-ot-peperudi` Сладко от пеперуди — 0 chars
-- `spaydar-men-nov-nov-den` СПАЙДЪР-МЕН: (НОВ) НОВ ДЕН — 164 chars
 - `spaydar-men-nov-nov-den-re-release` СПАЙДЪР-МЕН: (НОВ) НОВ ДЕН (Re-release) — 164 chars
 - `sradlyo` СРЪДЛЬО — 175 chars
+- `svetetsat-svetkavitsa` СВЕТЕЦЪТ СВЕТКАВИЦА — 0 chars
 - `taxi-za-raya` Таxi за рая — 0 chars
 - `taxi-za-raya-2` TAXI ЗА РАЯ — 0 chars
 - `tri-tsvyata-byalo` Три цвята: Бяло — 139 chars
@@ -245,4 +244,3 @@ Thin = Bulgarian synopsis shorter than 280 characters (or none).
 - `vlastelinat-na-prastenite-dvete-kuli-udalzheno-izdanie` Властелинът на пръстените: Двете кули (удължено издание) — 218 chars
 - `vlastelinat-na-prastenite-zadrugata-na-prastena` Властелинът на пръстените: Задругата на пръстена — 119 chars
 - `vsichki-mazhe-sa-loshi` Всички мъже са лоши — 0 chars
-- `zvyarat` Звярът — 277 chars

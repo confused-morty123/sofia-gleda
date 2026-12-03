@@ -152,6 +152,18 @@
    "src_md5": "d943dc37f821595cf8148723a9e3fbf6",
    "w": 386
   },
+  "gladat": {
+   "checked": "2026-12-03",
+   "h": 500,
+   "how": "og:image",
+   "img": "https://softwareforcinema.com/f/movies/m/7/2c7d337c704cd53c68a98415641ad936.jpeg",
+   "kind": "poster",
+   "md5": "765cd60b8c3f8e2256e5510449845303",
+   "page": "https://domnakinoto.com/gladat-movie7639.html?a=",
+   "path": "posters/film-gladat.jpg",
+   "src_md5": "ebdb9f99534b77f0480bc99eb83847c0",
+   "w": 333
+  },
   "gradat-na-zhivite": {
    "checked": "2026-11-20",
    "h": 2880,
@@ -242,6 +254,18 @@
    "path": "posters/film-kashta-bez-badeshte.jpg",
    "src_md5": "68e0b7df5520a73c63776883b0e2728c",
    "w": 369
+  },
+  "kinoklas-2026": {
+   "checked": "2026-12-03",
+   "h": 500,
+   "how": "og:image",
+   "img": "https://softwareforcinema.com/f/movies/m/7/2d82f7793887dca0b87f96748b1a1174.png",
+   "kind": "poster",
+   "md5": "c9cc05c9bf65d0bdd549e482864ccac6",
+   "page": "https://domnakinoto.com/kinoklas-2026-movie7626.html?a=",
+   "path": "posters/film-kinoklas-2026.png",
+   "src_md5": "d388cf8e80459fffc18711464645c5e1",
+   "w": 400
   },
   "kodat-na-balgarite": {
    "checked": "2026-11-04",
@@ -760,7 +784,7 @@
    ]
   },
   "film:polyusi": {
-   "last": "2026-12-02",
+   "last": "2026-12-03",
    "tried": [
     "https://domnakinoto.com/polyusi-movie7436.html?a="
    ],
@@ -785,7 +809,7 @@
    ]
   },
   "film:rodopi-film-fest-2026-betina": {
-   "last": "2026-12-02",
+   "last": "2026-12-03",
    "tried": [
     "https://vlaikovacinema.com/screening/%d1%80%d0%be%d0%b4%d0%be%d0%bf%d0%b8-%d1%84%d0%b8%d0%bb%d0%bc-%d1%84%d0%b5%d1%81%d1%82-2026-%d0%b1%d0%b5%d1%82%d0%b8%d0%bd%d0%b0/"
    ],
@@ -794,7 +818,7 @@
    ]
   },
   "film:rodopi-film-fest-2026-petra-keli-deystvay-sega": {
-   "last": "2026-12-02",
+   "last": "2026-12-03",
    "tried": [
     "https://vlaikovacinema.com/screening/%d1%80%d0%be%d0%b4%d0%be%d0%bf%d0%b8-%d1%84%d0%b8%d0%bb%d0%bc-%d1%84%d0%b5%d1%81%d1%82-2026-%d0%bf%d0%b5%d1%82%d1%80%d0%b0-%d0%ba%d0%b5%d0%bb%d0%b8-%d0%b4%d0%b5%d0%b9%d1%81%d1%82%d0%b2%d0%b0%d0%b9/"
    ],
@@ -803,7 +827,7 @@
    ]
   },
   "film:rodopi-film-fest-2026-prah-ot-zvezdite": {
-   "last": "2026-12-02",
+   "last": "2026-12-03",
    "tried": [
     "https://vlaikovacinema.com/screening/%d1%80%d0%be%d0%b4%d0%be%d0%bf%d0%b8-%d1%84%d0%b8%d0%bb%d0%bc-%d1%84%d0%b5%d1%81%d1%82-2026-%d0%bf%d1%80%d0%b0%d1%85-%d0%be%d1%82-%d0%b7%d0%b2%d0%b5%d0%b7%d0%b4%d0%b8%d1%82%d0%b5/"
    ],
@@ -812,7 +836,7 @@
    ]
   },
   "film:rodopi-film-fest-2026-vsashtnost-ne-iskah-da-ostana-dalgo-hr": {
-   "last": "2026-12-02",
+   "last": "2026-12-03",
    "tried": [
     "https://vlaikovacinema.com/screening/%d1%80%d0%be%d0%b4%d0%be%d0%bf%d0%b8-%d1%84%d0%b8%d0%bb%d0%bc-%d1%84%d0%b5%d1%81%d1%82-2026-%d0%b2%d1%81%d1%8a%d1%89%d0%bd%d0%be%d1%81%d1%82-%d0%bd%d0%b5-%d0%b8%d1%81%d0%ba%d0%b0%d1%85-%d0%b4/"
    ],
@@ -827,8 +851,17 @@
     "embed.urboapp.com is a ticket page, not the title's page"
    ]
   },
+  "film:svetetsat-svetkavitsa": {
+   "last": "2026-12-03",
+   "tried": [
+    "https://vlaikovacinema.com/screening/%d1%81%d0%b2%d0%b5%d1%82%d0%b5%d1%86%d1%8a%d1%82-%d1%81%d0%b2%d0%b5%d1%82%d0%ba%d0%b0%d0%b2%d0%b8%d1%86%d0%b0/"
+   ],
+   "why": [
+    "no usable image on the page"
+   ]
+  },
   "film:taxi-za-raya-2": {
-   "last": "2026-12-02",
+   "last": "2026-12-03",
    "tried": [
     "https://cineland.bg/bg/movie/a-taxi-to-heaven/"
    ],
@@ -910,7 +943,7 @@
    ]
   },
   "show:az-foyerbah": {
-   "last": "2026-12-02",
+   "last": "2026-12-03",
    "tried": [
     "https://theatre.art.bg/x_5097_4_20"
    ],
@@ -919,7 +952,7 @@
    ]
   },
   "show:bai-ganyo": {
-   "last": "2026-12-02",
+   "last": "2026-12-03",
    "tried": [
     "https://theatre.art.bg/x_5509_4_20"
    ],
@@ -945,7 +978,7 @@
    ]
   },
   "show:buratino-2": {
-   "last": "2026-12-02",
+   "last": "2026-12-03",
    "tried": [
     "https://theatre.art.bg/x_7714_4_20"
    ],
@@ -962,8 +995,17 @@
     "page not read: https://www.salzaismyah.bg/site/play/227"
    ]
   },
+  "show:da-piem-chay-ili-da-se-obesim-komediya-v-2-deystviya": {
+   "last": "2026-12-03",
+   "tried": [
+    "https://satirata.bg/show/da-piem-chai-ili-da-se-obesim"
+   ],
+   "why": [
+    "no usable image on the page"
+   ]
+  },
   "show:danceperimental-your-story-moves-us-na-angliyski-ezik": {
-   "last": "2026-12-02",
+   "last": "2026-12-03",
    "tried": [
     "https://toplocentrala.bg/program/performance/danceperimental-define-your-story"
    ],
@@ -972,7 +1014,7 @@
    ]
   },
   "show:dekameron-lyubov-i-smart-po-bokacho": {
-   "last": "2026-12-02",
+   "last": "2026-12-03",
    "tried": [
     "https://natfiz.bg/event/dekameron-lyubov-i-smart-po-bokacho/"
    ],
@@ -990,7 +1032,7 @@
    ]
   },
   "show:dokato-chakame-godo": {
-   "last": "2026-12-02",
+   "last": "2026-12-03",
    "tried": [
     "https://iamstudio.bg/produkt/dokato-chakame-godo/"
    ],
@@ -999,7 +1041,7 @@
    ]
   },
   "show:dokato-chakame-godo-dobrich": {
-   "last": "2026-12-02",
+   "last": "2026-12-03",
    "tried": [
     "https://iamstudio.bg/produkt/dokato-chakame-godo-dobrich/"
    ],
@@ -1008,7 +1050,7 @@
    ]
   },
   "show:dokato-chakame-godo-smolyan": {
-   "last": "2026-12-02",
+   "last": "2026-12-03",
    "tried": [
     "https://iamstudio.bg/produkt/dokato-chakame-godo-smolyan/"
    ],
@@ -1017,7 +1059,7 @@
    ]
   },
   "show:dokato-smartta": {
-   "last": "2026-12-02",
+   "last": "2026-12-03",
    "tried": [
     "https://satirata.bg/show/dokato-smurtta"
    ],
@@ -1026,7 +1068,7 @@
    ]
   },
   "show:ekaterina-karavelova-vik-ot-istoriyata": {
-   "last": "2026-12-02",
+   "last": "2026-12-03",
    "tried": [
     "https://www.tba.art.bg/екатерина-каравелова-вик-от-историята___8076"
    ],
@@ -1035,7 +1077,7 @@
    ]
   },
   "show:gnyav-po-stivan-king": {
-   "last": "2026-12-02",
+   "last": "2026-12-03",
    "tried": [
     "https://www.tba.art.bg/гняв-по-стивън-кинг___8075"
    ],
@@ -1078,7 +1120,7 @@
    ]
   },
   "show:kontsert-na-pim-pam": {
-   "last": "2026-12-02",
+   "last": "2026-12-03",
    "tried": [
     "https://satirata.bg/program"
    ],
@@ -1087,7 +1129,7 @@
    ]
   },
   "show:kotarakat-v-chizmi": {
-   "last": "2026-12-02",
+   "last": "2026-12-03",
    "tried": [
     "https://theatre.art.bg/котаракът-в-чизми_640_8_20"
    ],
@@ -1114,7 +1156,7 @@
    ]
   },
   "show:malkata-rusalka": {
-   "last": "2026-12-02",
+   "last": "2026-12-03",
    "tried": [
     "https://theatre.art.bg/x_7020_4_20"
    ],
@@ -1130,7 +1172,7 @@
    ]
   },
   "show:maystora-i-margarita": {
-   "last": "2026-12-02",
+   "last": "2026-12-03",
    "tried": [
     "https://theatre.art.bg/x_6386_4_20"
    ],
@@ -1139,7 +1181,7 @@
    ]
   },
   "show:medeya-2": {
-   "last": "2026-12-02",
+   "last": "2026-12-03",
    "tried": [
     "https://www.operasofia.bg/repertoire/1112"
    ],
@@ -1157,7 +1199,7 @@
    ]
   },
   "show:otgore-hahaha-impro-otbelyazva-17-godini-ot-parvoto-si-shou-": {
-   "last": "2026-12-02",
+   "last": "2026-12-03",
    "tried": [
     "https://toplocentrala.bg/program/performance/hahaha-otgore"
    ],
@@ -1175,7 +1217,7 @@
    ]
   },
   "show:otmenya-se-chayka-sled-samoubiystvoto": {
-   "last": "2026-12-02",
+   "last": "2026-12-03",
    "tried": [
     "https://toplocentrala.bg/program/performance/chayka-sled-samoubiystvoto"
    ],
@@ -1184,7 +1226,7 @@
    ]
   },
   "show:otmenya-se-prazna-e-stayata-na-udovolstvieto": {
-   "last": "2026-12-02",
+   "last": "2026-12-03",
    "tried": [
     "https://toplocentrala.bg/program/performance/prazna-e-stayata-na-udovolstvieto"
    ],
@@ -1193,7 +1235,7 @@
    ]
   },
   "show:pepelyashka": {
-   "last": "2026-12-02",
+   "last": "2026-12-03",
    "tried": [
     "https://theatre.art.bg/x_6765_4_20"
    ],
@@ -1209,7 +1251,7 @@
    ]
   },
   "show:punctum-atelie-spektakal": {
-   "last": "2026-12-02",
+   "last": "2026-12-03",
    "tried": [
     "http://sfumato.info/punctum-ателие-спектакъл-премиера___8110"
    ],
@@ -1218,7 +1260,7 @@
    ]
   },
   "show:razdelyam-dvoyki-po-domovete": {
-   "last": "2026-12-02",
+   "last": "2026-12-03",
    "tried": [
     "https://theatre.art.bg/x_4099_4_20"
    ],
@@ -1227,7 +1269,7 @@
    ]
   },
   "show:sablechi-se-za-vecherya": {
-   "last": "2026-12-02",
+   "last": "2026-12-03",
    "tried": [
     "https://theatre.art.bg/x_5963_4_20"
    ],
@@ -1236,7 +1278,7 @@
    ]
   },
   "show:spetsialni-povodi": {
-   "last": "2026-12-02",
+   "last": "2026-12-03",
    "tried": [
     "https://theatre.art.bg/x_4673_4_20"
    ],
@@ -1249,6 +1291,15 @@
    "tried": [],
    "why": [
     "no own page linked"
+   ]
+  },
+  "show:v-polite-na-vitosha": {
+   "last": "2026-12-03",
+   "tried": [
+    "https://www.tba.art.bg/в-полите-на-витоша-гостува-дкт-хасково___8114"
+   ],
+   "why": [
+    "no usable image on the page"
    ]
   },
   "show:vanyo-sonya-masha-i-spayk": {
@@ -1338,6 +1389,12 @@
   },
   "https://softwareforcinema.com/f/movies/m/7/29789cee79ae4570f705171ff389ea35.jpeg": {
    "https://domnakinoto.com/magiyata-na-gorata-movie7183.html?a=": "магията на гората"
+  },
+  "https://softwareforcinema.com/f/movies/m/7/2c7d337c704cd53c68a98415641ad936.jpeg": {
+   "https://domnakinoto.com/gladat-movie7639.html?a=": "гладът"
+  },
+  "https://softwareforcinema.com/f/movies/m/7/2d82f7793887dca0b87f96748b1a1174.png": {
+   "https://domnakinoto.com/kinoklas-2026-movie7626.html?a=": "киноклас 2026"
   },
   "https://softwareforcinema.com/f/movies/m/7/3c9263716b2bda62cae4e7b67c7c4a88.jpeg": {
    "https://domnakinoto.com/dyun-chast-parva-movie7435.html?a=": "дюн част първа"
@@ -1566,6 +1623,7 @@
    "https://satirata.bg/show/bushon-za-smiana": "бушон за смяна",
    "https://satirata.bg/show/chovekoiadkata": "човекоядката",
    "https://satirata.bg/show/civilizaciq": "криворазбраната цивилизация",
+   "https://satirata.bg/show/da-piem-chai-ili-da-se-obesim": "да пием чай или да се обесим комедия в 2 действия",
    "https://satirata.bg/show/deniat-n-glarusa": "денят на гларуса",
    "https://satirata.bg/show/dokato-smurtta": "докато смъртта",
    "https://satirata.bg/show/etarvi": "етърви",
@@ -1990,6 +2048,7 @@
    "https://satirata.bg/show/bushon-za-smiana": "бушон за смяна",
    "https://satirata.bg/show/chovekoiadkata": "човекоядката",
    "https://satirata.bg/show/civilizaciq": "криворазбраната цивилизация",
+   "https://satirata.bg/show/da-piem-chai-ili-da-se-obesim": "да пием чай или да се обесим комедия в 2 действия",
    "https://satirata.bg/show/deniat-n-glarusa": "денят на гларуса",
    "https://satirata.bg/show/dokato-smurtta": "докато смъртта",
    "https://satirata.bg/show/etarvi": "етърви",
@@ -3055,6 +3114,7 @@
    "https://satirata.bg/show/tom-i-huk": "том сойер и хък фин"
   },
   "https://storage.googleapis.com/is-satira/images/000/007/621/image/Премиера.jpeg": {
+   "https://satirata.bg/show/da-piem-chai-ili-da-se-obesim": "да пием чай или да се обесим комедия в 2 действия",
    "https://satirata.bg/show/dokato-smurtta": "докато смъртта",
    "https://satirata.bg/show/vanio-sonia-masha-i-spaik": "ваньо соня маша и спайк",
    "https://satirata.bg/show/vsichko-za-zhenite": "всичко за жените"
@@ -3606,6 +3666,9 @@
    "https://theatre.art.bg/храбрият-шивач_79_22_20": "храбрият шивач",
    "https://theatre.art.bg/храбрият-шивач_79_8_20": "храбрият шивач"
   },
+  "https://theatre.peakview.bg/theatre/photos/BIG13577601601za-grahovoto-z (1).jpg": {
+   "https://theatre.art.bg/x_446_10_20": "за граховото зърно и една принцеса"
+  },
   "https://theatre.peakview.bg/theatre/photos/BIG13685338951rep_pics_pic_1324434261.jpg": {
    "https://theatre.art.bg/x_447_10_20": "боризмейко"
   },
@@ -3624,8 +3687,14 @@
   "https://theatre.peakview.bg/theatre/photos/BIG14437749981rep_pics_pic_1323918002.jpg": {
    "https://theatre.art.bg/x_438_10_20": "огнивото"
   },
+  "https://theatre.peakview.bg/theatre/photos/BIG14437762461rep_pics_pic_1323916104.jpg": {
+   "https://theatre.art.bg/x_451_10_20": "принцесите и змеят"
+  },
   "https://theatre.peakview.bg/theatre/photos/BIG14866344461003.jpg": {
    "https://theatre.art.bg/x_3853_10_20": "авеню q"
+  },
+  "https://theatre.peakview.bg/theatre/photos/BIG14938032891LOPATA 03.jpg": {
+   "https://theatre.art.bg/x_4046_10_20": "кофичка с лопатка"
   },
   "https://theatre.peakview.bg/theatre/photos/BIG15133578811Neshto_Damianova_03_web.jpg": {
    "https://theatre.art.bg/x_4229_10_20": "стана нещо необикновено"
@@ -3682,6 +3751,9 @@
   "https://theatre.peakview.bg/theatre/photos/BIG16655705491BIG16172600092DSC06729.jpg": {
    "https://theatre.art.bg/малката-нула_6776_22_20": "малката нула"
   },
+  "https://theatre.peakview.bg/theatre/photos/BIG16693003111SVETLINKA snimka site .jpg": {
+   "https://theatre.art.bg/x_6822_10_20": "светлинка"
+  },
   "https://theatre.peakview.bg/theatre/photos/BIG1670229914120221204-AT909368_Easy-Resize.com.jpg": {
    "https://theatre.art.bg/x_6770_4_20": "дон кихот"
   },
@@ -3690,6 +3762,9 @@
   },
   "https://theatre.peakview.bg/theatre/photos/BIG16756130961321641461_1368890856982796_603446972320745381_n.jpg": {
    "https://theatre.art.bg/x_6893_4_20": "арт"
+  },
+  "https://theatre.peakview.bg/theatre/photos/BIG16766467021330519031_553846070175984_719335618829058953_n.jpg": {
+   "https://theatre.art.bg/x_6914_10_20": "мюзикълът спондж боб"
   },
   "https://theatre.peakview.bg/theatre/photos/BIG16798326831_VN_0940_Easy-Resize.com.jpg": {
    "https://theatre.art.bg/x_6915_4_20": "граф монте кристо"
@@ -3721,11 +3796,17 @@
   "https://theatre.peakview.bg/theatre/photos/BIG17098985222111.jpg": {
    "https://theatre.art.bg/x_7403_4_20": "храбрият оловен войник"
   },
+  "https://theatre.peakview.bg/theatre/photos/BIG17122442401MIL_1140.jpg": {
+   "https://theatre.art.bg/x_7430_10_20": "снежанка и седемте джуджета"
+  },
   "https://theatre.peakview.bg/theatre/photos/BIG17153405161Plakat_D_T malak.jpg": {
    "https://theatre.art.bg/принцесата-и-свинарят_7324_173_20": "принцесата и свинарят"
   },
   "https://theatre.peakview.bg/theatre/photos/BIG17156820091424580211_876449194522331_4880431864704759754_n.jpg": {
    "https://theatre.art.bg/x_5381_4_20": "ромео и жулиета"
+  },
+  "https://theatre.peakview.bg/theatre/photos/BIG17199147671BUKVI.jpg": {
+   "https://theatre.art.bg/x_7573_10_20": "небивалици с букви"
   },
   "https://theatre.peakview.bg/theatre/photos/BIG172212106111424425_616333365090827_1886696273_n.jpg": {
    "https://theatre.art.bg/неродена-мома_7583_22_20": "неродена мома"
@@ -3757,6 +3838,9 @@
   "https://theatre.peakview.bg/theatre/photos/BIG17341242931DSC03741.jpg": {
    "https://theatre.art.bg/морето-след-теб_7699_8_20": "морето след теб"
   },
+  "https://theatre.peakview.bg/theatre/photos/BIG17371173591drakonche sajttttt.jpg": {
+   "https://theatre.art.bg/x_7674_10_20": "дракончето с теменужени очи"
+  },
   "https://theatre.peakview.bg/theatre/photos/BIG17388430712_VN_1239-min.jpg": {
    "https://theatre.art.bg/x_7708_4_20": "трамвай желание"
   },
@@ -3768,6 +3852,9 @@
   },
   "https://theatre.peakview.bg/theatre/photos/BIG17435044931Ivanov_Cast2_Damianova_25_web.jpg": {
    "https://theatre.art.bg/x_3625_4_20": "иванов"
+  },
+  "https://theatre.peakview.bg/theatre/photos/BIG17436834091487881228_1219784123490939_477441199242770342_n.jpg": {
+   "https://theatre.art.bg/x_7761_10_20": "точка"
   },
   "https://theatre.peakview.bg/theatre/photos/BIG17458271122s2.jpeg": {
    "https://theatre.art.bg/x_7749_4_20": "сън в лятна нощ"
@@ -3838,6 +3925,9 @@
   "https://theatre.peakview.bg/theatre/photos/BIG17875673561frank small.JPG": {
    "https://theatre.art.bg/x_8028_10_20": "франкенщайн"
   },
+  "https://theatre.peakview.bg/theatre/photos/BIG178818239214.JPG": {
+   "https://theatre.art.bg/x_8058_10_20": "ането"
+  },
   "https://theatre.peakview.bg/theatre/photos/BIG17888788281NIKOJ poster.jpg": {
    "https://theatre.art.bg/никой_8069_173_20": "никой"
   },
@@ -3858,6 +3948,9 @@
   },
   "https://theatre.peakview.bg/theatre/photos/BIG17919116382Ola Janczak (1).jpg": {
    "https://theatre.art.bg/x_8087_4_20": "clean girl fat festival"
+  },
+  "https://theatre.peakview.bg/theatre/photos/BIG17919217331PRIZEMENA_02.jpg": {
+   "https://theatre.art.bg/приземена_8077_8_20": "приземена"
   },
   "https://theatre.peakview.bg/theatre/photos/BIG1792145396120260416-A9304463_optimized_1000.jpg": {
    "https://theatre.art.bg/x_8089_4_20": "ивановден"
@@ -3969,6 +4062,9 @@
   },
   "https://theatrevazrajdane.bg/wp-content/uploads/2024/02/tri-sestri-plakat-edits.png": {
    "https://theatrevazrajdane.bg/portfolio/%d1%82%d1%80%d0%b8-%d1%81%d0%b5%d1%81%d1%82%d1%80%d0%b8/": "три сестри"
+  },
+  "https://theatrevazrajdane.bg/wp-content/uploads/2024/02/za-edno-iavlenie-ot-elektrichestvoto-plakat-new.png": {
+   "https://theatrevazrajdane.bg/portfolio/%d0%b7%d0%b0-%d0%b5%d0%b4%d0%bd%d0%be-%d1%8f%d0%b2%d0%bb%d0%b5%d0%bd%d0%b8%d0%b5-%d0%be%d1%82-%d0%b5%d0%bb%d0%b5%d0%ba%d1%82%d1%80%d0%b8%d1%87%d0%b5%d1%81%d1%82%d0%b2%d0%be%d1%82%d0%be/": "за едно явление от електричеството"
   },
   "https://theatrevazrajdane.bg/wp-content/uploads/2024/05/ubiistvena-komedia-web-new-1-scaled.jpg": {
    "https://theatrevazrajdane.bg/portfolio/%d1%83%d0%b1%d0%b8%d0%b9%d1%81%d1%82%d0%b2%d0%b5%d0%bd%d0%b0-%d0%ba%d0%be%d0%bc%d0%b5%d0%b4%d0%b8%d1%8f/": "убийствена комедия"
@@ -4176,6 +4272,9 @@
   },
   "https://toplocentrala.bg/attachments/Event/553/main/WtbGH8bofEqFJUznGctLvAnrCjUtUMdhV4DhxtQ8_thumb-detail.jpg": {
    "https://toplocentrala.bg/program/performance/premier-prima-facie": "prima facie"
+  },
+  "https://toplocentrala.bg/attachments/Event/563/main/INCORRECTIVE-WOMAN-Programa-002_thumb-detail.jpg": {
+   "https://toplocentrala.bg/program/performance/anna-nepopravimata": "анна непоправимата"
   },
   "https://toplocentrala.bg/attachments/Event/668/main/AjvarIliLjutenkaEventCover-02_2_thumb-detail.png": {
    "https://toplocentrala.bg/program/performance/aivar-or-lyutenitsa": "айвар или лютеница"
@@ -4711,6 +4810,13 @@
    "md5": "dfa8b45876ffc289ae79b91ff2791ff7",
    "page": "https://theatre.art.bg/x_8058_10_20",
    "path": "posters/aneto.jpg",
+   "pending": {
+    "img": "https://theatre.peakview.bg/theatre/photos/BIG178818239214.JPG",
+    "kind": "key",
+    "md5": "0d0c906832d63621f4a4f495afc325a6",
+    "on": "2026-12-03",
+    "page": "https://theatre.art.bg/x_8058_10_20"
+   },
    "w": 800
   },
   "anna-nepopravimata": {
@@ -4722,6 +4828,13 @@
    "md5": "9e5c536b3d5a8b62ef2f37a0b447069f",
    "page": "https://toplocentrala.bg/program/performance/anna-nepopravimata",
    "path": "posters/anna-nepopravimata.jpg",
+   "pending": {
+    "img": "https://toplocentrala.bg/attachments/Event/563/main/INCORRECTIVE-WOMAN-Programa-002_thumb-detail.jpg",
+    "kind": "key",
+    "md5": "637e5751ae4c14d21b20fe3ed9e509d1",
+    "on": "2026-12-03",
+    "page": "https://toplocentrala.bg/program/performance/anna-nepopravimata"
+   },
    "w": 970
   },
   "antitaga": {
@@ -5553,6 +5666,18 @@
    "src_md5": "85a286bfa7a778569d4352788a6b9870",
    "w": 1783
   },
+  "cherveniyat-velikan-oni": {
+   "checked": "2026-12-03",
+   "h": 712,
+   "how": "the theatre's poster slot",
+   "img": "https://operasofia.bg/uploads/events/1135.jpg?_=1796224208",
+   "kind": "key",
+   "md5": "01e9476af95ee710644ec72ad72789ec",
+   "page": "https://www.operasofia.bg/repertoire/1135",
+   "path": "posters/cherveniyat-velikan-oni.jpg",
+   "src_md5": "6d287d4dbd676478f5f7d59d7a764d2c",
+   "w": 1440
+  },
   "chest": {
    "checked": "2026-11-29",
    "h": 1024,
@@ -5942,6 +6067,13 @@
    "md5": "6e69a49249ea421bd7229581092a4a8d",
    "page": "https://theatre.art.bg/x_7674_10_20",
    "path": "posters/drakoncheto.jpg",
+   "pending": {
+    "img": "https://theatre.peakview.bg/theatre/photos/BIG17371173591drakonche sajttttt.jpg",
+    "kind": "key",
+    "md5": "560f30fac9a18a1b3daebc2e5766b201",
+    "on": "2026-12-03",
+    "page": "https://theatre.art.bg/x_7674_10_20"
+   },
    "w": 800
   },
   "drug-chovek": {
@@ -6326,7 +6458,7 @@
    "w": 220
   },
   "frankenshtayn": {
-   "checked": "2026-11-04",
+   "checked": "2026-12-03",
    "h": 533,
    "how": "og:image",
    "img": "https://theatre.peakview.bg/theatre/photos/BIG17875673561frank small.JPG",
@@ -6334,13 +6466,7 @@
    "md5": "e2320e6ad69659cd81edfd4a73ff285a",
    "page": "https://theatre.art.bg/x_8028_10_20",
    "path": "posters/frankenshtayn.jpg",
-   "pending": {
-    "img": "https://theatre.peakview.bg/theatre/photos/BIG17875673561frank small.JPG",
-    "kind": "key",
-    "md5": "f307535d79f5dfd5f0ee135dcbc67fd5",
-    "on": "2026-11-20",
-    "page": "https://theatre.art.bg/x_8028_10_20"
-   },
+   "src_md5": "f307535d79f5dfd5f0ee135dcbc67fd5",
    "w": 800
   },
   "gala-vecher-na-nositelite-na-nagradi-za-klasicheski-i-savrem": {
@@ -7475,6 +7601,13 @@
    "md5": "94aebcb5e16f89d732ca0ea668fcd161",
    "page": "https://theatre.art.bg/x_4046_10_20",
    "path": "posters/kofichka-s-lopatka.jpg",
+   "pending": {
+    "img": "https://theatre.peakview.bg/theatre/photos/BIG14938032891LOPATA 03.jpg",
+    "kind": "key",
+    "md5": "fb3a01a41826d1daf256281fc037f736",
+    "on": "2026-12-03",
+    "page": "https://theatre.art.bg/x_4046_10_20"
+   },
    "w": 800
   },
   "kogato-gram-udari": {
@@ -8594,6 +8727,13 @@
    "md5": "6b3ed62abf5e1369f2162d01bfb20be1",
    "page": "https://theatre.art.bg/x_6914_10_20",
    "path": "posters/myuzikalat-spondzh-bob.jpg",
+   "pending": {
+    "img": "https://theatre.peakview.bg/theatre/photos/BIG16766467021330519031_553846070175984_719335618829058953_n.jpg",
+    "kind": "key",
+    "md5": "da69a73a59235179524c11633d8c1abb",
+    "on": "2026-12-03",
+    "page": "https://theatre.art.bg/x_6914_10_20"
+   },
    "w": 800
   },
   "nablyudatelite-hipoteza-za-otvadnoto": {
@@ -8678,6 +8818,18 @@
    "path": "posters/ne-zalagai-na-anglicanite.jpg",
    "src_md5": "748276eade7a0342c6d8b9e29dbf7df9",
    "w": 1920
+  },
+  "nebivalitsi-s-bukvi": {
+   "checked": "2026-12-03",
+   "h": 533,
+   "how": "og:image",
+   "img": "https://theatre.peakview.bg/theatre/photos/BIG17199147671BUKVI.jpg",
+   "kind": "key",
+   "md5": "87a364ce6a0b613fa8bfaca4282476b6",
+   "page": "https://theatre.art.bg/x_7573_10_20",
+   "path": "posters/nebivalitsi-s-bukvi.jpg",
+   "src_md5": "f172579d052df49da180d3722f60a05a",
+   "w": 800
   },
   "nechovek": {
    "checked": "2026-11-04",
@@ -8997,6 +9149,18 @@
    "page": "https://www.operasofia.bg/repertoire/1110",
    "path": "posters/novogodishen-gala-kontsert.jpg",
    "src_md5": "57ef1a11418881560fadfe7dcf53e305",
+   "w": 1920
+  },
+  "novorozhdenie": {
+   "checked": "2026-12-03",
+   "h": 950,
+   "how": "the theatre's poster slot",
+   "img": "https://operasofia.bg/uploads/events/1137.jpg?_=1796303407",
+   "kind": "key",
+   "md5": "61e6bcd8ed3889a4c490569a99143250",
+   "page": "https://www.operasofia.bg/repertoire/1137",
+   "path": "posters/novorozhdenie.jpg",
+   "src_md5": "e7a1537c9d04bc3294ec68d97d2d907e",
    "w": 1920
   },
   "nozhica-trepach": {
@@ -9928,7 +10092,7 @@
    "w": 800
   },
   "pretsakani": {
-   "checked": "2026-11-04",
+   "checked": "2026-12-03",
    "h": 864,
    "how": "JSON-LD image",
    "img": "https://www.salzaismyah.bg/uploads/events_image/ce344e0cf458031a8ef57eefb8d14496.jpg",
@@ -9936,13 +10100,7 @@
    "md5": "fd7bea33a06876fec11d8d1a388557d8",
    "page": "https://www.salzaismyah.bg/site/play/621",
    "path": "posters/pretsakani.jpg",
-   "pending": {
-    "img": "https://www.salzaismyah.bg/uploads/events_image/ce344e0cf458031a8ef57eefb8d14496.jpg",
-    "kind": "poster",
-    "md5": "1f55234375e4f8e8895ce72448442947",
-    "on": "2026-11-30",
-    "page": "https://www.salzaismyah.bg/site/play/621"
-   },
+   "src_md5": "1f55234375e4f8e8895ce72448442947",
    "w": 600
   },
   "pri-zakriti-vrati": {
@@ -9982,7 +10140,7 @@
    "w": 968
   },
   "prikazki-ot-minalo-svarshenite-vremena": {
-   "checked": "2026-11-04",
+   "checked": "2026-12-03",
    "h": 534,
    "how": "og:image",
    "img": "https://theatre.peakview.bg/theatre/photos/BIG16317811971_VN_8775.jpg",
@@ -9990,17 +10148,11 @@
    "md5": "938d654f8cebe37bd0d9e824ba79755e",
    "page": "https://theatre.art.bg/x_6298_4_20",
    "path": "posters/prikazki-ot-minalo-svarshenite-vremena.jpg",
-   "pending": {
-    "img": "https://theatre.peakview.bg/theatre/photos/BIG16317811971_VN_8775.jpg",
-    "kind": "key",
-    "md5": "597561e92ffd927bb4a1149e6bfe4f8c",
-    "on": "2026-11-30",
-    "page": "https://theatre.art.bg/x_6298_4_20"
-   },
+   "src_md5": "597561e92ffd927bb4a1149e6bfe4f8c",
    "w": 800
   },
   "priklyucheniya-v-tarsene-na-vaobrazhenieto": {
-   "checked": "2026-11-04",
+   "checked": "2026-12-03",
    "h": 849,
    "how": "JSON-LD image",
    "img": "https://www.salzaismyah.bg/uploads/events_image/fe2bbf24f678116d38ea132ffa1d7d7c.jpg",
@@ -10008,13 +10160,7 @@
    "md5": "57294adc7b8e1a569093ab046a03e499",
    "page": "https://www.salzaismyah.bg/site/play/675",
    "path": "posters/priklyucheniya-v-tarsene-na-vaobrazhenieto.jpg",
-   "pending": {
-    "img": "https://www.salzaismyah.bg/uploads/events_image/fe2bbf24f678116d38ea132ffa1d7d7c.jpg",
-    "kind": "poster",
-    "md5": "418085faf00fbb1c4c85d2758329a8ac",
-    "on": "2026-11-30",
-    "page": "https://www.salzaismyah.bg/site/play/675"
-   },
+   "src_md5": "418085faf00fbb1c4c85d2758329a8ac",
    "w": 600
   },
   "priklyucheniyata-na-dobriya-voynik-shvey": {
@@ -10029,7 +10175,7 @@
    "w": 800
   },
   "prima-facie": {
-   "checked": "2026-11-04",
+   "checked": "2026-12-03",
    "h": 550,
    "how": "og:image",
    "img": "https://toplocentrala.bg/attachments/Event/553/main/WtbGH8bofEqFJUznGctLvAnrCjUtUMdhV4DhxtQ8_thumb-detail.jpg",
@@ -10037,17 +10183,11 @@
    "md5": "15d64dd90eefc26bf9e1d0cbcc012158",
    "page": "https://toplocentrala.bg/program/performance/premier-prima-facie",
    "path": "posters/prima-facie.jpg",
-   "pending": {
-    "img": "https://toplocentrala.bg/attachments/Event/553/main/WtbGH8bofEqFJUznGctLvAnrCjUtUMdhV4DhxtQ8_thumb-detail.jpg",
-    "kind": "key",
-    "md5": "fe96b0f1b6ed55ef487b211270a20d83",
-    "on": "2026-11-30",
-    "page": "https://toplocentrala.bg/program/performance/premier-prima-facie"
-   },
+   "src_md5": "fe96b0f1b6ed55ef487b211270a20d83",
    "w": 970
   },
   "primadoni": {
-   "checked": "2026-11-04",
+   "checked": "2026-12-03",
    "h": 1409,
    "how": "og:image",
    "img": "https://storage.googleapis.com/is-satira/images/000/007/507/image/примадони оразмерен.jpg",
@@ -10055,13 +10195,7 @@
    "md5": "60824cbf202728da109a0c3844c6b41a",
    "page": "https://satirata.bg/show/primadoni",
    "path": "posters/primadoni.jpg",
-   "pending": {
-    "img": "https://storage.googleapis.com/is-satira/images/000/007/507/image/примадони оразмерен.jpg",
-    "kind": "poster",
-    "md5": "167af7bbd3a457cb46781cbb788b8e36",
-    "on": "2026-11-30",
-    "page": "https://satirata.bg/show/primadoni"
-   },
+   "src_md5": "167af7bbd3a457cb46781cbb788b8e36",
    "w": 980
   },
   "printsesata-i-svinaryat": {
@@ -10085,6 +10219,13 @@
    "md5": "ff8bb9e9b284629b1a7ba87ae643f3d6",
    "page": "https://theatre.art.bg/x_451_10_20",
    "path": "posters/printsesite-i-zmeyat.jpg",
+   "pending": {
+    "img": "https://theatre.peakview.bg/theatre/photos/BIG14437762461rep_pics_pic_1323916104.jpg",
+    "kind": "key",
+    "md5": "b27adcf1152e37bad612cd100a2fc8f2",
+    "on": "2026-12-03",
+    "page": "https://theatre.art.bg/x_451_10_20"
+   },
    "w": 800
   },
   "printsesite-i-zmeyat-2": {
@@ -10099,22 +10240,21 @@
    "w": 800
   },
   "priyatno-mi-e-iva": {
-   "checked": "2026-11-04",
-   "h": 533,
+   "checked": "2026-12-03",
+   "h": 1024,
    "how": "og:image",
-   "img": "https://theatre.peakview.bg/theatre/photos/BIG15174830711IMG_2298.jpg",
+   "img": "https://theatre199.org/data/kimo_images/kimo_grid2_image_unit_417/IMG_2347.jpg?f=60537",
    "kind": "key",
-   "md5": "1c85261704e413118e8401c3412699b9",
-   "page": "https://theatre.art.bg/приятно-ми-е-ива!_4312_8_20",
+   "md5": "010d829b4106e79a75ad278bac5ea429",
+   "page": "https://theatre199.org/bg/plays/p/417-priyatno-mi-e-iva",
    "path": "posters/priyatno-mi-e-iva.jpg",
-   "pending": {
-    "img": "https://theatre199.org/data/kimo_images/kimo_grid2_image_unit_417/IMG_2347.jpg?f=60537",
-    "kind": "key",
-    "md5": "1fc39f5fe5c1e00cc4effc8d065022d7",
-    "on": "2026-11-30",
-    "page": "https://theatre199.org/bg/plays/p/417-priyatno-mi-e-iva"
+   "replaced": {
+    "img": "https://theatre.peakview.bg/theatre/photos/BIG15174830711IMG_2298.jpg",
+    "md5": "1c85261704e413118e8401c3412699b9",
+    "on": "2026-12-03"
    },
-   "w": 800
+   "src_md5": "1fc39f5fe5c1e00cc4effc8d065022d7",
+   "w": 1024
   },
   "prizemena": {
    "checked": "2026-11-04",
@@ -10126,16 +10266,16 @@
    "page": "https://theatre199.org/bg/plays/p/654-prizemena-theatre199",
    "path": "posters/prizemena.jpg",
    "pending": {
-    "img": "https://theatre199.org/data/kimo_images/kimo_grid2_image_unit_654/1024.jpg?f=43579",
+    "img": "https://theatre.peakview.bg/theatre/photos/BIG17919217331PRIZEMENA_02.jpg",
     "kind": "key",
-    "md5": "63b9611f54a437fe8708cd5aeb5d8b51",
-    "on": "2026-11-30",
-    "page": "https://theatre199.org/bg/plays/p/654-prizemena-theatre199"
+    "md5": "1386d1cbb54297bef7e60224a960c269",
+    "on": "2026-12-03",
+    "page": "https://theatre.art.bg/приземена_8077_8_20"
    },
    "w": 1024
   },
   "programa-beket-o-shtastlivi-dni-50-to-predstavlenie": {
-   "checked": "2026-11-04",
+   "checked": "2026-12-03",
    "h": 533,
    "how": "the theatre's poster slot",
    "img": "https://theatre.art.bg/img/photos/BIG16697175041316781782_859411438846383_8608499874530413309_n.jpg",
@@ -10143,17 +10283,11 @@
    "md5": "811c3d463e5693f28b2c579927687a62",
    "page": "http://sfumato.info/програма-бекет-о-щастливи-дни-50-то-представление___6775",
    "path": "posters/programa-beket-o-shtastlivi-dni-50-to-predstavlenie.jpg",
-   "pending": {
-    "img": "https://theatre.art.bg/img/photos/BIG16697175041316781782_859411438846383_8608499874530413309_n.jpg",
-    "kind": "key",
-    "md5": "a7c84d2347d3eb20e2203b8aefba353f",
-    "on": "2026-11-30",
-    "page": "http://sfumato.info/програма-бекет-о-щастливи-дни-50-то-представление___6775"
-   },
+   "src_md5": "a7c84d2347d3eb20e2203b8aefba353f",
    "w": 800
   },
   "programa-izgonvaneto-na-besovete-litseto-na-blizhniya": {
-   "checked": "2026-11-04",
+   "checked": "2026-12-03",
    "h": 533,
    "how": "the theatre's poster slot",
    "img": "https://theatre.art.bg/img/photos/BIG17581913155551234590_1361488735486675_8125929102318271555_n.jpg",
@@ -10161,13 +10295,7 @@
    "md5": "f0348656e0d1348864daa1ab486de44e",
    "page": "http://sfumato.info/програма-изгонването-на-бесовете-лицето-на-ближния___4201",
    "path": "posters/programa-izgonvaneto-na-besovete-litseto-na-blizhniya.jpg",
-   "pending": {
-    "img": "https://theatre.art.bg/img/photos/BIG17581913155551234590_1361488735486675_8125929102318271555_n.jpg",
-    "kind": "key",
-    "md5": "f6730695d310f7e5dadee659c41047a4",
-    "on": "2026-11-30",
-    "page": "http://sfumato.info/програма-изгонването-на-бесовете-лицето-на-ближния___4201"
-   },
+   "src_md5": "f6730695d310f7e5dadee659c41047a4",
    "w": 800
   },
   "programa-nezabrava-nostalgichno-divertimento": {
@@ -10207,7 +10335,7 @@
    "w": 800
   },
   "programa-noev-kovcheg-luda-treva": {
-   "checked": "2026-11-04",
+   "checked": "2026-12-03",
    "h": 534,
    "how": "the theatre's poster slot",
    "img": "https://theatre.art.bg/img/photos/BIG15391630111_DSC1349s.jpg",
@@ -10215,17 +10343,11 @@
    "md5": "efb5fede181d2e384c151e9199863cbf",
    "page": "http://sfumato.info/програма-ноев-ковчег-луда-трева___4796",
    "path": "posters/programa-noev-kovcheg-luda-treva.jpg",
-   "pending": {
-    "img": "https://theatre.art.bg/img/photos/BIG15391630111_DSC1349s.jpg",
-    "kind": "key",
-    "md5": "d2ee3607c2430a80c1d5a08114048b70",
-    "on": "2026-11-30",
-    "page": "http://sfumato.info/програма-ноев-ковчег-луда-трева___4796"
-   },
+   "src_md5": "d2ee3607c2430a80c1d5a08114048b70",
    "w": 800
   },
   "provincialni-anekdoti": {
-   "checked": "2026-11-04",
+   "checked": "2026-12-03",
    "h": 1408,
    "how": "og:image",
    "img": "https://storage.googleapis.com/is-satira/images/000/007/258/image/PLAKATI 686-986 mm _PROVINCIALNI ANEKDOTI.jpg",
@@ -10233,17 +10355,11 @@
    "md5": "d349a21037029ccfde6b6dfb0b966157",
    "page": "https://satirata.bg/show/provintsialni-anekdoti",
    "path": "posters/provincialni-anekdoti.jpg",
-   "pending": {
-    "img": "https://storage.googleapis.com/is-satira/images/000/007/258/image/PLAKATI 686-986 mm _PROVINCIALNI ANEKDOTI.jpg",
-    "kind": "poster",
-    "md5": "6a195a1a8d64d977dbc11038142a13ce",
-    "on": "2026-11-30",
-    "page": "https://satirata.bg/show/provintsialni-anekdoti"
-   },
+   "src_md5": "6a195a1a8d64d977dbc11038142a13ce",
    "w": 980
   },
   "pticha-zemya": {
-   "checked": "2026-11-04",
+   "checked": "2026-12-03",
    "h": 550,
    "how": "og:image",
    "img": "https://toplocentrala.bg/attachments/Event/1014/main/pticha-zemya-970-x-550-piksela_thumb-detail.png",
@@ -10251,13 +10367,7 @@
    "md5": "f6efa586b69896fbdfffcf9e4ef2eb4e",
    "page": "https://toplocentrala.bg/program/performance/pticha-zemya",
    "path": "posters/pticha-zemya.jpg",
-   "pending": {
-    "img": "https://toplocentrala.bg/attachments/Event/1014/main/pticha-zemya-970-x-550-piksela_thumb-detail.png",
-    "kind": "key",
-    "md5": "1a695cb95782c3f13338ca0161ed2612",
-    "on": "2026-11-30",
-    "page": "https://toplocentrala.bg/program/performance/pticha-zemya"
-   },
+   "src_md5": "1a695cb95782c3f13338ca0161ed2612",
    "w": 970
   },
   "puh": {
@@ -10340,7 +10450,7 @@
    "w": 1024
   },
   "razhodka-gogol": {
-   "checked": "2026-11-04",
+   "checked": "2026-12-03",
    "h": 310,
    "how": "the theatre's poster slot",
    "img": "https://www.nationaltheatre.bg/storage/shows/214a1c8004f1bd24ea0758bc597ec1878ea.jpg",
@@ -10348,17 +10458,11 @@
    "md5": "062456bda3008817f7c8b26c416500c3",
    "page": "https://www.nationaltheatre.bg/bg/predstavlenie/razkhodka-s-gogol",
    "path": "posters/razhodka-gogol.jpg",
-   "pending": {
-    "img": "https://www.nationaltheatre.bg/storage/shows/214a1c8004f1bd24ea0758bc597ec1878ea.jpg",
-    "kind": "poster",
-    "md5": "52e8b7d32ae811a96dc78346aefc8b9f",
-    "on": "2026-11-30",
-    "page": "https://www.nationaltheatre.bg/bg/predstavlenie/razkhodka-s-gogol"
-   },
+   "src_md5": "52e8b7d32ae811a96dc78346aefc8b9f",
    "w": 220
   },
   "razlichniyat": {
-   "checked": "2026-11-04",
+   "checked": "2026-12-03",
    "h": 310,
    "how": "the theatre's poster slot",
    "img": "https://www.nationaltheatre.bg/storage/shows/30210f8b3a9346b4a28098db8fbb37489d0.jpg",
@@ -10366,17 +10470,11 @@
    "md5": "c69c37e3c8ab3e7b06e784ba5f0a8d4e",
    "page": "https://www.nationaltheatre.bg/bg/predstavlenie/razlichniyat",
    "path": "posters/razlichniyat.jpg",
-   "pending": {
-    "img": "https://www.nationaltheatre.bg/storage/shows/30210f8b3a9346b4a28098db8fbb37489d0.jpg",
-    "kind": "poster",
-    "md5": "326f751da90f3c310e14aea8328964a9",
-    "on": "2026-11-30",
-    "page": "https://www.nationaltheatre.bg/bg/predstavlenie/razlichniyat"
-   },
+   "src_md5": "326f751da90f3c310e14aea8328964a9",
    "w": 220
   },
   "revnost": {
-   "checked": "2026-11-04",
+   "checked": "2026-12-03",
    "h": 857,
    "how": "JSON-LD image",
    "img": "https://www.salzaismyah.bg/uploads/events_image/c5bbfe76de7c13ef28aa8d46d0ac80ba.jpg",
@@ -10384,13 +10482,7 @@
    "md5": "ebe7a0a16700a129b824b81d2f9a105b",
    "page": "https://www.salzaismyah.bg/site/play/495",
    "path": "posters/revnost.jpg",
-   "pending": {
-    "img": "https://www.salzaismyah.bg/uploads/events_image/c5bbfe76de7c13ef28aa8d46d0ac80ba.jpg",
-    "kind": "poster",
-    "md5": "dcad5128a627012e78a55ce1fe7e7834",
-    "on": "2026-11-30",
-    "page": "https://www.salzaismyah.bg/site/play/495"
-   },
+   "src_md5": "dcad5128a627012e78a55ce1fe7e7834",
    "w": 600
   },
   "reynsko-zlato-za-detsa": {
@@ -10417,7 +10509,7 @@
    "w": 800
   },
   "robi-uilyams-beshe-tuk": {
-   "checked": "2026-11-04",
+   "checked": "2026-12-03",
    "h": 1411,
    "how": "og:image",
    "img": "https://storage.googleapis.com/is-satira/images/000/007/558/image/РУ беше тук.jpg",
@@ -10425,13 +10517,7 @@
    "md5": "e5e34dbcca9c41110b869f9bc7ea4093",
    "page": "https://satirata.bg/show/robbie-williams",
    "path": "posters/robi-uilyams-beshe-tuk.jpg",
-   "pending": {
-    "img": "https://storage.googleapis.com/is-satira/images/000/007/558/image/РУ беше тук.jpg",
-    "kind": "poster",
-    "md5": "deb7e2274f9f7334fdf119d252de364c",
-    "on": "2026-11-30",
-    "page": "https://satirata.bg/show/robbie-williams"
-   },
+   "src_md5": "deb7e2274f9f7334fdf119d252de364c",
    "w": 980
   },
   "rodnini-gostuva-dkt-haskovo": {
@@ -10447,25 +10533,24 @@
    "w": 800
   },
   "rogonostsi": {
-   "checked": "2026-11-04",
+   "checked": "2026-12-03",
    "h": 1956,
    "how": "og:image",
    "img": "https://theatrevazrajdane.bg/wp-content/uploads/2024/02/rogonostsi-plakat-web.png",
    "kind": "poster",
-   "md5": "f9c75286cd898dbc56c9627c6f47d0d3",
+   "md5": "f94c123c0665763a5ade8557ea158c45",
    "page": "https://theatrevazrajdane.bg/portfolio/%d1%80%d0%be%d0%b3%d0%be%d0%bd%d0%be%d1%81%d1%86%d0%b8/",
    "path": "posters/rogonostsi.png",
-   "pending": {
+   "replaced": {
     "img": "https://theatrevazrajdane.bg/wp-content/uploads/2024/02/rogonostsi-plakat-web.png",
-    "kind": "poster",
-    "md5": "2cc07be906633145262ae6a07770453a",
-    "on": "2026-11-30",
-    "page": "https://theatrevazrajdane.bg/portfolio/%d1%80%d0%be%d0%b3%d0%be%d0%bd%d0%be%d1%81%d1%86%d0%b8/"
+    "md5": "f9c75286cd898dbc56c9627c6f47d0d3",
+    "on": "2026-12-03"
    },
+   "src_md5": "2cc07be906633145262ae6a07770453a",
    "w": 1362
   },
   "romeo-i-zhulieta": {
-   "checked": "2026-11-04",
+   "checked": "2026-12-03",
    "h": 535,
    "how": "og:image",
    "img": "https://theatre.peakview.bg/theatre/photos/BIG17156820091424580211_876449194522331_4880431864704759754_n.jpg",
@@ -10473,13 +10558,7 @@
    "md5": "b7d72fa0681b8b45c8e6f7f9266ee228",
    "page": "https://theatre.art.bg/x_5381_4_20",
    "path": "posters/romeo-i-zhulieta.jpg",
-   "pending": {
-    "img": "https://theatre.peakview.bg/theatre/photos/BIG17156820091424580211_876449194522331_4880431864704759754_n.jpg",
-    "kind": "key",
-    "md5": "67b2a81dc1fa53f36ca133dc8aa2aaaa",
-    "on": "2026-11-30",
-    "page": "https://theatre.art.bg/x_5381_4_20"
-   },
+   "src_md5": "67b2a81dc1fa53f36ca133dc8aa2aaaa",
    "w": 800
   },
   "rozenkranc": {
@@ -10494,7 +10573,7 @@
    "w": 220
   },
   "rozhdeniyat-den-na-rupart": {
-   "checked": "2026-11-04",
+   "checked": "2026-12-03",
    "h": 418,
    "how": "og:image",
    "img": "https://theatre.peakview.bg/theatre/photos/BIG17268641251Rozhdeniyat den na Rupart.jpeg",
@@ -10502,13 +10581,7 @@
    "md5": "bfeaaaad380fb67e20a8d8b9a879e315",
    "page": "https://theatre.art.bg/x_7647_4_20",
    "path": "posters/rozhdeniyat-den-na-rupart.jpg",
-   "pending": {
-    "img": "https://theatre.peakview.bg/theatre/photos/BIG17268641251Rozhdeniyat den na Rupart.jpeg",
-    "kind": "key",
-    "md5": "92a593d2c375450fc590d08ffa2f6e59",
-    "on": "2026-11-30",
-    "page": "https://theatre.art.bg/x_7647_4_20"
-   },
+   "src_md5": "92a593d2c375450fc590d08ffa2f6e59",
    "w": 800
   },
   "rusalka": {
@@ -10536,7 +10609,7 @@
    "w": 893
   },
   "sabuzhdane-na-martvite": {
-   "checked": "2026-11-04",
+   "checked": "2026-12-03",
    "h": 992,
    "how": "the event page's own picture",
    "img": "https://natfiz.bg/wp-content/uploads/2026/09/SabujdaneMartvite-Plakat-70x100cm.jpg",
@@ -10544,13 +10617,7 @@
    "md5": "e1a4bb5b4e32bcddef69c1bdd98ef6c1",
    "page": "https://natfiz.bg/event/sabuzhdaneto-na-martvite/",
    "path": "posters/sabuzhdane-na-martvite.jpg",
-   "pending": {
-    "img": "https://natfiz.bg/wp-content/uploads/2026/09/SabujdaneMartvite-Plakat-70x100cm.jpg",
-    "kind": "poster",
-    "md5": "e824b572e3041341dbbb037ad3c82c18",
-    "on": "2026-11-30",
-    "page": "https://natfiz.bg/event/sabuzhdaneto-na-martvite/"
-   },
+   "src_md5": "e824b572e3041341dbbb037ad3c82c18",
    "w": 694
   },
   "salon-rosini": {
@@ -10584,7 +10651,7 @@
    "w": 980
   },
   "san-v-lyatna-nosht": {
-   "checked": "2026-11-04",
+   "checked": "2026-12-03",
    "h": 515,
    "how": "og:image",
    "img": "https://theatre.peakview.bg/theatre/photos/BIG17458271122s2.jpeg",
@@ -10592,17 +10659,11 @@
    "md5": "76f2fc04e644f56e2bc0eb8bde19447a",
    "page": "https://theatre.art.bg/x_7749_4_20",
    "path": "posters/san-v-lyatna-nosht.jpg",
-   "pending": {
-    "img": "https://theatre.peakview.bg/theatre/photos/BIG17458271122s2.jpeg",
-    "kind": "key",
-    "md5": "762905c2839350e3fee42a1965d004ca",
-    "on": "2026-11-30",
-    "page": "https://theatre.art.bg/x_7749_4_20"
-   },
+   "src_md5": "762905c2839350e3fee42a1965d004ca",
    "w": 800
   },
   "san-v-zimna-nosht": {
-   "checked": "2026-11-04",
+   "checked": "2026-12-03",
    "h": 992,
    "how": "the theatre's poster slot",
    "img": "https://zadkanala.bg/sites/default/files/IMG_1897.jpeg?itok=0vLTaucq",
@@ -10610,12 +10671,10 @@
    "md5": "6324e5af1d74e0302f7a4fd8031464b0",
    "page": "https://zadkanala.bg/spektakli/syn-v-zimna-nosht",
    "path": "posters/san-v-zimna-nosht.jpg",
-   "pending": {
-    "img": "https://zadkanala.bg/sites/default/files/IMG_1897.jpeg?itok=0vLTaucq",
-    "kind": "poster",
-    "md5": "0bdce74c4c0887d9617fe6d38faca45b",
-    "on": "2026-11-30",
-    "page": "https://zadkanala.bg/spektakli/syn-v-zimna-nosht"
+   "recheck_lesser": {
+    "img": "https://zadkanala.bg/sites/default/files/syn-v-zimna-nosht-thumb.jpg?itok=x9TxBro-",
+    "kind": "key",
+    "on": "2026-12-03"
    },
    "w": 709
   },
@@ -10632,25 +10691,24 @@
    "w": 1782
   },
   "sartseto-na-koleda": {
-   "checked": "2026-11-04",
-   "h": 848,
+   "checked": "2026-12-03",
+   "h": 841,
    "how": "JSON-LD image",
-   "img": "https://www.salzaismyah.bg/uploads/events_image/98de2e5a8d9225d33ccb799ee56788e4.jpg",
+   "img": "https://www.salzaismyah.bg/uploads/events_image/e27b1e17b7aa6ffc68e5bfc87b50536a.jpg",
    "kind": "poster",
-   "md5": "514c31adada63f10692511532df5300e",
+   "md5": "af552e0bbd9ff8fe441d1f24ed7fa891",
    "page": "https://www.salzaismyah.bg/site/play/612",
    "path": "posters/sartseto-na-koleda.jpg",
-   "pending": {
-    "img": "https://www.salzaismyah.bg/uploads/events_image/e27b1e17b7aa6ffc68e5bfc87b50536a.jpg",
-    "kind": "poster",
-    "md5": "d967adff2aea14b5ce89d0266ca1c410",
-    "on": "2026-11-30",
-    "page": "https://www.salzaismyah.bg/site/play/612"
+   "replaced": {
+    "img": "https://www.salzaismyah.bg/uploads/events_image/98de2e5a8d9225d33ccb799ee56788e4.jpg",
+    "md5": "514c31adada63f10692511532df5300e",
+    "on": "2026-12-03"
    },
+   "src_md5": "d967adff2aea14b5ce89d0266ca1c410",
    "w": 600
   },
   "sazvezdiya": {
-   "checked": "2026-11-04",
+   "checked": "2026-12-03",
    "h": 310,
    "how": "the theatre's poster slot",
    "img": "https://www.nationaltheatre.bg/storage/shows/25283225c5692fd71d7bbd6af9fcc8521d4.jpg",
@@ -10658,17 +10716,11 @@
    "md5": "654bd0b81d9b13adfba9cd31fd84e567",
    "page": "https://www.nationaltheatre.bg/bg/predstavlenie/szvezdiya",
    "path": "posters/sazvezdiya.jpg",
-   "pending": {
-    "img": "https://www.nationaltheatre.bg/storage/shows/25283225c5692fd71d7bbd6af9fcc8521d4.jpg",
-    "kind": "poster",
-    "md5": "00c5fe0bb88df7847a469c7b140065d8",
-    "on": "2026-11-30",
-    "page": "https://www.nationaltheatre.bg/bg/predstavlenie/szvezdiya"
-   },
+   "src_md5": "00c5fe0bb88df7847a469c7b140065d8",
    "w": 220
   },
   "sedem-noshti-na-viola-karavelova": {
-   "checked": "2026-11-04",
+   "checked": "2026-12-03",
    "h": 310,
    "how": "the theatre's poster slot",
    "img": "https://www.nationaltheatre.bg/storage/shows/322c0198ffcaefb0cc6d8a0e6e36392c184.jpg",
@@ -10676,17 +10728,11 @@
    "md5": "f4c0dcf236e4954d2c8b14794914590e",
    "page": "https://www.nationaltheatre.bg/bg/predstavlenie/sedem-noshi-na-viola-karavelova",
    "path": "posters/sedem-noshti-na-viola-karavelova.jpg",
-   "pending": {
-    "img": "https://www.nationaltheatre.bg/storage/shows/322c0198ffcaefb0cc6d8a0e6e36392c184.jpg",
-    "kind": "poster",
-    "md5": "b21f54073abb9677ac1999d6f2b2aabd",
-    "on": "2026-11-30",
-    "page": "https://www.nationaltheatre.bg/bg/predstavlenie/sedem-noshi-na-viola-karavelova"
-   },
+   "src_md5": "b21f54073abb9677ac1999d6f2b2aabd",
    "w": 220
   },
   "seks-i-drama": {
-   "checked": "2026-11-04",
+   "checked": "2026-12-03",
    "h": 533,
    "how": "the theatre's poster slot",
    "img": "https://theatre.art.bg/img/photos/BIG16481188635277189069_703229997537232_1221210692343108660_n.jpg",
@@ -10694,13 +10740,7 @@
    "md5": "e3f0e44755ed4c9df1091b99151d46c0",
    "page": "http://sfumato.info/секс-и-драма___6550",
    "path": "posters/seks-i-drama.jpg",
-   "pending": {
-    "img": "https://theatre.art.bg/img/photos/BIG16481188635277189069_703229997537232_1221210692343108660_n.jpg",
-    "kind": "key",
-    "md5": "61d4be0eb24f766bcbc2e8a497fbf949",
-    "on": "2026-11-30",
-    "page": "http://sfumato.info/секс-и-драма___6550"
-   },
+   "src_md5": "61d4be0eb24f766bcbc2e8a497fbf949",
    "w": 800
   },
   "seks-narkotici-rokendrol": {
@@ -10739,7 +10779,7 @@
    "w": 1920
   },
   "shaferki-zavinagi": {
-   "checked": "2026-11-04",
+   "checked": "2026-12-03",
    "h": 1408,
    "how": "og:image",
    "img": "https://storage.googleapis.com/is-satira/images/000/007/264/image/PLAKATI 686-986 mm _SHAFERKI ZA VINAGI_NOVA VIZIQ.jpg",
@@ -10747,13 +10787,7 @@
    "md5": "2a94434a8b305a7692c5f0869e4f150d",
    "page": "https://satirata.bg/show/always-a-bridesmaid",
    "path": "posters/shaferki-zavinagi.jpg",
-   "pending": {
-    "img": "https://storage.googleapis.com/is-satira/images/000/007/264/image/PLAKATI 686-986 mm _SHAFERKI ZA VINAGI_NOVA VIZIQ.jpg",
-    "kind": "poster",
-    "md5": "348ecfd0a790e8df5f06b89832e9b1e8",
-    "on": "2026-11-30",
-    "page": "https://satirata.bg/show/always-a-bridesmaid"
-   },
+   "src_md5": "348ecfd0a790e8df5f06b89832e9b1e8",
    "w": 980
   },
   "sharenata-knizhka-kontsert-za-nay-malkite": {
@@ -11010,6 +11044,18 @@
    "recheck_found_nothing": "2026-12-01",
    "w": 1361
   },
+  "snezhanka-i-sedemte-dzhudzheta-2": {
+   "checked": "2026-12-03",
+   "h": 533,
+   "how": "og:image",
+   "img": "https://theatre.peakview.bg/theatre/photos/BIG17122442401MIL_1140.jpg",
+   "kind": "key",
+   "md5": "e375b4fafc9f12c6013209adc2fb4b0a",
+   "page": "https://theatre.art.bg/x_7430_10_20",
+   "path": "posters/snezhanka-i-sedemte-dzhudzheta-2.jpg",
+   "src_md5": "694621d46e4c7cdaecb18ccc72796bdc",
+   "w": 800
+  },
   "snezhnata-kralitsa": {
    "checked": "2026-11-04",
    "h": 624,
@@ -11087,6 +11133,18 @@
    "path": "posters/spisak-na-vsichki-strahotni-neshta.jpg",
    "recheck_found_nothing": "2026-12-01",
    "w": 1024
+  },
+  "spyashtata-krasavitsa": {
+   "checked": "2026-12-03",
+   "h": 950,
+   "how": "the theatre's poster slot",
+   "img": "https://operasofia.bg/uploads/events/1134.jpg?_=1796223678",
+   "kind": "key",
+   "md5": "7193e9c8a85e96a024abc1af055035e8",
+   "page": "https://www.operasofia.bg/repertoire/1134",
+   "path": "posters/spyashtata-krasavitsa.jpg",
+   "src_md5": "e19194521b2b6e55ac4c11ec7e95b799",
+   "w": 1920
   },
   "ssedite-otgore": {
    "checked": "2026-11-04",
@@ -11201,6 +11259,18 @@
     "page": "https://satirata.bg/show/saints"
    },
    "w": 980
+  },
+  "svetlinka": {
+   "checked": "2026-12-03",
+   "h": 580,
+   "how": "og:image",
+   "img": "https://theatre.peakview.bg/theatre/photos/BIG16693003111SVETLINKA snimka site .jpg",
+   "kind": "key",
+   "md5": "9e6777cb6a34d238e1a00c63ca4c6640",
+   "page": "https://theatre.art.bg/x_6822_10_20",
+   "path": "posters/svetlinka.jpg",
+   "src_md5": "d8551c8083f89e519c6a0c2bcf70d6e3",
+   "w": 800
   },
   "svetulki": {
    "checked": "2026-11-04",
@@ -11540,6 +11610,13 @@
    "md5": "224e2a0d5a68cbc04849edc60f020084",
    "page": "https://theatre.art.bg/x_7761_10_20",
    "path": "posters/tochka.jpg",
+   "pending": {
+    "img": "https://theatre.peakview.bg/theatre/photos/BIG17436834091487881228_1219784123490939_477441199242770342_n.jpg",
+    "kind": "key",
+    "md5": "426e53c0292f6657fda4d4dbc4f4029d",
+    "on": "2026-12-03",
+    "page": "https://theatre.art.bg/x_7761_10_20"
+   },
    "w": 800
   },
   "tom-soyer-i-hak-fin": {
@@ -12332,6 +12409,13 @@
    "md5": "1ae572ace398e66283f6aa776d165a21",
    "page": "https://theatrevazrajdane.bg/portfolio/%d0%b7%d0%b0-%d0%b5%d0%b4%d0%bd%d0%be-%d1%8f%d0%b2%d0%bb%d0%b5%d0%bd%d0%b8%d0%b5-%d0%be%d1%82-%d0%b5%d0%bb%d0%b5%d0%ba%d1%82%d1%80%d0%b8%d1%87%d0%b5%d1%81%d1%82%d0%b2%d0%be%d1%82%d0%be/",
    "path": "posters/za-edno-yavlenie-ot-elektrichestvoto.jpg",
+   "pending": {
+    "img": "https://theatrevazrajdane.bg/wp-content/uploads/2024/02/za-edno-iavlenie-ot-elektrichestvoto-plakat-new.png",
+    "kind": "poster",
+    "md5": "bdca4035762765e877d8da19738da983",
+    "on": "2026-12-03",
+    "page": "https://theatrevazrajdane.bg/portfolio/%d0%b7%d0%b0-%d0%b5%d0%b4%d0%bd%d0%be-%d1%8f%d0%b2%d0%bb%d0%b5%d0%bd%d0%b8%d0%b5-%d0%be%d1%82-%d0%b5%d0%bb%d0%b5%d0%ba%d1%82%d1%80%d0%b8%d1%87%d0%b5%d1%81%d1%82%d0%b2%d0%be%d1%82%d0%be/"
+   },
    "w": 5671
   },
   "za-grahovoto-zarno-i-edna-printsesa": {
@@ -12343,6 +12427,13 @@
    "md5": "f6e3d2502c6cbc4711a1e5cdc3aeaf3e",
    "page": "https://theatre.art.bg/x_446_10_20",
    "path": "posters/za-grahovoto-zarno-i-edna-printsesa.jpg",
+   "pending": {
+    "img": "https://theatre.peakview.bg/theatre/photos/BIG13577601601za-grahovoto-z (1).jpg",
+    "kind": "key",
+    "md5": "c2ca1d7c904215e4a2a96485aea412a6",
+    "on": "2026-12-03",
+    "page": "https://theatre.art.bg/x_446_10_20"
+   },
    "w": 800
   },
   "za-yavleniyata": {
@@ -12354,7 +12445,26 @@
    "md5": "f66e0e1a5f6e9b8586f6d0a42910a34e",
    "page": "http://sfumato.info/за-явленията-и-съществуванията___7645",
    "path": "posters/za-yavleniyata.jpg",
+   "pending": {
+    "img": "https://theatre.art.bg/img/photos/BIG17368356043Messenger_creation_17BBE7DC-725A-4AB6-B01D-AB92FFAB6373.jpeg",
+    "kind": "poster",
+    "md5": "7201253e59d4973892172b736d0d8761",
+    "on": "2026-12-03",
+    "page": "http://sfumato.info/за-явленията-и-съществуванията___7645"
+   },
    "w": 800
+  },
+  "zabranenata-melodiya": {
+   "checked": "2026-12-03",
+   "h": 950,
+   "how": "the theatre's poster slot",
+   "img": "https://operasofia.bg/uploads/events/1136.jpg?_=1796294745",
+   "kind": "key",
+   "md5": "935b70c3858a8c39d750ac938ab98f58",
+   "page": "https://www.operasofia.bg/repertoire/1136",
+   "path": "posters/zabranenata-melodiya.jpg",
+   "src_md5": "046ccf0764a2cef09a60951f4a661bca",
+   "w": 1920
   },
   "zaeshka-dupka": {
    "checked": "2026-11-04",
@@ -12376,6 +12486,13 @@
    "md5": "6b2405335311df67195048c41714c2c0",
    "page": "https://artvent.bg/event/zaklevas-li-se-v-decata",
    "path": "posters/zaklevas-li-se-v-decata.jpg",
+   "pending": {
+    "img": "https://artvent.bg/images/events/LTXzM1xaTFFTFQyUegjOqBvkIUmLKdDf4jRWAdDo.jpg",
+    "kind": "key",
+    "md5": "9162a8f176aeda737b7a0053d2c5249c",
+    "on": "2026-12-03",
+    "page": "https://artvent.bg/event/zaklevas-li-se-v-decata"
+   },
    "w": 1920
   },
   "zapoznay-me-s-vashite": {
@@ -12555,6 +12672,18 @@
    "page": "https://theatre.art.bg/x_7782_10_20",
    "path": "posters/zlatka-zlatnoto-momiche.jpg",
    "w": 800
+  },
+  "zorba-garkat": {
+   "checked": "2026-12-03",
+   "h": 950,
+   "how": "the theatre's poster slot",
+   "img": "https://operasofia.bg/uploads/events/1063.jpg?_=1785309950",
+   "kind": "key",
+   "md5": "102641986deaa9bc49f1b62ae5c7ab82",
+   "page": "https://www.operasofia.bg/repertoire/1063",
+   "path": "posters/zorba-garkat.jpg",
+   "src_md5": "0ce156400a2946933b569296d849ce91",
+   "w": 1920
   }
  }
 }

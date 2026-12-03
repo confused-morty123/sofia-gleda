@@ -5164,21 +5164,6 @@
   "runtime": 90,
   "year": 2026
  },
- "pochivkata-2-re-release": {
-  "id": "pochivkata-2-re-release",
-  "bg": "Почивката 2 (re-release)",
-  "en": "",
-  "genres": [
-   "Комедия"
-  ],
-  "g": [
-   "#332A1B",
-   "#5F4527"
-  ],
-  "source": "cc-sofia",
-  "runtime": 113,
-  "year": 2025
- },
  "asteriks-v-kralstvo-nubiya": {
   "id": "asteriks-v-kralstvo-nubiya",
   "bg": "Астерикс в кралство Нубия",
@@ -5515,23 +5500,6 @@
   "year": 2026,
   "originalTitle": "A TAXI FOR PARADISE"
  },
- "spaydar-men-nov-nov-den": {
-  "id": "spaydar-men-nov-nov-den",
-  "bg": "СПАЙДЪР-МЕН: (НОВ) НОВ ДЕН",
-  "en": "",
-  "genres": [
-   "Екшън",
-   "Приключенски"
-  ],
-  "g": [
-   "#1B3330",
-   "#275F57"
-  ],
-  "source": "cineland",
-  "runtime": 154,
-  "year": 2026,
-  "originalTitle": "SPIDER-MAN: (BRAND NEW) BRAND NEW DAY"
- },
  "shemet": {
   "id": "shemet",
   "bg": "Шемет",
@@ -5820,5 +5788,64 @@
    "#275F57"
   ],
   "source": "odeon"
+ },
+ "royal-ballet-leshnikotroshachkata": {
+  "id": "royal-ballet-leshnikotroshachkata",
+  "bg": "Royal Ballet: Лешникотрошачката",
+  "en": "",
+  "genres": [],
+  "g": [
+   "#331B24",
+   "#5F2745"
+  ],
+  "source": "arena-mega"
+ },
+ "svetetsat-svetkavitsa": {
+  "id": "svetetsat-svetkavitsa",
+  "bg": "СВЕТЕЦЪТ СВЕТКАВИЦА",
+  "en": "",
+  "genres": [],
+  "g": [
+   "#1B3330",
+   "#275F57"
+  ],
+  "source": "vlaikova"
+ },
+ "evropeyski-kinoklasiki-v-kino-vlaykova-momcheto-si-otiva-197": {
+  "id": "evropeyski-kinoklasiki-v-kino-vlaykova-momcheto-si-otiva-197",
+  "bg": "ЕВРОПЕЙСКИ КИНОКЛАСИКИ В КИНО ВЛАЙКОВА: Момчето си отива (1972)",
+  "en": "",
+  "genres": [],
+  "g": [
+   "#331B24",
+   "#5F2745"
+  ],
+  "source": "vlaikova"
+ },
+ "kinoklas-2026": {
+  "id": "kinoklas-2026",
+  "bg": "КиноКлас 2026",
+  "en": "",
+  "genres": [],
+  "g": [
+   "#331B24",
+   "#5F2745"
+  ],
+  "source": "dom-kino",
+  "runtime": 109
+ },
+ "gladat": {
+  "id": "gladat",
+  "bg": "Гладът",
+  "en": "",
+  "genres": [
+   "Хорър"
+  ],
+  "g": [
+   "#1B3330",
+   "#275F57"
+  ],
+  "source": "dom-kino",
+  "runtime": 97
  }
 }

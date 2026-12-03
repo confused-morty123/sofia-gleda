@@ -875,6 +875,27 @@
     "runtime": 113
    }
   },
+  "pochivkata-2-re-release": {
+   "into": "pochivkata-2",
+   "rule": "same-id",
+   "reason": "the same TMDB id tmdb:1779780",
+   "since": "2026-12-03",
+   "record": {
+    "id": "pochivkata-2-re-release",
+    "bg": "Почивката 2 (re-release)",
+    "en": "",
+    "genres": [
+     "Комедия"
+    ],
+    "g": [
+     "#332A1B",
+     "#5F4527"
+    ],
+    "source": "cc-sofia",
+    "runtime": 113,
+    "year": 2025
+   }
+  },
   "pochivkata-povtorenie": {
    "into": "pochivkata-re-release",
    "rule": "same-id",
@@ -944,6 +965,29 @@
      "#4A5F27"
     ],
     "source": "vlaikova"
+   }
+  },
+  "spaydar-men-nov-nov-den": {
+   "into": "spaydar-men-nov-nov-den-re-release",
+   "rule": "prefix",
+   "reason": "'спайдър мен нов нов ден' begins 'спайдър мен нов нов ден re release'; runtime [154]≈[154] min and year 2026",
+   "since": "2026-12-03",
+   "record": {
+    "id": "spaydar-men-nov-nov-den",
+    "bg": "СПАЙДЪР-МЕН: (НОВ) НОВ ДЕН",
+    "en": "",
+    "genres": [
+     "Екшън",
+     "Приключенски"
+    ],
+    "g": [
+     "#1B3330",
+     "#275F57"
+    ],
+    "source": "cineland",
+    "runtime": 154,
+    "year": 2026,
+    "originalTitle": "SPIDER-MAN: (BRAND NEW) BRAND NEW DAY"
    }
   },
   "taksi-za-raya-sinelibri": {
