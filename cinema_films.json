@@ -5667,7 +5667,8 @@
    "#1B3330",
    "#275F57"
   ],
-  "source": "odeon"
+  "source": "odeon",
+  "runtime": 100
  },
  "kucheshki-zab": {
   "id": "kucheshki-zab",
@@ -5847,5 +5848,16 @@
   ],
   "source": "dom-kino",
   "runtime": 97
+ },
+ "yubileen-spektakal-20-godini-tantsova-formatsiya-petlite": {
+  "id": "yubileen-spektakal-20-godini-tantsova-formatsiya-petlite",
+  "bg": "Юбилеен спектакъл – 20 години танцова формация „Петлите“",
+  "en": "",
+  "genres": [],
+  "g": [
+   "#331B1B",
+   "#5F2727"
+  ],
+  "source": "lumiere"
  }
 }

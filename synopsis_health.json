@@ -1,12 +1,12 @@
 {
- "date": "2026-12-03",
+ "date": "2026-12-04",
  "threshold": 280,
  "shows": {
-  "titles": 479,
-  "thin": 108,
-  "empty": 70,
-  "thin_en": 135,
-  "linked": 97,
+  "titles": 471,
+  "thin": 106,
+  "empty": 69,
+  "thin_en": 133,
+  "linked": 96,
   "by_theatre": {
    "artvent": {
     "titles": 22,
@@ -17,10 +17,10 @@
     "name": "Театър ARTVENT"
    },
    "atelie313": {
-    "titles": 10,
-    "thin": 4,
-    "empty": 3,
-    "thin_en": 3,
+    "titles": 9,
+    "thin": 3,
+    "empty": 2,
+    "thin_en": 2,
     "linked": 0,
     "name": "Театър „Ателие 313“"
    },
@@ -33,11 +33,11 @@
     "name": "Артцентър Сити Марк"
    },
    "iam": {
-    "titles": 14,
-    "thin": 4,
+    "titles": 13,
+    "thin": 3,
     "empty": 2,
-    "thin_en": 4,
-    "linked": 4,
+    "thin_en": 3,
+    "linked": 3,
     "name": "I AM Studio"
    },
    "kuklen": {
@@ -65,7 +65,7 @@
     "name": "Учебен театър на НАТФИЗ „Кръстьо Сарафов“"
    },
    "national": {
-    "titles": 62,
+    "titles": 61,
     "thin": 11,
     "empty": 4,
     "thin_en": 20,
@@ -73,7 +73,7 @@
     "name": "Народен театър „Иван Вазов“"
    },
    "salzaismyah": {
-    "titles": 43,
+    "titles": 42,
     "thin": 13,
     "empty": 9,
     "thin_en": 11,
@@ -113,7 +113,7 @@
     "name": "Театър „Българска армия“"
    },
    "th199": {
-    "titles": 31,
+    "titles": 30,
     "thin": 7,
     "empty": 3,
     "thin_en": 11,
@@ -121,7 +121,7 @@
     "name": "Театър 199 „Валентин Стойчев“"
    },
    "toplo": {
-    "titles": 39,
+    "titles": 36,
     "thin": 2,
     "empty": 0,
     "thin_en": 2,
@@ -154,25 +154,25 @@
   "linked": 17
  },
  "films": {
-  "titles": 167,
-  "thin": 83,
-  "empty": 42,
-  "thin_en": 99
+  "titles": 164,
+  "thin": 87,
+  "empty": 44,
+  "thin_en": 97
  },
  "routes": {
   "overrides": 0,
-  "theatre_art_fills": 93,
-  "own_page_fills": 327,
-  "link_to_theatre": 97,
+  "theatre_art_fills": 92,
+  "own_page_fills": 321,
+  "link_to_theatre": 96,
   "own_page_misses": {
-   "cast / credits / practical lines only": 33,
+   "cast / credits / practical lines only": 34,
    "the text is about another listed production": 11,
    "no description paragraph": 8,
    "biography / interview / reviews, no description before it": 7,
-   "description under 120 characters": 5,
-   "the page's headings do not name the play": 5,
+   "description under 120 characters": 6,
    "no description block on the page": 4,
-   "reviews / interview only": 4
+   "reviews / interview only": 4,
+   "the page's headings do not name the play": 3
   }
  }
 }

@@ -1,68 +1,50 @@
 {
  "100-godini-nch-p-beron-kontsert": {
   "first_missing": "2026-12-02",
-  "last_try": "2026-12-03",
+  "last_try": "2026-12-04",
   "link": null,
-  "tries": 2
- },
- "cherveniyat-velikan-oni": {
-  "first_missing": "2026-12-03",
-  "last_try": "2026-12-03",
-  "link": "https://www.operasofia.bg/repertoire/1135",
-  "tries": 1
+  "tries": 3
  },
  "da-piem-chay-ili-da-se-obesim-komediya-v-2-deystviya": {
   "first_missing": "2026-12-03",
-  "last_try": "2026-12-03",
+  "last_try": "2026-12-04",
   "link": "https://satirata.bg/show/da-piem-chai-ili-da-se-obesim",
-  "tries": 1
+  "tries": 2
  },
  "dokato-chakame-godo-dobrich": {
   "first_missing": "2026-11-13",
-  "last_try": "2026-12-03",
+  "last_try": "2026-12-04",
   "link": "https://iamstudio.bg/produkt/dokato-chakame-godo-dobrich/",
-  "tries": 21
+  "tries": 22
  },
  "dokato-chakame-godo-smolyan": {
   "first_missing": "2026-11-13",
-  "last_try": "2026-12-03",
+  "last_try": "2026-12-04",
   "link": "https://iamstudio.bg/produkt/dokato-chakame-godo-smolyan/",
-  "tries": 21
+  "tries": 22
  },
  "dokato-smartta": {
   "first_missing": "2026-11-14",
-  "last_try": "2026-12-03",
+  "last_try": "2026-12-04",
   "link": "https://satirata.bg/show/dokato-smurtta",
-  "tries": 20
+  "tries": 21
  },
  "kontsert-na-pim-pam": {
   "first_missing": "2026-11-13",
-  "last_try": "2026-12-03",
+  "last_try": "2026-12-04",
   "link": "https://satirata.bg/program",
-  "tries": 21
- },
- "novorozhdenie": {
-  "first_missing": "2026-12-03",
-  "last_try": "2026-12-03",
-  "link": "https://www.operasofia.bg/repertoire/1137",
-  "tries": 1
+  "tries": 22
  },
  "predi-da-otletim": {
   "first_missing": "2026-11-28",
-  "last_try": "2026-12-03",
+  "last_try": "2026-12-04",
   "link": null,
-  "tries": 6
+  "tries": 7
  },
  "punctum-atelie-spektakal": {
   "first_missing": "2026-11-28",
-  "last_try": "2026-12-03",
+  "last_try": "2026-12-04",
   "link": "http://sfumato.info/punctum-ателие-спектакъл-премиера___8110",
-  "tries": 6
- },
- "zabranenata-melodiya": {
-  "first_missing": "2026-12-03",
-  "last_try": "2026-12-03",
-  "link": "https://www.operasofia.bg/repertoire/1136",
-  "tries": 1
+  "tries": 7
  }
 }

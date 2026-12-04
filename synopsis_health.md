@@ -1,30 +1,30 @@
-# Synopsis health — 2026-12-03
+# Synopsis health — 2026-12-04
 
 Thin = Bulgarian synopsis shorter than 280 characters (or none).
 
-- Plays: 108 of 479 thin (70 with none); 97 of them link the theatre's own page under the text.
+- Plays: 106 of 471 thin (69 with none); 96 of them link the theatre's own page under the text.
 - Opera (Софийска опера и балет, its own count): 17 of 35 thin (14 with none).
-- Films: 83 of 167 thin (42 with none).
-- Routes: 0 owner override(s) (scripts/synopsis_overrides.json), 327 fill(s) from the plays' own production pages, 93 fill(s) from theatre.art.bg production pages.
-- Own pages read that gave no text: 77 (33 cast / credits / practical lines only; 11 the text is about another listed production; 8 no description paragraph; 7 biography / interview / reviews, no description before it; 5 description under 120 characters; 5 the page's headings do not name the play; 4 no description block on the page; 4 reviews / interview only).
+- Films: 87 of 164 thin (44 with none).
+- Routes: 0 owner override(s) (scripts/synopsis_overrides.json), 321 fill(s) from the plays' own production pages, 92 fill(s) from theatre.art.bg production pages.
+- Own pages read that gave no text: 77 (34 cast / credits / practical lines only; 11 the text is about another listed production; 8 no description paragraph; 7 biography / interview / reviews, no description before it; 6 description under 120 characters; 4 no description block on the page; 4 reviews / interview only; 3 the page's headings do not name the play).
 
 | Theatre | Plays | Thin | None | Own-page link |
 |---|---:|---:|---:|---:|
 | Театър ARTVENT | 22 | 3 | 1 | 3 |
-| Театър „Ателие 313“ | 10 | 4 | 3 | 0 |
+| Театър „Ателие 313“ | 9 | 3 | 2 | 0 |
 | Артцентър Сити Марк | 8 | 4 | 1 | 4 |
-| I AM Studio | 14 | 4 | 2 | 4 |
+| I AM Studio | 13 | 3 | 2 | 3 |
 | Столичен куклен театър | 24 | 3 | 2 | 3 |
 | Младежки театър „Николай Бинев“ | 44 | 8 | 2 | 8 |
 | Учебен театър на НАТФИЗ „Кръстьо Сарафов“ | 13 | 7 | 6 | 7 |
-| Народен театър „Иван Вазов“ | 62 | 11 | 4 | 11 |
-| Театър „Сълза и смях“ | 43 | 13 | 9 | 13 |
+| Народен театър „Иван Вазов“ | 61 | 11 | 4 | 11 |
+| Театър „Сълза и смях“ | 42 | 13 | 9 | 13 |
 | Сатиричен театър „Алеко Константинов“ | 45 | 20 | 20 | 20 |
 | Театрална работилница „Сфумато“ | 29 | 6 | 4 | 6 |
 | Театър „София“ | 16 | 3 | 1 | 3 |
 | Театър „Българска армия“ | 36 | 5 | 5 | 2 |
-| Театър 199 „Валентин Стойчев“ | 31 | 7 | 3 | 3 |
-| Топлоцентрала | 39 | 2 | 0 | 2 |
+| Театър 199 „Валентин Стойчев“ | 30 | 7 | 3 | 3 |
+| Топлоцентрала | 36 | 2 | 0 | 2 |
 | Театър „Възраждане“ | 21 | 1 | 1 | 1 |
 | МГТ „Зад канала“ | 22 | 7 | 6 | 7 |
 
@@ -73,7 +73,6 @@ Thin = Bulgarian synopsis shorter than 280 characters (or none).
 - `hrabriyat-shivach-2` (atelie313) ХРАБРИЯТ ШИВАЧ — 260 chars
 - `igra-na-kotki` (zad-kanala) ИГРА НА КОТКИ — 0 chars — https://zadkanala.bg/spektakli/igra-na-kotki
 - `ilyuziyata-v-braka` (salzaismyah) ИЛЮЗИЯТА В БРАКА — 0 chars — https://www.salzaismyah.bg/site/play/695
-- `ima-li-zhivot-sled-braka-v-klub-moderen-teatar-burgas` (iam) ИМА ЛИ ЖИВОТ СЛЕД БРАКА? в Клуб „Модерен театър“, Бургас — 134 chars — https://iamstudio.bg/produkt/ima-li-jivot-sled-braka/
 - `ima-li-zhivot-sled-braka-v-kyup-klub-blagoevgrad` (iam) ИМА ЛИ ЖИВОТ СЛЕД БРАКА? в КЮП Клуб, Благоевград — 134 chars — https://iamstudio.bg/produkt/ima-li-zhivot-sled-braka-v-kyup-klub-blagoevgrad/
 - `iskam-vashiya-mazh` (satira) Искам вашия мъж — 0 chars — https://satirata.bg/show/iskam-vashia-mazh
 - `ivanovden` (mladezhki) Ивановден — 0 chars — https://mlt.bg/ивановден-–-гостува-дт-„рачо-стоянов“-габрово___8089
@@ -93,7 +92,6 @@ Thin = Bulgarian synopsis shorter than 280 characters (or none).
 - `kotarakat-v-chizmi` (th199) КОТАРАКЪТ В ЧИЗМИ — 0 chars
 - `krivorazbranata-civilizaciya` (satira) Криворазбраната цивилизация — 0 chars — https://satirata.bg/show/civilizaciq
 - `kuche-na-ime-kote` (mladezhki) Куче на име Коте — 242 chars — https://mlt.bg/куче-на-име-коте___8098
-- `l-po-lolita` (atelie313) "L" ПО ЛОЛИТА — 0 chars
 - `malkata-angliya` (national) Малката Англия — 100 chars — https://www.nationaltheatre.bg/bg/predstavlenie/malkata-angliya
 - `mazhat-na-zhena-mi` (salzaismyah) МЪЖЪТ НА ЖЕНА МИ — 0 chars — https://www.salzaismyah.bg/site/play/168
 - `mazhatmievinoven` (satira) #мъжътмиевиновен — 0 chars — https://satirata.bg/show/mazhatmievinoven
@@ -166,10 +164,12 @@ Thin = Bulgarian synopsis shorter than 280 characters (or none).
 - `benzinostantsiya-za-zheni` Бензиностанция за жени — 0 chars
 - `best-of-annecy-2026` BEST OF ANNECY 2026 — 0 chars
 - `bez-stsenariy` Без сценарий — 0 chars
+- `bezsmartniya-i-krasavitsata-2-eleksir-na-zhivota` Безсмъртния и красавицата 2 Елексир на живота — 0 chars
 - `bolni-mozatsi` Болни мозъци — 0 chars
 - `bts-world-tour-arirang-in-jakarta-live-viewing` BTS WORLD TOUR 'ARIRANG' IN JAKARTA: LIVE VIEWING — 0 chars
 - `bunt-za-dvama` Бунт за двама — 0 chars
-- `chunkin-ekspres` Чункин експрес — 0 chars
+- `charli-superkucheto` Чарли Суперкучето — 220 chars
+- `cheburashka` Чебурашка — 0 chars
 - `cs2-pgl-major-singapore-final-na-zhivo` CS2: PGL Major Singapore ФИНАЛ | НА ЖИВО — 0 chars
 - `cvetovete-na-vremeto` Цветовете на времето — 105 chars
 - `da-umresh-za-kauzata` Да умреш за каузата — 0 chars
@@ -180,6 +180,7 @@ Thin = Bulgarian synopsis shorter than 280 characters (or none).
 - `dyun-re-reliyz` Дюн Ре-релийз — 177 chars
 - `dzhumandzhi-bez-granitsi` ДЖУМАНДЖИ: БЕЗ ГРАНИЦИ — 201 chars
 - `ekstremna-kinovecher-nay-dobroto-ot-bansko-film-fest-2026` Екстремна киновечер - най-доброто от Банско филм фест 2026 — 0 chars
+- `film-kontsert-s-bratya-vladigerovi-trio` Филм-концерт с Братя Владигерови Трио — 0 chars
 - `gladat` Гладът — 0 chars
 - `kashta-bez-badeshte` Къща без бъдеще — 0 chars
 - `kina-i-yuk-lisitsite-ot-dalechniya-sever` Кина и Юк, лисиците от далечния север — 170 chars
@@ -215,7 +216,6 @@ Thin = Bulgarian synopsis shorter than 280 characters (or none).
 - `pastir` ПАСТИР — 121 chars
 - `perfektno-sinyo` Перфектно синьо — 0 chars
 - `piperlivi-lazhi` Пиперливи лъжи — 0 chars
-- `pochivkata-1` Почивката 1 — 0 chars
 - `pol-bouls-i-dzheyn-v-tanzher` Пол Боулс и Джейн в Танжер — 0 chars
 - `polyusi` Полюси — 0 chars
 - `posledniyat-viking` Последният викинг — 119 chars
@@ -226,6 +226,7 @@ Thin = Bulgarian synopsis shorter than 280 characters (or none).
 - `rodopi-film-fest-2026-prah-ot-zvezdite` Родопи Филм Фест 2026 – ПРАХ ОТ ЗВЕЗДИТЕ — 0 chars
 - `rodopi-film-fest-2026-vsashtnost-ne-iskah-da-ostana-dalgo-hr` Родопи Филм Фест 2026 – „ВСЪЩНОСТ НЕ ИСКАХ ДА ОСТАНА ДЪЛГО“ & „ХРИСТО В МАШИНАТА НА ВРЕМЕТО-БЕРЛИН 93″ — 0 chars
 - `sedmiyat-pechat` Седмият печат — 33 chars
+- `sentimentalna` Сантиментална стойност — 187 chars
 - `shopen` Шопен — соната в Париж — 58 chars
 - `sinelibri-2026-metropolis` СИНЕЛИБРИ 2026 – МЕТРОПОЛИС — 213 chars
 - `sinyo` Синьо — 0 chars
@@ -244,3 +245,4 @@ Thin = Bulgarian synopsis shorter than 280 characters (or none).
 - `vlastelinat-na-prastenite-dvete-kuli-udalzheno-izdanie` Властелинът на пръстените: Двете кули (удължено издание) — 218 chars
 - `vlastelinat-na-prastenite-zadrugata-na-prastena` Властелинът на пръстените: Задругата на пръстена — 119 chars
 - `vsichki-mazhe-sa-loshi` Всички мъже са лоши — 0 chars
+- `yubileen-spektakal-20-godini-tantsova-formatsiya-petlite` Юбилеен спектакъл – 20 години танцова формация „Петлите“ — 0 chars

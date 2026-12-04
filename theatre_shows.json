@@ -8911,7 +8911,7 @@
   "subtitleEn": "Chamber concert",
   "facts": {
    "prices_url": "https://www.operasofia.bg/buy-tickets/3621",
-   "prices_read": "2026-11-27",
+   "prices_read": "2026-12-04",
    "prices_eur": [
     "15"
    ]
@@ -9782,7 +9782,12 @@
   "source": "opera",
   "source_id": "1134",
   "subtitle": "Балет - приказка от Пьотър Илич Чайкoвски / Адаптация за деца",
-  "subtitleEn": "Ballet adapted for children after the music by Pyotr Ilyich Tchaikovsky"
+  "subtitleEn": "Ballet adapted for children after the music by Pyotr Ilyich Tchaikovsky",
+  "facts": {
+   "duration": "0:50 без антракт",
+   "age": "Подходящо за деца над 3 годишна възраст!",
+   "prices": "Цени за възрастен 8 € , дете над една година 8 €"
+  }
  },
  "cherveniyat-velikan-oni": {
   "id": "cherveniyat-velikan-oni",
