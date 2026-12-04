@@ -25,6 +25,7 @@ Rules:
 import json, os, re, sys, pathlib
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 from csp import json_for_script  # noqa: E402  (a value can never close the <script>)
+import film_identity as FI         # noqa: E402
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 HTML = pathlib.Path(os.environ.get("SOFIA_HTML", ROOT / "index.html"))
@@ -117,6 +118,14 @@ def main():
         fid = entry.get("id")
         if fid not in synth_ids:
             continue                       # seed film — never touch
+        # A card whose title still carries a re-run note ("ДЮН: ЧАСТ ВТОРА
+        # (ПОВТОРЕНИЕ)") takes the title scrape_programs cleaned in
+        # cinema_films.json; FILMS keeps every other title as first inserted.
+        cbg = (cinema.get(fid) or {}).get("bg") or ""
+        if (FI.rerun_marker(entry.get("bg") or "") and cbg and not FI.rerun_marker(cbg)
+                and FI.key(cbg) == FI.key(entry.get("bg") or "")):
+            entry["bg"] = cbg
+            details += 1
         fi = filminfo.get(fid, {})
         genres = fi.get("genres")
         if not entry.get("genres") and genres and isinstance(genres, list):
