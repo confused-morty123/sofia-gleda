@@ -6980,9 +6980,13 @@ def wave_l(browser):
     prelim_theatre_info = page.evaluate(f"""() => {{
         if (typeof PERFORMANCES === 'undefined' || typeof SHOWS === 'undefined') return {{err: 'no data'}};
         const thDates = {{}};
+        /* a theatre of the Театър surface: the opera house's sheet (opTimesHtml) has no
+           preliminary programme (2026-12-04: PERFORMANCES began with an opera row, so the
+           opera house was picked and the theatre sheet's markers were looked for there) */
+        const opHouse = new Set((typeof THEATRES !== 'undefined' ? THEATRES : []).filter(t => t.kind === 'opera').map(t => t.id));
         for (const p of PERFORMANCES) {{
             const show = (typeof SHOWS !== 'undefined' ? SHOWS : []).find(s => s.id === p[0]);
-            if (!show) continue;
+            if (!show || opHouse.has(show.theatre)) continue;
             const tid = show.theatre;
             if (!thDates[tid]) thDates[tid] = new Set();
             thDates[tid].add(p[1]);
@@ -13875,7 +13879,7 @@ def _hf_double_tap(browser, eng):
 HF_GRID_DATES_JS = r"""(w)=>{
   /* for every film and show: the dates the desktop grid can show over all its pages, from the
      sheet's own markup, against the dates of its listings for the shown period */
-  const bad=[],rowBad=[];let films=0,shows=0,multi=0,pagesMax=1,rowsChecked=0;
+  const bad=[],rowBad=[];let films=0,shows=0,multi=0,pagesMax=1,rowsChecked=0,preOnly=0;
   const check=(kind,id,html,expect,pairs,op)=>{
     const d=document.createElement('div');d.innerHTML=html;
     const pages=[...d.querySelectorAll('.p3e-gpage')];
@@ -13914,10 +13918,14 @@ HF_GRID_DATES_JS = r"""(w)=>{
   for(const sh of SHOWS){
     const ps=upcomingPerfs(PERFORMANCES.filter(p=>p[0]===sh.id));
     if(!ps.length||!thById[sh.theatre])continue;
+    /* an opera/ballet show none of whose performances is on sale yet has no grid by design:
+       opTimesHtml lists its dates (.nolist) with the house's "виж повече" link
+       (2026-12-04: НОВОРОЖДЕНИЕ, one performance on 14 Dec, sale "notyet") */
+    if(surfOf(sh)==='opera'&&ps.every(p=>opStatus(p)==='pre')){preOnly++;continue;}
     shows++;
     check('show',sh.id,sheetShow(sh),ps.map(p=>p[1]),ps.map(p=>p[1]+'|'+p[2]),surfOf(sh)==='opera');
   }
-  return {films,shows,multi,pagesMax,bad:bad.slice(0,8),nbad:bad.length,rowsChecked,rowBad:rowBad.slice(0,8),nRowBad:rowBad.length};
+  return {films,shows,preOnly,multi,pagesMax,bad:bad.slice(0,8),nbad:bad.length,rowsChecked,rowBad:rowBad.slice(0,8),nRowBad:rowBad.length};
 }"""
 
 
@@ -13930,7 +13938,7 @@ def _hf_grid_paging(browser, eng):
         ctx, page, errs = _hf_open(browser, w, h, False)
         r = page.evaluate(HF_GRID_DATES_JS, w)
         check(f"hf1_grid_all_dates_{w}", r["nbad"] == 0 and r["films"] > 0,
-              f"{r['films']} films, {r['shows']} shows, {r['multi']} with more than one page (up to {r['pagesMax']}); mismatches={r['nbad']} {r['bad']}")
+              f"{r['films']} films, {r['shows']} shows ({r['preOnly']} opera shows with nothing on sale yet: a list, no grid), {r['multi']} with more than one page (up to {r['pagesMax']}); mismatches={r['nbad']} {r['bad']}")
         check(f"hf1_grid_rows_only_with_times_{w}", r["nRowBad"] == 0 and r["rowsChecked"] > 0,
               f"{r['rowsChecked']} rows over all pages; problems={r['nRowBad']} {r['rowBad']}")
         ctx.close()
@@ -20508,12 +20516,21 @@ def _dm1_timezones(browser, base, eng, far):
 
 
 def _dm1_boundaries(browser, base, eng):
-    """The clock pinned at a month turn (30 Nov 23:30), Boxing Day (26 Dec, the strip rolls into
-    the new year) and New Year's Eve (31 Dec, 1 Jan is this week's day): the period strip and
-    the sheet's picker and grid (rendered for TODAY .. TODAY+20) in Sofia and both far zones."""
+    """The clock pinned at a month turn (the last day of this month, 23:30), Boxing Day (26 Dec,
+    the strip rolls into the new year) and New Year's Eve (31 Dec, 1 Jan is this week's day):
+    the period strip and the sheet's picker and grid (rendered for TODAY .. TODAY+20) in Sofia
+    and both far zones. A clock before the listings' first day cannot be shown (the app reads
+    it as that day), so it is skipped: the month turn was a fixed 30 Nov until 2026-12-04."""
     year = int(CLOCK_TODAY_ISO[:4])
-    clocks = [(f"{year}-11-30", 23, 30), (f"{year}-12-26", 14, 45), (f"{year}-12-31", 14, 45)]
+    t0 = datetime.date.fromisoformat(CLOCK_TODAY_ISO)
+    month_end = (t0.replace(day=28) + datetime.timedelta(days=4)).replace(day=1) - datetime.timedelta(days=1)
+    clocks = [(f"{year}-12-26", 14, 45), (f"{year}-12-31", 14, 45)]
+    if month_end.isoformat() not in [c[0] for c in clocks]:    # in December, New Year's Eve is the month turn
+        clocks.insert(0, (month_end.isoformat(), 23, 30))
     for day, hh, mm in clocks:
+        if day < CLOCK_TODAY_ISO:
+            skip(f"dm1_{eng}_edge_{day[5:]}", f"clock {day} is before the listings' first day {CLOCK_TODAY_ISO}")
+            continue
         clock = _ux_clock(_sofia_epoch_ms(day, hh, mm))
         for tz in ("Europe/Sofia",) + DM1_TZS:
             short = tz.split("/")[-1].lower()
