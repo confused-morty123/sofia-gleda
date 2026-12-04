@@ -33,7 +33,11 @@ Steps (all best-effort; a step that fails leaves the previous data in place):
     8. translate.py                 DeepL English for BG-only synopses/titles -> translations.json
     9. fetch_events.py              festivals / limited runs programata.bg announces -> events.json
    10. fetch_event_posters.py       those events' key art, re-hosted -> posters/ev-*, event_posters.json
-   11. inject_data.py               inline the poster maps, film details and auto events -> index.html
+  10b. hero_pick.py                 the week's hero ("На фокус") per surface: a premiere, a highly
+                                    rated or a seasonal title, rotating every Monday, no repeat
+                                    within 8 weeks -> hero_picks.json (HERO_WEEK, inlined next)
+   11. inject_data.py               inline the poster maps, film details, auto events and the
+                                    week's hero -> index.html
   11b. poster_health.py             TRUE poster coverage (own image), the own pages of the titles
                                     still missing (own_page_posters.py), re-inline -> poster_sources.json,
                                     poster_health.json/.md, build_report.json["poster_health"]
@@ -122,6 +126,7 @@ STEPS = [
     ("translations",    "translate.py",              []),    # auto-translate BG-only syn/titles -> EN cache
     ("events",          "fetch_events.py",           []),    # programata.bg festivals -> events.json (keep-previous)
     ("event posters",   "fetch_event_posters.py",    []),    # their key art -> posters/ev-*, event_posters.json
+    ("hero pick",       "hero_pick.py",              []),    # the week's hero per surface -> hero_picks.json (inlined next)
     ("inline posters",  "inject_data.py",            []),
     ("poster health",   "poster_health.py",          []),    # true coverage; own pages of the titles still missing; re-inlines
     ("poster fix",      "poster_fix.py",             []),    # only under 95 %: diagnosis by cause + deeper fix (poster_fix_needed)

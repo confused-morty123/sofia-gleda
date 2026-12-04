@@ -1946,11 +1946,13 @@ footer .opsrc{display:none; margin:10px 0 0; max-width:80ch}
    A venue with no entry simply shows no price;
    theatre prices are per-performance (PERFORMANCES p[4]) and come from the scraper. */
 const PRICES = {"cc-sofia":"6 €","cc-paradise":"6 €","arena-mega":"9 €","arena-mall":"9 €","cg-ring":"7,50 €","cg-park":"7,50 €","cineland":"8 €","dom-kino":"7,50 €","g8":"5 €","vlaikova":"7 €","odeon":"10 €","arena-serdika":"~9 €"};
-/* Hand-picked hero ("На фокус") for a date range, Sofia dates inclusive (owner, 2026-11-12:
-   the Hunger Games premiere leads the cinema page from next week to the end of the month).
-   It applies only while the film is in the shown period and filters; otherwise the usual
-   ranking decides. Remove an entry once its range has passed. */
-const HERO_PINS = [{"mode":"cinema","id":"igrite-na-glada-izgrevat-v-denya-na-zhatvata","from":"2026-11-16","to":"2026-11-30"}];
+/* Hand-picked hero ("На фокус") for a date range, Sofia dates inclusive: entries like
+   {"mode":"cinema"|"theatre"|"opera","id":"<title id>","from":"YYYY-MM-DD","to":"YYYY-MM-DD"}
+   (2026-11-16..30 was the Hunger Games premiere). A pin wins over the week's automatic
+   pick (HERO_WEEK, scripts/hero_pick.py). It applies only while the title is in the shown
+   period and filters; otherwise the usual ranking decides. Remove an entry once its range
+   has passed. */
+const HERO_PINS = [];
 </script>
 <script>/* SOFIA-APP */
 /* ---- clickjacking guard: a meta CSP cannot send frame-ancestors, so a page that
@@ -3593,24 +3595,37 @@ function emptyState(){
 /* ===================== hero ===================== */
 /* "На фокус" (16 Oct 2026; was "Избрано за теб": there are no profiles, so nothing
    here speaks to the visitor). Among the titles of the shown period (the week by
-   default) and filters: a film by its rank on TMDB's weekly trending list
-   (TMDBART[id].tr, fetch_tmdb.py), else the most screenings × venues, then the
-   rating; a play with a premiere in the period first, else the most performances. */
+   default) and filters: first the owner's pin (HERO_PINS), then the week's pick
+   (HERO_WEEK, scripts/hero_pick.py: rotates every Monday to a premiere, a highly rated
+   or a seasonal title, never one of the last 8 weeks' picks; owner, 2026-12-04), then a
+   film by its rank on TMDB's weekly trending list (TMDBART[id].tr, fetch_tmdb.py), else
+   the most screenings × venues, then the rating; a play with a premiere in the period
+   first, else the most performances. A lead that is not in the period or filters
+   simply drops out and the ranking decides. */
 function focusFilms(){
   const rank=f=>{const a=ART2(f.id).tr;return a>0?a:1e9;};
   return visibleFilms().map(f=>{const rows=filmTimes(f.id);
       return{f,tr:rank(f),sv:rows.reduce((n,r)=>n+r[3].length,0)*new Set(rows.map(r=>r[1])).size,r:ratingOf(f)||0};})
     .sort((a,b)=>a.tr-b.tr||b.sv-a.sv||b.r-a.r||a.f.id.localeCompare(b.f.id))
-    .sort((a,b)=>heroPinned("cinema",b.f.id)-heroPinned("cinema",a.f.id));
+    .sort((a,b)=>heroLead("cinema",b.f.id)-heroLead("cinema",a.f.id));
 }
 /* 1 when HERO_PINS puts this title first today (Sofia date), else 0 */
 function heroPinned(mode,id){
   return (typeof HERO_PINS!=="undefined"?HERO_PINS:[]).some(p=>p.mode===mode&&p.id===id&&p.from<=NOW_DATE&&NOW_DATE<=p.to)?1:0;
 }
+/* 1 when HERO_WEEK makes this title the week's pick on `mode` today (Sofia date), else 0 */
+function heroWeekly(mode,id){
+  const w=(typeof HERO_WEEK==="object"&&HERO_WEEK)||{};
+  return w[mode]===id&&typeof w.from==="string"&&typeof w.to==="string"&&w.from<=NOW_DATE&&NOW_DATE<=w.to?1:0;
+}
+/* the hero's lead: 2 for the owner's pin, 1 for the week's pick, 0 for the ranking */
+const heroLead=(mode,id)=>heroPinned(mode,id)*2+heroWeekly(mode,id);
 function focusShows(){
   const prem=s=>(PREMIERES["show:"+s.id]||[]).some(d=>d>=NOW_DATE&&inRange(d))?1:0;
+  const md=S.mode==="opera"?"opera":"theatre";
   return visibleShows().map(s=>({s,pr:prem(s),n:showPerfs(s.id).length,v:scoreShow(s,null)}))
-    .sort((a,b)=>b.pr-a.pr||b.n-a.n||b.v-a.v||a.s.id.localeCompare(b.s.id));
+    .sort((a,b)=>b.pr-a.pr||b.n-a.n||b.v-a.v||a.s.id.localeCompare(b.s.id))
+    .sort((a,b)=>heroLead(md,b.s.id)-heroLead(md,a.s.id));
 }
 /* The hero's synopsis, clamped like the sheet's (.synwrap.clamp; 3 lines on phones, 4 wider)
    with „Прочети повече“ / "Read more" under it, which opens it in place; heroSynFit hides

@@ -290,6 +290,15 @@ try:
 except Exception as e:
     print(f"  (could not read the merged film ids: {e}; FILM_REDIRECT is empty)")
     _film_redirect = {}
+# The week's hero per surface (hero_picks.json "current", written by hero_pick.py):
+# {week, from, to, cinema, theatre, opera}, ids only. Always emitted (possibly {}).
+try:
+    _hw = json.loads((ROOT / "hero_picks.json").read_text(encoding="utf-8")).get("current") or {}
+    _hero_week = {k: str(_hw[k]) for k in ("week", "from", "to", "cinema", "theatre", "opera")
+                  if isinstance(_hw.get(k), str) and re.fullmatch(r"[a-z0-9-]+", _hw[k])}
+except Exception as e:
+    print(f"  (could not read hero_picks.json: {e}; HERO_WEEK is empty)")
+    _hero_week = {}
 
 header = ('/* Sofia Gleda — real poster artwork.\n'
     '   POSTERS: id -> data: URI override (base64, any web format). Highest priority.\n'
@@ -319,6 +328,8 @@ header = ('/* Sofia Gleda — real poster artwork.\n'
     '            (show_aliases.json "renamed"). Always emitted.\n'
     '   FILM_REDIRECT: merged-away film id -> the film it was merged into\n'
     '            (film_merges.json). Always emitted.\n'
+    '   HERO_WEEK: the week\'s hero per surface {week, from, to, cinema, theatre, opera}\n'
+    '            (hero_picks.json, scripts/hero_pick.py). Always emitted.\n'
     '   Missing ids keep the generated SVG artwork. */')
 
 block = ("<script>/* SOFIA-POSTERS-START */\n"
@@ -338,6 +349,7 @@ block = ("<script>/* SOFIA-POSTERS-START */\n"
     + "const EVENTART = " + json_for_script(_eventart) + ";\n"
     + "const ID_REDIRECT = " + json_for_script(_id_redirect) + ";\n"
     + "const FILM_REDIRECT = " + json_for_script(_film_redirect) + ";\n"
+    + "const HERO_WEEK = " + json_for_script(_hero_week) + ";\n"
     + "/* SOFIA-POSTERS-END */</script>")
 
 data = HTML.read_text(encoding="utf-8")
@@ -351,7 +363,7 @@ assert found, "marker block not found in " + str(HTML)
 # 2026-09-16 refresh and every film became unclickable. Refuse to run rather
 # than silently delete app code again.
 GENERATED = {"POSTERS", "TMDBART", "SHOWART", "SHOWALIAS", "FILMINFO", "SYN_EN", "TITLE_EN",
-             "EVENTS_AUTO", "EVENT_MEMBERS", "EVENTART", "ID_REDIRECT", "FILM_REDIRECT"}
+             "EVENTS_AUTO", "EVENT_MEMBERS", "EVENTART", "ID_REDIRECT", "FILM_REDIRECT", "HERO_WEEK"}
 declared = set(re.findall(r"^const\s+([A-Za-z_$][\w$]*)\s*=", found.group(0), flags=re.M))
 stray = declared - GENERATED
 if stray:

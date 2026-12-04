@@ -1,0 +1,48 @@
+{
+ "current": {
+  "week": "2026-11-30",
+  "from": "2026-11-30",
+  "to": "2026-12-06",
+  "cinema": "ebenizar-koledna-pesen",
+  "theatre": "vsichko-za-zhenite",
+  "opera": "agripina"
+ },
+ "weeks": [
+  {
+   "week": "2026-11-16",
+   "cinema": "igrite-na-glada-izgrevat-v-denya-na-zhatvata",
+   "why": {
+    "cinema": [
+     "owner pin (HERO_PINS)"
+    ]
+   }
+  },
+  {
+   "week": "2026-11-23",
+   "cinema": "igrite-na-glada-izgrevat-v-denya-na-zhatvata",
+   "why": {
+    "cinema": [
+     "owner pin (HERO_PINS)"
+    ]
+   }
+  },
+  {
+   "week": "2026-11-30",
+   "why": {
+    "cinema": [
+     "seasonal:christmas",
+     "rated:7.522"
+    ],
+    "theatre": [
+     "premiere"
+    ],
+    "opera": [
+     "premiere"
+    ]
+   },
+   "cinema": "ebenizar-koledna-pesen",
+   "theatre": "vsichko-za-zhenite",
+   "opera": "agripina"
+  }
+ ]
+}
