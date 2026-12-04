@@ -3363,6 +3363,7 @@ def minted_film_record(title, venue, meta, taken):
     the source itself printed (runtime, year, original title, genres; a festival
     page's country). Nothing is invented. `taken` (a set of ids) gets the new id."""
     meta = meta or {}
+    title = FI.strip_rerun(title)              # "Дюн Ре-релийз" is a card for "Дюн"
     base = safe_base(slugify(title), "film", title)
     cand, i = base, 2
     while cand in taken:
@@ -3951,6 +3952,20 @@ def main():
         print(f"film merged: {m['drop']} -> {m['into']} ({m['rule']}: {m['reason']})")
     index.apply_merges(film_merges)
     film_redirect = FI.film_redirects(film_merges)
+    # A card keeps no re-run note ("ДЮН: ЧАСТ ВТОРА (ПОВТОРЕНИЕ)" was kept over the
+    # "Дюн: Част втора" merged into it): it shows the best spelling among its own
+    # title and the titles merged into it that key alike (choose_display).
+    for fid, rec in cinema_films.items():
+        bg = rec.get("bg") or ""
+        if not FI.rerun_marker(bg):
+            continue
+        variants = [bg] + [(m.get("record") or {}).get("bg") for d, m in film_merges.items()
+                           if film_redirect.get(d) == fid]
+        variants = [t for t in variants if t and FI.key(t) == FI.key(bg)]
+        nice = choose_display(variants)
+        if nice and FI.key(nice) == FI.key(bg) and nice != bg:
+            print(f"film title: {fid} {bg!r} -> {nice!r} (re-run note dropped)")
+            rec["bg"] = nice
     # last run's rows, links and labels of a merged-away film belong to the film kept
     if film_redirect:
         old_showtimes = FI.remap_scraped("SHOWTIMES", old_showtimes, film_redirect)

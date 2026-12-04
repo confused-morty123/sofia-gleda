@@ -51,7 +51,9 @@ language tags dropped (2D/3D/IMAX/4DX/D-BOX/ScreenX, "бг аудио", "дуб�
 "с бг субтитри", "(БГ)", "Premiere", "Предпремиера"…); a known festival or
 series prefix dropped (СИНЕЛИБРИ 2026 –, ЕВРОПЕЙСКИ КИНОКЛАСИКИ:, Sofia
 Documental:…), and the same names as a suffix (" - СИНЕЛИБРИ"); a "Name Surname:" director prefix dropped only when the title
-ends in a "(YYYY)" year; that trailing year dropped.
+ends in a "(YYYY)" year; that trailing year dropped; a trailing re-run note
+("(ПОВТОРЕНИЕ)", "Ре-релийз", "(re-release)") dropped, an edition note
+("(удължено издание)", another cut) kept.
 
 Festival prefixes are an explicit list on purpose: a generic "ALL-CAPS words
 followed by a colon" rule would also eat "ПАДАНЕ 2:" from Cine Grand's
@@ -83,6 +85,37 @@ _EDGE_PREMIERE_RE = re.compile(
     r"^\s*(?:premiere|премиера)(?!\w)\s*[:\-–—|]?\s*"
     r"|\s*[:\-–—|,]?\s*(?<!\w)(?:premiere|премиера)\s*$", re.I)
 _EMPTY_BRACKETS_RE = re.compile(r"[\(\[][\s,;/\-–—+]*[\)\]]")
+
+# A cinema's note that a film is shown AGAIN — not part of the title, not another
+# cut: Cine Grand's "ДЮН: ЧАСТ ПЪРВА (ПОВТОРЕНИЕ)", Кино Арена's "Дюн Ре-релийз",
+# Cinema City's "Дюн: Част втора (re-release)" (2026-12-04: Dune: Part One and Part
+# Two were four cards each). Dropped from the end of a title in brackets or behind a
+# separator; "ре-релийз" / "re-release" are never title words, so also after a plain
+# space. Edition notes ("удължено издание", "режисьорска версия") are another cut of
+# the film and stay: the page shows such a listing as a film of its own.
+_RERUN_WORDS = r"повторение|повторна\s+прожекция|ре[\s-]?релийз|re[\s-]?release"
+_RERUN_RE = re.compile(
+    r"(?:\s*[\(\[]\s*(?:" + _RERUN_WORDS + r")\s*[\)\]]"
+    r"|\s*[-–—:|,]\s*(?:" + _RERUN_WORDS + r")"
+    r"|\s+(?:ре[\s-]?релийз|re[\s-]?release))\s*$", re.I)
+
+
+def strip_rerun(title):
+    """The title without a trailing re-run note ("(ПОВТОРЕНИЕ)", "Ре-релийз",
+    "(re-release)"); never empty — a title that is only the note stays as it is."""
+    t, prev = (title or "").strip(), None
+    while t and t != prev:
+        prev = t
+        t = _RERUN_RE.sub("", t).strip()
+    return t or (title or "").strip()
+
+
+_RERUN_WORD_RE = re.compile(r"(?<!\w)(?:" + _RERUN_WORDS + r")(?!\w)", re.I)
+
+
+def rerun_marker(title):
+    """True when the title carries a re-run note that clean_title() drops."""
+    return bool(_RERUN_WORD_RE.search(title or "")) and not _RERUN_WORD_RE.search(clean_title(title))
 
 # Festival / series prefixes seen on Sofia programmes. Extend as new ones appear.
 _FESTIVALS = [
@@ -149,6 +182,7 @@ def clean_title(title, keep_prefix=False):
     t = _EMPTY_BRACKETS_RE.sub(" ", t)
     t = _EDGE_PREMIERE_RE.sub("", t)
     t = re.sub(r"\s+", " ", t).strip(" -–—:,|")
+    t = strip_rerun(t)
     return t
 
 
@@ -808,6 +842,7 @@ def _evidence(fid, rec, rows, link_imdb, film_info, tmdb):
         "runtimes": _ints(rec.get("runtime"), fi.get("runtime")),
         "ids": set(link_imdb.get(fid, ())),
         "venues": {}, "slots": set(), "minted": False,
+        "rerun": rerun_marker(t), "tmdb": None,
     }
     for _f, v, d, times in rows:
         ev["venues"].setdefault(v, set()).add(d)
@@ -819,6 +854,7 @@ def _evidence(fid, rec, rows, link_imdb, film_info, tmdb):
     # (2006, 100 min) — that match proves nothing.
     tm = (tmdb or {}).get(fid) or {}
     if tm.get("matched") and tm.get("tmdb_id"):
+        ev["tmdb"] = tm["tmdb_id"]           # as matched, unconfirmed: the rerun rule only
         ty, tr, ok = _int(tm.get("tmdb_year")), _int(tm.get("runtime")), True
         confirmed = False
         if ev["runtimes"] and tr:
@@ -838,10 +874,16 @@ def _evidence(fid, rec, rows, link_imdb, film_info, tmdb):
     return ev
 
 
+# A multiplex prints a re-run's runtime with its adverts and trailers: Dune: Part One
+# is 155 min at Дом на киното, 166 at Cine Grand and Cinema City (2026-12-04).
+_RERUN_RUNTIME_TOL = 15
+
+
 def _conflict(a, b):
     if a["years"] and b["years"] and not _near(a["years"], b["years"], 1):
         return f"year {sorted(a['years'])} vs {sorted(b['years'])}"
-    if a["runtimes"] and b["runtimes"] and not _near(a["runtimes"], b["runtimes"], 10):
+    tol = _RERUN_RUNTIME_TOL if (a.get("rerun") or b.get("rerun")) else 10
+    if a["runtimes"] and b["runtimes"] and not _near(a["runtimes"], b["runtimes"], tol):
         return f"runtime {sorted(a['runtimes'])} vs {sorted(b['runtimes'])} min"
     return None
 
@@ -930,6 +972,15 @@ def _edge(a, b, multi_hall=()):
     shared = sorted(a["ids"] & b["ids"])
     if shared:
         return "same-id", f"the same {'TMDB' if shared[0].startswith('tmdb:') else 'IMDb'} id {shared[0]}"
+    for s, l in ((a, b), (b, a)):
+        # a re-run listed by the film's short title: Кино Арена's "Дюн Ре-релийз" is
+        # "Дюн: Част първа" — the title before the subtitle, and both matched to one
+        # TMDB film (Part Two and Part Three share the short title, not the id)
+        if (s["rerun"] and s["tmdb"] and s["tmdb"] == l["tmdb"] and s["key"]
+                and s["key"] in (l["key"], l["main"])
+                and (not (s["dates"] and l["dates"]) or _overlap_dates(s["dates"], l["dates"]))):
+            return "rerun", (f"the re-run {s['key']!r} is {l['key']!r}: the same title before the "
+                             f"subtitle and the same TMDB id {s['tmdb']}")
     fw = _function_word_drop(a, b)
     if fw and _overlap_dates(a["dates"], b["dates"]) and not (set(a["venues"]) & set(b["venues"])):
         # the same words but one "от"/"на"/"the", in the same weeks, and no venue
@@ -981,6 +1032,10 @@ def detect_duplicates(films, minted, rows, links=(), film_info=None, tmdb=None, 
       same-key   the same normalised title;
       same-id    the same IMDb id (a venue's own film page) or a TMDB match the
                  source's own runtime / year confirms;
+      rerun      a re-run listing ("Дюн Ре-релийз") whose title is the other's
+                 title, or its title before the subtitle ("Дюн: Част първа"), and
+                 both matched to the same TMDB film (unconfirmed: the short title
+                 alone fits Part One, Two and Three);
       prefix     "X Y" vs "X" (two words or more, the same numbers, no sequel
                  word after it), in the same weeks, with the same screening under
                  both (at a several-hall venue: two or more, all of one record's
@@ -995,11 +1050,25 @@ def detect_duplicates(films, minted, rows, links=(), film_info=None, tmdb=None, 
     A shorter title that fits two different films merges with neither. A listing
     of a language version ("(с английски субтитри)") is never merged with one
     without it; when its title is another film's main title at the same venue in
-    the same weeks, its runtime, year and ids count for that film."""
+    the same weeks, its runtime, year and ids count for that film. A re-run's
+    runtime may differ by 15 min, not 10 (a multiplex counts its adverts). A record
+    with no screenings joins when its title keys like another record's."""
     by_film = {}
     for r in rows:
         if r and r[0] in films and r[0] not in merged:
             by_film.setdefault(r[0], []).append(r)
+    # A record off screen whose title keys like one of another record is the same
+    # film too (the re-run note left the key on 2026-12-04, so "ДЮН: ЧАСТ ВТОРА
+    # (ПОВТОРЕНИЕ)" and "Дюн: Част втора" key alike); left apart, the resolver would
+    # find two films for the title and hold its screenings back as ambiguous.
+    by_key = {}
+    for f, rec in films.items():
+        if f not in merged and key(rec.get("bg") or ""):
+            by_key.setdefault(key(rec.get("bg") or ""), []).append(f)
+    for fs in by_key.values():
+        if len(fs) > 1 and any(f in minted for f in fs):
+            for f in fs:
+                by_film.setdefault(f, [])
     link_imdb = {}
     for fid, url in links:
         for m in _IMDB_IN_URL.finditer(url or ""):
@@ -1079,7 +1148,9 @@ def detect_duplicates(films, minted, rows, links=(), film_info=None, tmdb=None, 
             continue
         # keep the film's own title over a strand-prefixed listing ("Обич", not
         # "40.Киномания: Обич"): its id carries the venue page, poster and credits
-        keep = sorted(members, key=lambda f: (ev[f]["minted"], _prefixed(films[f].get("bg")),
+        # and the film's own title over a re-run listing ("Дюн: Част първа", not
+        # "ДЮН: ЧАСТ ПЪРВА (ПОВТОРЕНИЕ)")
+        keep = sorted(members, key=lambda f: (ev[f]["minted"], ev[f]["rerun"], _prefixed(films[f].get("bg")),
                                               -len(ev[f]["venues"]), -len(ev[f]["slots"]),
                                               -(bool(ev[f]["years"]) + bool(ev[f]["runtimes"])),
                                               -len(films[f].get("bg") or ""), f))[0]
