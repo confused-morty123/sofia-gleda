@@ -6026,19 +6026,29 @@ def wave_j(browser, webkit_browser=None):
     # Spec (Wave J, updated): landscape poster URLs must fill the card like all others —
     # object-fit:cover, img covers poster box, no .wide class, no .p-blur-bg anywhere.
     print("\n=== J8: Landscape poster cover check ===")
-    WIDE_POSTER_URL = "https://ndk.bg/storage/thumbnails/2026/08/31/38393/group-55-kinocult-festival-20260831-064826_resize1000x1000.jpg?v=1788158928"
+    # A landscape image made here (1000x500 JPEG as a data: URI, which POSTERS takes and
+    # safeImg allows). It was a live ndk.bg thumbnail, which stopped loading on GitHub's
+    # runners on 2026-12-04, so the check depended on another site being up.
+    import base64 as _b64, io as _io
+    from PIL import Image as _PILImage
+    _buf = _io.BytesIO()
+    _PILImage.new("RGB", (1000, 500), (180, 40, 60)).save(_buf, "JPEG", quality=70)
+    WIDE_POSTER_URL = "data:image/jpeg;base64," + _b64.b64encode(_buf.getvalue()).decode("ascii")
 
     ctx, page, errs = open_page(browser, 1280, 800, lang="bg", mode="cinema")
     page.wait_for_timeout(800)
     _force_mount(page)
 
-    # Find a film card (.card[data-film]) visible in the viewport so lazy img loads
+    # Find a film card (.card[data-film]) visible in the viewport so lazy img loads. A laid-out
+    # card only: a hidden one (no box, top 0) passed for "in the viewport", and its lazy image
+    # never loads (2026-12-04: three hidden copies of 'sarceto-na-zveyara'). The film can have a
+    # card in several rails; the checks below read the one on screen.
     film_id = page.evaluate("""() => {
         const cards = Array.from(document.querySelectorAll('.card[data-film]'));
         const vp = {w: window.innerWidth, h: window.innerHeight};
         for (const c of cards) {
             const r = c.getBoundingClientRect();
-            if (r.top >= 0 && r.top < vp.h) return c.dataset.film;
+            if (r.height > 0 && r.top >= 0 && r.top < vp.h) return c.dataset.film;
         }
         return cards[0]?.dataset.film ?? null;
     }""")
@@ -6051,13 +6061,16 @@ def wave_j(browser, webkit_browser=None):
             }}
             if (typeof render !== 'undefined') render();
         }}""")
+        # render() defers the rails again: mount them, or a card from a later rail is gone
+        # (2026-12-04: 'sarceto-na-zveyara' had no card after the render, read as "did not load")
+        _force_mount(page)
         page.wait_for_timeout(500)
 
         # Wait up to 6 s for the image to load (network is available in headless)
         img_loaded = False
         for _ in range(30):
             loaded = page.evaluate(f"""() => {{
-                const card = document.querySelector('.card[data-film="{film_id}"]');
+                const card = ([...document.querySelectorAll('.card[data-film="{film_id}"]')].find(c => {{ const r = c.getBoundingClientRect(); return r.height > 0 && r.top >= 0 && r.top < innerHeight; }}) || document.querySelector('.card[data-film="{film_id}"]'));
                 if (!card) return false;
                 const img = card.querySelector('.poster img');
                 return img && img.complete && img.naturalWidth > 0;
@@ -6070,13 +6083,13 @@ def wave_j(browser, webkit_browser=None):
         if not img_loaded:
             # FAIL (never skip) — network is expected to work in headless
             check("j8_landscape_object_fit_cover", False,
-                  f"NDK landscape image failed to load after 6 s for film={film_id!r}; url={WIDE_POSTER_URL[:60]}")
+                  f"landscape image (data: URI) failed to load after 6 s for film={film_id!r}")
             check("j8_landscape_img_covers_poster", False, "image did not load")
             check("j8_no_wide_class", False, "image did not load")
             check("j8_no_p_blur_bg", False, "image did not load")
         else:
             poster_result = page.evaluate(f"""() => {{
-                const card = document.querySelector('.card[data-film="{film_id}"]');
+                const card = ([...document.querySelectorAll('.card[data-film="{film_id}"]')].find(c => {{ const r = c.getBoundingClientRect(); return r.height > 0 && r.top >= 0 && r.top < innerHeight; }}) || document.querySelector('.card[data-film="{film_id}"]'));
                 if (!card) return {{cardFound: false}};
                 const posterEl = card.querySelector('.poster');
                 const img = card.querySelector('.poster img');
@@ -6980,9 +6993,13 @@ def wave_l(browser):
     prelim_theatre_info = page.evaluate(f"""() => {{
         if (typeof PERFORMANCES === 'undefined' || typeof SHOWS === 'undefined') return {{err: 'no data'}};
         const thDates = {{}};
+        /* a theatre of the Театър surface: the opera house's sheet (opTimesHtml) has no
+           preliminary programme (2026-12-04: PERFORMANCES began with an opera row, so the
+           opera house was picked and the theatre sheet's markers were looked for there) */
+        const opHouse = new Set((typeof THEATRES !== 'undefined' ? THEATRES : []).filter(t => t.kind === 'opera').map(t => t.id));
         for (const p of PERFORMANCES) {{
             const show = (typeof SHOWS !== 'undefined' ? SHOWS : []).find(s => s.id === p[0]);
-            if (!show) continue;
+            if (!show || opHouse.has(show.theatre)) continue;
             const tid = show.theatre;
             if (!thDates[tid]) thDates[tid] = new Set();
             thDates[tid].add(p[1]);
@@ -13875,7 +13892,7 @@ def _hf_double_tap(browser, eng):
 HF_GRID_DATES_JS = r"""(w)=>{
   /* for every film and show: the dates the desktop grid can show over all its pages, from the
      sheet's own markup, against the dates of its listings for the shown period */
-  const bad=[],rowBad=[];let films=0,shows=0,multi=0,pagesMax=1,rowsChecked=0;
+  const bad=[],rowBad=[];let films=0,shows=0,multi=0,pagesMax=1,rowsChecked=0,preOnly=0;
   const check=(kind,id,html,expect,pairs,op)=>{
     const d=document.createElement('div');d.innerHTML=html;
     const pages=[...d.querySelectorAll('.p3e-gpage')];
@@ -13914,10 +13931,14 @@ HF_GRID_DATES_JS = r"""(w)=>{
   for(const sh of SHOWS){
     const ps=upcomingPerfs(PERFORMANCES.filter(p=>p[0]===sh.id));
     if(!ps.length||!thById[sh.theatre])continue;
+    /* an opera/ballet show none of whose performances is on sale yet has no grid by design:
+       opTimesHtml lists its dates (.nolist) with the house's "виж повече" link
+       (2026-12-04: НОВОРОЖДЕНИЕ, one performance on 14 Dec, sale "notyet") */
+    if(surfOf(sh)==='opera'&&ps.every(p=>opStatus(p)==='pre')){preOnly++;continue;}
     shows++;
     check('show',sh.id,sheetShow(sh),ps.map(p=>p[1]),ps.map(p=>p[1]+'|'+p[2]),surfOf(sh)==='opera');
   }
-  return {films,shows,multi,pagesMax,bad:bad.slice(0,8),nbad:bad.length,rowsChecked,rowBad:rowBad.slice(0,8),nRowBad:rowBad.length};
+  return {films,shows,preOnly,multi,pagesMax,bad:bad.slice(0,8),nbad:bad.length,rowsChecked,rowBad:rowBad.slice(0,8),nRowBad:rowBad.length};
 }"""
 
 
@@ -13930,7 +13951,7 @@ def _hf_grid_paging(browser, eng):
         ctx, page, errs = _hf_open(browser, w, h, False)
         r = page.evaluate(HF_GRID_DATES_JS, w)
         check(f"hf1_grid_all_dates_{w}", r["nbad"] == 0 and r["films"] > 0,
-              f"{r['films']} films, {r['shows']} shows, {r['multi']} with more than one page (up to {r['pagesMax']}); mismatches={r['nbad']} {r['bad']}")
+              f"{r['films']} films, {r['shows']} shows ({r['preOnly']} opera shows with nothing on sale yet: a list, no grid), {r['multi']} with more than one page (up to {r['pagesMax']}); mismatches={r['nbad']} {r['bad']}")
         check(f"hf1_grid_rows_only_with_times_{w}", r["nRowBad"] == 0 and r["rowsChecked"] > 0,
               f"{r['rowsChecked']} rows over all pages; problems={r['nRowBad']} {r['rowBad']}")
         ctx.close()
@@ -20508,12 +20529,21 @@ def _dm1_timezones(browser, base, eng, far):
 
 
 def _dm1_boundaries(browser, base, eng):
-    """The clock pinned at a month turn (30 Nov 23:30), Boxing Day (26 Dec, the strip rolls into
-    the new year) and New Year's Eve (31 Dec, 1 Jan is this week's day): the period strip and
-    the sheet's picker and grid (rendered for TODAY .. TODAY+20) in Sofia and both far zones."""
+    """The clock pinned at a month turn (the last day of this month, 23:30), Boxing Day (26 Dec,
+    the strip rolls into the new year) and New Year's Eve (31 Dec, 1 Jan is this week's day):
+    the period strip and the sheet's picker and grid (rendered for TODAY .. TODAY+20) in Sofia
+    and both far zones. A clock before the listings' first day cannot be shown (the app reads
+    it as that day), so it is skipped: the month turn was a fixed 30 Nov until 2026-12-04."""
     year = int(CLOCK_TODAY_ISO[:4])
-    clocks = [(f"{year}-11-30", 23, 30), (f"{year}-12-26", 14, 45), (f"{year}-12-31", 14, 45)]
+    t0 = datetime.date.fromisoformat(CLOCK_TODAY_ISO)
+    month_end = (t0.replace(day=28) + datetime.timedelta(days=4)).replace(day=1) - datetime.timedelta(days=1)
+    clocks = [(f"{year}-12-26", 14, 45), (f"{year}-12-31", 14, 45)]
+    if month_end.isoformat() not in [c[0] for c in clocks]:    # in December, New Year's Eve is the month turn
+        clocks.insert(0, (month_end.isoformat(), 23, 30))
     for day, hh, mm in clocks:
+        if day < CLOCK_TODAY_ISO:
+            skip(f"dm1_{eng}_edge_{day[5:]}", f"clock {day} is before the listings' first day {CLOCK_TODAY_ISO}")
+            continue
         clock = _ux_clock(_sofia_epoch_ms(day, hh, mm))
         for tz in ("Europe/Sofia",) + DM1_TZS:
             short = tz.split("/")[-1].lower()

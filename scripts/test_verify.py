@@ -31,6 +31,10 @@ def check(name: str, passed: bool) -> None:
 
 _FUTURE = (datetime.date.today() + datetime.timedelta(days=1)).isoformat()
 _NOW_ISO = datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%S+00:00")
+# The fixtures' listing window ends well after their furthest date (today + 30 days):
+# a fixed "2026-12-31" left the 5c2 coverage fixtures' last shows outside it from
+# 2026-12-04 on (108/108 counted instead of 120/120).
+_WINDOW_TO = (datetime.date.today() + datetime.timedelta(days=120)).isoformat()
 
 # Floor values from verify_build.py:
 # FILMS>=20, SHOWTIMES>=80, CINEMAS>=8, SHOWS>=20, PERFORMANCES>=40, THEATRES>=6
@@ -140,7 +144,7 @@ def _minimal_html(snapshot_extra: str = "", extra_js: str = "",
         <meta name="twitter:image" content="{_og_image}"/>
         </head><body>
         <script>/* SOFIA-DATA-START */
-        const SNAPSHOT={{"window":{{"from":"2026-09-15","to":"2026-12-31"}}{snap_gen}}};
+        const SNAPSHOT={{"window":{{"from":"2026-09-15","to":"{_WINDOW_TO}"}}{snap_gen}}};
         const CINEMAS={cinemas_js};
         const FILMS={films_js};
         const SHOWTIMES={st_data};
@@ -830,7 +834,7 @@ print("\nP3C: OG/Twitter meta and share page checks")
 _p3c_noOG_html = textwrap.dedent(f"""\
     <!doctype html><html><head><meta charset="utf-8"/></head><body>
     <script>/* SOFIA-DATA-START */
-    const SNAPSHOT={{"window":{{"from":"2026-09-15","to":"2026-12-31"}},"generated":"{_NOW_ISO}"}};
+    const SNAPSHOT={{"window":{{"from":"2026-09-15","to":"{_WINDOW_TO}"}},"generated":"{_NOW_ISO}"}};
     const CINEMAS={_bulk_cinemas()};
     const FILMS={_bulk_films()};
     const SHOWTIMES={_bulk_showtimes()};
