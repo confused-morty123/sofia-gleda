@@ -2421,7 +2421,8 @@ _hp_page1 = _hp_page(_hp_films, _hp_rows, prem={"film:fresh": ["2026-12-04"]})
 _hp_e, _hp_cur = _HP.pick(_hp_page1, _hp_tm, [], datetime.date(2026, 12, 4))
 check("hero_pick: in December a Christmas title leads the cinema hero; the week runs Monday to Sunday",
       _hp_cur.get("cinema") == "xmas" and _hp_cur["from"] == "2026-11-30" and _hp_cur["to"] == "2026-12-06")
-_hp_e2, _hp_cur2 = _HP.pick(_hp_page1, _hp_tm, [], datetime.date(2026, 9, 4))
+_hp_page_sep = _hp_page(_hp_films, [[r[0], r[1], "2026-09-04", r[3]] for r in _hp_rows], prem={"film:fresh": ["2026-09-04"]})
+_hp_e2, _hp_cur2 = _HP.pick(_hp_page_sep, _hp_tm, [], datetime.date(2026, 9, 4))
 check("hero_pick: out of season a premiere this week beats a merely trending film",
       _hp_cur2.get("cinema") == "fresh")
 _hp_hist = [{"week": "2026-11-16", "cinema": "xmas"}, {"week": "2026-11-23", "cinema": "fresh"}]
