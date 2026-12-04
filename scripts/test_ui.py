@@ -6026,19 +6026,29 @@ def wave_j(browser, webkit_browser=None):
     # Spec (Wave J, updated): landscape poster URLs must fill the card like all others —
     # object-fit:cover, img covers poster box, no .wide class, no .p-blur-bg anywhere.
     print("\n=== J8: Landscape poster cover check ===")
-    WIDE_POSTER_URL = "https://ndk.bg/storage/thumbnails/2026/08/31/38393/group-55-kinocult-festival-20260831-064826_resize1000x1000.jpg?v=1788158928"
+    # A landscape image made here (1000x500 JPEG as a data: URI, which POSTERS takes and
+    # safeImg allows). It was a live ndk.bg thumbnail, which stopped loading on GitHub's
+    # runners on 2026-12-04, so the check depended on another site being up.
+    import base64 as _b64, io as _io
+    from PIL import Image as _PILImage
+    _buf = _io.BytesIO()
+    _PILImage.new("RGB", (1000, 500), (180, 40, 60)).save(_buf, "JPEG", quality=70)
+    WIDE_POSTER_URL = "data:image/jpeg;base64," + _b64.b64encode(_buf.getvalue()).decode("ascii")
 
     ctx, page, errs = open_page(browser, 1280, 800, lang="bg", mode="cinema")
     page.wait_for_timeout(800)
     _force_mount(page)
 
-    # Find a film card (.card[data-film]) visible in the viewport so lazy img loads
+    # Find a film card (.card[data-film]) visible in the viewport so lazy img loads. A laid-out
+    # card only: a hidden one (no box, top 0) passed for "in the viewport", and its lazy image
+    # never loads (2026-12-04: three hidden copies of 'sarceto-na-zveyara'). The film can have a
+    # card in several rails; the checks below read the one on screen.
     film_id = page.evaluate("""() => {
         const cards = Array.from(document.querySelectorAll('.card[data-film]'));
         const vp = {w: window.innerWidth, h: window.innerHeight};
         for (const c of cards) {
             const r = c.getBoundingClientRect();
-            if (r.top >= 0 && r.top < vp.h) return c.dataset.film;
+            if (r.height > 0 && r.top >= 0 && r.top < vp.h) return c.dataset.film;
         }
         return cards[0]?.dataset.film ?? null;
     }""")
@@ -6051,13 +6061,16 @@ def wave_j(browser, webkit_browser=None):
             }}
             if (typeof render !== 'undefined') render();
         }}""")
+        # render() defers the rails again: mount them, or a card from a later rail is gone
+        # (2026-12-04: 'sarceto-na-zveyara' had no card after the render, read as "did not load")
+        _force_mount(page)
         page.wait_for_timeout(500)
 
         # Wait up to 6 s for the image to load (network is available in headless)
         img_loaded = False
         for _ in range(30):
             loaded = page.evaluate(f"""() => {{
-                const card = document.querySelector('.card[data-film="{film_id}"]');
+                const card = ([...document.querySelectorAll('.card[data-film="{film_id}"]')].find(c => {{ const r = c.getBoundingClientRect(); return r.height > 0 && r.top >= 0 && r.top < innerHeight; }}) || document.querySelector('.card[data-film="{film_id}"]'));
                 if (!card) return false;
                 const img = card.querySelector('.poster img');
                 return img && img.complete && img.naturalWidth > 0;
@@ -6070,13 +6083,13 @@ def wave_j(browser, webkit_browser=None):
         if not img_loaded:
             # FAIL (never skip) — network is expected to work in headless
             check("j8_landscape_object_fit_cover", False,
-                  f"NDK landscape image failed to load after 6 s for film={film_id!r}; url={WIDE_POSTER_URL[:60]}")
+                  f"landscape image (data: URI) failed to load after 6 s for film={film_id!r}")
             check("j8_landscape_img_covers_poster", False, "image did not load")
             check("j8_no_wide_class", False, "image did not load")
             check("j8_no_p_blur_bg", False, "image did not load")
         else:
             poster_result = page.evaluate(f"""() => {{
-                const card = document.querySelector('.card[data-film="{film_id}"]');
+                const card = ([...document.querySelectorAll('.card[data-film="{film_id}"]')].find(c => {{ const r = c.getBoundingClientRect(); return r.height > 0 && r.top >= 0 && r.top < innerHeight; }}) || document.querySelector('.card[data-film="{film_id}"]'));
                 if (!card) return {{cardFound: false}};
                 const posterEl = card.querySelector('.poster');
                 const img = card.querySelector('.poster img');
