@@ -2266,6 +2266,80 @@ check("version notes: the key of a listing without its note", FID.key_without_no
 check("…'with English subtitles' is the same note", FID.version_note("Chronicles (with English subtitles)"), "en-sub")
 check("…a title without one has none", FID.version_note("Хроники за неудобната истина – истината за…"), "")
 
+# Re-runs (2026-12-04): Dune: Part One and Part Two were four cards each, one per
+# cinema's way of writing "shown again" — Дом на киното "Дюн: Част първа", Кино Арена
+# "Дюн Ре-релийз", Cine Grand "ДЮН: ЧАСТ ПЪРВА (ПОВТОРЕНИЕ)", Cinema City "Дюн: Част
+# първа (re-release)" — with 155 min at one venue and 166 (adverts in) at the others.
+print("film identity: a re-run note is not part of the title, and a re-run joins its film")
+check("clean_title / key: the re-run note goes, in brackets, after a dash or as a bare 'Ре-релийз'",
+      [(FID.clean_title(t), FID.key(t)) for t in (
+          "ДЮН: ЧАСТ ПЪРВА (ПОВТОРЕНИЕ)", "Дюн Ре-релийз", "Дюн: Част втора Ре-релийз",
+          "Дюн: Част първа (re-release)", "Дюн: Част първа – повторение",
+          "СПАЙДЪР-МЕН: (НОВ) НОВ ДЕН (Re-release)", "Почивката 2 (Повторение) 3D")],
+      [("ДЮН: ЧАСТ ПЪРВА", "дюн част първа"), ("Дюн", "дюн"), ("Дюн: Част втора", "дюн част втора"),
+       ("Дюн: Част първа", "дюн част първа"), ("Дюн: Част първа", "дюн част първа"),
+       ("СПАЙДЪР-МЕН: (НОВ) НОВ ДЕН", "спайдър мен нов нов ден"), ("Почивката 2", "почивката 2")])
+check("…a title that is only the word, a word inside a title and an edition note stay",
+      [FID.clean_title(t) for t in ("Повторение", "Повторение на грешките",
+                                    "Властелинът на пръстените: Двете кули (удължено издание)")],
+      ["Повторение", "Повторение на грешките", "Властелинът на пръстените: Двете кули (удължено издание)"])
+check("rerun_marker: only a note clean_title drops",
+      [FID.rerun_marker(t) for t in ("Дюн Ре-релийз", "ДЮН: ЧАСТ ВТОРА (ПОВТОРЕНИЕ)", "Повторение", "Дюн")],
+      [True, True, False, False])
+_W4 = ["2026-12-04", "2026-12-05", "2026-12-06"]
+_dune = {
+    "dyun-chast-parva": {"id": "dyun-chast-parva", "bg": "Дюн: Част първа", "runtime": 155},
+    "dyun-re-reliyz": {"id": "dyun-re-reliyz", "bg": "Дюн Ре-релийз"},
+    "dyun-chast-parva-povtorenie": {"id": "dyun-chast-parva-povtorenie", "bg": "ДЮН: ЧАСТ ПЪРВА (ПОВТОРЕНИЕ)",
+                                    "runtime": 166},
+    "dyun-chast-parva-re-release": {"id": "dyun-chast-parva-re-release", "bg": "Дюн: Част първа (re-release)",
+                                    "runtime": 166, "year": 2021},
+    "dyun-chast-vtora-re-reliyz": {"id": "dyun-chast-vtora-re-reliyz", "bg": "Дюн: Част втора Ре-релийз"},
+    "dyun-chast-vtora-povtorenie": {"id": "dyun-chast-vtora-povtorenie", "bg": "ДЮН: ЧАСТ ВТОРА (ПОВТОРЕНИЕ)",
+                                    "runtime": 167, "year": 2023},
+    "dyun-chast-vtora-re-release": {"id": "dyun-chast-vtora-re-release", "bg": "Дюн: Част втора (re-release)",
+                                    "runtime": 177, "year": 2024},
+    "dyun-chast-treta": {"id": "dyun-chast-treta", "bg": "Дюн: Част трета", "runtime": 145, "year": 2026},
+}
+_dune_rows = (_rows("dyun-chast-parva", "dom-kino", _W4) + _rows("dyun-re-reliyz", "arena-mega", _W4)
+              + _rows("dyun-chast-parva-povtorenie", "cg-ring", _W4, ["20:00"])
+              + _rows("dyun-chast-parva-re-release", "cc-sofia", _W4, ["21:00"])
+              + _rows("dyun-chast-vtora-re-reliyz", "arena-mega", _W4, ["21:30"])
+              + _rows("dyun-chast-vtora-povtorenie", "cg-ring", _W4, ["17:00"])
+              + _rows("dyun-chast-vtora-re-release", "cc-sofia", _W4, ["16:00"])
+              + _rows("dyun-chast-treta", "cc-sofia", _W4, ["19:00"]))
+_dune_tmdb = {"dyun-chast-parva": {"matched": True, "tmdb_id": 438631},
+              "dyun-re-reliyz": {"matched": True, "tmdb_id": 438631},
+              "dyun-chast-vtora-re-reliyz": {"matched": True, "tmdb_id": 693134},
+              "dyun-chast-treta": {"matched": True, "tmdb_id": 1170608}}
+check("Dune: Part One and Part Two each become one card; Part Three stays apart; the film's own title is kept",
+      _DD(_dune, _dune_rows, tmdb=_dune_tmdb),
+      [("dyun-chast-parva-povtorenie", "dyun-chast-parva", "same-key"),
+       ("dyun-chast-parva-re-release", "dyun-chast-parva", "same-key"),
+       ("dyun-chast-vtora-re-release", "dyun-chast-vtora-povtorenie", "same-key"),
+       ("dyun-chast-vtora-re-reliyz", "dyun-chast-vtora-povtorenie", "same-key"),
+       ("dyun-re-reliyz", "dyun-chast-parva", "rerun")])
+check("…the bare 'Дюн Ре-релийз' joins no Dune without the same TMDB id (Part One / Two / Three share 'Дюн')",
+      [m for m in _DD(_dune, _dune_rows, tmdb={}) if m[0] == "dyun-re-reliyz"], [])
+check("…a re-run allows 15 min of adverts in the runtime, a title without the note only 10",
+      [FID._conflict(*[FID._evidence(f, r, [], {}, {}, {}) for f, r in pair]) is None for pair in (
+          [("a", {"bg": "Дюн: Част първа", "runtime": 155}), ("b", {"bg": "ДЮН: ЧАСТ ПЪРВА (ПОВТОРЕНИЕ)", "runtime": 166})],
+          [("a", {"bg": "Дюн: Част първа", "runtime": 155}), ("b", {"bg": "ДЮН: ЧАСТ ПЪРВА", "runtime": 166})])],
+      [True, False])
+check("…a record off screen that keys like one on screen joins it (else its title would tie, held back)",
+      _DD({"dyun-chast-vtora": {"id": "dyun-chast-vtora", "bg": "Дюн: Част втора", "runtime": 166},
+           "dyun-chast-vtora-povtorenie": _dune["dyun-chast-vtora-povtorenie"]},
+          _rows("dyun-chast-vtora-povtorenie", "cg-ring", _W4)),
+      [("dyun-chast-vtora-povtorenie", "dyun-chast-vtora", "same-key")])
+check("…the extended edition stays its own card (another cut)",
+      _DD({"lotr": {"id": "lotr", "bg": "Властелинът на пръстените: Двете кули", "runtime": 179},
+           "lotr-ext": {"id": "lotr-ext", "bg": "Властелинът на пръстените: Двете кули (удължено издание)",
+                        "runtime": 235}},
+          _rows("lotr", "dom-kino", _W4) + _rows("lotr-ext", "dom-kino", _W4, ["15:00"])), [])
+_mr = S.minted_film_record("Дюн: Част първа (re-release)", "cc-sofia", {"runtime": 166}, set())
+check("minted_film_record: a new re-run listing is minted without the note",
+      (_mr["id"], _mr["bg"]), ("dyun-chast-parva", "Дюн: Част първа"))
+
 print("film identity: a merged-away id keeps resolving, and the page's data follows it")
 _mix = FID.FilmIndex(list(_dup_films.values()), set(_dup_films), aliases={})
 _mix.apply_merges({"neudobnata-istina": {"into": "hroniki", "record": _dup_films["neudobnata-istina"]}})
