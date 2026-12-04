@@ -18178,6 +18178,45 @@ def _ux_focus(browser, base, eng):
     he = page.evaluate(hero_js)
     check(f"{tag}_cinema_en", bool(he) and he["eyebrow"].lower().startswith("in focus") and "for you" not in he["text"].lower(),
           f"EN eyebrow={he and he['eyebrow']!r}")
+    # the whole card opens its title (owner, 2026-12-04), its other controls keep their own job
+    def _sheet_now():
+        return page.evaluate("() => ({open: !!sheetOpen, id: curSheet ? curSheet.id : null})")
+    def _close_now():
+        page.keyboard.press("Escape")
+        page.wait_for_timeout(700)
+    he = page.evaluate(hero_js)
+    spot = page.evaluate("""() => { const h = document.querySelector('#app main .hero'); if (!h) return null;
+        const r = h.getBoundingClientRect(), e = h.querySelector('.eyebrow').getBoundingClientRect();
+        const alt = h.querySelector('.acts .btn.ghost'), rm = h.querySelector('[data-readmore]:not([hidden])');
+        const box = el => { if (!el) return null; const b = el.getBoundingClientRect(); return [b.left + b.width / 2, b.top + b.height / 2]; };
+        return {eyebrow: [e.left + 4, e.top + e.height / 2], art: [r.right - 40, r.top + 40], alt: box(alt),
+                altId: alt ? alt.dataset.film || alt.dataset.show : null, readmore: box(rm),
+                cursor: getComputedStyle(h).cursor}; }""")
+    if he and spot:
+        page.mouse.click(*spot["eyebrow"]); page.wait_for_timeout(900)
+        s1 = _sheet_now(); _close_now()
+        page.mouse.click(*spot["art"]); page.wait_for_timeout(900)
+        s2 = _sheet_now(); _close_now()
+        check(f"{tag}_card_click_opens", s1["open"] and s1["id"] == he["id"] and s2["open"] and s2["id"] == he["id"]
+              and spot["cursor"] == "pointer",
+              f"hero={he['id']}: eyebrow click -> {s1}, picture click -> {s2}, cursor={spot['cursor']}")
+        if spot["alt"]:
+            page.mouse.click(*spot["alt"]); page.wait_for_timeout(900)
+            s3 = _sheet_now(); _close_now()
+            check(f"{tag}_card_click_or_button", s3["open"] and s3["id"] == spot["altId"],
+                  f"'Or' button for {spot['altId']} -> {s3}")
+        else:
+            skip(f"{tag}_card_click_or_button", "no second title this week")
+        if spot["readmore"]:
+            page.mouse.click(*spot["readmore"]); page.wait_for_timeout(500)
+            s4 = _sheet_now()
+            check(f"{tag}_card_click_readmore", not s4["open"], f"'Read more' opened a sheet: {s4}")
+            if s4["open"]:
+                _close_now()
+        else:
+            skip(f"{tag}_card_click_readmore", "the synopsis fits: no 'Read more'")
+    else:
+        check(f"{tag}_card_click_opens", False, "no hero card")
     ctx.close()
     # theatre: the most performances this week, and a premiere this week first
     ctx = _ux_ctx(browser, base, 1280, 800, mode="theatre")

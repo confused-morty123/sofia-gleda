@@ -2,7 +2,7 @@
 <html lang="bg">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'sha256-6Bkr9JogpxQx0dtIJ717tGYbs+AjRjKDySFpVIKUm3Q=' 'sha256-ARmKzLc/KaSdtE5q38W9fry+2chXD0lFjFVccMZ1Ink=' 'sha256-E95r0h7FNaoKCD/T2h3w8cWo66qVUhGS6Gq5nAvlFNk=' 'sha256-F8sqyFk5qPopzlzHnDW30SjgzUsMQrRU7sQ2iNcDlBo=' 'sha256-GiKNnPCIxGsqkL816f3y787ud4JKz23cGaTu4eEGAdU=' 'sha256-Z0yj6ytpRV5+ch1oSpLQCCgeLEy/WCsmtNq5/ekERE8=' 'sha256-l+NgzXXvxOu2huzpbqs/yk6RgzPVBJlpaedQhU9iTB8=' https://www.googletagmanager.com; style-src 'self' 'unsafe-inline'; img-src 'self' https: data: blob: https://*.google-analytics.com https://www.googletagmanager.com; font-src 'self'; connect-src 'self' https://*.google-analytics.com https://*.analytics.google.com https://www.googletagmanager.com; frame-src https://www.youtube-nocookie.com; manifest-src 'self'; worker-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'; upgrade-insecure-requests">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'sha256-6Bkr9JogpxQx0dtIJ717tGYbs+AjRjKDySFpVIKUm3Q=' 'sha256-ARmKzLc/KaSdtE5q38W9fry+2chXD0lFjFVccMZ1Ink=' 'sha256-F8sqyFk5qPopzlzHnDW30SjgzUsMQrRU7sQ2iNcDlBo=' 'sha256-GiKNnPCIxGsqkL816f3y787ud4JKz23cGaTu4eEGAdU=' 'sha256-R5CaQ1VmzI8LkAwLNF/28/ugeakNTY/zkStDHDHwXN8=' 'sha256-Z0yj6ytpRV5+ch1oSpLQCCgeLEy/WCsmtNq5/ekERE8=' 'sha256-l+NgzXXvxOu2huzpbqs/yk6RgzPVBJlpaedQhU9iTB8=' https://www.googletagmanager.com; style-src 'self' 'unsafe-inline'; img-src 'self' https: data: blob: https://*.google-analytics.com https://www.googletagmanager.com; font-src 'self'; connect-src 'self' https://*.google-analytics.com https://*.analytics.google.com https://www.googletagmanager.com; frame-src https://www.youtube-nocookie.com; manifest-src 'self'; worker-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'; upgrade-insecure-requests">
 <!-- The site is at the domain root, and the app's own addresses are /home/, /home/theatre/,
      /home/opera/ and, with a card open, /film/<id>/ (or /show/, /event/): relative URLs (posters/,
      icons/, sw.js, the manifest) resolve from "/" whatever the path, through <base href="/">,
@@ -374,6 +374,9 @@ a{color:inherit}
 .hero{position:relative; border-radius:var(--r-lg); overflow:hidden; margin-block:18px 30px;
   min-height:290px; display:flex; align-items:flex-end; border:1px solid var(--line)}
 @media(min-width:800px){ .hero{min-height:340px} }
+/* the whole card opens its title (heroCardClick); the button stays the keyboard's way in */
+.hero:has(.acts .btn[data-film], .acts .btn[data-show]){cursor:pointer}
+.hero:has(.acts .btn[data-film], .acts .btn[data-show]) :is(.synbody, .hero-title){cursor:text}
 .hero-art{position:absolute; inset:0; z-index:0}
 .hero-scrim{position:absolute; inset:0; z-index:1;
   background:linear-gradient(100deg,rgba(0,0,0,.92) 0%,rgba(0,0,0,.74) 40%,rgba(0,0,0,.26) 76%,rgba(0,0,0,.5) 100%)}
@@ -6706,6 +6709,21 @@ function closeSheet(fromPop){
 const SHIELD_MS=350;
 let _tapShieldUntil=0;
 function _shieldTaps(){_tapShieldUntil=performance.now()+SHIELD_MS;}
+/* A click anywhere on the "На фокус" card opens its title, as its first button does (owner,
+   2026-12-04): the click is handed to that button, so the button's own handling (a film's
+   or play's sheet, an opera performance's date and time) runs once. A click on a control
+   of its own (the other button, „Прочети повече“, the trailer) or one that ends a text
+   selection is left alone. The card is not a focus stop: the button already is. */
+document.addEventListener("click",e=>{
+  const t=e.target;
+  if(!t||!t.closest||e.button)return;
+  const card=t.closest("#app .hero");
+  if(!card||t.closest("a,button,input,select,textarea,label,iframe,summary,[role=button],.tr-frame"))return;
+  const sel=window.getSelection&&window.getSelection();
+  if(sel&&!sel.isCollapsed&&card.contains(sel.anchorNode))return;
+  const go=card.querySelector(".acts .btn[data-film], .acts .btn[data-show]");
+  if(go){e.preventDefault();go.click();}
+});
 document.addEventListener("click",e=>{
   if(e.detail===0)return;
   const closing=e.target.closest&&e.target.closest("#scrim.closing");
