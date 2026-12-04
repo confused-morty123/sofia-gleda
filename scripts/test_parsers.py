@@ -662,12 +662,16 @@ _films_new = [
     {"id": "seed-film", "title": "Seed Film", "genres": ["Драма"]},   # seed — never touch
     {"id": "synth-existing-empty",  "title": "Synth A", "genres": []},  # already in FILMS, empty genres
     {"id": "synth-existing-full",   "title": "Synth B", "genres": ["Комедия"]},  # already in FILMS, non-empty
+    {"id": "synth-rerun", "bg": "ДЮН: ЧАСТ ВТОРА (ПОВТОРЕНИЕ)", "genres": ["Фантастика"]},
+    {"id": "synth-other", "bg": "ОМАРЪТ", "genres": ["Драма"]},
 ]
 _cinema_new = {
     "synth-existing-empty":  {"id": "synth-existing-empty",  "title": "Synth A", "genres": []},
     "synth-existing-full":   {"id": "synth-existing-full",   "title": "Synth B", "genres": ["Комедия"]},
     "synth-new-empty":       {"id": "synth-new-empty",       "title": "Synth C", "genres": []},
     "synth-new-with-genres": {"id": "synth-new-with-genres", "title": "Synth D", "genres": []},
+    "synth-rerun": {"id": "synth-rerun", "bg": "Дюн: Част втора", "genres": ["Фантастика"]},
+    "synth-other": {"id": "synth-other", "bg": "Омарът", "genres": ["Драма"]},
 }
 _filminfo_new = {
     "synth-existing-empty":  {"genres": ["Трилър"]},          # should be patched
@@ -717,6 +721,10 @@ check("inject_films: newly inserted synth with no film_info genres stays empty",
       _by_id.get("synth-new-empty", {}).get("genres", []), [])
 check("inject_films: newly inserted synth with film_info genres gets filled",
       _by_id.get("synth-new-with-genres", {}).get("genres", []), ["Документален"])
+check("inject_films: a card titled with a re-run note takes the cleaned title (2026-12-04, Dune)",
+      _by_id["synth-rerun"]["bg"], "Дюн: Част втора")
+check("inject_films: …any other title stays as first inserted",
+      _by_id["synth-other"]["bg"], "ОМАРЪТ")
 
 # -------------------------------- NDK image extraction (harvest_ndk_img)
 print("NDK image extraction (resize1000x1000 vs 182x136 thumbnails)")
