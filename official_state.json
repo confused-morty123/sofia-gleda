@@ -1121,9 +1121,6 @@
       "buryata-the-tempest": "Голяма сцена",
       "kogato-gram-udari": "Камерна сцена"
      },
-     "2026-12-22 19:30": {
-      "karakondzhul": "Сцена „Апостол Карамитев“"
-     },
      "2026-12-23 19:00": {
       "lisicheta": "Камерна сцена"
      },
@@ -1489,7 +1486,7 @@
      "director": "Юлия Кръстева",
      "age": "Подходящо за деца над 3 годишна възраст!",
      "prices": "Цени за възрастен 8 €, дете над една година 8 €.",
-     "read": "2026-11-26"
+     "read": "2026-12-04"
     },
     "1068": {
      "duration": "2:10 Антракти 1",
@@ -1825,6 +1822,14 @@
     },
     "1135": {
      "read": "2026-12-04"
+    },
+    "1136": {
+     "read": "2026-12-04",
+     "prices_url": "https://www.operasofia.bg/buy-tickets/3725",
+     "prices_read": "2026-12-04",
+     "prices_eur": [
+      "15"
+     ]
     }
    },
    "halls": {
@@ -2085,8 +2090,8 @@
    "source": "official",
    "last_ok": "2026-12-04",
    "covered_to": "2026-12-30",
-   "failing_since": null,
-   "last_error": null,
+   "failing_since": "2026-12-04",
+   "last_error": "unreachable: https://www.salzaismyah.bg/site/calendar/2026/12",
    "seen": {
     "stages": [
      "",
@@ -3908,5 +3913,5 @@
    }
   }
  },
- "updated": "2026-12-04T03:21:12+02:00"
+ "updated": "2026-12-04T12:14:17+02:00"
 }

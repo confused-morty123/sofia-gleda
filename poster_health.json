@@ -1,7 +1,7 @@
 {
  "before": {
-  "films": 92.1,
-  "shows": 94.1
+  "films": 92.5,
+  "shows": 94.0
  },
  "below_target": [
   "films",
@@ -11,30 +11,30 @@
  "errors": [],
  "films": {
   "how": {
-   "TMDB poster": 115,
+   "TMDB poster": 111,
    "own page: key": 2,
    "own page: poster": 20,
    "the film's programme page": 14
   },
-  "pct": 92.1,
-  "upcoming": 164,
-  "with": 151
+  "pct": 92.5,
+  "upcoming": 159,
+  "with": 147
  },
  "fix": {
   "after": {
-   "films": 92.1,
-   "shows": 94.1
+   "films": 92.5,
+   "shows": 94.0
   },
   "attached": 0,
-  "attempted": 33,
+  "attempted": 0,
   "before": {
-   "films": 92.1,
-   "shows": 94.1
+   "films": 92.5,
+   "shows": 94.0
   },
   "broken_parsers": [],
   "causes": {
    "films": {
-    "only a ticket page linked, not the title's page": 2,
+    "only a ticket page linked, not the title's page": 1,
     "only an aggregator's image (the film does not link that page)": 4,
     "own page has no usable image": 7
    },
@@ -48,7 +48,7 @@
   },
   "causes_before": {
    "films": {
-    "only a ticket page linked, not the title's page": 2,
+    "only a ticket page linked, not the title's page": 1,
     "only an aggregator's image (the film does not link that page)": 4,
     "own page has no usable image": 7
    },
@@ -62,25 +62,22 @@
   },
   "counts": {
    "films": {
-    "after": "151/164",
-    "before": "151/164"
+    "after": "147/159",
+    "before": "147/159"
    },
    "shows": {
-    "after": "443/471",
-    "before": "443/471"
+    "after": "442/470",
+    "before": "442/470"
    }
   },
   "date": "2026-12-04",
   "errors": [],
   "network": "ok",
   "refused": 0,
-  "requests": 43,
+  "requests": 0,
   "retried": [],
-  "seconds": 50.3,
-  "summary": {
-   "film nothing": 7,
-   "show nothing": 26
-  },
+  "seconds": 0.5,
+  "summary": {},
   "titles": {
    "films": {
     "bulevard-tsar-osvoboditel-2-sabitie-beseda-ot-poreditsata-so": [
@@ -130,10 +127,6 @@
     "taxi-za-raya-2": [
      "own page has no usable image",
      "no usable image on the page"
-    ],
-    "yubileen-spektakal-20-godini-tantsova-formatsiya-petlite": [
-     "only a ticket page linked, not the title's page",
-     "epaygo.bg is a ticket page, not the title's page"
     ]
    },
    "shows": {
@@ -258,16 +251,11 @@
   ]
  },
  "fixed_this_run": {
-  "film already has a poster": 6,
-  "film nothing": 1,
-  "poster fix: film nothing": 7,
-  "poster fix: show nothing": 26,
-  "show kept (page has nothing now)": 1,
-  "show key": 11,
-  "show nothing": 2,
-  "show poster": 15,
-  "show replaced on recheck": 5,
-  "show replacement held for review": 11
+  "film already has a poster": 7,
+  "film replacement held for review": 3,
+  "show kept (page has nothing now)": 5,
+  "show kept (recheck found only a key)": 1,
+  "show replacement held for review": 28
  },
  "missing": {
   "films": {
@@ -282,8 +270,7 @@
    "rodopi-film-fest-2026-prah-ot-zvezdite": "no image: the generated art shows",
    "rodopi-film-fest-2026-vsashtnost-ne-iskah-da-ostana-dalgo-hr": "no image: the generated art shows",
    "svetetsat-svetkavitsa": "no image: the generated art shows",
-   "taxi-za-raya-2": "no image: the generated art shows",
-   "yubileen-spektakal-20-godini-tantsova-formatsiya-petlite": "no image: the generated art shows"
+   "taxi-za-raya-2": "no image: the generated art shows"
   },
   "opera": {
    "medeya-2": "unverified: no record of the page this file came from"
@@ -335,7 +322,7 @@
   "kuklen": "24/24",
   "mladezhki": "35/44",
   "natfiz": "12/13",
-  "national": "61/61",
+  "national": "60/60",
   "salzaismyah": "42/42",
   "satira": "42/45",
   "sfumato": "28/29",
@@ -351,12 +338,12 @@
    "TMDB poster": 1,
    "own page: key": 179,
    "own page: photo": 3,
-   "own page: poster": 260
+   "own page: poster": 259
   },
-  "pct": 94.1,
-  "upcoming": 471,
-  "with": 443
+  "pct": 94.0,
+  "upcoming": 470,
+  "with": 442
  },
- "shows_displayed": 463,
+ "shows_displayed": 462,
  "target": 95.0
 }

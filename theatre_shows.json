@@ -9609,7 +9609,7 @@
  },
  "v-polite-na-vitosha": {
   "id": "v-polite-na-vitosha",
-  "title": "В полите на витоша",
+  "title": "В полите на Витоша",
   "titleEn": "",
   "theatre": "tba",
   "author": "",
@@ -9736,7 +9736,14 @@
   "source": "opera",
   "source_id": "1136",
   "subtitle": "Musica proibita - камерен концерт",
-  "subtitleEn": "Musica proibita - chamber concert"
+  "subtitleEn": "Musica proibita - chamber concert",
+  "facts": {
+   "prices_url": "https://www.operasofia.bg/buy-tickets/3725",
+   "prices_read": "2026-12-04",
+   "prices_eur": [
+    "15"
+   ]
+  }
  },
  "novorozhdenie": {
   "id": "novorozhdenie",

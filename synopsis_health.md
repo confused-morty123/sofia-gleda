@@ -2,10 +2,10 @@
 
 Thin = Bulgarian synopsis shorter than 280 characters (or none).
 
-- Plays: 106 of 471 thin (69 with none); 96 of them link the theatre's own page under the text.
+- Plays: 106 of 470 thin (69 with none); 96 of them link the theatre's own page under the text.
 - Opera (Софийска опера и балет, its own count): 17 of 35 thin (14 with none).
-- Films: 87 of 164 thin (44 with none).
-- Routes: 0 owner override(s) (scripts/synopsis_overrides.json), 321 fill(s) from the plays' own production pages, 92 fill(s) from theatre.art.bg production pages.
+- Films: 82 of 159 thin (39 with none).
+- Routes: 0 owner override(s) (scripts/synopsis_overrides.json), 320 fill(s) from the plays' own production pages, 92 fill(s) from theatre.art.bg production pages.
 - Own pages read that gave no text: 77 (34 cast / credits / practical lines only; 11 the text is about another listed production; 8 no description paragraph; 7 biography / interview / reviews, no description before it; 6 description under 120 characters; 4 no description block on the page; 4 reviews / interview only; 3 the page's headings do not name the play).
 
 | Theatre | Plays | Thin | None | Own-page link |
@@ -17,7 +17,7 @@ Thin = Bulgarian synopsis shorter than 280 characters (or none).
 | Столичен куклен театър | 24 | 3 | 2 | 3 |
 | Младежки театър „Николай Бинев“ | 44 | 8 | 2 | 8 |
 | Учебен театър на НАТФИЗ „Кръстьо Сарафов“ | 13 | 7 | 6 | 7 |
-| Народен театър „Иван Вазов“ | 61 | 11 | 4 | 11 |
+| Народен театър „Иван Вазов“ | 60 | 11 | 4 | 11 |
 | Театър „Сълза и смях“ | 42 | 13 | 9 | 13 |
 | Сатиричен театър „Алеко Константинов“ | 45 | 20 | 20 | 20 |
 | Театрална работилница „Сфумато“ | 29 | 6 | 4 | 6 |
@@ -159,7 +159,6 @@ Thin = Bulgarian synopsis shorter than 280 characters (or none).
 
 ## Thin films
 
-- `125-godini-sofiya-v-dvizhenie` 125 години София в движение — 0 chars
 - `24-chasa-parti-hora` 24 часа парти хора — 0 chars
 - `benzinostantsiya-za-zheni` Бензиностанция за жени — 0 chars
 - `best-of-annecy-2026` BEST OF ANNECY 2026 — 0 chars
@@ -174,10 +173,7 @@ Thin = Bulgarian synopsis shorter than 280 characters (or none).
 - `cvetovete-na-vremeto` Цветовете на времето — 105 chars
 - `da-umresh-za-kauzata` Да умреш за каузата — 0 chars
 - `debyutat` Дебютът — 0 chars
-- `dyun-chast-parva` Дюн: Част първа — 177 chars
-- `dyun-chast-parva-povtorenie` ДЮН: ЧАСТ ПЪРВА (ПОВТОРЕНИЕ) — 177 chars
-- `dyun-chast-parva-re-release` Дюн: Част първа (re-release) — 0 chars
-- `dyun-re-reliyz` Дюн Ре-релийз — 177 chars
+- `dyun-chast-parva` Дюн: Част първа — 198 chars
 - `dzhumandzhi-bez-granitsi` ДЖУМАНДЖИ: БЕЗ ГРАНИЦИ — 201 chars
 - `ekstremna-kinovecher-nay-dobroto-ot-bansko-film-fest-2026` Екстремна киновечер - най-доброто от Банско филм фест 2026 — 0 chars
 - `film-kontsert-s-bratya-vladigerovi-trio` Филм-концерт с Братя Владигерови Трио — 0 chars
@@ -212,7 +208,6 @@ Thin = Bulgarian synopsis shorter than 280 characters (or none).
 - `padnali-angeli` Паднали ангели — 260 chars
 - `palestina-36` Палестина 36 — 91 chars
 - `parvi-kontakt` Първи контакт — 212 chars
-- `parviyat` Първият — 0 chars
 - `pastir` ПАСТИР — 121 chars
 - `perfektno-sinyo` Перфектно синьо — 0 chars
 - `piperlivi-lazhi` Пиперливи лъжи — 0 chars
@@ -223,13 +218,13 @@ Thin = Bulgarian synopsis shorter than 280 characters (or none).
 - `prestori-se-na-umryal` Престори се на умрял — 279 chars
 - `rodopi-film-fest-2026-betina` Родопи Филм Фест 2026 – БЕТИНА — 0 chars
 - `rodopi-film-fest-2026-petra-keli-deystvay-sega` Родопи Филм Фест 2026 – ПЕТРА КЕЛИ-ДЕЙСТВАЙ СЕГА — 0 chars
-- `rodopi-film-fest-2026-prah-ot-zvezdite` Родопи Филм Фест 2026 – ПРАХ ОТ ЗВЕЗДИТЕ — 0 chars
+- `rodopi-film-fest-2026-prah-ot-zvezdite` Родопи Филм Фест 2026 – ПРАХ ОТ ЗВЕЗДИТЕ — 191 chars
 - `rodopi-film-fest-2026-vsashtnost-ne-iskah-da-ostana-dalgo-hr` Родопи Филм Фест 2026 – „ВСЪЩНОСТ НЕ ИСКАХ ДА ОСТАНА ДЪЛГО“ & „ХРИСТО В МАШИНАТА НА ВРЕМЕТО-БЕРЛИН 93″ — 0 chars
 - `sedmiyat-pechat` Седмият печат — 33 chars
 - `sentimentalna` Сантиментална стойност — 187 chars
 - `shopen` Шопен — соната в Париж — 58 chars
 - `sinelibri-2026-metropolis` СИНЕЛИБРИ 2026 – МЕТРОПОЛИС — 213 chars
-- `sinyo` Синьо — 0 chars
+- `sinyo` Синьо — 206 chars
 - `skoti` СКОТИ — 270 chars
 - `spaydar-men-nov-nov-den-re-release` СПАЙДЪР-МЕН: (НОВ) НОВ ДЕН (Re-release) — 164 chars
 - `sradlyo` СРЪДЛЬО — 175 chars
