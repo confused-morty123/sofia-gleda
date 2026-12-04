@@ -2,7 +2,7 @@
 <html lang="bg">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'sha256-6Bkr9JogpxQx0dtIJ717tGYbs+AjRjKDySFpVIKUm3Q=' 'sha256-ARmKzLc/KaSdtE5q38W9fry+2chXD0lFjFVccMZ1Ink=' 'sha256-E95r0h7FNaoKCD/T2h3w8cWo66qVUhGS6Gq5nAvlFNk=' 'sha256-F8sqyFk5qPopzlzHnDW30SjgzUsMQrRU7sQ2iNcDlBo=' 'sha256-GiKNnPCIxGsqkL816f3y787ud4JKz23cGaTu4eEGAdU=' 'sha256-Z0yj6ytpRV5+ch1oSpLQCCgeLEy/WCsmtNq5/ekERE8=' 'sha256-l+NgzXXvxOu2huzpbqs/yk6RgzPVBJlpaedQhU9iTB8=' https://www.googletagmanager.com; style-src 'self' 'unsafe-inline'; img-src 'self' https: data: blob: https://*.google-analytics.com https://www.googletagmanager.com; font-src 'self'; connect-src 'self' https://*.google-analytics.com https://*.analytics.google.com https://www.googletagmanager.com; frame-src https://www.youtube-nocookie.com; manifest-src 'self'; worker-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'; upgrade-insecure-requests">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'sha256-6Bkr9JogpxQx0dtIJ717tGYbs+AjRjKDySFpVIKUm3Q=' 'sha256-ARmKzLc/KaSdtE5q38W9fry+2chXD0lFjFVccMZ1Ink=' 'sha256-F8sqyFk5qPopzlzHnDW30SjgzUsMQrRU7sQ2iNcDlBo=' 'sha256-GiKNnPCIxGsqkL816f3y787ud4JKz23cGaTu4eEGAdU=' 'sha256-S9PMDbLXnOJUGf9YiCZ6YQzE3eR5uG8b7ylSjbg0+ao=' 'sha256-Z0yj6ytpRV5+ch1oSpLQCCgeLEy/WCsmtNq5/ekERE8=' 'sha256-l+NgzXXvxOu2huzpbqs/yk6RgzPVBJlpaedQhU9iTB8=' https://www.googletagmanager.com; style-src 'self' 'unsafe-inline'; img-src 'self' https: data: blob: https://*.google-analytics.com https://www.googletagmanager.com; font-src 'self'; connect-src 'self' https://*.google-analytics.com https://*.analytics.google.com https://www.googletagmanager.com; frame-src https://www.youtube-nocookie.com; manifest-src 'self'; worker-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'; upgrade-insecure-requests">
 <!-- The site is at the domain root, and the app's own addresses are /home/, /home/theatre/,
      /home/opera/ and, with a card open, /film/<id>/ (or /show/, /event/): relative URLs (posters/,
      icons/, sw.js, the manifest) resolve from "/" whatever the path, through <base href="/">,
@@ -6458,10 +6458,34 @@ function _itemSurface(c){
   if(c&&c.kind==="event"){const ev=EVENTS.find(x=>x.id===c.id);return ev&&ev.scope==="theatre"?"theatre":"cinema";}
   return"cinema";
 }
+/* Опера и балет's views on its own address: "Всички N ›" (a rail's head or end), the agenda's
+   children's row and "Покажи всички дни (N)" change the listing in place, and each is an entry of
+   its own, so Back returns to the listing as it was (owner 2026-12-04: Back after "see all" left
+   opera for the cinema listing, the entry before it). A listing entry carries its view: g the
+   pressed genre, o the production showing all its days, y the page's offset when it was left for
+   a view. _listView is the view of the listing entry the page shows: Back or Forward onto an entry
+   with another view puts that view back; onto the same one (a card closed) it changes nothing. */
+let _listView="|";
+const _viewOf=st=>st&&st.v?(st.g||"")+"|"+(st.o||""):null;
+function _viewState(st){
+  if(S.mode==="opera"){if(S.fGenres.length===1)st.g=S.fGenres[0];if(S.opAllDays)st.o=S.opAllDays;}
+  return st;
+}
+function _pushView(){
+  if(!_PATH_URLS||sheetOpen)return;
+  try{
+    const st=_viewState({v:1,m:S.mode}),v=_viewOf(st);
+    if(v===_listView)return;
+    history.replaceState(Object.assign({},history.state,{y:Math.round(window.scrollY||0)}),"");
+    history.pushState(st,"",_surfacePath(S.mode)+OPERA_Q);
+    _listView=v;
+  }catch(e){}
+}
 /* the listing's own entry: replaced, or pushed when the listing changes (the toggle, the logo) */
 function _surfaceEntry(push){
   if(!_PATH_URLS)return;
-  const path=_surfacePath(S.mode),st={v:1,m:S.mode};
+  const path=_surfacePath(S.mode),st=_viewState({v:1,m:S.mode});
+  _listView=_viewOf(st);
   try{
     if(push&&location.pathname!==path)history.pushState(st,"",path+OPERA_Q);
     else history.replaceState(st,"",path+OPERA_Q+(/^#(film|show|event)=/.test(location.hash)?"":location.hash));   /* #cookies stays for the notice */
@@ -6721,9 +6745,13 @@ window.addEventListener("popstate",()=>{
        card opens it again, here, on its own entry; an entry from an earlier page load
        counts as the card's) */
     const st=history.state,card=st&&st.kind&&st.id?{kind:st.kind,id:st.id}:null;
-    const m=okMode((st&&st.m)||_surfaceOfPath()||S.mode);
+    const m=okMode((st&&st.m)||_surfaceOfPath()||S.mode),v=card?null:_viewOf(st);
     _histDepth=card?((st.k===_HK&&st.d)||1):0;
-    if(m!==S.mode)switchMode(m,true);
+    if(m!==S.mode){if(v!==null)S.opAllDays=st.o||null;switchMode(m,true,v!==null&&st.g?[st.g]:null);}
+    else if(v!==null&&v!==_listView&&m==="opera"){
+      /* another view of the same listing ("Всички ›" and back): its genre and days, at its offset */
+      S.fGenres=st.g?[st.g]:[];S.opAllDays=st.o||null;S.limit=30;render();_keepPageY(st.y||0);}
+    if(v!==null)_listView=v;
     if(card&&!(sheetOpen&&curSheet&&curSheet.kind===card.kind&&curSheet.id===card.id)){
       const want=_histDepth,html=sheetHTMLFor(card);
       if(html){_histDepth=1;curSheet=card;openSheet(html,null);
@@ -6836,6 +6864,8 @@ function _routeSurface(){
   const sp=_surfaceOfPath();
   const m=okMode(sp==="theatre"||sp==="opera"?sp:c?((st&&st.m)||_itemSurface(c)):(sp||(st&&st.m)||"cinema"));
   if(m!==S.mode){S.mode=m;save();}
+  /* a reload of an opera view's entry ("Всички ›") shows that view again */
+  if(!c&&m==="opera"&&st&&st.v&&st.m==="opera"){if(st.g)S.fGenres=[st.g];if(st.o)S.opAllDays=st.o;}
 }
 /* After it: the card the address names, or the listing's own entry. */
 function _routeBoot(){
@@ -8090,7 +8120,7 @@ document.addEventListener("click",e=>{
      grid's heading, under the header; the agenda's children's row and the bridge go to the top;
      "Покажи всички дни (N)" */
   const opg=q("[data-opgenre]"); if(opg){const toGrid=!!opg.closest("section.rail:not(.opagenda)");
-    S.fGenres=[opg.dataset.opgenre];render();
+    S.fGenres=[opg.dataset.opgenre];_pushView();render();
     const gr=toGrid&&document.getElementById("op-grid"),bar=document.querySelector(".bar");
     if(!gr){window.scrollTo({top:0});return;}
     /* the whole header: on a phone a scroll up slides its logo row back in (.bar--reveal) */
@@ -8098,7 +8128,7 @@ document.addEventListener("click",e=>{
     window.scrollTo({top:Math.max(0,Math.round(gr.getBoundingClientRect().top+window.scrollY-off-12)),
       behavior:window.matchMedia("(prefers-reduced-motion: reduce)").matches?"auto":"smooth"});
     return;}
-  const oad=q("[data-opalldays]"); if(oad){S.opAllDays=oad.dataset.opalldays;render();return;}
+  const oad=q("[data-opalldays]"); if(oad){S.opAllDays=oad.dataset.opalldays;_pushView();render();return;}
   const vf=q("[data-venue]"); if(vf){const v=vf.dataset.venue;S.fVenues=v?toggleArr(S.fVenues,v):[];S.limit=30;(S.drawer?renderKeepDrawer():render());return;}
   /* P3A item 7: star a venue / toggle only-favourites */
   const fvs=q("[data-fav-venue]");

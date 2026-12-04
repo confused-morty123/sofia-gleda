@@ -23245,6 +23245,81 @@ def _op2_back(page, ms):
     wait_page_idle(page, 4000)
 
 
+OP2_BACK_VIEW_JS = r"""() => ({path: location.pathname, mode: S.mode, g: S.fGenres.slice(), open: sheetOpen,
+    y: Math.round(scrollY), opall: !!document.querySelector('#app main .opall[data-opgenre]')})"""
+
+
+def _op2_back_views(browser, base, eng, op_id):
+    """Back on every listing returns to that listing (owner 2026-12-04). On Опера и балет, "Всички N ›"
+    and the agenda's "Още N детски представления ›" change the listing in place: each is an entry of
+    its own, so Back returns to opera as it was (genre off, at the offset it was left at), never to the
+    cinema listing the surface was reached from; a card opened in the view closes onto the view, and
+    Forward brings the view back. Theatre and cinema: Back from a card returns to the same listing."""
+    tag = f"op2_{eng}_back_views"
+    for w, h in ((1280, 900), (390, 844)):
+        sz = "desk" if w > 760 else "phone"
+        ctx, page, errs, phone = _op_open(browser, base, "/home/" + OP_Q, w, h, mode="cinema")
+        page.emulate_media(reduced_motion="reduce")
+        _op_tap(page, phone, '.bar .seg [data-switch="opera"]', scroll=False)
+        page.evaluate(OP2_FIX_RAILS_JS, op_id)
+        page.evaluate("() => { S.day = 'week'; S.fGenres = []; render(); }")
+        page.wait_for_timeout(300)
+        v = page.evaluate(OP2_BACK_VIEW_JS)
+        check(f"{tag}_on_opera_{sz}", v["path"] == "/home/opera/" and v["mode"] == "opera" and v["g"] == [], f"{v}")
+        # the agenda's children's row (the owner's case), then Back
+        if page.evaluate("() => !!document.querySelector('#app main .opagenda .ag-kids [data-opgenre=\"kids\"]')"):
+            _op_tap(page, phone, '#app main .opagenda .ag-kids [data-opgenre="kids"]')
+            v = page.evaluate(OP2_BACK_VIEW_JS)
+            check(f"{tag}_kids_row_view_{sz}", v["g"] == ["kids"] and v["path"] == "/home/opera/", f"{v}")
+            _op2_back(page, 700)
+            v = page.evaluate(OP2_BACK_VIEW_JS)
+            check(f"{tag}_kids_row_back_to_opera_{sz}", v["path"] == "/home/opera/" and v["mode"] == "opera" and v["g"] == [] and not v["open"],
+                  f"Back after the children's row: {v} (want the opera listing, genre off)")
+            page.go_forward(); page.wait_for_timeout(700)
+            v = page.evaluate(OP2_BACK_VIEW_JS)
+            check(f"{tag}_kids_row_forward_{sz}", v["g"] == ["kids"] and v["mode"] == "opera", f"Forward: {v}")
+            _op2_back(page, 700)
+        # a rail's "Всички N ›": Back returns to the offset the page was left at
+        _force_mount(page)
+        page.evaluate("() => { const e = document.querySelector('#app main .opall[data-opgenre=\"kids\"]'); if (e) e.scrollIntoView({block: 'center'}); }")
+        page.wait_for_timeout(400)
+        y0 = page.evaluate("() => Math.round(scrollY)")
+        _op_tap(page, phone, '#app main .opall[data-opgenre="kids"]', scroll=False)
+        v = page.evaluate(OP2_BACK_VIEW_JS)
+        check(f"{tag}_see_all_view_{sz}", v["g"] == ["kids"] and v["path"] == "/home/opera/", f"{v}")
+        # a card opened in the view closes onto the view
+        _op_tap(page, phone, '#app main #op-grid [data-show]')
+        v = page.evaluate(OP2_BACK_VIEW_JS)
+        check(f"{tag}_see_all_card_open_{sz}", v["open"] and v["path"].startswith("/show/"), f"{v}")
+        _op2_back(page, 900)
+        v = page.evaluate(OP2_BACK_VIEW_JS)
+        check(f"{tag}_see_all_card_back_to_view_{sz}", not v["open"] and v["path"] == "/home/opera/" and v["g"] == ["kids"], f"{v}")
+        _op2_back(page, 900)
+        v = page.evaluate(OP2_BACK_VIEW_JS)
+        check(f"{tag}_see_all_back_to_opera_{sz}", v["path"] == "/home/opera/" and v["mode"] == "opera" and v["g"] == [] and not v["open"]
+              and abs(v["y"] - y0) <= 4, f"Back after Всички: {v} (want the opera listing, genre off, y≈{y0})")
+        # one more Back: the cinema listing the surface was reached from
+        _op2_back(page, 900)
+        v = page.evaluate(OP2_BACK_VIEW_JS)
+        check(f"{tag}_then_cinema_{sz}", v["path"] == "/home/" and v["mode"] == "cinema", f"{v}")
+        check(f"{tag}_no_js_errors_{sz}", not errs, f"errors={errs[:3]}")
+        ctx.close()
+        # theatre and cinema: Back from a card returns to the listing it was opened from
+        for mode, path, sel in (("theatre", "/home/theatre/", "#app main [data-show]"), ("cinema", "/home/", "#app main [data-film]")):
+            ctx, page, errs, phone = _op_open(browser, base, "/home/" + OP_Q, w, h, mode="cinema")
+            page.emulate_media(reduced_motion="reduce")
+            if mode != "cinema":
+                _op_tap(page, phone, f'.bar .seg [data-switch="{mode}"]', scroll=False)
+            _op_tap(page, phone, sel)
+            v = page.evaluate(OP2_BACK_VIEW_JS)
+            opened = v["open"]
+            _op2_back(page, 900)
+            v = page.evaluate(OP2_BACK_VIEW_JS)
+            check(f"{tag}_{mode}_card_back_{sz}", opened and not v["open"] and v["path"] == path and v["mode"] == mode,
+                  f"opened={opened}, Back: {v} (want {path})")
+            ctx.close()
+
+
 def _op2_sheet(browser, base, eng):
     """The opera sheet (DESIGN_SPEC §5.9 / §9): opened from a dated agenda row it sits at
     /show/<id>/ with the compact banner and Back returns to /home/opera/; buy links only in
@@ -24044,6 +24119,7 @@ def wave_op2(browser):
                          ("agenda", lambda: _op2_agenda(browser, base, eng)),
                          ("hero_lede", lambda: _op2_hero_lede(browser, base, eng)),
                          ("sheet", lambda: _op2_sheet(browser, base, eng)),
+                         ("back_views", lambda: _op2_back_views(browser, base, eng, op_id)),
                          ("design", lambda: _op2_design(browser, base, eng, op_id)),
                          ("search", lambda: _op2_search(browser, base, eng)),
                          ("bridge", lambda: _op2_bridge(browser, base, eng)),
