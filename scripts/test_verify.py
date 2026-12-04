@@ -2400,6 +2400,57 @@ for _r in (_r_ok, _r_stale, _r_miss):
     _sh_op.rmtree(_r, ignore_errors=True)
 
 # ---------------------------------------------------------------------------
+# hero_pick.py: the week's hero rotates (owner, 2026-12-04)
+# ---------------------------------------------------------------------------
+import hero_pick as _HP  # noqa: E402
+
+def _hp_page(films, rows, shows=(), perfs=(), prem=None, theatres=(), plinks=()):
+    return "\n".join([
+        "const FILMS=" + _json.dumps(list(films), ensure_ascii=False) + ";",
+        "const SHOWTIMES=" + _json.dumps(list(rows)) + ";",
+        "const THEATRES=" + _json.dumps(list(theatres) or [{"id": "nt", "kind": "national"}, {"id": "opera", "kind": "opera"}]) + ";",
+        "const SHOWS=" + _json.dumps(list(shows), ensure_ascii=False) + ";",
+        "const PERFORMANCES=" + _json.dumps(list(perfs)) + ";",
+        "const PLINKS=" + _json.dumps(list(plinks)) + ";",
+        "const PREMIERES=" + _json.dumps(prem or {}) + ";"])
+
+_hp_films = [{"id": "big-hit", "bg": "Голям хит", "en": "Big Hit"},
+             {"id": "xmas", "bg": "Коледна история", "en": "A Christmas Story"},
+             {"id": "fresh", "bg": "Нов филм", "en": "New Film"},
+             {"id": "meh", "bg": "Слаб", "en": "Weak"}]
+_hp_rows = [[f["id"], "v1", "2026-12-04", ["12:00", "15:00", "18:00", "21:00"]] for f in _hp_films]
+_hp_tm = {"big-hit": {"imdb": 7.6, "imdbVotes": "22.8K", "trend": 1}, "fresh": {"imdb": 6.9, "imdbVotes": "5K"},
+          "xmas": {"imdb": 7.0, "imdbVotes": "50K"}, "meh": {"imdb": 5.0, "imdbVotes": "9K"}}
+_hp_page1 = _hp_page(_hp_films, _hp_rows, prem={"film:fresh": ["2026-12-04"]})
+_hp_e, _hp_cur = _HP.pick(_hp_page1, _hp_tm, [], datetime.date(2026, 12, 4))
+check("hero_pick: in December a Christmas title leads the cinema hero; the week runs Monday to Sunday",
+      _hp_cur.get("cinema") == "xmas" and _hp_cur["from"] == "2026-11-30" and _hp_cur["to"] == "2026-12-06")
+_hp_page_sep = _hp_page(_hp_films, [[r[0], r[1], "2026-09-04", r[3]] for r in _hp_rows], prem={"film:fresh": ["2026-09-04"]})
+_hp_e2, _hp_cur2 = _HP.pick(_hp_page_sep, _hp_tm, [], datetime.date(2026, 9, 4))
+check("hero_pick: out of season a premiere this week beats a merely trending film",
+      _hp_cur2.get("cinema") == "fresh")
+_hp_hist = [{"week": "2026-11-16", "cinema": "xmas"}, {"week": "2026-11-23", "cinema": "fresh"}]
+_hp_e3, _hp_cur3 = _HP.pick(_hp_page1, _hp_tm, _hp_hist, datetime.date(2026, 12, 4))
+check("hero_pick: a title picked in the last weeks is not picked again (the highly rated one is next)",
+      _hp_cur3.get("cinema") == "big-hit")
+_hp_e4, _hp_cur4 = _HP.pick(_hp_page1, _hp_tm, [{"week": "2026-11-30", "cinema": "meh"}], datetime.date(2026, 12, 4))
+check("hero_pick: the week's pick stays for the week while it plays", _hp_cur4.get("cinema") == "meh")
+_hp_e5, _hp_cur5 = _HP.pick(_hp_page1, _hp_tm, [{"week": "2026-11-30", "cinema": "gone"}], datetime.date(2026, 12, 4))
+check("hero_pick: a week's pick that left the programme is replaced", _hp_cur5.get("cinema") == "xmas")
+_hp_shows = [{"id": "lesh", "title": "Лешникотрошачката", "theatre": "opera", "genres": ["Балет"]},
+             {"id": "aida", "title": "Аида", "theatre": "opera", "genres": ["Опера"]},
+             {"id": "play", "title": "Пиеса", "theatre": "nt", "genres": ["Драма"]}]
+_hp_perfs = [["lesh", "2026-12-05", "19:00", "", None, None], ["aida", "2026-12-05", "19:00", "", None, None],
+             ["aida", "2026-12-06", "19:00", "", None, None], ["play", "2026-12-05", "19:00", "", None, None]]
+_hp_pl = [["lesh", "2026-12-05", "19:00", "https://x/1"], ["aida", "2026-12-05", "19:00", "https://x/2"]]
+_hp_e6, _hp_cur6 = _HP.pick(_hp_page([], [], _hp_shows, _hp_perfs, plinks=_hp_pl), {}, [], datetime.date(2026, 12, 4))
+check("hero_pick: the Nutcracker leads opera and ballet in December; plays and opera stay apart",
+      _hp_cur6.get("opera") == "lesh" and _hp_cur6.get("theatre") == "play")
+check("hero_pick: whole-word keys do not match inside other words ('elf' in 'Delft')",
+      _HP.seasonal(["Delft"], [], datetime.date(2026, 12, 4))[0] == 0
+      and _HP.seasonal(["Elf"], [], datetime.date(2026, 12, 4))[0] == 2)
+
+# ---------------------------------------------------------------------------
 # Summary
 # ---------------------------------------------------------------------------
 print()

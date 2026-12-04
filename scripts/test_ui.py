@@ -18119,6 +18119,11 @@ def _ux_focus(browser, base, eng):
         return {eyebrow: h.querySelector('.eyebrow').textContent.trim(), text: h.textContent,
                 id: (h.querySelector('.acts .btn[data-film], .acts .btn[data-show]') || {dataset: {}}).dataset.film
                     || (h.querySelector('.acts .btn[data-show]') || {dataset: {}}).dataset.show}; }"""
+    # the week's automatic pick (HERO_WEEK, hero_pick.py) is checked on its own below: clear it
+    # here, so the ranking under it is what this part checks
+    clear_week = "() => { if (typeof HERO_WEEK === 'object' && HERO_WEEK) for (const k in HERO_WEEK) delete HERO_WEEK[k]; render(); }"
+    page.evaluate(clear_week)
+    page.wait_for_timeout(300)
     # the fallback ranking, computed here from the data (no film carries a rank in a build without TMDB)
     # a hand-maintained HERO_PINS entry (owner, next to PRICES) leads while its dates hold and
     # the film is showing (2026-11-16: the Hunger Games premiere pinned to 2026-11-30)
@@ -18148,6 +18153,25 @@ def _ux_focus(browser, base, eng):
             check(f"{tag}_trending_rank_first", h2 and h2["id"] == exp["second"], f"rank 3 given to {exp['second']}: hero={h2 and h2['id']}")
     else:
         skip(f"{tag}_trending_rank_first", "no second film with screenings this week")
+    # the week's pick (HERO_WEEK) leads over the trending rank, the owner's pin over it
+    wk = page.evaluate("""() => { const vis = visibleFilms(); if (vis.length < 2) return null;
+        const cur = (document.querySelector('#app main .hero .acts .btn[data-film]') || {dataset: {}}).dataset.film;
+        const f = vis.slice().reverse().find(x => x.id !== cur); if (!f) return null;
+        Object.assign(HERO_WEEK, {week: NOW_DATE, from: NOW_DATE, to: NOW_DATE, cinema: f.id}); render();
+        return {id: f.id, pinned: vis.some(x => heroPinned('cinema', x.id))}; }""")
+    if wk:
+        page.wait_for_timeout(400)
+        hw = page.evaluate(hero_js)
+        check(f"{tag}_week_pick_first", hw and (hw["id"] == wk["id"]) != wk["pinned"],
+              f"HERO_WEEK cinema={wk['id']} (a pin active: {wk['pinned']}): hero={hw and hw['id']}")
+        page.evaluate("() => { HERO_WEEK.to = '2000-01-01'; render(); }")
+        page.wait_for_timeout(400)
+        hx = page.evaluate(hero_js)
+        check(f"{tag}_week_pick_dated", hx and hx["id"] != wk["id"],
+              f"HERO_WEEK out of its dates must not lead: hero={hx and hx['id']}")
+        page.evaluate(clear_week)
+    else:
+        skip(f"{tag}_week_pick_first", "fewer than two films this week")
     page.wait_for_timeout(400)
     _ux_tap_sel(page, False, "[data-lang]", scroll=False)
     page.wait_for_timeout(600)
@@ -18158,6 +18182,8 @@ def _ux_focus(browser, base, eng):
     # theatre: the most performances this week, and a premiere this week first
     ctx = _ux_ctx(browser, base, 1280, 800, mode="theatre")
     page, errs2 = _ux_page(ctx, base + "/home/theatre/")
+    page.evaluate(clear_week)
+    page.wait_for_timeout(300)
     pick = page.evaluate("""() => { const vis = visibleShows(); const n = s => showPerfs(s.id).length;
         const prem = vis.filter(s => (PREMIERES['show:' + s.id] || []).some(d => d >= NOW_DATE && inRange(d)));
         const byN = vis.slice().sort((a, b) => n(b) - n(a));
@@ -18175,6 +18201,11 @@ def _ux_focus(browser, base, eng):
         page.wait_for_timeout(400)
         h3 = page.evaluate(hero_js)
         check(f"{tag}_theatre_premiere_first", h3 and h3["id"] == pick["last"], f"premiere added for {pick['last']}: hero={h3 and h3['id']}")
+        # the week's theatre pick leads over a premiere
+        page.evaluate("(id) => { Object.assign(HERO_WEEK, {week: NOW_DATE, from: NOW_DATE, to: NOW_DATE, theatre: id}); render(); }", pick["top"])
+        page.wait_for_timeout(400)
+        h4 = page.evaluate(hero_js)
+        check(f"{tag}_theatre_week_pick_first", h4 and h4["id"] == pick["top"], f"HERO_WEEK theatre={pick['top']}: hero={h4 and h4['id']}")
     check(f"{tag}_no_js_errors", not errs and not errs2, f"errors={(errs + errs2)[:3]}")
     ctx.close()
 
