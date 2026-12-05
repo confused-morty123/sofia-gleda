@@ -8251,8 +8251,8 @@
    "language": "Изпълнява се на италиански език, с български и английски субтитри",
    "conductor": "Константин Тринкс",
    "director": "Уолтър Сътклиф",
-   "prices_url": "https://www.operasofia.bg/buy-tickets/3549",
-   "prices_read": "2026-11-30",
+   "prices_url": "https://www.operasofia.bg/buy-tickets/3551",
+   "prices_read": "2026-12-05",
    "prices_eur": [
     "40",
     "50",
@@ -8629,7 +8629,7 @@
   "facts": {
    "conductor": "Лучано ди Мартино",
    "prices_url": "https://www.operasofia.bg/buy-tickets/3650",
-   "prices_read": "2026-11-28",
+   "prices_read": "2026-12-05",
    "prices_eur": [
     "60",
     "70",
@@ -8696,14 +8696,10 @@
    "conductor": "Диан Чобанов",
    "director": "Пламен Карталов",
    "prices_url": "https://www.operasofia.bg/buy-tickets/3552",
-   "prices_read": "2026-11-28",
+   "prices_read": "2026-12-05",
    "prices_eur": [
-    "45",
-    "55",
-    "30",
-    "40",
-    "20",
-    "25"
+    "25",
+    "20"
    ]
   }
  },

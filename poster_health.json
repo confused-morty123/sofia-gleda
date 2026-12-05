@@ -1,47 +1,47 @@
 {
  "before": {
-  "films": 92.5,
-  "shows": 94.0
+  "films": 92.9,
+  "shows": 94.2
  },
  "below_target": [
   "films",
   "shows"
  ],
- "date": "2026-12-04",
+ "date": "2026-12-05",
  "errors": [],
  "films": {
   "how": {
-   "TMDB poster": 111,
+   "TMDB poster": 110,
    "own page: key": 2,
    "own page: poster": 20,
-   "the film's programme page": 14
+   "the film's programme page": 13
   },
-  "pct": 92.5,
-  "upcoming": 159,
-  "with": 147
+  "pct": 92.9,
+  "upcoming": 156,
+  "with": 145
  },
  "fix": {
   "after": {
-   "films": 92.5,
-   "shows": 94.0
+   "films": 92.9,
+   "shows": 94.2
   },
   "attached": 0,
-  "attempted": 0,
+  "attempted": 31,
   "before": {
-   "films": 92.5,
-   "shows": 94.0
+   "films": 92.9,
+   "shows": 94.2
   },
   "broken_parsers": [],
   "causes": {
    "films": {
     "only a ticket page linked, not the title's page": 1,
     "only an aggregator's image (the film does not link that page)": 4,
-    "own page has no usable image": 7
+    "own page has no usable image": 6
    },
    "shows": {
     "no own page linked": 3,
     "own page blocked (robots.txt or a bot challenge; not bypassed)": 8,
-    "own page has no usable image": 14,
+    "own page has no usable image": 13,
     "own page's images rejected by the poster policy": 2,
     "the linked page is not the title's (redirect, home page or another title)": 1
    }
@@ -50,34 +50,37 @@
    "films": {
     "only a ticket page linked, not the title's page": 1,
     "only an aggregator's image (the film does not link that page)": 4,
-    "own page has no usable image": 7
+    "own page has no usable image": 6
    },
    "shows": {
     "no own page linked": 3,
     "own page blocked (robots.txt or a bot challenge; not bypassed)": 8,
-    "own page has no usable image": 14,
+    "own page has no usable image": 13,
     "own page's images rejected by the poster policy": 2,
     "the linked page is not the title's (redirect, home page or another title)": 1
    }
   },
   "counts": {
    "films": {
-    "after": "147/159",
-    "before": "147/159"
+    "after": "145/156",
+    "before": "145/156"
    },
    "shows": {
-    "after": "442/470",
-    "before": "442/470"
+    "after": "436/463",
+    "before": "436/463"
    }
   },
-  "date": "2026-12-04",
+  "date": "2026-12-05",
   "errors": [],
   "network": "ok",
   "refused": 0,
-  "requests": 0,
+  "requests": 43,
   "retried": [],
-  "seconds": 0.5,
-  "summary": {},
+  "seconds": 44.3,
+  "summary": {
+   "film nothing": 6,
+   "show nothing": 25
+  },
   "titles": {
    "films": {
     "bulevard-tsar-osvoboditel-2-sabitie-beseda-ot-poreditsata-so": [
@@ -109,10 +112,6 @@
      "no usable image on the page"
     ],
     "rodopi-film-fest-2026-petra-keli-deystvay-sega": [
-     "own page has no usable image",
-     "no usable image on the page"
-    ],
-    "rodopi-film-fest-2026-prah-ot-zvezdite": [
      "own page has no usable image",
      "no usable image on the page"
     ],
@@ -206,10 +205,6 @@
      "own page has no usable image",
      "no usable image on the page"
     ],
-    "otmenya-se-chayka-sled-samoubiystvoto": [
-     "own page has no usable image",
-     "no usable image on the page"
-    ],
     "otmenya-se-prazna-e-stayata-na-udovolstvieto": [
      "own page has no usable image",
      "no usable image on the page"
@@ -252,10 +247,14 @@
  },
  "fixed_this_run": {
   "film already has a poster": 7,
-  "film replacement held for review": 3,
-  "show kept (page has nothing now)": 5,
-  "show kept (recheck found only a key)": 1,
-  "show replacement held for review": 28
+  "film nothing": 1,
+  "poster fix: film nothing": 6,
+  "poster fix: show nothing": 25,
+  "show key": 13,
+  "show nothing": 1,
+  "show poster": 21,
+  "show replaced on recheck": 1,
+  "show replacement held for review": 3
  },
  "missing": {
   "films": {
@@ -267,7 +266,6 @@
    "polyusi": "no image: the generated art shows",
    "rodopi-film-fest-2026-betina": "no image: the generated art shows",
    "rodopi-film-fest-2026-petra-keli-deystvay-sega": "no image: the generated art shows",
-   "rodopi-film-fest-2026-prah-ot-zvezdite": "no image: the generated art shows",
    "rodopi-film-fest-2026-vsashtnost-ne-iskah-da-ostana-dalgo-hr": "no image: the generated art shows",
    "svetetsat-svetkavitsa": "no image: the generated art shows",
    "taxi-za-raya-2": "no image: the generated art shows"
@@ -295,7 +293,6 @@
    "malkata-rusalka": "unverified: no record of the page this file came from",
    "maystora-i-margarita": "unverified: no record of the page this file came from",
    "otgore-hahaha-impro-otbelyazva-17-godini-ot-parvoto-si-shou-": "unverified: no record of the page this file came from",
-   "otmenya-se-chayka-sled-samoubiystvoto": "unverified: no record of the page this file came from",
    "otmenya-se-prazna-e-stayata-na-udovolstvieto": "unverified: no record of the page this file came from",
    "pepelyashka": "unverified: no record of the page this file came from",
    "predi-da-otletim": "no image: the generated art shows",
@@ -320,30 +317,30 @@
   "citymark": "8/8",
   "iam": "10/13",
   "kuklen": "24/24",
-  "mladezhki": "35/44",
-  "natfiz": "12/13",
-  "national": "60/60",
-  "salzaismyah": "42/42",
-  "satira": "42/45",
-  "sfumato": "28/29",
+  "mladezhki": "36/45",
+  "natfiz": "11/12",
+  "national": "59/59",
+  "salzaismyah": "40/40",
+  "satira": "40/43",
+  "sfumato": "27/28",
   "sofia-th": "16/16",
   "tba": "30/36",
-  "th199": "29/30",
-  "toplo": "32/36",
+  "th199": "28/29",
+  "toplo": "33/36",
   "vazrazhdane": "21/21",
   "zad-kanala": "22/22"
  },
  "shows": {
   "how": {
    "TMDB poster": 1,
-   "own page: key": 179,
+   "own page: key": 178,
    "own page: photo": 3,
-   "own page: poster": 259
+   "own page: poster": 254
   },
-  "pct": 94.0,
-  "upcoming": 470,
-  "with": 442
+  "pct": 94.2,
+  "upcoming": 463,
+  "with": 436
  },
- "shows_displayed": 462,
+ "shows_displayed": 455,
  "target": 95.0
 }

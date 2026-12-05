@@ -1,36 +1,6 @@
 [
  {
   "level": "warning",
-  "venue": "programata.bg",
-  "message": "aggregator not read this run (1 cinema page(s))"
- },
- {
-  "level": "warning",
-  "venue": "cc-paradise",
-  "message": "programata.bg page fetched but returned 0 rows — cinema no longer listed there, or markup changed"
- },
- {
-  "level": "warning",
-  "venue": "cc-sofia",
-  "message": "programata.bg page fetched but returned 0 rows — cinema no longer listed there, or markup changed"
- },
- {
-  "level": "warning",
-  "venue": "cg-park",
-  "message": "programata.bg page fetched but returned 0 rows — cinema no longer listed there, or markup changed"
- },
- {
-  "level": "warning",
-  "venue": "cg-ring",
-  "message": "programata.bg page fetched but returned 0 rows — cinema no longer listed there, or markup changed"
- },
- {
-  "level": "warning",
-  "venue": "cineland",
-  "message": "programata.bg page fetched but returned 0 rows — cinema no longer listed there, or markup changed"
- },
- {
-  "level": "warning",
   "venue": "new-ndk",
   "message": "no listings: no official programme, and theatre.art.bg lists nothing for it"
  },
@@ -45,33 +15,28 @@
   "message": "no official programme: all 10 performances are preliminary, from theatre.art.bg"
  },
  {
-  "level": "warning",
-  "venue": "salzaismyah",
-  "message": "official source unreachable (unreachable: https://www.salzaismyah.bg/site/calendar/2026/12); last read 2026-12-04, 0 days ago — 57 performances kept and shown as preliminary (removed after 14 days)"
- },
- {
   "level": "warn",
   "venue": "omdb",
-  "message": "OMDb: 257/345 films with an IMDb rating (88 have none, mostly new films without votes yet); 3 call(s), 358 cached, 3 OMDb error(s) with nothing cached"
+  "message": "OMDb: 259/345 films with an IMDb rating (86 have none, mostly new films without votes yet); 183 call(s), 178 cached, 3 OMDb error(s) with nothing cached"
  },
  {
   "level": "warning",
   "venue": "theatre-posters",
-  "message": "theatre posters: 497/505 upcoming shows have a poster; missing for more than 7 days: dokato-chakame-godo-dobrich (21 days), dokato-chakame-godo-smolyan (21 days), dokato-smartta (20 days), kontsert-na-pim-pam (21 days)"
+  "message": "theatre posters: 490/498 upcoming shows have a poster; missing for more than 7 days: dokato-chakame-godo-dobrich (22 days), dokato-chakame-godo-smolyan (22 days), dokato-smartta (21 days), kontsert-na-pim-pam (22 days)"
  },
  {
   "level": "warning",
   "venue": "poster-fix",
-  "message": "poster diagnostic and fix pass (own-image coverage under 95 %): plays 94.0 % -> 94.0 %, films 92.5 % -> 92.5 %; attached 0; causes: own page has no usable image 21, own page blocked (robots.txt or a bot challenge; not bypassed) 8, only an aggregator's image (the film does not link that page) 4, no own page linked 3 (poster_health.md)"
+  "message": "poster diagnostic and fix pass (own-image coverage under 95 %): plays 94.2 % -> 94.2 %, films 92.9 % -> 92.9 %; attached 0; causes: own page has no usable image 19, own page blocked (robots.txt or a bot challenge; not bypassed) 8, only an aggregator's image (the film does not link that page) 4, no own page linked 3 (poster_health.md)"
  },
  {
   "level": "warning",
   "venue": "publish-gate",
-  "message": "5c2 poster coverage (plays, own image): 442/470 (94.0 %); missing: 100-godini-nch-p-beron-kontsert, az-foyerbah, bai-ganyo, brak-po-italianski, buratino-2, da-piem-chay-ili-da-se-obesim-komediya-v-2-deystviya, danceperimental-your-story-moves-us-na-angliyski-ezik, dekameron-lyubov-i-smart-po-bokacho, dokato-chakame-godo, dokato-chakame-godo-dobrich, dokato-chakame-godo-smolyan, dokato-smartta; 497/505 display some image — below 95 %: a poster source has probably stopped working (poster_health.md lists every title and its cause)"
+  "message": "5c2 poster coverage (plays, own image): 436/463 (94.2 %); missing: 100-godini-nch-p-beron-kontsert, az-foyerbah, bai-ganyo, brak-po-italianski, buratino-2, da-piem-chay-ili-da-se-obesim-komediya-v-2-deystviya, danceperimental-your-story-moves-us-na-angliyski-ezik, dekameron-lyubov-i-smart-po-bokacho, dokato-chakame-godo, dokato-chakame-godo-dobrich, dokato-chakame-godo-smolyan, dokato-smartta; 490/498 display some image — below 95 %: a poster source has probably stopped working (poster_health.md lists every title and its cause)"
  },
  {
   "level": "warning",
   "venue": "publish-gate",
-  "message": "5c2 poster coverage (films, own image): 147/159 (92.5 %); missing: bulevard-tsar-osvoboditel-2-sabitie-beseda-ot-poreditsata-so, hroniki-za-neudobnata-istina-istinata-za-balgarskiyat-cherno, kam-nepoznatata-zemya, kina-i-yuk-lisitsite-ot-dalechniya-sever, kucheto-na-zlatyu, polyusi, rodopi-film-fest-2026-betina, rodopi-film-fest-2026-petra-keli-deystvay-sega, rodopi-film-fest-2026-prah-ot-zvezdite, rodopi-film-fest-2026-vsashtnost-ne-iskah-da-ostana-dalgo-hr, svetetsat-svetkavitsa, taxi-za-raya-2 — below 95 %: a poster source has probably stopped working (poster_health.md lists every title and its cause)"
+  "message": "5c2 poster coverage (films, own image): 145/156 (92.9 %); missing: bulevard-tsar-osvoboditel-2-sabitie-beseda-ot-poreditsata-so, hroniki-za-neudobnata-istina-istinata-za-balgarskiyat-cherno, kam-nepoznatata-zemya, kina-i-yuk-lisitsite-ot-dalechniya-sever, kucheto-na-zlatyu, polyusi, rodopi-film-fest-2026-betina, rodopi-film-fest-2026-petra-keli-deystvay-sega, rodopi-film-fest-2026-vsashtnost-ne-iskah-da-ostana-dalgo-hr, svetetsat-svetkavitsa, taxi-za-raya-2 — below 95 %: a poster source has probably stopped working (poster_health.md lists every title and its cause)"
  }
 ]

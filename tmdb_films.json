@@ -9,7 +9,7 @@
   "orig_lang": "en",
   "tmdb_year": "2026",
   "tmdb_vote": 8.035,
-  "vote_count": 5783,
+  "vote_count": 5790,
   "via": "en",
   "q": "The Odyssey",
   "ov": "Odysseus, the legendary King of Ithaca, embarks on a long and perilous journey home following the Trojan War. Throughout his voyage, he is forced to confront the whims of gods, mythological monsters, and trials that stretch both his cunning and his humanity to the breaking point.",
@@ -60,7 +60,7 @@
    "Anne Hathaway": "Ан Хатауей",
    "Robert Pattinson": "Робърт Патинсън"
   },
-  "trend": 8
+  "trend": 13
  },
  "spider-man": {
   "matched": true,
@@ -71,8 +71,8 @@
   "original_title": "Spider-Man: Brand New Day",
   "orig_lang": "en",
   "tmdb_year": "2026",
-  "tmdb_vote": 8.444,
-  "vote_count": 7321,
+  "tmdb_vote": 8.443,
+  "vote_count": 7330,
   "via": "en",
   "q": "Spider-Man: Brand New Day",
   "ov": "Fighting crime full-time as Spider-Man in a world that doesn't remember him—and the pressure of seeing his old friends move on without him—sparks a change in Peter Parker he may not have the power to control. But that transformation might also be the only thing that can stop a shocking new threat to the city and those he loves - a powerful villain no one can even see.",
@@ -121,7 +121,7 @@
    "Zendaya": "Зендая",
    "Michael Giacchino": "Майкъл Джакино"
   },
-  "trend": 6
+  "trend": 4
  },
  "koyota": {
   "matched": true,
@@ -132,8 +132,8 @@
   "original_title": "Coyote vs. Acme",
   "orig_lang": "en",
   "tmdb_year": "2026",
-  "tmdb_vote": 8.147,
-  "vote_count": 1617,
+  "tmdb_vote": 8.148,
+  "vote_count": 1618,
   "via": "en",
   "q": "Coyote vs. Acme",
   "ov": "After Acme products fail him one too many times in his dogged pursuit of the Roadrunner, Wile E. Coyote decides to hire a billboard lawyer to sue the Acme Corporation.",
@@ -179,7 +179,7 @@
    "Lana Condor": "Лана Кондор",
    "John Cena": "Джон Сина"
   },
-  "trend": 63
+  "trend": 62
  },
  "maykal": {
   "matched": true,
@@ -190,8 +190,8 @@
   "original_title": "Michael",
   "orig_lang": "en",
   "tmdb_year": "2026",
-  "tmdb_vote": 8.555,
-  "vote_count": 4827,
+  "tmdb_vote": 8.553,
+  "vote_count": 4838,
   "via": "en",
   "q": "Michael",
   "ov": "The story of Michael Jackson, one of the most influential artists the world has ever known, and his life beyond the music. His journey from the discovery of his extraordinary talent as the lead of the Jackson Five, to the visionary artist whose creative ambition fueled a relentless pursuit to become the biggest entertainer in the world, highlighting both his life off-stage and some of the most iconic performances from his early solo career.",
@@ -218,7 +218,7 @@
    "Jaafar Jackson": 3898497,
    "Colman Domingo": 91671,
    "Nia Long": 9781,
-   "Juliano Krue Valdi": 4487890,
+   "Juliano Valdi": 4487890,
    "KeiLyn Durrel Jones": 1990676,
    "John Logan": 932,
    "Lior Rosner": 1190592,
@@ -226,7 +226,7 @@
    "Dion Beebe": 647
   },
   "dir": "Antoine Fuqua",
-  "cast": "Jaafar Jackson, Colman Domingo, Nia Long, Juliano Krue Valdi, KeiLyn Durrel Jones",
+  "cast": "Jaafar Jackson, Colman Domingo, Nia Long, Juliano Valdi, KeiLyn Durrel Jones",
   "ovBg": "Историята на живота на Майкъл Джексън отвъд музиката проследява неговото пътуване - от откриването на изключителния му талант като водещ на \"Джаксън Файв\" до визионерския артист, чиято творческа амбиция подхранва неуморния му стремеж да стане най-големият артист в света.",
   "tbg": "Майкъл",
   "imdb_id": "tt11378946",
@@ -237,8 +237,7 @@
   "nb": {
    "Antoine Fuqua": "Антоан Фукуа",
    "Michael Jackson": "Майкъл Джаксън"
-  },
-  "trend": 90
+  }
  },
  "kurierat": {
   "matched": true,
@@ -249,8 +248,8 @@
   "original_title": "Runner",
   "orig_lang": "en",
   "tmdb_year": "2026",
-  "tmdb_vote": 8.114,
-  "vote_count": 917,
+  "tmdb_vote": 8.1,
+  "vote_count": 920,
   "via": "en",
   "q": "Runner",
   "ov": "A former soldier is thrown into a brutal race against time when a critical medical delivery makes him and his unlikely partner the targets of a ruthless cartel. As the mission spirals into a deadly manhunt, every detour, delay, and bullet pushes them closer to failure. With betrayal closing in from every side, they must survive the chase and deliver their cargo to save the life of a little girl.",
@@ -300,7 +299,7 @@
    "Owen Wilson": "Оуен Уилсън",
    "Rodrigo Santoro": "Родриго Санторо"
   },
-  "trend": 89
+  "trend": 87
  },
  "blue-lock": {
   "matched": true,
@@ -359,8 +358,8 @@
   "original_title": "The Dog Stars",
   "orig_lang": "en",
   "tmdb_year": "2026",
-  "tmdb_vote": 7.178,
-  "vote_count": 1131,
+  "tmdb_vote": 7.165,
+  "vote_count": 1138,
   "via": "en",
   "q": "The Dog Stars",
   "ov": "After the world's population has been ravaged by a pandemic, a man lives a lonesome existence in a Colorado airplane hangar with his dog and a dour gunman he has befriended. When a mysterious transmission comes through on the radio while he’s flying his old Cessna, it sparks a hunt for the provenance of the sound.",
@@ -410,7 +409,7 @@
    "Benedict Wong": "Бенедикт Уонг",
    "Harry Gregson-Williams": "Хари Грегсън-Уилямс"
   },
-  "trend": 28
+  "trend": 26
  },
  "prilozhna-2": {
   "matched": true,
@@ -421,8 +420,8 @@
   "original_title": "Practical Magic 2",
   "orig_lang": "en",
   "tmdb_year": "2026",
-  "tmdb_vote": 7.153,
-  "vote_count": 422,
+  "tmdb_vote": 7.2,
+  "vote_count": 424,
   "via": "en",
   "q": "Practical Magic 2",
   "ov": "The Owens sisters must confront the dark curse that threatens to unravel their family once and for all.",
@@ -441,7 +440,7 @@
    "US"
   ],
   "trailer": {
-   "k": "Ho10_4IX1jE",
+   "k": "5T3wi3NXjnw",
    "l": "en",
    "t": "Trailer"
   },
@@ -463,7 +462,10 @@
   "ovBg": "Магията се завръща, а с нея се завръщат и Никол Кидман и Сандра Бълок като сестрите Оуенс! Предстои да разберем дали мрачното проклятие ще успее да разруши семейството им завинаги.",
   "tbg": "Приложна магия 2",
   "imdb_id": "tt32588798",
+  "imdb": 5.9,
+  "imdbVotes": "21.1K",
   "rt": 37,
+  "mc": 44,
   "nb": {
    "Susanne Bier": "Сузане Биър",
    "Sandra Bullock": "Сандра Бълок",
@@ -472,7 +474,7 @@
    "Stockard Channing": "Стокард Чанинг",
    "Joey King": "Джоуи Кинг"
   },
-  "trend": 60
+  "trend": 30
  },
  "insidious": {
   "matched": true,
@@ -483,8 +485,8 @@
   "original_title": "Insidious: Out of the Further",
   "orig_lang": "en",
   "tmdb_year": "2026",
-  "tmdb_vote": 7.628,
-  "vote_count": 1144,
+  "tmdb_vote": 7.629,
+  "vote_count": 1147,
   "via": "en",
   "q": "Insidious: Out of the Further",
   "ov": "Gemma, a young mother raising her daughter in the house she grew up in, discovers she can travel into The Further, where she possesses an ability to bring what lives there back to the real world.",
@@ -523,18 +525,19 @@
   "imdb_id": "tt32393988",
   "imdb": 6.0,
   "imdbVotes": "31.7K",
-  "mc": 47
+  "mc": 47,
+  "trend": 64
  },
  "pes-patrul": {
   "matched": true,
   "tmdb_id": 1185806,
   "poster_path": "/cxXSF4aY5N2cOGwaga5OnpPFHzk.jpg",
-  "backdrop_path": "/dY4LyVSvjk9dN20YsxuouaMIMox.jpg",
+  "backdrop_path": "/6TSxLmwT7j1ugtKi8NyMmdzWAGj.jpg",
   "en": "PAW Patrol: The Dino Movie",
   "original_title": "PAW Patrol: The Dino Movie",
   "orig_lang": "en",
   "tmdb_year": "2026",
-  "tmdb_vote": 8.161,
+  "tmdb_vote": 8.2,
   "vote_count": 211,
   "via": "en",
   "q": "PAW Patrol: The Dino Movie",
@@ -589,8 +592,8 @@
   "original_title": "Mutiny",
   "orig_lang": "en",
   "tmdb_year": "2026",
-  "tmdb_vote": 7.563,
-  "vote_count": 1164,
+  "tmdb_vote": 7.562,
+  "vote_count": 1165,
   "via": "en",
   "q": "Mutiny",
   "ov": "After witnessing his billionaire boss' murder and being framed for the crime, Cole Reed boards a cargo ship on a one-man crusade to avenge his boss' death only to discover an international conspiracy.",
@@ -635,8 +638,7 @@
   "mc": 52,
   "nb": {
    "Jason Statham": "Джейсън Стейтъм"
-  },
-  "trend": 76
+  }
  },
  "padane-2": {
   "matched": true,
@@ -647,8 +649,8 @@
   "original_title": "Fall 2: Deadpoint",
   "orig_lang": "en",
   "tmdb_year": "2026",
-  "tmdb_vote": 7.199,
-  "vote_count": 937,
+  "tmdb_vote": 7.195,
+  "vote_count": 940,
   "via": "en",
   "q": "Fall 2: Deadpoint",
   "ov": "On a perilous climb across Thailand's Mount Kwan, two climbers become trapped thousands of feet above the ground, where vertigo-inducing heights, sheer exposure, and impossible odds turn every moment into a fight for survival.",
@@ -672,8 +674,8 @@
    "t": "Trailer"
   },
   "pid": {
-   "Michael Spierig": 56501,
    "Peter Spierig": 56502,
+   "Michael Spierig": 56501,
    "Harriet Slater": 2480853,
    "Arsema Thomas": 3486664,
    "Tom Brittney": 1626604,
@@ -684,7 +686,7 @@
    "Tim Despic": 1465668,
    "Andrew Strahorn": 56503
   },
-  "dir": "Michael Spierig, Peter Spierig",
+  "dir": "Peter Spierig, Michael Spierig",
   "cast": "Harriet Slater, Arsema Thomas, Tom Brittney, Virginia Gardner, Sahajak Boonthanakit",
   "ovBg": "Двама катерачи се оказват в капан високо в планините на Тайланд, където всяка стъпка, всяка грешка и всяка секунда се превръщат в отчаяна борба за оцеляване.",
   "tbg": "Падане 2: Мъртва точка",
@@ -692,7 +694,7 @@
   "imdb": 5.3,
   "imdbVotes": "15.5K",
   "mc": 54,
-  "trend": 51
+  "trend": 43
  },
  "terminator-2": {
   "matched": true,
@@ -704,7 +706,7 @@
   "orig_lang": "en",
   "tmdb_year": "1991",
   "tmdb_vote": 8.179,
-  "vote_count": 15280,
+  "vote_count": 15283,
   "via": "en",
   "q": "Terminator 2: Judgment Day",
   "ov": "Ten years after the events of the original, a reprogrammed T-800 is sent back in time to protect young John Connor from the shape-shifting T-1000. Together with his mother Sarah, he fights to stop Skynet from triggering a nuclear apocalypse.",
@@ -715,7 +717,7 @@
    "Трилър",
    "Фантастика"
   ],
-  "wr": "James Cameron, William Wisher",
+  "wr": "William Wisher, James Cameron",
   "mu": "Brad Fiedel",
   "dop": "Adam Greenberg",
   "countries": "France / United States",
@@ -764,8 +766,8 @@
   "original_title": "Cars",
   "orig_lang": "en",
   "tmdb_year": "2006",
-  "tmdb_vote": 7.1,
-  "vote_count": 15794,
+  "tmdb_vote": 7.067,
+  "vote_count": 15799,
   "via": "en",
   "q": "Cars",
   "ov": "Lightning McQueen, a hotshot rookie race car driven to succeed, discovers that life is about the journey, not the finish line, when he finds himself unexpectedly detoured in the sleepy Route 66 town of Radiator Springs. On route across the country to the big Piston Cup Championship in California to compete against two seasoned pros, McQueen gets to know the town's offbeat characters.",
@@ -824,7 +826,7 @@
   "original_title": "The Devil Wears Prada 2",
   "orig_lang": "en",
   "tmdb_year": "2026",
-  "tmdb_vote": 7.0,
+  "tmdb_vote": 6.999,
   "vote_count": 2613,
   "via": "en",
   "q": "The Devil Wears Prada 2",
@@ -883,7 +885,7 @@
   "original_title": "Minions & Monsters",
   "orig_lang": "en",
   "tmdb_year": "2026",
-  "tmdb_vote": 7.517,
+  "tmdb_vote": 7.5,
   "vote_count": 1441,
   "via": "en",
   "q": "Minions & Monsters",
@@ -926,7 +928,8 @@
   "nb": {
    "Christoph Waltz": "Кристоф Валц",
    "Jesse Eisenberg": "Джеси Айзенбърг"
-  }
+  },
+  "trend": 83
  },
  "naslednikat": {
   "matched": true,
@@ -1077,8 +1080,8 @@
   "original_title": "Toy Story 5",
   "orig_lang": "en",
   "tmdb_year": "2026",
-  "tmdb_vote": 8.2,
-  "vote_count": 2952,
+  "tmdb_vote": 8.227,
+  "vote_count": 2955,
   "via": "en",
   "q": "Toy Story 5",
   "ov": "When Bonnie receives a Lilypad tablet as a gift and becomes obsessed, Buzz, Woody, Jessie and the rest of the gang's jobs become exponentially harder when they have to go head to head with the all-new threat to playtime.",
@@ -1126,7 +1129,7 @@
    "Tom Hanks": "Том Ханкс",
    "Conan O'Brien": "Конан О'Брайън"
   },
-  "trend": 67
+  "trend": 73
  },
  "vayana": {
   "matched": true,
@@ -1138,7 +1141,7 @@
   "orig_lang": "en",
   "tmdb_year": "2016",
   "tmdb_vote": 7.565,
-  "vote_count": 14218,
+  "vote_count": 14222,
   "via": "en",
   "q": "Moana",
   "ov": "In Ancient Polynesia, when a terrible curse incurred by Maui reaches an impetuous Chieftain's daughter's island, she answers the Ocean's call to seek out the demigod to set things right.",
@@ -1161,8 +1164,8 @@
    "t": "Trailer"
   },
   "pid": {
-   "John Musker": 15811,
    "Ron Clements": 15810,
+   "John Musker": 15811,
    "Auliʻi Cravalho": 1564846,
    "Dwayne Johnson": 18918,
    "Rachel House": 15298,
@@ -1171,7 +1174,7 @@
    "Jared Bush": 1318201,
    "Mark Mancina": 9989
   },
-  "dir": "John Musker, Ron Clements",
+  "dir": "Ron Clements, John Musker",
   "cast": "Auliʻi Cravalho, Dwayne Johnson, Rachel House, Temuera Morrison, Jemaine Clement",
   "ovBg": "Преди три хиляди години най-великите мореплаватели плават надлъж и шир из Тихия океан и откриват многото острови на Океания. После пътешествията им спират за 1000 години и никой не знае защо. Сърцата тинейджърка потегля на дръзка мисия, за да спаси народа си. По време на пътешествието си, Ваяна среща някога могъщия полубог Мауи, който я напътства в търсенията ѝ.",
   "tbg": "Смелата Ваяна",
@@ -1208,7 +1211,7 @@
    "Семеен",
    "Приключенски"
   ],
-  "wr": "Karsten Fullu, Mina Juni Stenebråten, Rune Spaans",
+  "wr": "Karsten Fullu, Yaprak Morali, Are Austnes",
   "countries": "Norway",
   "cc": [
    "NO"
@@ -1219,19 +1222,17 @@
    "t": "Trailer"
   },
   "pid": {
+   "Are Austnes": 2574920,
    "Rasmus A. Sivertsen": 81397,
    "Yaprak Morali": 2305441,
-   "Are Austnes": 2574920,
    "Kyrre Haugen Sydness": 76553,
    "Håvard Bakke": 77980,
    "Lisa Stokke": 2179610,
    "Fridtjof Stensæth Josefsen": 2930675,
    "David Leander Helgor": 3484193,
-   "Karsten Fullu": 81398,
-   "Mina Juni Stenebråten": 2491497,
-   "Rune Spaans": 1513839
+   "Karsten Fullu": 81398
   },
-  "dir": "Rasmus A. Sivertsen, Yaprak Morali, Are Austnes",
+  "dir": "Are Austnes, Rasmus A. Sivertsen, Yaprak Morali",
   "cast": "Kyrre Haugen Sydness, Håvard Bakke, Lisa Stokke, Fridtjof Stensæth Josefsen, David Leander Helgor",
   "ovBg": "Капитан Саблезъб и неговата весела шайка пирати се завръщат в ново приключение, изпълнено с още повече обрати, още повече смях и още повече забавление за цялото семейство. И разбира се, с още повече ПИРАТСКИ ПЕСНИ!!!",
   "tbg": "Капитан Саблезъб и Графинята на Грел",
@@ -1246,8 +1247,8 @@
   "original_title": "Spa Weekend",
   "orig_lang": "en",
   "tmdb_year": "2026",
-  "tmdb_vote": 6.6,
-  "vote_count": 73,
+  "tmdb_vote": 6.561,
+  "vote_count": 74,
   "via": "en",
   "q": "Spa Weekend",
   "ov": "Four lifelong friends realize that somewhere between careers, relationships, families, and everyday responsibilities, they’ve forgotten how to take care of themselves and each other. Burned out and overdue for a break, the women escape to a luxury spa retreat for an unforgettable weekend dedicated to fun, laughter, and a lot of really bad decisions.",
@@ -1256,7 +1257,7 @@
   "genres": [
    "Комедия"
   ],
-  "wr": "Scott Moore, Jon Lucas",
+  "wr": "Jon Lucas, Scott Moore",
   "mu": "Philip White",
   "dop": "Danny Ruhlmann",
   "countries": "United States",
@@ -1269,8 +1270,8 @@
    "t": "Trailer"
   },
   "pid": {
-   "Scott Moore": 52115,
    "Jon Lucas": 52114,
+   "Scott Moore": 52115,
    "Leslie Mann": 41087,
    "Michelle Buteau": 1475128,
    "Anna Faris": 1772,
@@ -1279,7 +1280,7 @@
    "Philip White": 234938,
    "Danny Ruhlmann": 61628
   },
-  "dir": "Scott Moore, Jon Lucas",
+  "dir": "Jon Lucas, Scott Moore",
   "cast": "Leslie Mann, Michelle Buteau, Anna Faris, Isla Fisher, Adam Demos",
   "ovBg": "Четири приятелки от цял ​​живот осъзнават, че някъде между кариерата, връзките, семействата и ежедневните отговорности, са забравили как да се грижат за себе си и една за друга. Изтощени и с отдавна закъсняла почивка, жените бягат в луксозен спа център за това, което се оказва незабравим уикенд, посветен на забавление, смях и много лоши решения.",
   "tbg": "Спа уикенд",
@@ -1301,8 +1302,8 @@
   "original_title": "The End of Oak Street",
   "orig_lang": "en",
   "tmdb_year": "2026",
-  "tmdb_vote": 6.965,
-  "vote_count": 2663,
+  "tmdb_vote": 7.0,
+  "vote_count": 2668,
   "via": "en",
   "q": "The End of Oak Street",
   "ov": "After a mysterious cosmic event rips Oak Street from suburbia and transports their neighborhood to someplace unknown, the Platt family soon discovers that their very survival depends on them sticking together as they navigate their now unrecognizable surroundings.",
@@ -1359,8 +1360,8 @@
   "original_title": "2001: A Space Odyssey",
   "orig_lang": "en",
   "tmdb_year": "1968",
-  "tmdb_vote": 8.043,
-  "vote_count": 13223,
+  "tmdb_vote": 8.0,
+  "vote_count": 13225,
   "via": "en",
   "q": "2001: A Space Odyssey",
   "ov": "Humanity finds a mysterious object buried beneath the lunar surface and sets off to find its origins with the help of HAL 9000, the world's most advanced super computer.",
@@ -1371,7 +1372,7 @@
    "Мистерия",
    "Приключенски"
   ],
-  "wr": "Stanley Kubrick, Arthur C. Clarke",
+  "wr": "Arthur C. Clarke, Stanley Kubrick",
   "mu": "Aram Khachaturyan, György Ligeti, Johann Strauss II",
   "dop": "Geoffrey Unsworth",
   "countries": "United Kingdom / United States",
@@ -1482,7 +1483,7 @@
   "orig_lang": "en",
   "tmdb_year": "2026",
   "tmdb_vote": 7.189,
-  "vote_count": 1041,
+  "vote_count": 1042,
   "via": "bg",
   "q": "Съседите отгоре",
   "tbg": "Съседите отгоре",
@@ -1529,7 +1530,7 @@
    "Seth Rogen": "Сет Роугън",
    "Penélope Cruz": "Пенелопе Крус"
   },
-  "trend": 57
+  "trend": 53
  },
  "kristoferite": {
   "matched": true,
@@ -1651,8 +1652,8 @@
   "original_title": "Sirāt",
   "orig_lang": "es",
   "tmdb_year": "2025",
-  "tmdb_vote": 6.8,
-  "vote_count": 826,
+  "tmdb_vote": 6.777,
+  "vote_count": 827,
   "via": "en",
   "q": "Sirât",
   "ov": "A man and his son arrive at a rave lost in the mountains of Morocco. They are looking for Marina, their daughter and sister, who disappeared months ago at another rave. Driven by fate, they decide to follow a group of ravers in search of one last party, in hopes Marina will be there.",
@@ -1842,7 +1843,7 @@
    "Драма",
    "Семеен"
   ],
-  "wr": "Liane-cho Han, Aude Py, Eddine Noel",
+  "wr": "Aude Py, Eddine Noel, Liane-cho Han",
   "mu": "Mari Fukuhara",
   "countries": "France",
   "cc": [
@@ -1917,8 +1918,8 @@
   "original_title": "Heart of the Beast",
   "orig_lang": "en",
   "tmdb_year": "2026",
-  "tmdb_vote": 7.934,
-  "vote_count": 1392,
+  "tmdb_vote": 7.935,
+  "vote_count": 1395,
   "via": "en",
   "q": "Heart of the Beast",
   "ov": "After a harrowing plane crash, Special Forces officer James Belmont and his combat dog, Odin, find themselves stranded deep in the Alaskan wilderness. Together, they are forced into a brutal fight for survival against the elements.",
@@ -1963,7 +1964,7 @@
    "Brad Pitt": "Брад Пит",
    "J.K. Simmons": "Джей Кей Симънс"
   },
-  "trend": 35
+  "trend": 42
  },
  "chuzhdenecat": {
   "matched": true,
@@ -1974,7 +1975,7 @@
   "original_title": "L'Étranger",
   "orig_lang": "fr",
   "tmdb_year": "2025",
-  "tmdb_vote": 6.78,
+  "tmdb_vote": 6.8,
   "vote_count": 255,
   "via": "en",
   "q": "The Stranger",
@@ -2219,7 +2220,7 @@
   "original_title": "Affeksjonsverdi",
   "orig_lang": "no",
   "tmdb_year": "2025",
-  "tmdb_vote": 7.5,
+  "tmdb_vote": 7.465,
   "vote_count": 1214,
   "via": "en",
   "q": "Sentimental Value",
@@ -2515,7 +2516,7 @@
   "original_title": "Parthenope",
   "orig_lang": "it",
   "tmdb_year": "2024",
-  "tmdb_vote": 6.655,
+  "tmdb_vote": 6.7,
   "vote_count": 817,
   "via": "en",
   "q": "Parthenope",
@@ -2582,7 +2583,7 @@
    "Драма"
   ],
   "wr": "Ingmar Bergman",
-  "mu": "Göte Lovén, Erik Nordgren",
+  "mu": "Erik Nordgren, Göte Lovén",
   "dop": "Gunnar Fischer",
   "countries": "Sweden",
   "cc": [
@@ -2600,8 +2601,8 @@
    "Ingrid Thulin": 8742,
    "Gunnar Björnstrand": 6649,
    "Jullan Kindahl": 8743,
-   "Göte Lovén": 8734,
    "Erik Nordgren": 6651,
+   "Göte Lovén": 8734,
    "Gunnar Fischer": 6652
   },
   "dir": "Ingmar Bergman",
@@ -2829,8 +2830,8 @@
   "original_title": "Den sidste viking",
   "orig_lang": "da",
   "tmdb_year": "2025",
-  "tmdb_vote": 7.2,
-  "vote_count": 288,
+  "tmdb_vote": 7.24,
+  "vote_count": 289,
   "via": "en",
   "q": "The Last Viking",
   "ov": "After serving fourteen years for robbery, Anker is released from prison and reunites with his mentally ill brother Manfred, who alone knows where the stolen money is hidden but has forgotten its location, sending them on a journey to recover the loot and confront who they are.",
@@ -2900,7 +2901,7 @@
    "Романтика",
    "Комедия"
   ],
-  "wr": "Cesc Gay, Eduard Sola",
+  "wr": "Eduard Sola, Cesc Gay",
   "mu": "Arnau Bataller",
   "dop": "Andreu Rebés",
   "countries": "Spain",
@@ -3047,7 +3048,7 @@
   "genres": [
    "Комедия"
   ],
-  "wr": "Anne Riitta Ciccone, Lorenzo d'Amico de Carvalho",
+  "wr": "Lorenzo d'Amico de Carvalho, Anne Riitta Ciccone",
   "dop": "Osama Abou El Khair",
   "countries": "Italy / Portugal / Serbia",
   "cc": [
@@ -3241,8 +3242,8 @@
   "original_title": "Hundraåringen som klev ut genom fönstret och försvann",
   "orig_lang": "sv",
   "tmdb_year": "2013",
-  "tmdb_vote": 6.813,
-  "vote_count": 1062,
+  "tmdb_vote": 6.814,
+  "vote_count": 1063,
   "via": "en",
   "q": "The 100-Year-Old Man Who Climbed Out the Window",
   "ov": "After living a long and colorful life, Allan Karlsson finds himself stuck in a nursing home. On his 100th birthday, he leaps out a window and begins an unexpected journey.",
@@ -3253,7 +3254,7 @@
    "Комедия",
    "Драма"
   ],
-  "wr": "Hans Ingemansson, Felix Herngren",
+  "wr": "Felix Herngren, Hans Ingemansson",
   "mu": "Matti Bye",
   "dop": "Göran Hallberg",
   "countries": "Sweden / Hungary / Croatia / Turkey / Denmark / Netherlands / United States / France",
@@ -3313,7 +3314,7 @@
    "Комедия",
    "Драма"
   ],
-  "wr": "Cédric Anger, Thierry Klifa, Jacques Fieschi",
+  "wr": "Thierry Klifa, Cédric Anger, Jacques Fieschi",
   "mu": "Alex Beaupain",
   "dop": "Hichame Alaouié",
   "countries": "France / Belgium",
@@ -3634,7 +3635,7 @@
    "Музикален",
    "Драма"
   ],
-  "wr": "Grand Corps Malade, Mehdi Idir",
+  "wr": "Mehdi Idir, Grand Corps Malade",
   "mu": "Varda Kakon",
   "dop": "Brecht Goyvaerts",
   "countries": "Belgium / France / Bulgaria",
@@ -3649,8 +3650,8 @@
    "t": "Trailer"
   },
   "pid": {
-   "Grand Corps Malade": 1186858,
    "Mehdi Idir": 1562429,
+   "Grand Corps Malade": 1186858,
    "Tahar Rahim": 81051,
    "Bastien Bouillon": 910944,
    "Marie-Julie Baup": 99304,
@@ -3659,7 +3660,7 @@
    "Varda Kakon": 2078987,
    "Brecht Goyvaerts": 1759596
   },
-  "dir": "Grand Corps Malade, Mehdi Idir",
+  "dir": "Mehdi Idir, Grand Corps Malade",
   "cast": "Tahar Rahim, Bastien Bouillon, Marie-Julie Baup, Luc Antoni, Nicolas Chupin",
   "imdb_id": "tt26743414",
   "imdb": 7.2,
@@ -3678,7 +3679,7 @@
   "orig_lang": "fr",
   "tmdb_year": "2025",
   "tmdb_vote": 7.148,
-  "vote_count": 735,
+  "vote_count": 736,
   "via": "en",
   "q": "It Was Just an Accident",
   "ov": "An unassuming mechanic is reminded of his time in an Iranian prison when he encounters a man he suspects to be his sadistic jailhouse captor.",
@@ -3892,8 +3893,8 @@
   "original_title": "Lost Highway",
   "orig_lang": "en",
   "tmdb_year": "1997",
-  "tmdb_vote": 7.555,
-  "vote_count": 3148,
+  "tmdb_vote": 7.553,
+  "vote_count": 3149,
   "via": "en",
   "q": "Lost Highway",
   "ov": "A tormented jazz musician finds himself lost in an enigmatic story involving murder, surveillance, gangsters, doppelgängers, and an impossible transformation inside a prison cell.",
@@ -3904,7 +3905,7 @@
    "Трилър",
    "Мистерия"
   ],
-  "wr": "David Lynch, Barry Gifford",
+  "wr": "Barry Gifford, David Lynch",
   "mu": "Angelo Badalamenti",
   "dop": "Peter Deming",
   "countries": "France / United States",
@@ -3951,7 +3952,7 @@
   "original_title": "花樣年華",
   "orig_lang": "cn",
   "tmdb_year": "2000",
-  "tmdb_vote": 8.09,
+  "tmdb_vote": 8.1,
   "vote_count": 3504,
   "via": "en",
   "q": "In the Mood for Love",
@@ -4007,7 +4008,7 @@
   "orig_lang": "ko",
   "tmdb_year": "2016",
   "tmdb_vote": 8.176,
-  "vote_count": 4623,
+  "vote_count": 4624,
   "via": "en",
   "q": "The Handmaiden",
   "ov": "1930s Korea, in the period of Japanese occupation, a new girl, Sook-hee, is hired as a handmaiden to a Japanese heiress, Hideko, who lives a secluded life on a large countryside estate with her domineering Uncle Kouzuki. But the maid has a secret. She is a pickpocket recruited by a swindler posing as a Japanese Count to help him seduce the Lady to steal her fortune.",
@@ -4219,8 +4220,8 @@
   "original_title": "Hair",
   "orig_lang": "en",
   "tmdb_year": "1979",
-  "tmdb_vote": 7.258,
-  "vote_count": 787,
+  "tmdb_vote": 7.259,
+  "vote_count": 788,
   "via": "en",
   "q": "Hair",
   "ov": "Upon receiving his draft notice and leaving his family ranch in Oklahoma, Claude heads to New York and befriends a tribe of long-haired hippies on his way to boot camp.",
@@ -4231,9 +4232,9 @@
    "Драма",
    "Комедия"
   ],
-  "wr": "James Rado, Gerome Ragni",
+  "wr": "Gerome Ragni, James Rado",
   "mu": "Galt MacDermot",
-  "dop": "Richard C. Kratina, Miroslav Ondříček",
+  "dop": "Miroslav Ondříček, Richard C. Kratina",
   "countries": "Germany / United States",
   "cc": [
    "DE",
@@ -4246,11 +4247,11 @@
    "Beverly D'Angelo": 821,
    "Annie Golden": 66094,
    "Dorsey Wright": 69564,
-   "James Rado": 66096,
    "Gerome Ragni": 66095,
+   "James Rado": 66096,
    "Galt MacDermot": 66100,
-   "Richard C. Kratina": 56874,
-   "Miroslav Ondříček": 4008
+   "Miroslav Ondříček": 4008,
+   "Richard C. Kratina": 56874
   },
   "dir": "Miloš Forman",
   "cast": "John Savage, Treat Williams, Beverly D'Angelo, Annie Golden, Dorsey Wright",
@@ -4282,7 +4283,7 @@
    "Комедия",
    "Фентъзи"
   ],
-  "wr": "Jean-Claude Carrière, Luis Buñuel",
+  "wr": "Luis Buñuel, Jean-Claude Carrière",
   "dop": "Edmond Richard",
   "countries": "France",
   "cc": [
@@ -4326,7 +4327,7 @@
   "original_title": "I Want Your Sex",
   "orig_lang": "en",
   "tmdb_year": "2026",
-  "tmdb_vote": 5.95,
+  "tmdb_vote": 6.0,
   "vote_count": 141,
   "via": "en",
   "q": "I Want Your Sex",
@@ -4338,7 +4339,7 @@
    "Трилър",
    "Мистерия"
   ],
-  "wr": "Gregg Araki, Karley Sciortino",
+  "wr": "Karley Sciortino, Gregg Araki",
   "mu": "James Clements",
   "dop": "Tucker Korte",
   "countries": "United States",
@@ -4463,7 +4464,7 @@
    "Tom Cruise": "Том Круз",
    "Michael Stuhlbarg": "Майкъл Стълбарг"
   },
-  "trend": 58
+  "trend": 56
  },
  "tigrite": {
   "matched": true,
@@ -4705,7 +4706,7 @@
   "original_title": "Calle Málaga",
   "orig_lang": "es",
   "tmdb_year": "2025",
-  "tmdb_vote": 7.517,
+  "tmdb_vote": 7.5,
   "vote_count": 87,
   "via": "original",
   "q": "Calle Málaga",
@@ -4809,8 +4810,8 @@
   "original_title": "In Bruges",
   "orig_lang": "en",
   "tmdb_year": "2008",
-  "tmdb_vote": 7.5,
-  "vote_count": 6143,
+  "tmdb_vote": 7.503,
+  "vote_count": 6147,
   "via": "bg",
   "q": "В Брюж",
   "tbg": "В Брюж",
@@ -4915,7 +4916,7 @@
   "original_title": "Lawrence of Arabia",
   "orig_lang": "en",
   "tmdb_year": "1962",
-  "tmdb_vote": 8.004,
+  "tmdb_vote": 8.0,
   "vote_count": 3700,
   "via": "original",
   "q": "Lawrence of Arabia",
@@ -4975,8 +4976,8 @@
   "original_title": "Forgotten Island",
   "orig_lang": "en",
   "tmdb_year": "2026",
-  "tmdb_vote": 8.015,
-  "vote_count": 324,
+  "tmdb_vote": 7.992,
+  "vote_count": 325,
   "via": "original",
   "q": "Forgotten Island",
   "ov": "While celebrating their last night together, high school graduates and best friends Jo and Raissa stumble upon a mysterious portal that transports them to the fantastical island of Nakali. When they discover that the memories of their entire friendship are the price for returning home, Jo and Raissa must race to find a way to leave the island before they forget each other forever.",
@@ -5019,7 +5020,7 @@
   "nb": {
    "Dave Franco": "Дейв Франко"
   },
-  "trend": 64
+  "trend": 55
  },
  "veriti": {
   "matched": true,
@@ -5030,8 +5031,8 @@
   "original_title": "Verity",
   "orig_lang": "en",
   "tmdb_year": "2026",
-  "tmdb_vote": 6.949,
-  "vote_count": 830,
+  "tmdb_vote": 6.95,
+  "vote_count": 834,
   "via": "original",
   "q": "Verity",
   "ov": "Lowen Ashleigh, hired to ghostwrite for best-selling author Verity Crawford, uncovers Verity's autobiographical notes, and becomes involved in what may prove to be a lethal conspiracy.",
@@ -5074,8 +5075,7 @@
    "Dakota Johnson": "Дакота Джонсън",
    "Anne Hathaway": "Ан Хатауей",
    "Josh Hartnett": "Джош Хартнет"
-  },
-  "trend": 44
+  }
  },
  "zooekspres": {
   "matched": true,
@@ -5300,8 +5300,8 @@
   "original_title": "My Left Foot: The Story of Christy Brown",
   "orig_lang": "en",
   "tmdb_year": "1989",
-  "tmdb_vote": 7.54,
-  "vote_count": 1088,
+  "tmdb_vote": 7.541,
+  "vote_count": 1090,
   "via": "bg-BG",
   "q": "Моят ляв крак",
   "tbg": "Моят ляв крак: Историята на Кристи Браун",
@@ -5495,7 +5495,7 @@
   ],
   "wr": "Fritz Lang, Thea von Harbou",
   "mu": "Gottfried Huppertz, Otto Harzner",
-  "dop": "Karl Freund, Günther Rittau, Walter Ruttmann",
+  "dop": "Günther Rittau, Walter Ruttmann, Karl Freund",
   "countries": "Germany",
   "cc": [
    "DE"
@@ -5515,9 +5515,9 @@
    "Thea von Harbou": 157,
    "Gottfried Huppertz": 69,
    "Otto Harzner": 1899458,
-   "Karl Freund": 70,
    "Günther Rittau": 71,
-   "Walter Ruttmann": 2798
+   "Walter Ruttmann": 2798,
+   "Karl Freund": 70
   },
   "dir": "Fritz Lang",
   "cast": "Gustav Fröhlich, Brigitte Helm, Alfred Abel, Rudolf Klein-Rogge, Theodor Loos",
@@ -5586,8 +5586,8 @@
   "original_title": "Donnie Darko",
   "orig_lang": "en",
   "tmdb_year": "2001",
-  "tmdb_vote": 7.759,
-  "vote_count": 14033,
+  "tmdb_vote": 7.8,
+  "vote_count": 14038,
   "via": "bg",
   "q": "Дони Дарко",
   "tbg": "Дони Дарко",
@@ -5736,8 +5736,8 @@
   "original_title": "Naked",
   "orig_lang": "en",
   "tmdb_year": "1993",
-  "tmdb_vote": 7.267,
-  "vote_count": 724,
+  "tmdb_vote": 7.254,
+  "vote_count": 727,
   "via": "original",
   "q": "Naked",
   "ov": "An unemployed Brit vents his rage on unsuspecting strangers as he embarks on a nocturnal London odyssey.",
@@ -5789,8 +5789,8 @@
   "original_title": "호프",
   "orig_lang": "ko",
   "tmdb_year": "2026",
-  "tmdb_vote": 6.915,
-  "vote_count": 843,
+  "tmdb_vote": 6.916,
+  "vote_count": 853,
   "via": "bg",
   "q": "Хоуп",
   "tbg": "Хоуп",
@@ -5834,7 +5834,7 @@
   "nb": {
    "Michael Fassbender": "Майкъл Фасбендър"
   },
-  "trend": 29
+  "trend": 16
  },
  "kes": {
   "matched": true,
@@ -6134,7 +6134,7 @@
   "orig_lang": "ko",
   "tmdb_year": "2025",
   "tmdb_vote": 7.499,
-  "vote_count": 1428,
+  "vote_count": 1429,
   "via": "original",
   "q": "No Other Choice",
   "ov": "After being laid off and humiliated by a ruthless job market, a veteran paper mill manager descends into violence in a desperate bid to reclaim his dignity.",
@@ -6334,8 +6334,8 @@
   "original_title": "Other Mommy",
   "orig_lang": "en",
   "tmdb_year": "2026",
-  "tmdb_vote": 6.573,
-  "vote_count": 723,
+  "tmdb_vote": 6.6,
+  "vote_count": 726,
   "via": "bg",
   "q": "Другата мама",
   "tbg": "Другата мама",
@@ -6374,8 +6374,7 @@
   "imdb_id": "tt36586020",
   "nb": {
    "Jessica Chastain": "Джесика Частейн"
-  },
-  "trend": 26
+  }
  },
  "ne-kazvay-na-mama": {
   "matched": true,
@@ -6386,8 +6385,8 @@
   "original_title": "Rolling Loud: The Movie",
   "orig_lang": "en",
   "tmdb_year": "2026",
-  "tmdb_vote": 7.917,
-  "vote_count": 6,
+  "tmdb_vote": 7.643,
+  "vote_count": 7,
   "via": "bg",
   "q": "Не казвай на мама",
   "tbg": "Не казвай на мама",
@@ -6436,8 +6435,8 @@
   "original_title": "Resident Evil",
   "orig_lang": "en",
   "tmdb_year": "2026",
-  "tmdb_vote": 7.521,
-  "vote_count": 2760,
+  "tmdb_vote": 7.5,
+  "vote_count": 2766,
   "via": "bg",
   "q": "Заразно зло",
   "tbg": "Заразно зло",
@@ -6484,7 +6483,7 @@
    "Austin Abrams": "Остин Ейбрамс",
    "Dariusz Wolski": "Дариуш Волски"
   },
-  "trend": 21
+  "trend": 17
  },
  "otmastitelite-krayat-spetsialno-izdanie": {
   "matched": true,
@@ -6495,8 +6494,8 @@
   "original_title": "Avengers: Endgame",
   "orig_lang": "en",
   "tmdb_year": "2019",
-  "tmdb_vote": 8.247,
-  "vote_count": 29598,
+  "tmdb_vote": 8.2,
+  "vote_count": 29604,
   "via": "bg-BG",
   "q": "Отмъстителите: Краят",
   "tbg": "Отмъстителите: Краят",
@@ -6508,7 +6507,7 @@
    "Фантастика",
    "Екшън"
   ],
-  "wr": "Stephen McFeely, Christopher Markus",
+  "wr": "Christopher Markus, Stephen McFeely",
   "mu": "Alan Silvestri",
   "dop": "Trent Opaloch",
   "countries": "United States",
@@ -6528,8 +6527,8 @@
    "Mark Ruffalo": 103,
    "Chris Hemsworth": 74568,
    "Scarlett Johansson": 1245,
-   "Stephen McFeely": 5552,
    "Christopher Markus": 5551,
+   "Stephen McFeely": 5552,
    "Alan Silvestri": 37,
    "Trent Opaloch": 967026
   },
@@ -6559,8 +6558,8 @@
   "original_title": "Crawlers",
   "orig_lang": "en",
   "tmdb_year": "2026",
-  "tmdb_vote": 6.143,
-  "vote_count": 70,
+  "tmdb_vote": 6.139,
+  "vote_count": 72,
   "via": "bg",
   "q": "Паяци",
   "tbg": "Паяци",
@@ -6650,8 +6649,8 @@
   "original_title": "A Clockwork Orange",
   "orig_lang": "en",
   "tmdb_year": "1971",
-  "tmdb_vote": 8.2,
-  "vote_count": 14387,
+  "tmdb_vote": 8.165,
+  "vote_count": 14389,
   "via": "bg",
   "q": "Портокал с часовников механизъм",
   "tbg": "Портокал с часовников механизъм",
@@ -6718,7 +6717,7 @@
   "orig_lang": "en",
   "tmdb_year": "2001",
   "tmdb_vote": 7.781,
-  "vote_count": 19683,
+  "vote_count": 19688,
   "via": "bg",
   "q": "Шрек",
   "tbg": "Шрек",
@@ -6781,7 +6780,7 @@
   "original_title": "重慶森林",
   "orig_lang": "cn",
   "tmdb_year": "1994",
-  "tmdb_vote": 7.97,
+  "tmdb_vote": 8.0,
   "vote_count": 2365,
   "via": "original",
   "q": "Chungking Express",
@@ -6794,7 +6793,7 @@
    "Романтика"
   ],
   "wr": "Wong Kar-wai",
-  "mu": "Roel A. García, Michael Galasso, Frankie Chan",
+  "mu": "Michael Galasso, Roel A. García, Frankie Chan",
   "dop": "Christopher Doyle, Andrew Lau Wai-keung",
   "countries": "Hong Kong SAR China",
   "cc": [
@@ -6812,8 +6811,8 @@
    "Tony Leung Chiu-wai": 1337,
    "Faye Wong": 12671,
    "Valerie Chow": 119875,
-   "Roel A. García": 68029,
    "Michael Galasso": 12454,
+   "Roel A. García": 68029,
    "Frankie Chan": 1011224,
    "Christopher Doyle": 1357,
    "Andrew Lau Wai-keung": 65994
@@ -6949,8 +6948,8 @@
   "original_title": "Only Lovers Left Alive",
   "orig_lang": "en",
   "tmdb_year": "2013",
-  "tmdb_vote": 7.201,
-  "vote_count": 2515,
+  "tmdb_vote": 7.2,
+  "vote_count": 2516,
   "via": "original",
   "q": "Only Lovers Left Alive",
   "ov": "A depressed musician reunites with his lover. However, their romance, already played over several centuries, is disrupted by the arrival of her uncontrollable younger sister.",
@@ -7581,8 +7580,8 @@
   "original_title": "急に具合が悪くなる",
   "orig_lang": "ja",
   "tmdb_year": "2026",
-  "tmdb_vote": 7.8,
-  "vote_count": 93,
+  "tmdb_vote": 7.782,
+  "vote_count": 94,
   "via": "en",
   "q": "All of a Sudden",
   "ov": "Director of a care facility for the elderly, Marie-Lou strives to introduce an innovative care philosophy based on listening and respecting residents’ dignity, despite resistance from part of her staff. Her encounter with Mari, a Japanese theater director battling cancer, will profoundly reshape her path. By forming a deep, supportive friendship, the two women join forces in a shared struggle to make the impossible possible.",
@@ -7722,8 +7721,8 @@
   "original_title": "ゴジラ-0.0",
   "orig_lang": "ja",
   "tmdb_year": "2026",
-  "tmdb_vote": 7.6,
-  "vote_count": 337,
+  "tmdb_vote": 7.633,
+  "vote_count": 338,
   "via": "director",
   "q": "Takashi Yamazaki",
   "tbg": "Годзила минус нула",
@@ -7763,7 +7762,7 @@
   "ovBg": "Войната сведе Япония до нула, а Годзила я потопи в минус. Изминаха две години оттогава и страната се изправи пред мъчителни борби за възстановяване и най-накрая да си върне ежедневието. Точно когато човечеството успя да се задържи за трудно извоювания мир, нова заплаха удря, смачквайки надеждата за миг.",
   "imdb_id": "tt34384661",
   "rt": 97,
-  "trend": 18
+  "trend": 11
  },
  "rammstein-live-in-mexico-city": {
   "matched": true,
@@ -7774,8 +7773,8 @@
   "original_title": "Rammstein: Live in Mexico City",
   "orig_lang": "de",
   "tmdb_year": "2026",
-  "tmdb_vote": 9.417,
-  "vote_count": 48,
+  "tmdb_vote": 9.245,
+  "vote_count": 49,
   "via": "bg",
   "q": "Rammstein - Live in Mexico City",
   "ov": "A three-night compilation that captures their spectacular October 2022 shows at the Foro Sol Stadium in Mexico City during the Stadium Tour era. This live has become the band's most massive and longest one of their entire career.",
@@ -7848,7 +7847,7 @@
   "original_title": "La bola negra",
   "orig_lang": "es",
   "tmdb_year": "2026",
-  "tmdb_vote": 7.824,
+  "tmdb_vote": 7.8,
   "vote_count": 289,
   "via": "en",
   "q": "La bola negra",
@@ -7946,8 +7945,8 @@
   "original_title": "Les Misérables",
   "orig_lang": "fr",
   "tmdb_year": "2026",
-  "tmdb_vote": 6.908,
-  "vote_count": 88,
+  "tmdb_vote": 6.933,
+  "vote_count": 90,
   "via": "en",
   "q": "Les misérables",
   "ov": "After enduring 19 years in prison for stealing a loaf of bread, Jean Valjean emerges a hardened man. He seeks redemption by reinventing himself as a respected dignitary under a new identity. He promises Fantine, a dying factory worker, to rescue and protect her daughter Cosette, who is being exploited and mistreated by the deceitful Thénardier family. As Valjean raises Cosette as his own, he is relentlessly pursued by Inspector Javert. Admist the social unrest shaking France, the fates of Valjean, Cosette, her lover Marius, and Javert become intertwined in a turbulent, revolutionary Paris. Through struggles, sacrifices, and a deep yearning for justice, Valjean strives to complete his journey of redemption and offer Cosette a future of love and freedom.",
@@ -8232,7 +8231,7 @@
    "Екшън",
    "Приключенски"
   ],
-  "wr": "Steve Ball, Shea Wageman, Raul Sanchez Inglis",
+  "wr": "Shea Wageman, Steve Ball, Raul Sanchez Inglis",
   "mu": "Petteri Sainio, Bryan Adams",
   "countries": "Canada",
   "cc": [
@@ -8274,8 +8273,8 @@
   "original_title": "Dead Poets Society",
   "orig_lang": "en",
   "tmdb_year": "1989",
-  "tmdb_vote": 8.292,
-  "vote_count": 13272,
+  "tmdb_vote": 8.3,
+  "vote_count": 13273,
   "via": "original",
   "q": "Dead Poets Society",
   "ov": "At an elite, old-fashioned boarding school in New England, a passionate English teacher inspires his students to rebel against convention and seize the potential of every day, courting the disdain of the stern headmaster.",
@@ -8589,7 +8588,7 @@
   "original_title": "The Shining",
   "orig_lang": "en",
   "tmdb_year": "1980",
-  "tmdb_vote": 8.199,
+  "tmdb_vote": 8.2,
   "vote_count": 19787,
   "via": "original",
   "q": "The Shining",
@@ -8721,8 +8720,8 @@
   "original_title": "The Thing",
   "orig_lang": "en",
   "tmdb_year": "1982",
-  "tmdb_vote": 8.1,
-  "vote_count": 8508,
+  "tmdb_vote": 8.076,
+  "vote_count": 8510,
   "via": "original",
   "q": "The Thing",
   "ov": "A research team in Antarctica is hunted by a shape-shifting alien that assumes the appearance of its victims.",
@@ -8847,8 +8846,8 @@
   "original_title": "The Lord of the Rings: The Fellowship of the Ring",
   "orig_lang": "en",
   "tmdb_year": "2001",
-  "tmdb_vote": 8.5,
-  "vote_count": 29019,
+  "tmdb_vote": 8.453,
+  "vote_count": 29028,
   "via": "original",
   "q": "The Lord of the Rings: The Fellowship of the Ring",
   "ov": "Young hobbit Frodo Baggins, after inheriting a mysterious ring from his uncle Bilbo, must leave his home in order to keep it from falling into the hands of its evil creator. Along the way, a fellowship is formed to protect the ringbearer and make sure that the ring arrives at its final destination: Mt. Doom, the only place where it can be destroyed.",
@@ -8859,7 +8858,7 @@
    "Фентъзи",
    "Екшън"
   ],
-  "wr": "Fran Walsh, Philippa Boyens, Peter Jackson",
+  "wr": "Philippa Boyens, Fran Walsh, Peter Jackson",
   "mu": "Howard Shore",
   "dop": "Andrew Lesnie",
   "countries": "New Zealand / United States",
@@ -8879,8 +8878,8 @@
    "Viggo Mortensen": 110,
    "Sean Astin": 1328,
    "Ian Holm": 65,
-   "Fran Walsh": 126,
    "Philippa Boyens": 128,
+   "Fran Walsh": 126,
    "Howard Shore": 117,
    "Andrew Lesnie": 1313
   },
@@ -8924,7 +8923,7 @@
    "Мистерия",
    "Романтика"
   ],
-  "wr": "Krzysztof Kieślowski, Krzysztof Piesiewicz",
+  "wr": "Krzysztof Piesiewicz, Krzysztof Kieślowski",
   "mu": "Zbigniew Preisner",
   "dop": "Piotr Sobociński",
   "countries": "France / Poland / Switzerland",
@@ -9074,8 +9073,8 @@
   "original_title": "No Country for Old Men",
   "orig_lang": "en",
   "tmdb_year": "2007",
-  "tmdb_vote": 7.95,
-  "vote_count": 14160,
+  "tmdb_vote": 7.949,
+  "vote_count": 14168,
   "via": "original",
   "q": "No Country for Old Men",
   "ov": "Llewelyn Moss stumbles upon dead bodies, $2 million and a hoard of heroin in a Texas desert, but methodical killer Anton Chigurh comes looking for it, with local sheriff Ed Tom Bell hot on his trail. The roles of prey and predator blur as the violent pursuit of money and justice collide.",
@@ -9137,8 +9136,8 @@
   "original_title": "Heaven",
   "orig_lang": "en",
   "tmdb_year": "2002",
-  "tmdb_vote": 6.464,
-  "vote_count": 306,
+  "tmdb_vote": 6.459,
+  "vote_count": 307,
   "via": "original",
   "q": "Heaven",
   "ov": "A woman takes the law into her own hands after police ignore her pleas to arrest the man responsible for her husband's death, and finds herself not only under arrest for murder but falling in love with an officer.",
@@ -9195,8 +9194,8 @@
   "original_title": "Legends of the Fall",
   "orig_lang": "en",
   "tmdb_year": "1994",
-  "tmdb_vote": 7.394,
-  "vote_count": 3017,
+  "tmdb_vote": 7.393,
+  "vote_count": 3021,
   "via": "bg",
   "q": "Легенди за страстта",
   "tbg": "Легенди за страстта",
@@ -9415,7 +9414,7 @@
   "orig_lang": "en",
   "tmdb_year": "2016",
   "tmdb_vote": 7.639,
-  "vote_count": 20299,
+  "vote_count": 20304,
   "via": "bg",
   "q": "Първи контакт",
   "tbg": "Първи контакт",
@@ -9523,7 +9522,7 @@
  "otmastitelite-vazhodat-na-doktor-duum": {
   "matched": true,
   "tmdb_id": 1003596,
-  "poster_path": "/jzPwsojjFStf5lR5Nm07w2hH56G.jpg",
+  "poster_path": "/BnGaUL4eJ8HQCY1QKqlvwOvdrB.jpg",
   "backdrop_path": "/rObL4of4eFA8yWaN9pRFo9aOVNi.jpg",
   "en": "Avengers: Doomsday",
   "original_title": "Avengers: Doomsday",
@@ -9531,8 +9530,9 @@
   "tmdb_year": "2026",
   "tmdb_vote": 0.0,
   "vote_count": 0,
-  "via": "imdb",
-  "q": "tt21357150",
+  "via": "bg",
+  "q": "Отмъстителите: Възходът на Доктор Дуум",
+  "tbg": "Отмъстителите: Възходът на Доктор Дуум",
   "ov": "Beloved heroes from three distinct universes are set on a deadly collision course and face an existential threat unlike anything they've ever encountered.",
   "country": "United States",
   "runtime": 152,
@@ -9569,7 +9569,6 @@
   "dir": "Joe Russo, Anthony Russo",
   "cast": "Robert Downey Jr., Chris Evans, Chris Hemsworth, Pedro Pascal, Paul Rudd",
   "ovBg": "Изправени пред заплаха, каквато не са срещали досега, Отмъстителите, Фантастичната четворка, Х-Мен и още редица герои ще трябва да загърбят различията си и да обединят сили в битка за бъдещето на Мултивселената. Но Дуум не е просто враг, който цели разрушение – неговата визия за ред и спасение може да доведе до създаването на нова реалност, в която цената на оцеляването ще бъде по-висока от всичко, което героите са готови да платят.",
-  "tbg": "Отмъстителите: Възходът на Доктор Дуум",
   "imdb_id": "tt21357150",
   "nb": {
    "Robert Downey Jr.": "Робърт Дауни Джуниър",
@@ -9579,7 +9578,7 @@
    "Paul Rudd": "Пол Ръд",
    "Alan Silvestri": "Алън Силвестри"
   },
-  "trend": 1
+  "trend": 3
  },
  "dyun-chast-treta": {
   "matched": true,
@@ -9592,8 +9591,8 @@
   "tmdb_year": "2026",
   "tmdb_vote": 0.0,
   "vote_count": 0,
-  "via": "imdb",
-  "q": "tt31378509",
+  "via": "en",
+  "q": "DUNE: Part Three",
   "ov": "Nearly two decades after he seized control of the Imperium, Paul Atreides is now a ruthless Emperor, and must face the consequences of his reign as old allies return, terrifying new threats emerge, and betrayal lurks in every shadow. Haunted by visions of Imperial collapse and the reappearance of his long-lost love, Paul is drawn into a sweeping conspiracy, with Chani at the heart of its unfolding mystery. As enemies close in, Paul must confront the true cost of power and the fate of those he loves the most.",
   "country": "United States",
   "runtime": 151,
@@ -9639,7 +9638,7 @@
    "Rebecca Ferguson": "Ребека Фъргюсън",
    "Hans Zimmer": "Ханс Цимер"
   },
-  "trend": 3
+  "trend": 8
  },
  "padnali-angeli": {
   "matched": true,
@@ -9650,7 +9649,7 @@
   "original_title": "墮落天使",
   "orig_lang": "cn",
   "tmdb_year": "1995",
-  "tmdb_vote": 7.675,
+  "tmdb_vote": 7.7,
   "vote_count": 1427,
   "via": "original",
   "q": "Fallen Angels",
@@ -10068,7 +10067,7 @@
   "matched": true,
   "tmdb_id": 1472813,
   "poster_path": "/vktQLUEEjg1KZhXfDINqxZNB29x.jpg",
-  "backdrop_path": "/bYaiKiCmTOnd2EW0yuzA4vno8g.jpg",
+  "backdrop_path": "/maVfxNUGus0zp91UahYt9GGpZO1.jpg",
   "en": "The Diary of a Chambermaid",
   "original_title": "Le Journal d'une femme de chambre",
   "orig_lang": "fr",
@@ -10173,8 +10172,8 @@
   "original_title": "Les Rayons et les Ombres",
   "orig_lang": "fr",
   "tmdb_year": "2026",
-  "tmdb_vote": 7.331,
-  "vote_count": 175,
+  "tmdb_vote": 7.32,
+  "vote_count": 178,
   "via": "en",
   "q": "Rays and Shadows",
   "ov": "Jean and Otto, a French newspaperman and a young German Francophile, are fighting for peace in Europe. Jean’s daughter, Corinne, is launching a brilliant acting career in the film world, but war breaks out and France is occupied. The two friends have a major role to play in this new France. Jean becomes a big press baron and an ardent advocate of collaboration with the occupying forces, while Otto becomes the Reich’s ambassador in Paris. Corinne, meanwhile, finds herself thrown into the lion’s pit.",
@@ -10265,7 +10264,7 @@
   "original_title": "Sense and Sensibility",
   "orig_lang": "en",
   "tmdb_year": "2026",
-  "tmdb_vote": 7.225,
+  "tmdb_vote": 7.2,
   "vote_count": 193,
   "via": "en",
   "q": "Sense and Sensibility",
@@ -10308,7 +10307,7 @@
   "imdb": 7.2,
   "imdbVotes": "1.8K",
   "mc": 72,
-  "trend": 74
+  "trend": 65
  },
  "sitsilianskata-roza": {
   "matched": true,
@@ -10574,8 +10573,8 @@
    "t": "Trailer"
   },
   "pid": {
-   "Amandine Fredon": 2181532,
    "Benjamin Massoubre": 1587696,
+   "Amandine Fredon": 2181532,
    "Alain Chabat": 4275,
    "Laurent Lafitte": 93532,
    "Simon Faliu": 2700258,
@@ -10585,7 +10584,7 @@
    "Anne Goscinny": 1391987,
    "Ludovic Bource": 472101
   },
-  "dir": "Amandine Fredon, Benjamin Massoubre",
+  "dir": "Benjamin Massoubre, Amandine Fredon",
   "cast": "Alain Chabat, Laurent Lafitte, Simon Faliu, Alban Aumard, Alicia Hava",
   "imdb_id": "tt10290244",
   "imdb": 7.1,
@@ -10662,7 +10661,7 @@
    "Исторически",
    "Драма"
   ],
-  "wr": "Frida Kempff, Marietta von Hausswolff von Baumgarten",
+  "wr": "Marietta von Hausswolff von Baumgarten, Frida Kempff",
   "mu": "Martin Dirkov",
   "dop": "Hannes Krantz",
   "countries": "Denmark / Estonia / Finland / Sweden",
@@ -10922,8 +10921,8 @@
   "original_title": "Fatherland",
   "orig_lang": "pl",
   "tmdb_year": "2026",
-  "tmdb_vote": 7.2,
-  "vote_count": 90,
+  "tmdb_vote": 7.038,
+  "vote_count": 93,
   "via": "en",
   "q": "Fatherland",
   "ov": "In 1949, German writer Thomas Mann and his daughter Erika embark on a road trip across a Germany in ruins, from US-dominated Frankfurt to Soviet-controlled Weimar.",
@@ -10969,8 +10968,7 @@
   "mc": 90,
   "nb": {
    "Paweł Pawlikowski": "Павел Павликовски"
-  },
-  "trend": 81
+  }
  },
  "petiyat-pechat": {
   "matched": true,
@@ -11175,8 +11173,8 @@
   "original_title": "Wild Horse Nine",
   "orig_lang": "en",
   "tmdb_year": "2026",
-  "tmdb_vote": 7.908,
-  "vote_count": 373,
+  "tmdb_vote": 7.911,
+  "vote_count": 376,
   "via": "en",
   "q": "Wild Horse Nine",
   "ov": "Shortly before the 1973 Chilean coup, CIA agents Chris and Lee are dispatched from Santiago to Easter Island by their bureau chief, MJ. Amongst the Island's iconic statues, and as the longtime partners wrestle with their dark pasts and present conspiracies, Chris's newfound bond with a pair of rebellious students threatens to send everyone’s trip to this remote paradise sideways.",
@@ -11223,7 +11221,7 @@
    "Steve Buscemi": "Стивън Бусеми",
    "Ben Davis": "Бен Дейвис"
   },
-  "trend": 49
+  "trend": 41
  },
  "minotavar": {
   "matched": true,
@@ -11333,8 +11331,8 @@
   "original_title": "Fjord",
   "orig_lang": "ro",
   "tmdb_year": "2026",
-  "tmdb_vote": 7.3,
-  "vote_count": 202,
+  "tmdb_vote": 7.303,
+  "vote_count": 203,
   "via": "en",
   "q": "Fjord",
   "ov": "Following the deaths of Mihai's parents, Mihai and Lisbet Gheorghiu leave their life behind in Romania and move with their children to a remote village in Norway, hoping to rebuild their lives near Lisbet's family. There, they grow close to their neighbors, the Halbergs, whose warmth gives them hope for a fresh start. But the fragile peace begins to unravel when the Gheorghiu family’s young daughter, Elia, arrives at school covered in bruises.",
@@ -11382,7 +11380,7 @@
   "nb": {
    "Sebastian Stan": "Себастиан Стан"
   },
-  "trend": 53
+  "trend": 54
  },
  "gepi": {
   "matched": true,
@@ -11394,7 +11392,7 @@
   "orig_lang": "en",
   "tmdb_year": "2000",
   "tmdb_vote": 7.832,
-  "vote_count": 10543,
+  "vote_count": 10549,
   "via": "bg",
   "q": "Гепи",
   "tbg": "Гепи",
@@ -11508,7 +11506,7 @@
   "genres": [
    "Драма"
   ],
-  "wr": "Teo Chepilov, Georgi Ivanov, Nevena Kertova",
+  "wr": "Teo Chepilov, Georgi Ivanov, Teodora Markova",
   "mu": "Kalin Nikolov",
   "countries": "Bulgaria",
   "cc": [
@@ -11523,7 +11521,7 @@
    "Vladimir Zombori": 1884934,
    "Teo Chepilov": 1638309,
    "Georgi Ivanov": 1597097,
-   "Nevena Kertova": 2439124,
+   "Teodora Markova": 1597099,
    "Kalin Nikolov": 1368886
   },
   "dir": "Stanislav Todorov",
@@ -11548,8 +11546,8 @@
   "original_title": "Street Fighter",
   "orig_lang": "en",
   "tmdb_year": "2026",
-  "tmdb_vote": 6.432,
-  "vote_count": 512,
+  "tmdb_vote": 6.4,
+  "vote_count": 526,
   "via": "bg",
   "q": "Street Fighter",
   "ov": "In 1993, estranged Street Fighters Ryu and Ken Masters are thrown back into combat when the mysterious Chun-Li recruits them for the next World Warrior Tournament: a brutal clash of fists, fate, and fury. But behind this battle royale lies a deadly conspiracy that forces them to face off against each other and the demons of their past. And if they don't, it's GAME OVER!",
@@ -11605,8 +11603,8 @@
   "original_title": "Whalefall",
   "orig_lang": "en",
   "tmdb_year": "2026",
-  "tmdb_vote": 7.116,
-  "vote_count": 298,
+  "tmdb_vote": 7.105,
+  "vote_count": 325,
   "via": "bg",
   "q": "В дълбините",
   "tbg": "В дълбините",
@@ -11648,7 +11646,7 @@
    "Josh Brolin": "Джош Бролин",
    "Elisabeth Shue": "Елизабет Шу"
   },
-  "trend": 4
+  "trend": 2
  },
  "dzhambo-magicheskoto-priklyuchenie": {
   "matched": false,
@@ -11950,8 +11948,8 @@
   "original_title": "Platoon",
   "orig_lang": "en",
   "tmdb_year": "1986",
-  "tmdb_vote": 7.746,
-  "vote_count": 5430,
+  "tmdb_vote": 7.745,
+  "vote_count": 5433,
   "via": "bg",
   "q": "Взвод",
   "tbg": "Взвод",
@@ -12017,7 +12015,7 @@
   "orig_lang": "en",
   "tmdb_year": "2026",
   "tmdb_vote": 7.5,
-  "vote_count": 588,
+  "vote_count": 599,
   "via": "bg",
   "q": "Клейфейс",
   "tbg": "Клейфейс",
@@ -12060,7 +12058,7 @@
   "imdb": 7.5,
   "imdbVotes": "37.4K",
   "mc": 59,
-  "trend": 9
+  "trend": 10
  },
  "chronicles-of-uncomfortable-truth-engl": {
   "matched": false,
@@ -12119,8 +12117,8 @@
   "original_title": "The Doors",
   "orig_lang": "en",
   "tmdb_year": "1991",
-  "tmdb_vote": 7.114,
-  "vote_count": 1689,
+  "tmdb_vote": 7.115,
+  "vote_count": 1690,
   "via": "original",
   "q": "The Doors",
   "ov": "The story of the famous and influential 1960s rock band and its lead singer and composer, Jim Morrison.",
@@ -12181,8 +12179,8 @@
   "original_title": "Les Misérables",
   "orig_lang": "fr",
   "tmdb_year": "2026",
-  "tmdb_vote": 6.908,
-  "vote_count": 88,
+  "tmdb_vote": 6.933,
+  "vote_count": 90,
   "via": "original",
   "q": "Les Misérables",
   "ov": "After enduring 19 years in prison for stealing a loaf of bread, Jean Valjean emerges a hardened man. He seeks redemption by reinventing himself as a respected dignitary under a new identity. He promises Fantine, a dying factory worker, to rescue and protect her daughter Cosette, who is being exploited and mistreated by the deceitful Thénardier family. As Valjean raises Cosette as his own, he is relentlessly pursued by Inspector Javert. Admist the social unrest shaking France, the fates of Valjean, Cosette, her lover Marius, and Javert become intertwined in a turbulent, revolutionary Paris. Through struggles, sacrifices, and a deep yearning for justice, Valjean strives to complete his journey of redemption and offer Cosette a future of love and freedom.",
@@ -12283,8 +12281,8 @@
   "original_title": "You Can See Everything",
   "orig_lang": "en",
   "tmdb_year": "2026",
-  "tmdb_vote": 8.413,
-  "vote_count": 372,
+  "tmdb_vote": 8.414,
+  "vote_count": 380,
   "via": "en",
   "q": "You Can See Everything",
   "ov": "Thirty-four days before she's sent to prison, notorious Silicon Valley founder Elizabeth Holmes invites a skeptical film crew to document her every move. What begins as an intimate portrait of an enigmatic felon becomes a mind-bending three-year journey into the abyss.",
@@ -12325,7 +12323,7 @@
   "nb": {
    "Amanda Seyfried": "Аманда Сайфред"
   },
-  "trend": 14
+  "trend": 9
  },
  "yarostta-na-svobodata": {
   "matched": false,
@@ -12416,8 +12414,8 @@
   "original_title": "The Beast",
   "orig_lang": "en",
   "tmdb_year": "2026",
-  "tmdb_vote": 5.366,
-  "vote_count": 71,
+  "tmdb_vote": 5.4,
+  "vote_count": 72,
   "via": "original",
   "q": "The Beast",
   "ov": "When a militia of unidentified hostiles coordinates a coup against the United States, the president must fight back by utilizing the highly classified offensive capabilities of his armored limousine, nicknamed The Beast.",
@@ -12463,8 +12461,7 @@
   "nb": {
    "Samuel L. Jackson": "Самюъл Джаксън",
    "Joel Kinnaman": "Джоел Кинаман"
-  },
-  "trend": 66
+  }
  },
  "bezsmartniyat-i-krasavitsata-2-eliksir-na-zhivota": {
   "matched": true,
@@ -13045,14 +13042,14 @@
  "tatko-sled-polunosht": {
   "matched": true,
   "tmdb_id": 1585239,
-  "poster_path": "/o1qMU0ZB5XDX8IXJFFu3AkhOqjh.jpg",
+  "poster_path": "/qqkYZHi7dQDSqY2WkJQ4tDhIWTf.jpg",
   "backdrop_path": "/767ZDrZk48YlKM4cmOvdQF9yFHn.jpg",
   "en": "Club Kid",
   "original_title": "Club Kid",
   "orig_lang": "en",
   "tmdb_year": "2026",
-  "tmdb_vote": 7.927,
-  "vote_count": 62,
+  "tmdb_vote": 7.945,
+  "vote_count": 64,
   "via": "en",
   "q": "Club Kid",
   "ov": "A hard-partying New York City club promoter sees his whirlwind lifestyle upended by the arrival of the 10-year-old son he never knew he had.",
@@ -13108,8 +13105,8 @@
   "original_title": "Paper Tiger",
   "orig_lang": "en",
   "tmdb_year": "2026",
-  "tmdb_vote": 6.967,
-  "vote_count": 61,
+  "tmdb_vote": 7.0,
+  "vote_count": 62,
   "via": "en",
   "q": "Paper Tiger",
   "ov": "Two brothers become entangled in a scheme that turns out to be too good to be true. As they try to navigate their way through the dangerous world of the Russian mafia, family bonds begin to fray with life-altering consequences.",
@@ -13161,7 +13158,7 @@
    "Miles Teller": "Майлс Телър",
    "Scarlett Johansson": "Скарлет Йохансон"
   },
-  "trend": 65
+  "trend": 81
  },
  "sofiyskite-kvartali-i-prozhektsiya-na-nashiyat-kvartal-1-sab": {
   "matched": false,
@@ -13240,8 +13237,8 @@
   "original_title": "Josephine",
   "orig_lang": "en",
   "tmdb_year": "2026",
-  "tmdb_vote": 9.0,
-  "vote_count": 9,
+  "tmdb_vote": 8.636,
+  "vote_count": 11,
   "via": "en",
   "q": "Josephine",
   "ov": "After eight-year-old Josephine accidentally witnesses a brutal assault, she begins acting out violently to protect herself. This emotional trauma leads to conflicts between her parents as they search for justice and a way to feel safe again.",
@@ -13283,7 +13280,7 @@
    "Channing Tatum": "Чанинг Тейтъм",
    "Gemma Chan": "Джема Чан"
   },
-  "trend": 88
+  "trend": 77
  },
  "nevidimo-v-kutiya": {
   "matched": true,
@@ -13341,8 +13338,8 @@
   "original_title": "ルックバック",
   "orig_lang": "ja",
   "tmdb_year": "2026",
-  "tmdb_vote": 8.2,
-  "vote_count": 71,
+  "tmdb_vote": 8.288,
+  "vote_count": 73,
   "via": "en",
   "q": "Look Back",
   "ov": "Popular, outgoing Fujino is celebrated by her classmates for her funny comics in the class newspaper. One day, her teacher asks her to share the space with Kyomoto, a truant recluse whose beautiful artwork sparks a competitive fervor in Fujino. What starts as jealousy transforms when Fujino realizes their shared passion for drawing.",
@@ -13384,13 +13381,13 @@
   "matched": true,
   "tmdb_id": 1300968,
   "poster_path": "/5ffVOGY3x3Sn3jovzvycJeizpks.jpg",
-  "backdrop_path": "/oRsu3HqtGOQlPZIIT0XLYGf0Z60.jpg",
+  "backdrop_path": "/aqFZcr2dxSZ2UwWSo1WC6C0rwDf.jpg",
   "en": "The Hunger Games: Sunrise on the Reaping",
   "original_title": "The Hunger Games: Sunrise on the Reaping",
   "orig_lang": "en",
   "tmdb_year": "2026",
-  "tmdb_vote": 7.7,
-  "vote_count": 554,
+  "tmdb_vote": 7.658,
+  "vote_count": 571,
   "via": "imdb",
   "q": "tt32558705",
   "ov": "Return to the world of Panem 24 years before Katniss Everdeen volunteers in her sister's place, commencing on the morning of the reaping of the 50th Hunger Games, also known as the Second Quarter Quell.",
@@ -13451,8 +13448,8 @@
   "original_title": "Obsession",
   "orig_lang": "en",
   "tmdb_year": "2026",
-  "tmdb_vote": 8.153,
-  "vote_count": 6850,
+  "tmdb_vote": 8.2,
+  "vote_count": 6856,
   "via": "original",
   "q": "OBSESSION",
   "ov": "After breaking the mysterious \"One Wish Willow\" to win his crush's heart, a hopeless romantic finds himself getting exactly what he asked for but soon discovers that some desires come at a dark, sinister price.",
@@ -13494,7 +13491,7 @@
   "imdbVotes": "392.8K",
   "rt": 93,
   "mc": 77,
-  "trend": 30
+  "trend": 19
  },
  "backrooms": {
   "matched": true,
@@ -13506,7 +13503,7 @@
   "orig_lang": "en",
   "tmdb_year": "2026",
   "tmdb_vote": 7.0,
-  "vote_count": 4239,
+  "vote_count": 4244,
   "via": "bg",
   "q": "BACKROOMS",
   "ov": "A strange doorway appears in the basement of a furniture showroom.",
@@ -13623,8 +13620,8 @@
   "original_title": "The Lord of the Rings: The Fellowship of the Ring",
   "orig_lang": "en",
   "tmdb_year": "2001",
-  "tmdb_vote": 8.5,
-  "vote_count": 29019,
+  "tmdb_vote": 8.453,
+  "vote_count": 29027,
   "via": "bg",
   "q": "Властелинът на пръстените: Задругата на пръстена (удължено издание)",
   "tbg": "Властелинът на пръстените: Задругата на пръстена",
@@ -13636,7 +13633,7 @@
    "Фентъзи",
    "Екшън"
   ],
-  "wr": "Fran Walsh, Philippa Boyens, Peter Jackson",
+  "wr": "Philippa Boyens, Fran Walsh, Peter Jackson",
   "mu": "Howard Shore",
   "dop": "Andrew Lesnie",
   "countries": "New Zealand / United States",
@@ -13656,8 +13653,8 @@
    "Viggo Mortensen": 110,
    "Sean Astin": 1328,
    "Ian Holm": 65,
-   "Fran Walsh": 126,
    "Philippa Boyens": 128,
+   "Fran Walsh": 126,
    "Howard Shore": 117,
    "Andrew Lesnie": 1313
   },
@@ -13687,7 +13684,7 @@
   "original_title": "Leviticus",
   "orig_lang": "en",
   "tmdb_year": "2026",
-  "tmdb_vote": 6.827,
+  "tmdb_vote": 6.8,
   "vote_count": 681,
   "via": "bg",
   "q": "Левит",
@@ -14565,7 +14562,7 @@
    "Драма"
   ],
   "wr": "Dimitar Petkov",
-  "mu": "Krzysztof Penderecki, John McLaughlin, Mark Knopfler",
+  "mu": "John McLaughlin, Krzysztof Penderecki, Mark Knopfler",
   "dop": "Christo Bakalov",
   "countries": "Bulgaria",
   "cc": [
@@ -14578,8 +14575,8 @@
    "Petar Popyordanov": 1020712,
    "Andrey Andreev": 1660455,
    "Fani Fagir": 1914136,
-   "Krzysztof Penderecki": 55975,
    "John McLaughlin": 559766,
+   "Krzysztof Penderecki": 55975,
    "Mark Knopfler": 8271,
    "Christo Bakalov": 1388432
   },
@@ -14591,7 +14588,8 @@
   "imdbVotes": "30",
   "nb": {
    "Hristo Garbov": "Христо Гърбов",
-   "Joreta Nikolova": "Жорета Николова"
+   "Joreta Nikolova": "Жорета Николова",
+   "Petar Popyordanov": "Петър Попйорданов"
   }
  },
  "bezsmartniya-i-krasavitsata-2-eleksir-na-zhivota": {
@@ -14609,7 +14607,7 @@
   "orig_lang": "en",
   "tmdb_year": "1981",
   "tmdb_vote": 7.929,
-  "vote_count": 14298,
+  "vote_count": 14303,
   "via": "bg",
   "q": "Похитителите на изчезналия кивот",
   "tbg": "Индиана Джоунс и похитителите на изчезналия кивот",
@@ -14768,7 +14766,7 @@
    "Paul Giamatti": "Пол Джиамати",
    "Halle Bailey": "Хали Бейли"
   },
-  "trend": 71
+  "trend": 84
  },
  "obetovana-zemya": {
   "matched": false,
@@ -14794,8 +14792,8 @@
   "original_title": "Edward Scissorhands",
   "orig_lang": "en",
   "tmdb_year": "1990",
-  "tmdb_vote": 7.7,
-  "vote_count": 14259,
+  "tmdb_vote": 7.718,
+  "vote_count": 14262,
   "via": "bg",
   "q": "Едуард Ножиците",
   "tbg": "Едуард Ножиците",
@@ -14928,8 +14926,7 @@
   "mc": 47,
   "nb": {
    "Bill Hader": "Бил Хадър"
-  },
-  "trend": 75
+  }
  },
  "ramayana-razhdaneto-na-edna-legenda": {
   "matched": true,
@@ -14940,8 +14937,8 @@
   "original_title": "रामायणम्",
   "orig_lang": "hi",
   "tmdb_year": "2026",
-  "tmdb_vote": 7.4,
-  "vote_count": 81,
+  "tmdb_vote": 7.36,
+  "vote_count": 82,
   "via": "original",
   "q": "RAMAYANA: RISE OF A LEGEND",
   "ov": "An ancient epic follows a young prince and princess whose marriage and subsequent exile mark the beginning of a legendary journey. Their story of love, duty and destiny sets the stage for greater challenges ahead.",
@@ -14987,7 +14984,7 @@
    "Ranbir Kapoor": "Ранбир Капур",
    "Hans Zimmer": "Ханс Цимер"
   },
-  "trend": 70
+  "trend": 68
  },
  "tayniyat-svyat-na-arieti-2": {
   "matched": true,
@@ -15069,7 +15066,7 @@
   "orig_lang": "sv",
   "tmdb_year": "2008",
   "tmdb_vote": 7.542,
-  "vote_count": 3432,
+  "vote_count": 3434,
   "via": "bg",
   "q": "Покани ме да вляза",
   "tbg": "Покани ме да вляза",
@@ -15209,8 +15206,8 @@
    "Драма",
    "Исторически"
   ],
-  "wr": "Julian Schnabel, John F. Bowe",
-  "mu": "John Cale, Julian Schnabel",
+  "wr": "John F. Bowe, Julian Schnabel",
+  "mu": "Julian Schnabel, John Cale",
   "dop": "Ron Fortunato",
   "countries": "United States",
   "cc": [
@@ -15401,7 +15398,7 @@
    "Криминален"
   ],
   "wr": "Oleg Negin, Andrei Zvyagintsev",
-  "mu": "Andrey Dergachev, Philip Glass",
+  "mu": "Philip Glass, Andrey Dergachev",
   "dop": "Mikhail Krichman",
   "countries": "Russia",
   "cc": [
@@ -15420,8 +15417,8 @@
    "Roman Madyanov": 97368,
    "Anna Ukolova": 393420,
    "Oleg Negin": 1063375,
-   "Andrey Dergachev": 68524,
    "Philip Glass": 1551,
+   "Andrey Dergachev": 68524,
    "Mikhail Krichman": 68525
   },
   "dir": "Andrei Zvyagintsev",
@@ -15453,7 +15450,7 @@
   "orig_lang": "en",
   "tmdb_year": "2021",
   "tmdb_vote": 7.787,
-  "vote_count": 16115,
+  "vote_count": 16122,
   "via": "imdb",
   "q": "tt1160419",
   "ov": "Paul Atreides, a brilliant and gifted young man born into a great destiny beyond his understanding, must travel to the most dangerous planet in the universe to ensure the future of his family and his people. As malevolent forces explode into conflict over the planet's exclusive supply of the most precious resource in existence - a commodity capable of unlocking humanity's greatest potential - only those who can conquer their fear will survive.",
@@ -15463,7 +15460,7 @@
    "Фантастика",
    "Приключенски"
   ],
-  "wr": "Eric Roth, Denis Villeneuve, Jon Spaihts",
+  "wr": "Denis Villeneuve, Eric Roth, Jon Spaihts",
   "mu": "Hans Zimmer",
   "dop": "Greig Fraser",
   "countries": "United States",
@@ -15517,7 +15514,7 @@
   "orig_lang": "en",
   "tmdb_year": "1988",
   "tmdb_vote": 7.8,
-  "vote_count": 12938,
+  "vote_count": 12942,
   "via": "bg",
   "q": "Умирай трудно",
   "tbg": "Умирай трудно",
@@ -15528,7 +15525,7 @@
    "Екшън",
    "Трилър"
   ],
-  "wr": "Steven E. de Souza, Jeb Stuart",
+  "wr": "Jeb Stuart, Steven E. de Souza",
   "mu": "Michael Kamen",
   "dop": "Jan de Bont",
   "countries": "United States",
@@ -15547,8 +15544,8 @@
    "Alexander Godunov": 7674,
    "Bonnie Bedelia": 7673,
    "Reginald VelJohnson": 7672,
-   "Steven E. de Souza": 1726,
    "Jeb Stuart": 7671,
+   "Steven E. de Souza": 1726,
    "Michael Kamen": 7714,
    "Jan de Bont": 2209
   },
@@ -15584,7 +15581,7 @@
   "original_title": "Nuovo Cinema Paradiso",
   "orig_lang": "it",
   "tmdb_year": "1988",
-  "tmdb_vote": 8.43,
+  "tmdb_vote": 8.431,
   "vote_count": 5085,
   "via": "original",
   "q": "Nuovo Cinema Paradiso",
@@ -15773,8 +15770,7 @@
    "Zoë Kravitz": "Зоуи Кравиц",
    "Pete Davidson": "Пийт Дейвидсън",
    "John C. Reilly": "Джон Кристофър Райли"
-  },
-  "trend": 92
+  }
  },
  "ebenizar-koledna-pesen": {
   "matched": true,
@@ -15786,7 +15782,7 @@
   "orig_lang": "en",
   "tmdb_year": "2026",
   "tmdb_vote": 7.5,
-  "vote_count": 250,
+  "vote_count": 256,
   "via": "imdb",
   "q": "tt38773219",
   "ov": "An elderly miser embarks on a supernatural journey after visits from the ghost of his former business partner and the Spirits of Christmas Past, Present, and Yet to Come force him to confront his past and fight for a second chance at happiness.",
@@ -15830,7 +15826,7 @@
    "Rupert Grint": "Рупърт Гринт",
    "Daisy Ridley": "Дейзи Ридли"
   },
-  "trend": 33
+  "trend": 40
  },
  "marsupilami-filmat": {
   "matched": true,
@@ -15841,8 +15837,8 @@
   "original_title": "Marsupilami",
   "orig_lang": "fr",
   "tmdb_year": "2026",
-  "tmdb_vote": 6.386,
-  "vote_count": 233,
+  "tmdb_vote": 6.385,
+  "vote_count": 234,
   "via": "imdb",
   "q": "tt33029380",
   "ov": "David is tasked to deliver a mysterious package from South America, only to find out he is carrying a baby Marsupilami!",
@@ -15853,7 +15849,7 @@
    "Комедия",
    "Семеен"
   ],
-  "wr": "Pierre Dudan, Philippe Lacheau, Pierre Lacheau",
+  "wr": "Philippe Lacheau, Pierre Lacheau, Pierre Dudan",
   "mu": "Maxime Deprez, Michaël Tordjman",
   "dop": "Pierric Gantelmi d'Ille",
   "countries": "France / Belgium",
@@ -15872,8 +15868,8 @@
    "Tarek Boudali": 1186075,
    "Élodie Fontan": 146630,
    "Julien Arruti": 1291810,
-   "Pierre Dudan": 2049127,
    "Pierre Lacheau": 1306310,
+   "Pierre Dudan": 2049127,
    "Maxime Deprez": 2401288,
    "Michaël Tordjman": 1017244,
    "Pierric Gantelmi d'Ille": 1161629
@@ -15897,7 +15893,7 @@
   "tmdb_year": "2024",
   "tmdb_vote": 7.0,
   "vote_count": 2,
-  "via": "bg-BG",
+  "via": "bg",
   "q": "Почивката",
   "tbg": "Бай Иван 3: Почивката",
   "ov": "Winter will turn into summer because all your favorite characters from *The World of Vanka* are going on vacation to the same place!  Georgi, young and shy, decides to confess his feelings to his friend Nikol and follows her to the water park in Sunny Beach. What he doesn’t know is that his parents—Bay Ivan and Spaska—have also decided to take a vacation at the same location. But they’re not the only uninvited guests—Mecho and Marulka have also decided to visit the water park for the first time, and two famous vloggers, Ivana and Caroline, accidentally arrive there in search of a spot for their new vlog.  Amid all the mishaps of the vacation, the three families find a way to turn this day into a fun, albeit slightly chaotic, lifelong story.",
@@ -16008,7 +16004,7 @@
   ],
   "wr": "John Cassavetes",
   "mu": "Bo Harwood",
-  "dop": "Mitch Breit, Al Ruban",
+  "dop": "Al Ruban, Mitch Breit",
   "countries": "United States",
   "cc": [
    "US"
@@ -16026,8 +16022,8 @@
    "Lady Rowlands": 146711,
    "Katherine Cassavetes": 146710,
    "Bo Harwood": 961119,
-   "Mitch Breit": 961417,
-   "Al Ruban": 11415
+   "Al Ruban": 11415,
+   "Mitch Breit": 961417
   },
   "dir": "John Cassavetes",
   "cast": "Gena Rowlands, Peter Falk, Fred Draper, Lady Rowlands, Katherine Cassavetes",
@@ -16063,7 +16059,7 @@
   "orig_lang": "en",
   "tmdb_year": "2024",
   "tmdb_vote": 8.1,
-  "vote_count": 9126,
+  "vote_count": 9130,
   "via": "imdb",
   "q": "tt15239678",
   "ov": "Follow the mythic journey of Paul Atreides as he unites with Chani and the Fremen while on a path of revenge against the conspirators who destroyed his family. Facing a choice between the love of his life and the fate of the known universe, Paul endeavors to prevent a terrible future only he can foresee.",
@@ -16174,8 +16170,8 @@
   "original_title": "Kárhozat",
   "orig_lang": "hu",
   "tmdb_year": "1988",
-  "tmdb_vote": 7.6,
-  "vote_count": 160,
+  "tmdb_vote": 7.655,
+  "vote_count": 161,
   "via": "bg-BG",
   "q": "Проклятие",
   "tbg": "Проклятие",
@@ -16322,8 +16318,8 @@
   "original_title": "Tony",
   "orig_lang": "en",
   "tmdb_year": "2026",
-  "tmdb_vote": 7.2,
-  "vote_count": 264,
+  "tmdb_vote": 7.196,
+  "vote_count": 271,
   "via": "bg",
   "q": "Тони",
   "tbg": "Тони",
@@ -16379,8 +16375,8 @@
   "original_title": "Just Play Dead",
   "orig_lang": "en",
   "tmdb_year": "2026",
-  "tmdb_vote": 5.722,
-  "vote_count": 79,
+  "tmdb_vote": 5.725,
+  "vote_count": 80,
   "via": "original",
   "q": "JUST PLAY DEAD",
   "ov": "A criminal mastermind plans to fake his death for insurance money while framing his wife's lover. His wife plots to kill him for real and take it all. Both race to outmanoeuvre each other in a deadly battle of wits.",
@@ -16420,13 +16416,13 @@
   "ovBg": "Криминален гений замисля да инсценира собствената си смърт, за да вземе застрахователните пари и да обвини любовника на жена си. Тя обаче тайно планира да го убие наистина и да прибере всичко за себе си. Двамата влизат в опасна надпревара кой ще надхитри другия в смъртоносна игра на умовете.",
   "tbg": "Игра на живот",
   "imdb_id": "tt36948232",
-  "imdb": 7.5,
-  "imdbVotes": "16",
+  "imdb": 4.2,
+  "imdbVotes": "2.8K",
   "nb": {
    "Samuel L. Jackson": "Самюъл Джаксън",
    "Eva Green": "Ева Грийн"
   },
-  "trend": 73
+  "trend": 75
  },
  "fantomat-ot-operata": {
   "matched": true,
@@ -16437,8 +16433,8 @@
   "original_title": "The Phantom of the Opera",
   "orig_lang": "en",
   "tmdb_year": "2004",
-  "tmdb_vote": 7.267,
-  "vote_count": 1877,
+  "tmdb_vote": 7.266,
+  "vote_count": 1878,
   "via": "bg",
   "q": "Фантомът от Операта",
   "tbg": "Фантомът от операта",
@@ -16730,8 +16726,8 @@
   "original_title": "The Assassination of Jesse James by the Coward Robert Ford",
   "orig_lang": "en",
   "tmdb_year": "2007",
-  "tmdb_vote": 7.07,
-  "vote_count": 2932,
+  "tmdb_vote": 7.071,
+  "vote_count": 2933,
   "via": "bg",
   "q": "Убийството на Джеси Джеймс от мерзавеца Робърт Форд",
   "tbg": "Убийството на Джеси Джеймс от мерзавеца Робърт Форд",
@@ -16743,7 +16739,7 @@
    "Уестърн"
   ],
   "wr": "Andrew Dominik",
-  "mu": "Warren Ellis, Nick Cave",
+  "mu": "Nick Cave, Warren Ellis",
   "dop": "Roger Deakins",
   "countries": "Canada / United Kingdom / United States",
   "cc": [
@@ -16763,8 +16759,8 @@
    "Sam Rockwell": 6807,
    "Paul Schneider": 15684,
    "Jeremy Renner": 17604,
-   "Warren Ellis": 39517,
    "Nick Cave": 39516,
+   "Warren Ellis": 39517,
    "Roger Deakins": 151
   },
   "dir": "Andrew Dominik",
@@ -16803,8 +16799,8 @@
   "original_title": "Spider-Man: Brand New Day",
   "orig_lang": "en",
   "tmdb_year": "2026",
-  "tmdb_vote": 8.443,
-  "vote_count": 7319,
+  "tmdb_vote": 8.4,
+  "vote_count": 7335,
   "via": "imdb",
   "q": "tt22084616",
   "ov": "Fighting crime full-time as Spider-Man in a world that doesn't remember him—and the pressure of seeing his old friends move on without him—sparks a change in Peter Parker he may not have the power to control. But that transformation might also be the only thing that can stop a shocking new threat to the city and those he loves - a powerful villain no one can even see.",
@@ -16853,7 +16849,7 @@
    "Zendaya": "Зендая",
    "Michael Giacchino": "Майкъл Джакино"
   },
-  "trend": 6
+  "trend": 4
  },
  "tya": {
   "matched": false,
@@ -16869,7 +16865,7 @@
   "orig_lang": "en",
   "tmdb_year": "1997",
   "tmdb_vote": 7.568,
-  "vote_count": 7324,
+  "vote_count": 7325,
   "via": "bg",
   "q": "Гатака",
   "tbg": "Гатака",
@@ -16928,7 +16924,7 @@
   "orig_lang": "en",
   "tmdb_year": "2015",
   "tmdb_vote": 7.018,
-  "vote_count": 7251,
+  "vote_count": 7255,
   "via": "bg-BG",
   "q": "ОМАРЪТ",
   "tbg": "Омарът",
@@ -16988,8 +16984,8 @@
   "original_title": "Hexed",
   "orig_lang": "en",
   "tmdb_year": "2026",
-  "tmdb_vote": 6.453,
-  "vote_count": 86,
+  "tmdb_vote": 6.477,
+  "vote_count": 88,
   "via": "imdb",
   "q": "tt38077943",
   "ov": "An impulsive and unconventional teenage girl named Billie discovers secret magical abilities which, once unleashed, hurtle her into a spectacle-filled journey out of suburbia and into a vast witch realm called Hexe. Forced to team up with her cautious mother, Alice, they uncover family mysteries that could change the world of witches forever.",
@@ -17039,7 +17035,7 @@
    "Jared Bush": "Джаред Буш",
    "Kris Bowers": "Крис Бауърс"
   },
-  "trend": 11
+  "trend": 15
  },
  "zapoznay-se-s-tehnite": {
   "matched": true,
@@ -17095,7 +17091,7 @@
    "Teri Polo": "Тери Поло",
    "Theodore Shapiro": "Тиъдор Шапиро"
   },
-  "trend": 25
+  "trend": 24
  },
  "magiyata-na-gorata": {
   "matched": true,
@@ -17280,8 +17276,8 @@
   "original_title": "Ghost Soldier",
   "orig_lang": "en",
   "tmdb_year": "2026",
-  "tmdb_vote": 8.521,
-  "vote_count": 47,
+  "tmdb_vote": 8.552,
+  "vote_count": 48,
   "via": "imdb",
   "q": "tt38686316",
   "ov": "Henry “Fitz” Fitzgerald has spent years living quietly off the grid, hiding from a past few people know anything about. But when a powerful foreign corporation moves into his hometown to seize his neighbors’ land for a massive payday, Fitz is forced to reveal who he really is: a former Special Forces soldier and advanced weapons developer. Armed with experimental technology, lethal combat skills, and an unwavering code of justice, Fitz wages a one-man war against an enemy that never saw him coming.",
@@ -17322,8 +17318,7 @@
   "imdb_id": "tt38686316",
   "nb": {
    "Jim Caviezel": "Джеймс Кавийзъл"
-  },
-  "trend": 68
+  }
  },
  "asteriks-v-kralstvo-nubiya": {
   "matched": true,
@@ -17334,8 +17329,8 @@
   "original_title": "Astérix - Le Royaume de Nubie",
   "orig_lang": "fr",
   "tmdb_year": "2026",
-  "tmdb_vote": 5.5,
-  "vote_count": 4,
+  "tmdb_vote": 5.6,
+  "vote_count": 5,
   "via": "imdb",
   "q": "tt32243339",
   "ov": "The irreductible Gauls are turned into harmless children after a rare youth elixir accidentally ends up into the magic potion. To find the antidote and save the village from the Romans attack, Asterix and Obelix embark on a crazy journey to the far away Kingdom of Nubia.",
@@ -17376,7 +17371,7 @@
   "orig_lang": "en",
   "tmdb_year": "2002",
   "tmdb_vote": 8.435,
-  "vote_count": 25120,
+  "vote_count": 25128,
   "via": "bg-BG",
   "q": "Властелинът на пръстените: Двете кули",
   "tbg": "Властелинът на пръстените: Двете кули",
@@ -17439,7 +17434,7 @@
   "orig_lang": "en",
   "tmdb_year": "2002",
   "tmdb_vote": 8.435,
-  "vote_count": 25120,
+  "vote_count": 25128,
   "via": "bg",
   "q": "Властелинът на пръстените: Двете кули",
   "tbg": "Властелинът на пръстените: Двете кули",
@@ -17688,7 +17683,7 @@
   "orig_lang": "en",
   "tmdb_year": "2006",
   "tmdb_vote": 6.155,
-  "vote_count": 2196,
+  "vote_count": 2198,
   "via": "bg",
   "q": "Маями Вайс",
   "tbg": "Маями Вайс",
@@ -17764,8 +17759,8 @@
   "original_title": "All That Jazz",
   "orig_lang": "en",
   "tmdb_year": "1979",
-  "tmdb_vote": 7.527,
-  "vote_count": 650,
+  "tmdb_vote": 7.529,
+  "vote_count": 651,
   "via": "en",
   "q": "All That Jazz",
   "ov": "Joe Gideon is at the top of the heap, one of the most successful directors and choreographers in musical theater. But he can feel his world slowly collapsing around him - his obsession with work has almost destroyed his personal life, and only his bottles of pills keep him going.",
@@ -17818,7 +17813,7 @@
   "original_title": "I Play Rocky",
   "orig_lang": "en",
   "tmdb_year": "2026",
-  "tmdb_vote": 8.305,
+  "tmdb_vote": 8.3,
   "vote_count": 118,
   "via": "imdb",
   "q": "tt11995650",
@@ -17860,8 +17855,7 @@
   "imdb_id": "tt11995650",
   "nb": {
    "AnnaSophia Robb": "Анасофия Роб"
-  },
-  "trend": 23
+  }
  },
  "evropeyski-kinoklasiki-v-kino-vlaykova-shepot-i-vikove-1972": {
   "matched": true,
@@ -17923,8 +17917,8 @@
   "original_title": "Vicky Cristina Barcelona",
   "orig_lang": "en",
   "tmdb_year": "2008",
-  "tmdb_vote": 6.799,
-  "vote_count": 4200,
+  "tmdb_vote": 6.8,
+  "vote_count": 4202,
   "via": "bg",
   "q": "Вики Кристина Барселона",
   "tbg": "Вики Кристина Барселона",
@@ -17980,8 +17974,8 @@
   "original_title": "Violent Night 2",
   "orig_lang": "en",
   "tmdb_year": "2026",
-  "tmdb_vote": 6.633,
-  "vote_count": 15,
+  "tmdb_vote": 6.8,
+  "vote_count": 17,
   "via": "imdb",
   "q": "tt32432428",
   "ov": "When Santa forgets the true meaning of Christmas, he finds himself in the heart of a lively mall community in desperate need of his help. Sapped of his magic, he’ll need another way to take on the goons threatening the mall, and time is running out. Santa has to rediscover his faith in goodness and call in some last-minute reinforcements from the one person no baddie wants to tangle with: Mrs. Claus.",
@@ -18018,11 +18012,14 @@
   "ovBg": "Когато Дядо Коледа забравя истинския смисъл на празника, той се оказва в сърцето на оживена общност в мола, която отчаяно има нужда от помощта му. Изтощен от магията си, трябва да намери друг начин да се справи с бандитите, заплашващи мола, докато времето изтича. Той трябва да преоткрие вярата си в добротата и да извика последни подкрепления от единствения човек, с когото никой злодей не би посмял да се забърка – госпожа Клаус.",
   "tbg": "Брутална нощ 2",
   "imdb_id": "tt32432428",
+  "imdb": 6.2,
+  "imdbVotes": "489",
+  "mc": 48,
   "nb": {
    "David Harbour": "Дейвид Харбър",
    "Jared Harris": "Джаред Харис"
   },
-  "trend": 13
+  "trend": 20
  },
  "podzemiya-i-kotatsi-da-zhivee-kralyat": {
   "matched": true,
@@ -18072,7 +18069,7 @@
   "q": "tt26735127",
   "ov": "Our heroes have escaped the ever-changing jungles of Jumanji before, but this time, the game comes home—as Jumanji breaks free of its console, unleashing its chaos into our world.",
   "country": "United States",
-  "runtime": 126,
+  "runtime": 121,
   "genres": [
    "Приключенски",
    "Комедия",
@@ -18114,7 +18111,7 @@
    "Karen Gillan": "Карън Гилън",
    "Ben Davis": "Бен Дейвис"
   },
-  "trend": 31
+  "trend": 44
  },
  "taxi-za-raya": {
   "matched": false,
@@ -18136,7 +18133,7 @@
   "orig_lang": "en",
   "tmdb_year": "1958",
   "tmdb_vote": 8.131,
-  "vote_count": 6657,
+  "vote_count": 6658,
   "via": "bg",
   "q": "Шемет",
   "tbg": "Шемет",
@@ -18148,7 +18145,7 @@
    "Романтика",
    "Трилър"
   ],
-  "wr": "Alec Coppel, Samuel A. Taylor",
+  "wr": "Samuel A. Taylor, Alec Coppel",
   "mu": "Bernard Herrmann",
   "dop": "Robert Burks",
   "countries": "United States",
@@ -18167,8 +18164,8 @@
    "Barbara Bel Geddes": 5730,
    "Tom Helmore": 5731,
    "Henry Jones": 5732,
-   "Alec Coppel": 5735,
    "Samuel A. Taylor": 5736,
+   "Alec Coppel": 5735,
    "Bernard Herrmann": 1045,
    "Robert Burks": 2654
   },
@@ -18201,8 +18198,8 @@
   "original_title": "Det sjunde inseglet",
   "orig_lang": "sv",
   "tmdb_year": "1957",
-  "tmdb_vote": 8.1,
-  "vote_count": 3534,
+  "tmdb_vote": 8.13,
+  "vote_count": 3535,
   "via": "original",
   "q": "The Seventh Seal",
   "ov": "When disillusioned Swedish knight Antonius Block returns home from the Crusades to find his country in the grips of the Black Death, he challenges Death to a chess match for his life. Tormented by the belief that God does not exist, Block sets off on a journey, meeting up with traveling players Jof and his wife, Mia, and becoming determined to evade Death long enough to commit one redemptive act while he still lives.",
@@ -18349,7 +18346,7 @@
   "orig_lang": "ja",
   "tmdb_year": "1998",
   "tmdb_vote": 8.293,
-  "vote_count": 3472,
+  "vote_count": 3471,
   "via": "original",
   "q": "Perfect Blue",
   "ov": "Rising pop star Mima Kirigoe quits singing to pursue a career as an actress. After she takes up a role on a popular detective show, her handlers and collaborators begin turning up murdered. Harboring feelings of guilt and haunted by visions of her former self, Mima's reality and fantasy meld into a frenzied paranoia.",
@@ -18454,7 +18451,7 @@
   "orig_lang": "en",
   "tmdb_year": "1986",
   "tmdb_vote": 7.296,
-  "vote_count": 2935,
+  "vote_count": 2936,
   "via": "original",
   "q": "Labyrinth",
   "ov": "Frustrated with babysitting on yet another weekend night, Sarah, a teenager with an active imagination, summons the Goblins to take her baby stepbrother away. When little Toby actually disappears, Sarah must follow him into a fantastical world to rescue him from the Goblin King. Guarding his castle is the labyrinth itself, a twisted maze of deception, populated with outrageous characters and unknown dangers.",
@@ -18518,8 +18515,8 @@
   "original_title": "Κυνόδοντας",
   "orig_lang": "el",
   "tmdb_year": "2009",
-  "tmdb_vote": 7.024,
-  "vote_count": 2759,
+  "tmdb_vote": 7.025,
+  "vote_count": 2760,
   "via": "original",
   "q": "Dogtooth",
   "ov": "Three teenagers are confined to an isolated country estate that could very well be on another planet. The trio spend their days listening to endless homemade tapes that teach them a whole new vocabulary. Any word that comes from beyond their family abode is instantly assigned a new meaning. Hence 'the sea' refers to a large armchair and 'zombies' are little yellow flowers. Having invented a brother whom they claim to have ostracized for his disobedience, the uber-controlling parents terrorize their offspring into submission.",
@@ -18614,8 +18611,8 @@
   "original_title": "To Die For",
   "orig_lang": "en",
   "tmdb_year": "1995",
-  "tmdb_vote": 6.589,
-  "vote_count": 954,
+  "tmdb_vote": 6.591,
+  "vote_count": 955,
   "via": "original",
   "q": "To Die For",
   "ov": "Suzanne Stone wants to be a world-famous news anchor and she is willing to do anything to get what she wants. What she lacks in intelligence, she makes up for in cold determination and diabolical wiles. As she pursues her goal with relentless focus, she is forced to destroy anything and anyone that may stand in her way, regardless of the ultimate cost or means necessary.",
@@ -18669,8 +18666,8 @@
   "original_title": "Punch-Drunk Love",
   "orig_lang": "en",
   "tmdb_year": "2002",
-  "tmdb_vote": 7.1,
-  "vote_count": 2947,
+  "tmdb_vote": 7.105,
+  "vote_count": 2948,
   "via": "original",
   "q": "Punch-Drunk Love",
   "ov": "A socially awkward and volatile small business owner meets the love of his life after being threatened by a gang of scammers.",
