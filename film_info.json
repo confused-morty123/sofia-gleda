@@ -3072,7 +3072,9 @@
   "title_en": "The Debut",
   "country": "САЩ",
   "year": 2026,
-  "runtime": 105
+  "runtime": 105,
+  "src": "https://www.ndk.bg/en/event/40-kinomaniia-debiutiet",
+  "pv": 6
  },
  "obetovana-zemya": {
   "title_bg": "Обетована земя",
@@ -4040,6 +4042,12 @@
   "year": 2026,
   "runtime": 110,
   "src": "https://programata.bg/kino/filmi/brutalna-nosth-2/",
+  "pv": 6
+ },
+ "doors": {
+  "dir": "Oliver Stone",
+  "cast": "Val Kilmer, Meg Ryan, Kyle MacLachlan, Frank Whaley, Kevin Dillon",
+  "src": "https://www.ndk.bg/en/event/olivier-stoun-the-doors-1991",
   "pv": 6
  }
 }

@@ -1,46 +1,46 @@
 {
  "before": {
-  "films": 92.9,
-  "shows": 94.2
+  "films": 93.9,
+  "shows": 93.8
  },
  "below_target": [
   "films",
   "shows"
  ],
- "date": "2026-12-05",
+ "date": "2026-12-06",
  "errors": [],
  "films": {
   "how": {
-   "TMDB poster": 110,
+   "TMDB poster": 107,
    "own page: key": 2,
    "own page: poster": 20,
-   "the film's programme page": 13
+   "the film's programme page": 10
   },
-  "pct": 92.9,
-  "upcoming": 156,
-  "with": 145
+  "pct": 93.9,
+  "upcoming": 148,
+  "with": 139
  },
  "fix": {
   "after": {
-   "films": 92.9,
+   "films": 93.9,
    "shows": 94.2
   },
   "attached": 0,
-  "attempted": 31,
+  "attempted": 29,
   "before": {
-   "films": 92.9,
+   "films": 93.9,
    "shows": 94.2
   },
   "broken_parsers": [],
   "causes": {
    "films": {
     "only a ticket page linked, not the title's page": 1,
-    "only an aggregator's image (the film does not link that page)": 4,
-    "own page has no usable image": 6
+    "only an aggregator's image (the film does not link that page)": 3,
+    "own page has no usable image": 5
    },
    "shows": {
     "no own page linked": 3,
-    "own page blocked (robots.txt or a bot challenge; not bypassed)": 8,
+    "own page blocked (robots.txt or a bot challenge; not bypassed)": 7,
     "own page has no usable image": 13,
     "own page's images rejected by the poster policy": 2,
     "the linked page is not the title's (redirect, home page or another title)": 1
@@ -49,12 +49,12 @@
   "causes_before": {
    "films": {
     "only a ticket page linked, not the title's page": 1,
-    "only an aggregator's image (the film does not link that page)": 4,
-    "own page has no usable image": 6
+    "only an aggregator's image (the film does not link that page)": 3,
+    "own page has no usable image": 5
    },
    "shows": {
     "no own page linked": 3,
-    "own page blocked (robots.txt or a bot challenge; not bypassed)": 8,
+    "own page blocked (robots.txt or a bot challenge; not bypassed)": 7,
     "own page has no usable image": 13,
     "own page's images rejected by the poster policy": 2,
     "the linked page is not the title's (redirect, home page or another title)": 1
@@ -62,24 +62,24 @@
   },
   "counts": {
    "films": {
-    "after": "145/156",
-    "before": "145/156"
+    "after": "139/148",
+    "before": "139/148"
    },
    "shows": {
-    "after": "436/463",
-    "before": "436/463"
+    "after": "425/451",
+    "before": "425/451"
    }
   },
-  "date": "2026-12-05",
+  "date": "2026-12-06",
   "errors": [],
   "network": "ok",
   "refused": 0,
   "requests": 43,
   "retried": [],
-  "seconds": 44.3,
+  "seconds": 37.6,
   "summary": {
-   "film nothing": 6,
-   "show nothing": 25
+   "film nothing": 5,
+   "show nothing": 24
   },
   "titles": {
    "films": {
@@ -92,10 +92,6 @@
      "unverified: an aggregator's image, and the film does not link its page"
     ],
     "kam-nepoznatata-zemya": [
-     "only an aggregator's image (the film does not link that page)",
-     "unverified: an aggregator's image, and the film does not link its page"
-    ],
-    "kina-i-yuk-lisitsite-ot-dalechniya-sever": [
      "only an aggregator's image (the film does not link that page)",
      "unverified: an aggregator's image, and the film does not link its page"
     ],
@@ -112,10 +108,6 @@
      "no usable image on the page"
     ],
     "rodopi-film-fest-2026-petra-keli-deystvay-sega": [
-     "own page has no usable image",
-     "no usable image on the page"
-    ],
-    "rodopi-film-fest-2026-vsashtnost-ne-iskah-da-ostana-dalgo-hr": [
      "own page has no usable image",
      "no usable image on the page"
     ],
@@ -144,10 +136,6 @@
     "brak-po-italianski": [
      "no own page linked",
      "the programme links no page for this title"
-    ],
-    "buratino-2": [
-     "own page blocked (robots.txt or a bot challenge; not bypassed)",
-     "mlt.bg not read (Cloudflare challenge): the same production on theatre.art.bg; that page has no usable image"
     ],
     "da-piem-chay-ili-da-se-obesim-komediya-v-2-deystviya": [
      "own page has no usable image",
@@ -246,27 +234,25 @@
   ]
  },
  "fixed_this_run": {
-  "film already has a poster": 7,
-  "film nothing": 1,
-  "poster fix: film nothing": 6,
-  "poster fix: show nothing": 25,
-  "show key": 13,
-  "show nothing": 1,
-  "show poster": 21,
+  "film already has a poster": 6,
+  "poster fix: film nothing": 5,
+  "poster fix: show nothing": 24,
+  "show kept (page has nothing now)": 4,
+  "show key": 9,
+  "show photo": 1,
+  "show poster": 3,
   "show replaced on recheck": 1,
-  "show replacement held for review": 3
+  "show replacement held for review": 22
  },
  "missing": {
   "films": {
    "bulevard-tsar-osvoboditel-2-sabitie-beseda-ot-poreditsata-so": "no image: the generated art shows",
    "hroniki-za-neudobnata-istina-istinata-za-balgarskiyat-cherno": "unverified: an aggregator's image, and the film does not link its page",
    "kam-nepoznatata-zemya": "unverified: an aggregator's image, and the film does not link its page",
-   "kina-i-yuk-lisitsite-ot-dalechniya-sever": "unverified: an aggregator's image, and the film does not link its page",
    "kucheto-na-zlatyu": "unverified: an aggregator's image, and the film does not link its page",
    "polyusi": "no image: the generated art shows",
    "rodopi-film-fest-2026-betina": "no image: the generated art shows",
    "rodopi-film-fest-2026-petra-keli-deystvay-sega": "no image: the generated art shows",
-   "rodopi-film-fest-2026-vsashtnost-ne-iskah-da-ostana-dalgo-hr": "no image: the generated art shows",
    "svetetsat-svetkavitsa": "no image: the generated art shows",
    "taxi-za-raya-2": "no image: the generated art shows"
   },
@@ -278,7 +264,6 @@
    "az-foyerbah": "unverified: no record of the page this file came from",
    "bai-ganyo": "unverified: no record of the page this file came from",
    "brak-po-italianski": "unverified: no record of the page this file came from",
-   "buratino-2": "unverified: no record of the page this file came from",
    "da-piem-chay-ili-da-se-obesim-komediya-v-2-deystviya": "no image: the generated art shows",
    "danceperimental-your-story-moves-us-na-angliyski-ezik": "unverified: no record of the page this file came from",
    "dekameron-lyubov-i-smart-po-bokacho": "unverified: no record of the page this file came from",
@@ -305,42 +290,42 @@
  },
  "opera": {
   "how": {
-   "own page: key": 34
+   "own page: key": 32
   },
-  "pct": 97.1,
-  "upcoming": 35,
-  "with": 34
+  "pct": 97.0,
+  "upcoming": 33,
+  "with": 32
  },
  "per_theatre": {
   "artvent": "22/22",
   "atelie313": "9/9",
-  "citymark": "8/8",
+  "citymark": "7/7",
   "iam": "10/13",
-  "kuklen": "24/24",
-  "mladezhki": "36/45",
+  "kuklen": "23/23",
+  "mladezhki": "33/41",
   "natfiz": "11/12",
-  "national": "59/59",
-  "salzaismyah": "40/40",
-  "satira": "40/43",
-  "sfumato": "27/28",
+  "national": "57/57",
+  "salzaismyah": "41/41",
+  "satira": "39/42",
+  "sfumato": "26/27",
   "sofia-th": "16/16",
   "tba": "30/36",
-  "th199": "28/29",
-  "toplo": "33/36",
-  "vazrazhdane": "21/21",
-  "zad-kanala": "22/22"
+  "th199": "27/28",
+  "toplo": "32/35",
+  "vazrazhdane": "22/22",
+  "zad-kanala": "20/20"
  },
  "shows": {
   "how": {
    "TMDB poster": 1,
-   "own page: key": 178,
-   "own page: photo": 3,
-   "own page: poster": 254
+   "own page: key": 170,
+   "own page: photo": 4,
+   "own page: poster": 250
   },
   "pct": 94.2,
-  "upcoming": 463,
-  "with": 436
+  "upcoming": 451,
+  "with": 425
  },
- "shows_displayed": 455,
+ "shows_displayed": 443,
  "target": 95.0
 }

@@ -1,12 +1,12 @@
 {
- "date": "2026-12-05",
+ "date": "2026-12-06",
  "threshold": 280,
  "shows": {
-  "titles": 463,
-  "thin": 102,
-  "empty": 66,
-  "thin_en": 130,
-  "linked": 92,
+  "titles": 451,
+  "thin": 98,
+  "empty": 64,
+  "thin_en": 124,
+  "linked": 88,
   "by_theatre": {
    "artvent": {
     "titles": 22,
@@ -18,18 +18,18 @@
    },
    "atelie313": {
     "titles": 9,
-    "thin": 3,
-    "empty": 2,
-    "thin_en": 2,
+    "thin": 4,
+    "empty": 3,
+    "thin_en": 3,
     "linked": 0,
     "name": "Театър „Ателие 313“"
    },
    "citymark": {
-    "titles": 8,
-    "thin": 4,
+    "titles": 7,
+    "thin": 3,
     "empty": 1,
-    "thin_en": 4,
-    "linked": 4,
+    "thin_en": 3,
+    "linked": 3,
     "name": "Артцентър Сити Марк"
    },
    "iam": {
@@ -41,19 +41,19 @@
     "name": "I AM Studio"
    },
    "kuklen": {
-    "titles": 24,
-    "thin": 3,
-    "empty": 2,
-    "thin_en": 5,
-    "linked": 3,
+    "titles": 23,
+    "thin": 2,
+    "empty": 1,
+    "thin_en": 4,
+    "linked": 2,
     "name": "Столичен куклен театър"
    },
    "mladezhki": {
-    "titles": 45,
-    "thin": 8,
+    "titles": 41,
+    "thin": 7,
     "empty": 2,
-    "thin_en": 10,
-    "linked": 8,
+    "thin_en": 9,
+    "linked": 7,
     "name": "Младежки театър „Николай Бинев“"
    },
    "natfiz": {
@@ -65,15 +65,15 @@
     "name": "Учебен театър на НАТФИЗ „Кръстьо Сарафов“"
    },
    "national": {
-    "titles": 59,
+    "titles": 57,
     "thin": 10,
     "empty": 3,
-    "thin_en": 19,
+    "thin_en": 18,
     "linked": 10,
     "name": "Народен театър „Иван Вазов“"
    },
    "salzaismyah": {
-    "titles": 40,
+    "titles": 41,
     "thin": 12,
     "empty": 9,
     "thin_en": 11,
@@ -81,18 +81,18 @@
     "name": "Театър „Сълза и смях“"
    },
    "satira": {
-    "titles": 43,
-    "thin": 19,
-    "empty": 19,
-    "thin_en": 19,
-    "linked": 19,
+    "titles": 42,
+    "thin": 18,
+    "empty": 18,
+    "thin_en": 18,
+    "linked": 18,
     "name": "Сатиричен театър „Алеко Константинов“"
    },
    "sfumato": {
-    "titles": 28,
+    "titles": 27,
     "thin": 6,
     "empty": 4,
-    "thin_en": 10,
+    "thin_en": 9,
     "linked": 6,
     "name": "Театрална работилница „Сфумато“"
    },
@@ -113,15 +113,15 @@
     "name": "Театър „Българска армия“"
    },
    "th199": {
-    "titles": 29,
-    "thin": 7,
+    "titles": 28,
+    "thin": 6,
     "empty": 3,
-    "thin_en": 11,
+    "thin_en": 10,
     "linked": 3,
     "name": "Театър 199 „Валентин Стойчев“"
    },
    "toplo": {
-    "titles": 36,
+    "titles": 35,
     "thin": 2,
     "empty": 0,
     "thin_en": 2,
@@ -129,47 +129,47 @@
     "name": "Топлоцентрала"
    },
    "vazrazhdane": {
-    "titles": 21,
-    "thin": 1,
+    "titles": 22,
+    "thin": 2,
     "empty": 1,
-    "thin_en": 3,
-    "linked": 1,
+    "thin_en": 4,
+    "linked": 2,
     "name": "Театър „Възраждане“"
    },
    "zad-kanala": {
-    "titles": 22,
-    "thin": 7,
-    "empty": 6,
-    "thin_en": 10,
-    "linked": 7,
+    "titles": 20,
+    "thin": 6,
+    "empty": 5,
+    "thin_en": 9,
+    "linked": 6,
     "name": "МГТ „Зад канала“"
    }
   }
  },
  "opera": {
-  "titles": 35,
+  "titles": 33,
   "thin": 17,
   "empty": 14,
   "thin_en": 17,
   "linked": 17
  },
  "films": {
-  "titles": 156,
-  "thin": 78,
-  "empty": 38,
-  "thin_en": 92
+  "titles": 148,
+  "thin": 71,
+  "empty": 35,
+  "thin_en": 84
  },
  "routes": {
   "overrides": 0,
-  "theatre_art_fills": 93,
-  "own_page_fills": 315,
-  "link_to_theatre": 92,
+  "theatre_art_fills": 88,
+  "own_page_fills": 309,
+  "link_to_theatre": 88,
   "own_page_misses": {
    "cast / credits / practical lines only": 33,
-   "the text is about another listed production": 10,
+   "the text is about another listed production": 9,
    "no description paragraph": 8,
    "biography / interview / reviews, no description before it": 7,
-   "description under 120 characters": 7,
+   "description under 120 characters": 6,
    "no description block on the page": 4,
    "reviews / interview only": 3,
    "the page's headings do not name the play": 2

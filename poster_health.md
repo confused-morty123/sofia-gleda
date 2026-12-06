@@ -1,9 +1,9 @@
-# Poster health, 2026-12-05
+# Poster health, 2026-12-06
 
-- Films: 145/156 (92.9 %) show their own poster.
-- Plays: 436/463 (94.2 %) show their own poster or a production photo from their own page (455 display some image).
-- Opera (Софийска опера и балет, its own count): 34/35 (97.1 %) show their own poster or a production photo.
-- Target: 95 % each. This run attached: film already has a poster 7, film nothing 1, poster fix: film nothing 6, poster fix: show nothing 25, show key 13, show nothing 1, show poster 21, show replaced on recheck 1, show replacement held for review 3.
+- Films: 139/148 (93.9 %) show their own poster.
+- Plays: 425/451 (94.2 %) show their own poster or a production photo from their own page (443 display some image).
+- Opera (Софийска опера и балет, its own count): 32/33 (97.0 %) show their own poster or a production photo.
+- Target: 95 % each. This run attached: film already has a poster 6, poster fix: film nothing 5, poster fix: show nothing 24, show kept (page has nothing now) 4, show key 9, show photo 1, show poster 3, show replaced on recheck 1, show replacement held for review 22.
 
 ## Plays per theatre
 
@@ -11,29 +11,28 @@
 |---|---|---|
 | artvent | 22/22 | 0 |
 | atelie313 | 9/9 | 0 |
-| citymark | 8/8 | 0 |
+| citymark | 7/7 | 0 |
 | iam | 10/13 | 3 |
-| kuklen | 24/24 | 0 |
-| mladezhki | 36/45 | 9 |
+| kuklen | 23/23 | 0 |
+| mladezhki | 33/41 | 8 |
 | natfiz | 11/12 | 1 |
-| national | 59/59 | 0 |
-| salzaismyah | 40/40 | 0 |
-| satira | 40/43 | 3 |
-| sfumato | 27/28 | 1 |
+| national | 57/57 | 0 |
+| salzaismyah | 41/41 | 0 |
+| satira | 39/42 | 3 |
+| sfumato | 26/27 | 1 |
 | sofia-th | 16/16 | 0 |
 | tba | 30/36 | 6 |
-| th199 | 28/29 | 1 |
-| toplo | 33/36 | 3 |
-| vazrazhdane | 21/21 | 0 |
-| zad-kanala | 22/22 | 0 |
+| th199 | 27/28 | 1 |
+| toplo | 32/35 | 3 |
+| vazrazhdane | 22/22 | 0 |
+| zad-kanala | 20/20 | 0 |
 
 ## Plays without their own image
 
-### unverified: no record of the page this file came from (19)
+### unverified: no record of the page this file came from (18)
 - `az-foyerbah`: tried https://theatre.art.bg/x_5097_4_20 (mlt.bg not read (Cloudflare challenge): the same production on theatre.art.bg)
 - `bai-ganyo`: tried https://theatre.art.bg/x_5509_4_20 (mlt.bg not read (Cloudflare challenge): the same production on theatre.art.bg; https://theatre.peakview.bg/theatre/photos/BIG1576240600178985808_10159064354069: 800x304, not usable as a key image)
 - `brak-po-italianski`: tried no own page linked (no own page linked)
-- `buratino-2`: tried https://theatre.art.bg/x_7714_4_20 (mlt.bg not read (Cloudflare challenge): the same production on theatre.art.bg)
 - `danceperimental-your-story-moves-us-na-angliyski-ezik`: tried https://toplocentrala.bg/program/performance/danceperimental-define-your-story (no usable image on the page)
 - `dekameron-lyubov-i-smart-po-bokacho`: tried https://natfiz.bg/event/dekameron-lyubov-i-smart-po-bokacho/ (no usable image on the page)
 - `dokato-chakame-godo`: tried https://iamstudio.bg/produkt/dokato-chakame-godo/ (no usable image on the page)
@@ -69,36 +68,34 @@
 
 ## Films without their own image
 
-### no image: the generated art shows (7)
+### no image: the generated art shows (6)
 - `bulevard-tsar-osvoboditel-2-sabitie-beseda-ot-poreditsata-so`: tried no own page linked (embed.urboapp.com is a ticket page, not the title's page)
 - `polyusi`: tried https://domnakinoto.com/polyusi-movie7436.html?a= (no usable image on the page)
 - `rodopi-film-fest-2026-betina`: tried https://vlaikovacinema.com/screening/%d1%80%d0%be%d0%b4%d0%be%d0%bf%d0%b8-%d1%84%d0%b8%d0%bb%d0%bc-%d1%84%d0%b5%d1%81%d1%82-2026-%d0%b1%d0%b5%d1%82%d0%b8%d0%bd%d0%b0/ (no usable image on the page)
 - `rodopi-film-fest-2026-petra-keli-deystvay-sega`: tried https://vlaikovacinema.com/screening/%d1%80%d0%be%d0%b4%d0%be%d0%bf%d0%b8-%d1%84%d0%b8%d0%bb%d0%bc-%d1%84%d0%b5%d1%81%d1%82-2026-%d0%bf%d0%b5%d1%82%d1%80%d0%b0-%d0%ba%d0%b5%d0%bb%d0%b8-%d0%b4%d0%b5%d0%b9%d1%81%d1%82%d0%b2%d0%b0%d0%b9/ (no usable image on the page)
-- `rodopi-film-fest-2026-vsashtnost-ne-iskah-da-ostana-dalgo-hr`: tried https://vlaikovacinema.com/screening/%d1%80%d0%be%d0%b4%d0%be%d0%bf%d0%b8-%d1%84%d0%b8%d0%bb%d0%bc-%d1%84%d0%b5%d1%81%d1%82-2026-%d0%b2%d1%81%d1%8a%d1%89%d0%bd%d0%be%d1%81%d1%82-%d0%bd%d0%b5-%d0%b8%d1%81%d0%ba%d0%b0%d1%85-%d0%b4/ (no usable image on the page)
 - `svetetsat-svetkavitsa`: tried https://vlaikovacinema.com/screening/%d1%81%d0%b2%d0%b5%d1%82%d0%b5%d1%86%d1%8a%d1%82-%d1%81%d0%b2%d0%b5%d1%82%d0%ba%d0%b0%d0%b2%d0%b8%d1%86%d0%b0/ (no usable image on the page)
 - `taxi-za-raya-2`: tried https://cineland.bg/bg/movie/a-taxi-to-heaven/ (no usable image on the page)
 
-### unverified: an aggregator's image, and the film does not link its page (4)
+### unverified: an aggregator's image, and the film does not link its page (3)
 - `hroniki-za-neudobnata-istina-istinata-za-balgarskiyat-cherno`: tried no own page linked
 - `kam-nepoznatata-zemya`: tried no own page linked
-- `kina-i-yuk-lisitsite-ot-dalechniya-sever`: tried no own page linked
 - `kucheto-na-zlatyu`: tried no own page linked
 
 ## Diagnostic and fix pass
 
 - Triggered by: shows, films under 95 %.
-- Coverage before -> after: shows 94.2 % -> 94.2 %; films 92.9 % -> 92.9 %.
-- Read 31 title(s), attached 0, retried 0; 43 request(s), 0 refused by robots.txt, 44.3 s.
+- Coverage before -> after: shows 94.2 % -> 94.2 %; films 93.9 % -> 93.9 %.
+- Read 29 title(s), attached 0, retried 0; 43 request(s), 0 refused by robots.txt, 37.6 s.
 - Network: ok.
 
 ### Missing titles by cause
 
 | cause | plays | films |
 |---|---|---|
-| own page has no usable image | 13 | 6 |
-| own page blocked (robots.txt or a bot challenge; not bypassed) | 8 | 0 |
-| only an aggregator's image (the film does not link that page) | 0 | 4 |
+| own page has no usable image | 13 | 5 |
+| own page blocked (robots.txt or a bot challenge; not bypassed) | 7 | 0 |
 | no own page linked | 3 | 0 |
+| only an aggregator's image (the film does not link that page) | 0 | 3 |
 | own page's images rejected by the poster policy | 2 | 0 |
 | only a ticket page linked, not the title's page | 0 | 1 |
 | the linked page is not the title's (redirect, home page or another title) | 1 | 0 |
@@ -107,7 +104,6 @@
 - `show:brak-po-italianski`: no own page linked (the programme links no page for this title)
 - `show:predi-da-otletim`: no own page linked (the programme links no page for this title)
 - `show:az-foyerbah`: own page blocked (robots.txt or a bot challenge; not bypassed) (mlt.bg not read (Cloudflare challenge): the same production on theatre.art.bg; that page has no usable image)
-- `show:buratino-2`: own page blocked (robots.txt or a bot challenge; not bypassed) (mlt.bg not read (Cloudflare challenge): the same production on theatre.art.bg; that page has no usable image)
 - `show:malkata-rusalka`: own page blocked (robots.txt or a bot challenge; not bypassed) (mlt.bg not read (Cloudflare challenge): the same production on theatre.art.bg; that page has no usable image)
 - `show:maystora-i-margarita`: own page blocked (robots.txt or a bot challenge; not bypassed) (mlt.bg not read (Cloudflare challenge): the same production on theatre.art.bg; that page has no usable image)
 - `show:pepelyashka`: own page blocked (robots.txt or a bot challenge; not bypassed) (mlt.bg not read (Cloudflare challenge): the same production on theatre.art.bg; that page has no usable image)
@@ -133,11 +129,9 @@
 - `film:bulevard-tsar-osvoboditel-2-sabitie-beseda-ot-poreditsata-so`: only a ticket page linked, not the title's page (embed.urboapp.com is a ticket page, not the title's page)
 - `film:hroniki-za-neudobnata-istina-istinata-za-balgarskiyat-cherno`: only an aggregator's image (the film does not link that page) (unverified: an aggregator's image, and the film does not link its page)
 - `film:kam-nepoznatata-zemya`: only an aggregator's image (the film does not link that page) (unverified: an aggregator's image, and the film does not link its page)
-- `film:kina-i-yuk-lisitsite-ot-dalechniya-sever`: only an aggregator's image (the film does not link that page) (unverified: an aggregator's image, and the film does not link its page)
 - `film:kucheto-na-zlatyu`: only an aggregator's image (the film does not link that page) (unverified: an aggregator's image, and the film does not link its page)
 - `film:polyusi`: own page has no usable image (no usable image on the page)
 - `film:rodopi-film-fest-2026-betina`: own page has no usable image (no usable image on the page)
 - `film:rodopi-film-fest-2026-petra-keli-deystvay-sega`: own page has no usable image (no usable image on the page)
-- `film:rodopi-film-fest-2026-vsashtnost-ne-iskah-da-ostana-dalgo-hr`: own page has no usable image (no usable image on the page)
 - `film:svetetsat-svetkavitsa`: own page has no usable image (no usable image on the page)
 - `film:taxi-za-raya-2`: own page has no usable image (no usable image on the page)

@@ -4,7 +4,7 @@
   "from": "2026-11-30",
   "to": "2026-12-06",
   "cinema": "ebenizar-koledna-pesen",
-  "theatre": "vsichko-za-zhenite",
+  "theatre": "novite-drehi-na-kralya",
   "opera": "agripina"
  },
  "weeks": [
@@ -34,14 +34,14 @@
      "rated:7.522"
     ],
     "theatre": [
-     "premiere"
+     "most screenings"
     ],
     "opera": [
      "premiere"
     ]
    },
    "cinema": "ebenizar-koledna-pesen",
-   "theatre": "vsichko-za-zhenite",
+   "theatre": "novite-drehi-na-kralya",
    "opera": "agripina"
   }
  ]
