@@ -1,12 +1,12 @@
 {
- "date": "2026-12-06",
+ "date": "2026-12-07",
  "threshold": 280,
  "shows": {
-  "titles": 451,
-  "thin": 98,
-  "empty": 64,
-  "thin_en": 124,
-  "linked": 88,
+  "titles": 444,
+  "thin": 93,
+  "empty": 62,
+  "thin_en": 120,
+  "linked": 84,
   "by_theatre": {
    "artvent": {
     "titles": 22,
@@ -17,23 +17,23 @@
     "name": "Театър ARTVENT"
    },
    "atelie313": {
-    "titles": 9,
-    "thin": 4,
-    "empty": 3,
-    "thin_en": 3,
+    "titles": 13,
+    "thin": 5,
+    "empty": 4,
+    "thin_en": 4,
     "linked": 0,
     "name": "Театър „Ателие 313“"
    },
    "citymark": {
-    "titles": 7,
-    "thin": 3,
+    "titles": 6,
+    "thin": 1,
     "empty": 1,
-    "thin_en": 3,
-    "linked": 3,
+    "thin_en": 1,
+    "linked": 1,
     "name": "Артцентър Сити Марк"
    },
    "iam": {
-    "titles": 13,
+    "titles": 12,
     "thin": 3,
     "empty": 2,
     "thin_en": 3,
@@ -65,27 +65,27 @@
     "name": "Учебен театър на НАТФИЗ „Кръстьо Сарафов“"
    },
    "national": {
-    "titles": 57,
-    "thin": 10,
-    "empty": 3,
-    "thin_en": 18,
-    "linked": 10,
+    "titles": 56,
+    "thin": 9,
+    "empty": 2,
+    "thin_en": 17,
+    "linked": 9,
     "name": "Народен театър „Иван Вазов“"
    },
    "salzaismyah": {
-    "titles": 41,
-    "thin": 12,
-    "empty": 9,
-    "thin_en": 11,
-    "linked": 12,
+    "titles": 38,
+    "thin": 11,
+    "empty": 8,
+    "thin_en": 10,
+    "linked": 11,
     "name": "Театър „Сълза и смях“"
    },
    "satira": {
     "titles": 42,
-    "thin": 18,
-    "empty": 18,
-    "thin_en": 18,
-    "linked": 18,
+    "thin": 17,
+    "empty": 17,
+    "thin_en": 17,
+    "linked": 17,
     "name": "Сатиричен театър „Алеко Константинов“"
    },
    "sfumato": {
@@ -109,19 +109,19 @@
     "thin": 5,
     "empty": 5,
     "thin_en": 9,
-    "linked": 2,
+    "linked": 4,
     "name": "Театър „Българска армия“"
    },
    "th199": {
-    "titles": 28,
-    "thin": 6,
+    "titles": 25,
+    "thin": 5,
     "empty": 3,
     "thin_en": 10,
-    "linked": 3,
+    "linked": 2,
     "name": "Театър 199 „Валентин Стойчев“"
    },
    "toplo": {
-    "titles": 35,
+    "titles": 33,
     "thin": 2,
     "empty": 0,
     "thin_en": 2,
@@ -147,30 +147,30 @@
   }
  },
  "opera": {
-  "titles": 33,
-  "thin": 17,
+  "titles": 32,
+  "thin": 16,
   "empty": 14,
-  "thin_en": 17,
-  "linked": 17
+  "thin_en": 16,
+  "linked": 16
  },
  "films": {
-  "titles": 148,
-  "thin": 71,
-  "empty": 35,
-  "thin_en": 84
+  "titles": 135,
+  "thin": 61,
+  "empty": 33,
+  "thin_en": 78
  },
  "routes": {
   "overrides": 0,
   "theatre_art_fills": 88,
-  "own_page_fills": 309,
-  "link_to_theatre": 88,
+  "own_page_fills": 303,
+  "link_to_theatre": 84,
   "own_page_misses": {
-   "cast / credits / practical lines only": 33,
+   "cast / credits / practical lines only": 32,
    "the text is about another listed production": 9,
-   "no description paragraph": 8,
    "biography / interview / reviews, no description before it": 7,
+   "no description paragraph": 7,
    "description under 120 characters": 6,
-   "no description block on the page": 4,
+   "no description block on the page": 5,
    "reviews / interview only": 3,
    "the page's headings do not name the play": 2
   }

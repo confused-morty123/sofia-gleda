@@ -1,11 +1,11 @@
 {
  "current": {
-  "week": "2026-11-30",
-  "from": "2026-11-30",
-  "to": "2026-12-06",
-  "cinema": "ebenizar-koledna-pesen",
-  "theatre": "novite-drehi-na-kralya",
-  "opera": "agripina"
+  "week": "2026-12-07",
+  "from": "2026-12-07",
+  "to": "2026-12-13",
+  "cinema": "koledni-agenti",
+  "theatre": "magichna-nosht-predi-koleda",
+  "opera": "koleden-kontsert-na-italianskata-targovska-kamara"
  },
  "weeks": [
   {
@@ -43,6 +43,23 @@
    "cinema": "ebenizar-koledna-pesen",
    "theatre": "novite-drehi-na-kralya",
    "opera": "agripina"
+  },
+  {
+   "week": "2026-12-07",
+   "why": {
+    "cinema": [
+     "seasonal:christmas"
+    ],
+    "theatre": [
+     "seasonal:christmas"
+    ],
+    "opera": [
+     "seasonal:christmas"
+    ]
+   },
+   "cinema": "koledni-agenti",
+   "theatre": "magichna-nosht-predi-koleda",
+   "opera": "koleden-kontsert-na-italianskata-targovska-kamara"
   }
  ]
 }

@@ -2685,7 +2685,8 @@
    "#27485F"
   ],
   "source": "lumiere",
-  "runtime": 94
+  "runtime": 94,
+  "year": 2026
  },
  "vzvod": {
   "id": "vzvod",
@@ -2925,7 +2926,8 @@
    "#275F57"
   ],
   "source": "arena-mega",
-  "runtime": 102
+  "runtime": 102,
+  "year": 2026
  },
  "everest-drugata-strana": {
   "id": "everest-drugata-strana",
@@ -5741,5 +5743,29 @@
    "#5F2727"
   ],
   "source": "lumiere"
+ },
+ "koy-e-oshte-zhiv": {
+  "id": "koy-e-oshte-zhiv",
+  "bg": "Кой е още жив?",
+  "en": "",
+  "genres": [],
+  "g": [
+   "#332A1B",
+   "#5F4527"
+  ],
+  "source": "dom-kino",
+  "runtime": 102
+ },
+ "alena-karma": {
+  "id": "alena-karma",
+  "bg": "Алена карма",
+  "en": "",
+  "genres": [],
+  "g": [
+   "#1B331F",
+   "#275F3A"
+  ],
+  "source": "dom-kino",
+  "runtime": 115
  }
 }
