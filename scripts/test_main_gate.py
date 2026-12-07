@@ -72,9 +72,23 @@ check("green + up to date -> success", G.pr_gate(green, [])[0], "success")
 check("green + behind -> failure", G.pr_gate(green, ["abc1234"])[0], "failure")
 check("testing -> pending", G.pr_gate({"state": "testing", "why": ""}, [])[0], "pending")
 check("red -> failure", G.pr_gate({"state": "red", "why": "x"}, [])[0], "failure")
+red = {"state": "red", "why": "x"}
+check("red + claim holder up to date -> success", G.pr_gate(red, [], claim=True)[0], "success")
+check("red + claim holder behind -> failure", G.pr_gate(red, ["abc1234"], claim=True)[0], "failure")
+check("testing + claim holder -> pending", G.pr_gate({"state": "testing", "why": ""}, [], claim=True)[0], "pending")
+check("green + claim holder -> success", G.pr_gate(green, [], claim=True)[0], "success")
+check("the oldest CI-fix PR holds the claim",
+      G.claim_holder([{"number": 30, "title": "CI fix: b", "labels": []}, {"number": 9, "title": "x", "labels": []},
+                      {"number": 25, "title": "y", "labels": [{"name": "ci-fix"}]}]), 25)
+check("no CI-fix PR, no holder", G.claim_holder([{"number": 9, "title": "x", "labels": []}]), None)
+check("red: verdict lets only the fix merge",
+      any(l.startswith("MERGE     FIX      only #25") for l in G.verdicts({"main": {"state": "red", "why": "x"}, "running": [],
+          "prs": [{"number": 25, "title": "CI fix: t", "branch": "b", "gate": "success", "gate_why": "", "draft": False, "ci_fix": True},
+                  {"number": 22, "title": "t", "branch": "c", "gate": "failure", "gate_why": "", "draft": False, "ci_fix": False}]})), True)
 check("descriptions fit GitHub's 140 characters",
       max(len(G.pr_gate(s, ["a" * 7] * 9)[1]) for s in
-          (green, {"state": "red", "why": "y" * 300}, {"state": "testing", "why": ""})) <= 140, True)
+          (green, {"state": "red", "why": "y" * 300}, {"state": "testing", "why": ""})) <= 140
+      and len(G.pr_gate(red, [], claim=True)[1]) <= 140, True)
 
 print("CI-fix claim")
 check("title 'CI fix: ...' claims", G.is_ci_fix({"title": "CI fix: D1 venue count", "labels": []}), True)
