@@ -24008,6 +24008,13 @@ def _op2_design(browser, base, eng, op_id):
         # the picture is lazy and the card is off screen on a phone (WebKit's lazy margin is small): bring it in
         page.evaluate("""() => document.querySelector('.opcard[data-show="op2-karmen"]').scrollIntoView({block: 'center', inline: 'nearest'})""")
         page.wait_for_function("""() => { const i = document.querySelector('.opcard[data-show="op2-karmen"] .ebox img.p-real'); return i && i.complete && i.naturalWidth; }""", timeout=8000)
+        # the same picture can also be an agenda row's thumbnail above the rail (lazy, and on a phone far off
+        # screen: WebKit leaves it unloaded), and the swap hands loaded pictures over in document order, so an
+        # unloaded copy earlier on the page would take the card's picture: load every copy first (2026-12-07)
+        page.evaluate("""() => { const s = document.querySelector('.opcard[data-show="op2-karmen"] .ebox img.p-real').getAttribute('src');
+            document.querySelectorAll('img.p-real').forEach(i => { if (i.getAttribute('src') === s) i.loading = 'eager'; }); }""")
+        page.wait_for_function("""() => { const s = document.querySelector('.opcard[data-show="op2-karmen"] .ebox img.p-real').getAttribute('src');
+            return [...document.querySelectorAll('img.p-real')].filter(i => i.getAttribute('src') === s).every(i => i.complete && i.naturalWidth); }""", timeout=8000)
         page.wait_for_timeout(300)
         pb = page.evaluate("""async () => { const q = () => document.querySelector('.opcard[data-show="op2-karmen"] .ebox img.p-real');
             const i = q(), first = i.classList.contains('p-pb'); window.__op2pb = i; i.classList.remove('p-pb');
