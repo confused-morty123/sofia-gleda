@@ -1731,17 +1731,19 @@ button,a{-webkit-tap-highlight-color:transparent}
 }
 @media(max-width:760px){
   [data-opera] .ophero{display:block; min-height:0; margin-block:14px 24px}
-  [data-opera] .ophero .hero-art{position:relative; height:128px}
-  [data-opera] .ophero .hero-art.baked{height:96px}
+  /* the opera publishes its pictures at about 2:1 (800x398): a band of that ratio shows the poster across
+     the full width of the card, and the blurred backdrop fills what an off-ratio picture leaves
+     (owner 2026-12-04: the 96-128 px strip left the poster small, with black on both sides) */
+  [data-opera] .ophero .hero-art{position:relative; height:auto; aspect-ratio:2/1; max-height:240px}
   /* no picture: the H1 below already says the title, so the art shrinks to a 40 px kicker strip (genre and
      glyph), or goes when there is no genre to show; cards and the desktop hero keep the full art */
-  [data-opera] .ophero .hero-art.noimg{height:40px}
+  [data-opera] .ophero .hero-art.noimg{height:40px; aspect-ratio:auto}
   [data-opera] .ophero .hero-art.noimg.nok{display:none}
   [data-opera] .ophero .hero-art.noimg .gp{justify-content:center; padding:0 18px}
   [data-opera] .ophero .hero-art.noimg .gp-t{display:none}
   [data-opera] .ophero .hero-art img{object-position:center}
   [data-opera] .ophero .hero-art{overflow:hidden}
-  [data-opera] .ophero .hero-art img.p-real{position:relative}
+  [data-opera] .ophero .hero-art img.p-real{position:absolute; inset:0}
   [data-opera] .ophero .hero-scrim{display:none}
   [data-opera] .ophero .hero-body{padding:14px 18px 18px}
   [data-opera] .ophero .eyebrow{margin-bottom:8px}
@@ -1870,8 +1872,7 @@ button,a{-webkit-tap-highlight-color:transparent}
   -webkit-mask-image:linear-gradient(90deg,transparent,#000 24px,#000 calc(100% - 24px),transparent); mask-image:linear-gradient(90deg,transparent,#000 24px,#000 calc(100% - 24px),transparent)}
 @media(max-width:760px){ [data-opera] .ophero .hero-art img.p-real.p-pb{width:auto; max-width:100%; margin-inline:auto;
   -webkit-mask-image:linear-gradient(90deg,transparent,#000 48px,#000 calc(100% - 48px),transparent); mask-image:linear-gradient(90deg,transparent,#000 48px,#000 calc(100% - 48px),transparent)}
-  /* the hero's band is wide (a poster in a 3:1 box): its backdrop darker, so a near-black poster edge meets near-black */
-  [data-opera] .ophero .hero-art:has(> img.p-real.p-pb) > img.p-bg{filter:blur(18px) brightness(.22) saturate(1.1)} }
+}
 .rlink{font-size:13px; font-weight:600; color:var(--fg-2); min-height:44px; display:inline-flex; align-items:center; margin-left:auto; padding:0 2px}
 /* typographic art when the opera publishes no picture: the title in Source Serif on the --art-* ground */
 .gp{position:absolute; inset:0; container-type:size; display:flex; flex-direction:column; justify-content:flex-end; gap:6px; padding:6%;
