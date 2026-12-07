@@ -24,6 +24,8 @@ and every worker looks before it acts. This script is both halves:
 A CI fix is "claimed" by an open pull request whose title starts with "CI fix" or that
 carries the label "ci-fix". While one is open, nobody else starts another fix for a
 failing test: comment on that PR or wait for it (AGENTS.md, "One pipeline").
+While main is red, the claim holder (the oldest such PR) is the one PR whose main-gate
+is green, when it is up to date: a fix must not be blocked by the failure it fixes.
 
 Reads the public GitHub API without a token (60 requests an hour); GITHUB_TOKEN or
 GH_TOKEN raises that. Falls back to curl when Python has no CA bundle (the Mac's
@@ -140,16 +142,25 @@ def is_ci_fix(pr: dict) -> bool:
         lb.get("name") == "ci-fix" for lb in pr.get("labels", []))
 
 
-def pr_gate(main: dict, missing: list[str]) -> tuple[str, str]:
-    """(commit status state, description) for one PR."""
+def pr_gate(main: dict, missing: list[str], claim: bool = False) -> tuple[str, str]:
+    """(commit status state, description) for one PR. claim: this PR holds the CI-fix
+    claim, so a red main does not block it (it is the fix)."""
     if main["state"] == "testing":
         return "pending", "Main is being tested; merge after it is green"[:140]
-    if main["state"] == "red":
+    if main["state"] == "red" and not claim:
         return "failure", ("Main is red: " + main["why"])[:140]
     if missing:
         return "failure", (f"Behind main by {len(missing)} commit(s) ({', '.join(missing[:3])}): "
                            "merge main into this branch")[:140]
+    if main["state"] == "red":
+        return "success", "Main is red and this PR holds the CI-fix claim: merge it once its own Tests run is green"
     return "success", "Main is green and this branch is up to date: OK to merge"
+
+
+def claim_holder(prs: list[dict]) -> int | None:
+    """The PR number that holds the CI-fix claim: the oldest open CI-fix PR (lowest number)."""
+    nums = [pr["number"] for pr in prs if is_ci_fix(pr)]
+    return min(nums) if nums else None
 
 
 # ---------------------------------------------------------------- gathering
@@ -160,9 +171,11 @@ def gather(now: dt.datetime | None = None) -> dict:
     main = main_state(commits, runs, now)
     main["head"] = commits[0]["sha"] if commits else ""
     prs = []
-    for pr in get("pulls?state=open&base=main&per_page=100"):
+    open_prs = get("pulls?state=open&base=main&per_page=100")
+    holder = claim_holder(open_prs)
+    for pr in open_prs:
         missing = behind(get(f"compare/{pr['head']['sha']}...{main['head']}"))
-        state, why = pr_gate(main, missing)
+        state, why = pr_gate(main, missing, claim=pr["number"] == holder)
         prs.append({"number": pr["number"], "title": pr["title"], "branch": pr["head"]["ref"],
                     "sha": pr["head"]["sha"], "draft": pr.get("draft", False),
                     "ci_fix": is_ci_fix(pr), "gate": state, "gate_why": why,
@@ -186,7 +199,9 @@ def verdicts(s: dict) -> list[str]:
     else:
         out.append("CI-FIX    FREE     open a PR titled 'CI fix: ...' to claim it before you push a fix")
     ready = [p for p in s["prs"] if p["gate"] == "success" and not p["draft"]]
-    if m["state"] != "green":
+    if m["state"] == "red" and ready:
+        out.append(f"MERGE     FIX      only #{ready[0]['number']}, the CI fix (once its own Tests run is green)")
+    elif m["state"] != "green":
         out.append("MERGE     WAIT     nothing may merge until main is green")
     elif ready:
         out.append(f"MERGE     ONE      at most one of: {', '.join('#%d' % p['number'] for p in ready)}"

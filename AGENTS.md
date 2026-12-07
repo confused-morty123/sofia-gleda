@@ -32,7 +32,9 @@ merge one PR  ->  Tests runs on the new main  ->  main green  ->  the next merge
    green `main-gate`, a green Tests run of the PR itself *and* no new serious alert
    in the `CodeQL` check (it can also be red for old alerts in the files a PR touches:
    open it and look at what it lists before merging). After a merge, nothing
-   else merges until main's Tests run for it is green.
+   else merges until main's Tests run for it is green. While main is red, the PR holding the
+   CI-fix claim (rule 4) is the one exception: its `main-gate` is green when it is up to
+   date, so the fix is not blocked by the failure it fixes.
 
 4. **One CI fix at a time.** A failing test on main is fixed by exactly one open PR,
    its title starting `CI fix:` (or labelled `ci-fix`). If `status` shows the claim
