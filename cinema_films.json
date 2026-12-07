@@ -2685,7 +2685,8 @@
    "#27485F"
   ],
   "source": "lumiere",
-  "runtime": 94
+  "runtime": 94,
+  "year": 2026
  },
  "vzvod": {
   "id": "vzvod",
@@ -2770,17 +2771,6 @@
   "runtime": 141,
   "year": 1991,
   "originalTitle": "The Doors"
- },
- "vsichki-vlyubeni-v-noshtta-sinelibri": {
-  "id": "vsichki-vlyubeni-v-noshtta-sinelibri",
-  "bg": "ВСИЧКИ ВЛЮБЕНИ В НОЩТА - СИНЕЛИБРИ",
-  "en": "",
-  "genres": [],
-  "g": [
-   "#1B331F",
-   "#275F3A"
-  ],
-  "source": "lumiere"
  },
  "les-mis-rables-cinelibri": {
   "id": "les-mis-rables-cinelibri",
@@ -2936,7 +2926,8 @@
    "#275F57"
   ],
   "source": "arena-mega",
-  "runtime": 102
+  "runtime": 102,
+  "year": 2026
  },
  "everest-drugata-strana": {
   "id": "everest-drugata-strana",
@@ -3003,21 +2994,6 @@
   "runtime": 290,
   "year": 2026,
   "originalTitle": "MARATHON: GODZILLA MINUS ONE И GODZILLA MINUS ZERO БЕЗ ПРЕВОД НА БЪЛГАРСКИ"
- },
- "helouin-selektsiya-payatsi": {
-  "id": "helouin-selektsiya-payatsi",
-  "bg": "Хелоуин Селекция: Паяци",
-  "en": "",
-  "genres": [
-   "Хорър"
-  ],
-  "g": [
-   "#2A331B",
-   "#4A5F27"
-  ],
-  "source": "cc-sofia",
-  "runtime": 86,
-  "year": 2026
  },
  "helouin-selektsiya-spider-island": {
   "id": "helouin-selektsiya-spider-island",
@@ -4420,7 +4396,7 @@
  },
  "pochivkata-re-release": {
   "id": "pochivkata-re-release",
-  "bg": "Почивката (re-release)",
+  "bg": "Почивката",
   "en": "",
   "genres": [
    "Комедия"
@@ -4508,57 +4484,9 @@
   "source": "dom-kino",
   "runtime": 70
  },
- "40-kinomaniya-i-ledena-zemya": {
-  "id": "40-kinomaniya-i-ledena-zemya",
-  "bg": "40. КИНОМАНИЯ I ЛЕДЕНА ЗЕМЯ",
-  "en": "",
-  "genres": [],
-  "g": [
-   "#2A331B",
-   "#4A5F27"
-  ],
-  "source": "lumiere"
- },
- "dyun-chast-vtora-re-reliyz": {
-  "id": "dyun-chast-vtora-re-reliyz",
-  "bg": "Дюн: Част втора Ре-релийз",
-  "en": "",
-  "genres": [],
-  "g": [
-   "#331B1B",
-   "#5F2727"
-  ],
-  "source": "arena-mega"
- },
- "dyun-re-reliyz": {
-  "id": "dyun-re-reliyz",
-  "bg": "Дюн Ре-релийз",
-  "en": "",
-  "genres": [],
-  "g": [
-   "#241B33",
-   "#45275F"
-  ],
-  "source": "arena-mega"
- },
- "dyun-chast-parva-povtorenie": {
-  "id": "dyun-chast-parva-povtorenie",
-  "bg": "ДЮН: ЧАСТ ПЪРВА (ПОВТОРЕНИЕ)",
-  "en": "",
-  "genres": [
-   "Драма",
-   "Приключенски"
-  ],
-  "g": [
-   "#1B2733",
-   "#27485F"
-  ],
-  "source": "cg-ring",
-  "runtime": 166
- },
  "dyun-chast-vtora-povtorenie": {
   "id": "dyun-chast-vtora-povtorenie",
-  "bg": "ДЮН: ЧАСТ ВТОРА (ПОВТОРЕНИЕ)",
+  "bg": "Дюн: Част втора",
   "en": "",
   "genres": [
    "Драма",
@@ -4628,40 +4556,6 @@
   "source": "dom-kino",
   "runtime": 118
  },
- "dyun-chast-parva-re-release": {
-  "id": "dyun-chast-parva-re-release",
-  "bg": "Дюн: Част първа (re-release)",
-  "en": "",
-  "genres": [
-   "Екшън",
-   "Приключенски",
-   "Фантастика"
-  ],
-  "g": [
-   "#331B24",
-   "#5F2745"
-  ],
-  "source": "cc-sofia",
-  "runtime": 166,
-  "year": 2021
- },
- "dyun-chast-vtora-re-release": {
-  "id": "dyun-chast-vtora-re-release",
-  "bg": "Дюн: Част втора (re-release)",
-  "en": "",
-  "genres": [
-   "Екшън",
-   "Приключенски",
-   "Фантастика"
-  ],
-  "g": [
-   "#331B1B",
-   "#5F2727"
-  ],
-  "source": "cc-sofia",
-  "runtime": 177,
-  "year": 2024
- },
  "maraton-dyun-1-i-2": {
   "id": "maraton-dyun-1-i-2",
   "bg": "Маратон Дюн 1 и 2",
@@ -4704,17 +4598,6 @@
   "source": "dom-kino",
   "runtime": 102
  },
- "40-kinomaniya-i-cherni-pari-za-beli-noshti": {
-  "id": "40-kinomaniya-i-cherni-pari-za-beli-noshti",
-  "bg": "40. КИНОМАНИЯ I ЧЕРНИ ПАРИ ЗА БЕЛИ НОЩИ",
-  "en": "",
-  "genres": [],
-  "g": [
-   "#331B24",
-   "#5F2745"
-  ],
-  "source": "lumiere"
- },
  "koledni-agenti": {
   "id": "koledni-agenti",
   "bg": "КОЛЕДНИ АГЕНТИ",
@@ -4737,7 +4620,8 @@
    "#5F2745"
   ],
   "source": "vlaikova",
-  "runtime": 129
+  "runtime": 129,
+  "year": 2026
  },
  "toni": {
   "id": "toni",
@@ -4951,7 +4835,7 @@
  },
  "spaydar-men-nov-nov-den-re-release": {
   "id": "spaydar-men-nov-nov-den-re-release",
-  "bg": "СПАЙДЪР-МЕН: (НОВ) НОВ ДЕН (Re-release)",
+  "bg": "СПАЙДЪР-МЕН: (НОВ) НОВ ДЕН",
   "en": "",
   "genres": [
    "Екшън",
@@ -5859,5 +5743,29 @@
    "#5F2727"
   ],
   "source": "lumiere"
+ },
+ "koy-e-oshte-zhiv": {
+  "id": "koy-e-oshte-zhiv",
+  "bg": "Кой е още жив?",
+  "en": "",
+  "genres": [],
+  "g": [
+   "#332A1B",
+   "#5F4527"
+  ],
+  "source": "dom-kino",
+  "runtime": 102
+ },
+ "alena-karma": {
+  "id": "alena-karma",
+  "bg": "Алена карма",
+  "en": "",
+  "genres": [],
+  "g": [
+   "#1B331F",
+   "#275F3A"
+  ],
+  "source": "dom-kino",
+  "runtime": 115
  }
 }

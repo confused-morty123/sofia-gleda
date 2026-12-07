@@ -1,50 +1,50 @@
 {
  "100-godini-nch-p-beron-kontsert": {
   "first_missing": "2026-12-02",
-  "last_try": "2026-12-04",
+  "last_try": "2026-12-07",
   "link": null,
-  "tries": 3
+  "tries": 7
  },
  "da-piem-chay-ili-da-se-obesim-komediya-v-2-deystviya": {
   "first_missing": "2026-12-03",
-  "last_try": "2026-12-04",
+  "last_try": "2026-12-07",
   "link": "https://satirata.bg/show/da-piem-chai-ili-da-se-obesim",
-  "tries": 2
+  "tries": 6
  },
  "dokato-chakame-godo-dobrich": {
   "first_missing": "2026-11-13",
   "last_try": "2026-12-04",
   "link": "https://iamstudio.bg/produkt/dokato-chakame-godo-dobrich/",
-  "tries": 22
+  "tries": 23
  },
  "dokato-chakame-godo-smolyan": {
   "first_missing": "2026-11-13",
   "last_try": "2026-12-04",
   "link": "https://iamstudio.bg/produkt/dokato-chakame-godo-smolyan/",
-  "tries": 22
+  "tries": 23
  },
  "dokato-smartta": {
   "first_missing": "2026-11-14",
-  "last_try": "2026-12-04",
+  "last_try": "2026-12-05",
   "link": "https://satirata.bg/show/dokato-smurtta",
-  "tries": 21
+  "tries": 23
  },
  "kontsert-na-pim-pam": {
   "first_missing": "2026-11-13",
   "last_try": "2026-12-04",
   "link": "https://satirata.bg/program",
-  "tries": 22
+  "tries": 23
  },
- "predi-da-otletim": {
-  "first_missing": "2026-11-28",
-  "last_try": "2026-12-04",
-  "link": null,
-  "tries": 7
+ "novogodishna-banitsa-s-kontsert": {
+  "first_missing": "2026-12-07",
+  "last_try": "2026-12-07",
+  "link": "https://www.operasofia.bg/repertoire/1140",
+  "tries": 1
  },
  "punctum-atelie-spektakal": {
   "first_missing": "2026-11-28",
-  "last_try": "2026-12-04",
+  "last_try": "2026-12-07",
   "link": "http://sfumato.info/punctum-ателие-спектакъл-премиера___8110",
-  "tries": 7
+  "tries": 11
  }
 }

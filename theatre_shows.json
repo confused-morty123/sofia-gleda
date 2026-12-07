@@ -8251,8 +8251,8 @@
    "language": "Изпълнява се на италиански език, с български и английски субтитри",
    "conductor": "Константин Тринкс",
    "director": "Уолтър Сътклиф",
-   "prices_url": "https://www.operasofia.bg/buy-tickets/3549",
-   "prices_read": "2026-11-30",
+   "prices_url": "https://www.operasofia.bg/buy-tickets/3551",
+   "prices_read": "2026-12-05",
    "prices_eur": [
     "40",
     "50",
@@ -8443,13 +8443,7 @@
    "duration": "3:00 Антракти 1",
    "language": "Изпълнява се на френски език, с български и английски субтитри",
    "conductor": "Жорж Димитров",
-   "director": "Пламен Карталов",
-   "prices_url": "https://www.operasofia.bg/buy-tickets/3529",
-   "prices_read": "2026-11-29",
-   "prices_eur": [
-    "25",
-    "20"
-   ]
+   "director": "Пламен Карталов"
   }
  },
  "karnavalat-na-zhivotnite": {
@@ -8535,7 +8529,7 @@
   "subtitleEn": "Christmas Concert of the National School of Dance Art (NUTI)",
   "facts": {
    "prices_url": "https://www.operasofia.bg/buy-tickets/3681",
-   "prices_read": "2026-11-29",
+   "prices_read": "2026-12-06",
    "prices_eur": [
     "15"
    ]
@@ -8629,7 +8623,7 @@
   "facts": {
    "conductor": "Лучано ди Мартино",
    "prices_url": "https://www.operasofia.bg/buy-tickets/3650",
-   "prices_read": "2026-11-28",
+   "prices_read": "2026-12-05",
    "prices_eur": [
     "60",
     "70",
@@ -8694,17 +8688,7 @@
    "duration": "3:00 Антракти 1",
    "language": "Изпълнява се на италиански език, с български и английски субтитри",
    "conductor": "Диан Чобанов",
-   "director": "Пламен Карталов",
-   "prices_url": "https://www.operasofia.bg/buy-tickets/3552",
-   "prices_read": "2026-11-28",
-   "prices_eur": [
-    "45",
-    "55",
-    "30",
-    "40",
-    "20",
-    "25"
-   ]
+   "director": "Пламен Карталов"
   }
  },
  "mecho-puh": {
@@ -8942,14 +8926,12 @@
   "facts": {
    "duration": "- 3:00 Антракти 1",
    "language": "Изпълнява се на италиански, с български и английски субтитри",
-   "conductor": "Диан Чобанов",
+   "conductor": "Федерико Тибоне",
    "prices_url": "https://www.operasofia.bg/buy-tickets/3622",
-   "prices_read": "2026-11-30",
+   "prices_read": "2026-12-07",
    "prices_eur": [
-    "50",
-    "60",
     "40",
-    "35",
+    "50",
     "30",
     "25",
     "20"
@@ -9003,7 +8985,7 @@
   "subtitleEn": "Opera concert",
   "facts": {
    "prices_url": "https://www.operasofia.bg/buy-tickets/3680",
-   "prices_read": "2026-11-29",
+   "prices_read": "2026-12-06",
    "prices_eur": [
     "15"
    ]
@@ -9037,7 +9019,7 @@
    "conductor": "Велизар Генчев",
    "director": "Пламен Карталов",
    "prices_url": "https://www.operasofia.bg/buy-tickets/3625",
-   "prices_read": "2026-11-30",
+   "prices_read": "2026-12-07",
    "prices_eur": [
     "50",
     "35",
@@ -9335,7 +9317,7 @@
  },
  "predi-da-otletim": {
   "id": "predi-da-otletim",
-  "title": "ПРЕДИ ДА ОТЛЕТИМ",
+  "title": "Преди да отлетим",
   "titleEn": "",
   "theatre": "tba",
   "author": "",
@@ -9609,7 +9591,7 @@
  },
  "v-polite-na-vitosha": {
   "id": "v-polite-na-vitosha",
-  "title": "В полите на витоша",
+  "title": "В полите на Витоша",
   "titleEn": "",
   "theatre": "tba",
   "author": "",
@@ -9736,7 +9718,14 @@
   "source": "opera",
   "source_id": "1136",
   "subtitle": "Musica proibita - камерен концерт",
-  "subtitleEn": "Musica proibita - chamber concert"
+  "subtitleEn": "Musica proibita - chamber concert",
+  "facts": {
+   "prices_url": "https://www.operasofia.bg/buy-tickets/3725",
+   "prices_read": "2026-12-04",
+   "prices_eur": [
+    "15"
+   ]
+  }
  },
  "novorozhdenie": {
   "id": "novorozhdenie",
@@ -9811,5 +9800,133 @@
   "source_id": "1135",
   "subtitle": "Спектакъл за деца /ПРЕМИЕРА/",
   "subtitleEn": "Performance for children /PREMIERE/"
+ },
+ "prichini-da-badesh-shtastliv": {
+  "id": "prichini-da-badesh-shtastliv",
+  "title": "ПРИЧИНИ ДА БЪДЕШ ЩАСТЛИВ''",
+  "titleEn": "",
+  "theatre": "salzaismyah",
+  "author": "",
+  "director": "",
+  "cast": "",
+  "genres": [],
+  "g": [
+   "#241B33",
+   "#45275F"
+  ],
+  "duration": null,
+  "synBg": "",
+  "synEn": "",
+  "source": "salzaismyah"
+ },
+ "zelenata-ptitsa": {
+  "id": "zelenata-ptitsa",
+  "title": "ЗЕЛЕНАТА ПТИЦА",
+  "titleEn": "THE GREEN BIRD",
+  "theatre": "opera",
+  "author": "",
+  "director": "",
+  "cast": "",
+  "genres": [
+   "Детски"
+  ],
+  "g": [
+   "#2B1B33",
+   "#50275F"
+  ],
+  "duration": null,
+  "synBg": "",
+  "synEn": "",
+  "source": "opera",
+  "source_id": "1093",
+  "subtitle": "Мюзикъл",
+  "subtitleEn": "Musical"
+ },
+ "malkiyat-prints-ili-patuvaneto-na-rozata": {
+  "id": "malkiyat-prints-ili-patuvaneto-na-rozata",
+  "title": "МАЛКИЯТ ПРИНЦ ИЛИ ПЪТУВАНЕТО НА РОЗАТА",
+  "titleEn": "THE LITTLE PRINCE OR THE JOURNEY OF THE ROSE",
+  "theatre": "opera",
+  "author": "",
+  "director": "",
+  "cast": "",
+  "genres": [
+   "Детски"
+  ],
+  "g": [
+   "#332A1B",
+   "#5F4527"
+  ],
+  "duration": null,
+  "synBg": "",
+  "synEn": "",
+  "source": "opera",
+  "source_id": "1138",
+  "subtitle": "Спектакъл за деца /Премиера/",
+  "subtitleEn": "Children's performance /Premiere/"
+ },
+ "siyaniya-otvad-tishinata": {
+  "id": "siyaniya-otvad-tishinata",
+  "title": "СИЯНИЯ ОТВЪД ТИШИНАТА",
+  "titleEn": "RADIANCE BEYOND SILENCE",
+  "theatre": "opera",
+  "author": "",
+  "director": "",
+  "cast": "",
+  "genres": [
+   "Концерт"
+  ],
+  "g": [
+   "#1B3330",
+   "#275F57"
+  ],
+  "duration": null,
+  "synBg": "",
+  "synEn": "",
+  "source": "opera",
+  "source_id": "1139",
+  "subtitle": "Камерен концерт",
+  "subtitleEn": "Chamber concert"
+ },
+ "po-italianski": {
+  "id": "po-italianski",
+  "title": "По италиански",
+  "titleEn": "",
+  "theatre": "tba",
+  "author": "",
+  "director": "",
+  "cast": "",
+  "genres": [],
+  "g": [
+   "#331B24",
+   "#5F2745"
+  ],
+  "duration": null,
+  "synBg": "",
+  "synEn": "",
+  "source": "tba"
+ },
+ "novogodishna-banitsa-s-kontsert": {
+  "id": "novogodishna-banitsa-s-kontsert",
+  "title": "НОВОГОДИШНА БАНИЦА С КОНЦЕРТ",
+  "titleEn": "THE NEW YEAR'S BANITSA WITH A CONCERT",
+  "theatre": "opera",
+  "author": "",
+  "director": "",
+  "cast": "",
+  "genres": [
+   "Детски"
+  ],
+  "g": [
+   "#332A1B",
+   "#5F4527"
+  ],
+  "duration": null,
+  "synBg": "",
+  "synEn": "",
+  "source": "opera",
+  "source_id": "1140",
+  "subtitle": "Спектакъл за деца",
+  "subtitleEn": "A Performance for Children"
  }
 }
