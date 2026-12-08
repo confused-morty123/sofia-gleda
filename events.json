@@ -1,58 +1,6 @@
 {
- "events": [
-  {
-   "auto": true,
-   "blurbBg": "Фестивал, 30 ноември – 7 декември 2026.",
-   "blurbEn": "Festival, 30 November – 7 December 2026.",
-   "dates_from": "date field",
-   "from": "2026-11-30",
-   "g": [
-    "#95233F",
-    "#23060D"
-   ],
-   "id": "rodopskiyat-mezhdunaroden-dokumentalen-p189284",
-   "kind": "festival",
-   "missed": 0,
-   "modified": "2026-11-11T12:50:28",
-   "post": 189284,
-   "scope": "cinema",
-   "source": "programata.bg",
-   "status": "active",
-   "tag": "СЛЕД 0 ДНИ",
-   "title": "Родопският международен документален филмов фестивал RIFE гостува за първи път в София със специално издание",
-   "titleEn": "The RIFE Rhodope International Documentary Film Festival is coming to Sofia for the first time with a special edition",
-   "titles": [
-    {
-     "t": "В търсене на Сатир Ефенди",
-     "v": []
-    },
-    {
-     "t": "Спектакъл Политика",
-     "v": []
-    },
-    {
-     "t": "Голямото патриотично пътуване",
-     "v": []
-    },
-    {
-     "t": "За няколко бучки сирене",
-     "v": []
-    },
-    {
-     "t": "Христо в машината на времето – Берлин 93",
-     "v": []
-    },
-    {
-     "t": "Входът за всички прожекции е свободен",
-     "v": []
-    }
-   ],
-   "to": "2026-12-07",
-   "url": "https://programata.bg/kino/rodopskiyat-mezhdunaroden-dokumentalen-filmov-festival-rife-gostuva-za-parvi-pat-v-sofiya-sas-speczialno-izdanie/",
-   "venues": []
-  }
- ],
- "generated": "2026-12-07T01:41:13+00:00",
+ "events": [],
+ "generated": "2026-12-08T04:12:31+00:00",
  "ok": true,
  "posts": {
   "182222": {

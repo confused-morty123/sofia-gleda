@@ -8290,7 +8290,7 @@
    "duration": "1:45 Антракти 1",
    "conductor": "Андрей Галанов",
    "prices_url": "https://www.operasofia.bg/buy-tickets/3628",
-   "prices_read": "2026-12-01",
+   "prices_read": "2026-12-08",
    "prices_eur": [
     "50",
     "60",
@@ -8749,14 +8749,14 @@
    "conductor": "Франческо Иван Чампа",
    "director": "Уго Де Ана",
    "prices_url": "https://www.operasofia.bg/buy-tickets/3631",
-   "prices_read": "2026-12-01",
+   "prices_read": "2026-12-08",
    "prices_eur": [
-    "50",
     "35",
     "30",
-    "40",
     "25",
     "60",
+    "50",
+    "40",
     "20"
    ]
   }
@@ -9249,12 +9249,12 @@
    "language": "Изпълнява се на италиански със субтитри на български и английски език",
    "director": "Пламен Карталов",
    "prices_url": "https://www.operasofia.bg/buy-tickets/3658",
-   "prices_read": "2026-12-01",
+   "prices_read": "2026-12-08",
    "prices_eur": [
     "100",
     "120",
-    "90",
     "80",
+    "90",
     "70",
     "60",
     "50"
@@ -9840,7 +9840,13 @@
   "source": "opera",
   "source_id": "1093",
   "subtitle": "Мюзикъл",
-  "subtitleEn": "Musical"
+  "subtitleEn": "Musical",
+  "facts": {
+   "duration": "1:45 без антракт",
+   "age": "Подходящо за деца над 10 годишна възраст!",
+   "conductor": "Светослав Лазаров",
+   "prices": "Цени за възрастен 12 €, дете над една година 12 €."
+  }
  },
  "malkiyat-prints-ili-patuvaneto-na-rozata": {
   "id": "malkiyat-prints-ili-patuvaneto-na-rozata",
@@ -9928,5 +9934,95 @@
   "source_id": "1140",
   "subtitle": "Спектакъл за деца",
   "subtitleEn": "A Performance for Children"
+ },
+ "koledna-tvorcheska-rabotilnitsa": {
+  "id": "koledna-tvorcheska-rabotilnitsa",
+  "title": "Коледна творческа работилница",
+  "titleEn": "",
+  "theatre": "kuklen",
+  "author": "",
+  "director": "",
+  "cast": "",
+  "genres": [],
+  "g": [
+   "#241B33",
+   "#45275F"
+  ],
+  "duration": null,
+  "synBg": "",
+  "synEn": "",
+  "source": "kuklen"
+ },
+ "4-48-psihoza": {
+  "id": "4-48-psihoza",
+  "title": "4:48 ПСИХОЗА",
+  "titleEn": "",
+  "theatre": "toplo",
+  "author": "",
+  "director": "",
+  "cast": "",
+  "genres": [],
+  "g": [
+   "#241B33",
+   "#45275F"
+  ],
+  "duration": null,
+  "synBg": "",
+  "synEn": "",
+  "source": "toplo"
+ },
+ "skywalkers-dance-intensive-vol-8": {
+  "id": "skywalkers-dance-intensive-vol-8",
+  "title": "Skywalkers dance intensive vol.8",
+  "titleEn": "",
+  "theatre": "toplo",
+  "author": "",
+  "director": "",
+  "cast": "",
+  "genres": [],
+  "g": [
+   "#1B2733",
+   "#27485F"
+  ],
+  "duration": null,
+  "synBg": "",
+  "synEn": "",
+  "source": "toplo"
+ },
+ "predkoleden-dzhem": {
+  "id": "predkoleden-dzhem",
+  "title": "Предколеден Джем",
+  "titleEn": "",
+  "theatre": "toplo",
+  "author": "",
+  "director": "",
+  "cast": "",
+  "genres": [],
+  "g": [
+   "#331B1B",
+   "#5F2727"
+  ],
+  "duration": null,
+  "synBg": "",
+  "synEn": "",
+  "source": "toplo"
+ },
+ "zlatka-zlatnoto-momiche-2": {
+  "id": "zlatka-zlatnoto-momiche-2",
+  "title": "ЗЛАТКА-ЗЛАТНОТО МОМИЧЕ",
+  "titleEn": "",
+  "theatre": "atelie313",
+  "author": "",
+  "director": "",
+  "cast": "",
+  "genres": [],
+  "g": [
+   "#332A1B",
+   "#5F4527"
+  ],
+  "duration": null,
+  "synBg": "",
+  "synEn": "",
+  "source": "atelie313"
  }
 }

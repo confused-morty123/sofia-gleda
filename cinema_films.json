@@ -5767,5 +5767,19 @@
   ],
   "source": "dom-kino",
   "runtime": 115
+ },
+ "tam": {
+  "id": "tam",
+  "bg": "Там",
+  "en": "",
+  "genres": [
+   "Документален"
+  ],
+  "g": [
+   "#331B1B",
+   "#5F2727"
+  ],
+  "source": "dom-kino",
+  "runtime": 72
  }
 }

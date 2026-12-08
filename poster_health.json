@@ -1,42 +1,40 @@
 {
  "before": {
-  "films": 93.3,
-  "shows": 94.1
+  "films": 95.4,
+  "shows": 93.2
  },
  "below_target": [
-  "films",
   "shows"
  ],
- "date": "2026-12-07",
+ "date": "2026-12-08",
  "errors": [],
  "films": {
   "how": {
-   "TMDB poster": 97,
-   "own page: key": 2,
-   "own page: poster": 22,
+   "TMDB poster": 96,
+   "own page: poster": 21,
    "the film's programme page": 7
   },
-  "pct": 94.8,
-  "upcoming": 135,
-  "with": 128
+  "pct": 95.4,
+  "upcoming": 130,
+  "with": 124
  },
  "fix": {
   "after": {
-   "films": 94.8,
-   "shows": 94.4
+   "films": 95.4,
+   "shows": 94.5
   },
-  "attached": 4,
-  "attempted": 30,
+  "attached": 0,
+  "attempted": 28,
   "before": {
-   "films": 94.8,
-   "shows": 94.4
+   "films": 95.4,
+   "shows": 94.5
   },
   "broken_parsers": [],
   "causes": {
    "films": {
     "only a ticket page linked, not the title's page": 1,
     "only an aggregator's image (the film does not link that page)": 2,
-    "own page has no usable image": 4
+    "own page has no usable image": 3
    },
    "shows": {
     "no own page linked": 1,
@@ -50,7 +48,7 @@
    "films": {
     "only a ticket page linked, not the title's page": 1,
     "only an aggregator's image (the film does not link that page)": 2,
-    "own page has no usable image": 4
+    "own page has no usable image": 3
    },
    "shows": {
     "no own page linked": 1,
@@ -62,27 +60,24 @@
   },
   "counts": {
    "films": {
-    "after": "128/135",
-    "before": "128/135"
+    "after": "124/130",
+    "before": "124/130"
    },
    "shows": {
-    "after": "419/444",
-    "before": "419/444"
+    "after": "430/455",
+    "before": "430/455"
    }
   },
-  "date": "2026-12-07",
+  "date": "2026-12-08",
   "errors": [],
   "network": "ok",
   "refused": 0,
-  "requests": 48,
+  "requests": 40,
   "retried": [],
-  "seconds": 55.5,
+  "seconds": 41.4,
   "summary": {
-   "film nothing": 4,
-   "show key": 1,
-   "show nothing": 23,
-   "show poster": 2,
-   "show replaced on recheck": 1
+   "film nothing": 3,
+   "show nothing": 25
   },
   "titles": {
    "films": {
@@ -99,10 +94,6 @@
      "unverified: an aggregator's image, and the film does not link its page"
     ],
     "polyusi": [
-     "own page has no usable image",
-     "no usable image on the page"
-    ],
-    "rodopi-film-fest-2026-betina": [
      "own page has no usable image",
      "no usable image on the page"
     ],
@@ -220,24 +211,20 @@
   },
   "trigger": 95.0,
   "triggered_by": [
-   "shows",
-   "films"
+   "shows"
   ]
  },
  "fixed_this_run": {
-  "film already has a poster": 5,
-  "film poster": 5,
-  "poster fix: film nothing": 4,
-  "poster fix: show key": 1,
-  "poster fix: show nothing": 23,
-  "poster fix: show poster": 2,
-  "poster fix: show replaced on recheck": 1,
-  "show key": 14,
-  "show nothing": 2,
-  "show photo": 1,
-  "show poster": 18,
-  "show replaced on recheck": 5,
-  "show replacement held for review": 3
+  "film already has a poster": 3,
+  "film kept (page has nothing now)": 1,
+  "film nothing": 1,
+  "poster fix: film nothing": 3,
+  "poster fix: show nothing": 25,
+  "show kept (page has nothing now)": 1,
+  "show key": 9,
+  "show nothing": 1,
+  "show poster": 2,
+  "show replacement held for review": 33
  },
  "missing": {
   "films": {
@@ -245,7 +232,6 @@
    "hroniki-za-neudobnata-istina-istinata-za-balgarskiyat-cherno": "unverified: an aggregator's image, and the film does not link its page",
    "kam-nepoznatata-zemya": "unverified: an aggregator's image, and the film does not link its page",
    "polyusi": "no image: the generated art shows",
-   "rodopi-film-fest-2026-betina": "no image: the generated art shows",
    "svetetsat-svetkavitsa": "no image: the generated art shows",
    "taxi-za-raya-2": "no image: the generated art shows"
   },
@@ -282,42 +268,42 @@
  },
  "opera": {
   "how": {
-   "own page: key": 31
+   "own page: key": 32
   },
-  "pct": 96.9,
-  "upcoming": 32,
-  "with": 31
+  "pct": 97.0,
+  "upcoming": 33,
+  "with": 32
  },
  "per_theatre": {
   "artvent": "22/22",
-  "atelie313": "13/13",
-  "citymark": "6/6",
+  "atelie313": "14/14",
+  "citymark": "13/13",
   "iam": "9/12",
-  "kuklen": "23/23",
+  "kuklen": "24/24",
   "mladezhki": "33/41",
   "natfiz": "11/12",
   "national": "56/56",
   "salzaismyah": "38/38",
-  "satira": "39/42",
+  "satira": "38/41",
   "sfumato": "26/27",
-  "sofia-th": "16/16",
+  "sofia-th": "15/15",
   "tba": "30/36",
   "th199": "24/25",
-  "toplo": "31/33",
-  "vazrazhdane": "22/22",
+  "toplo": "34/36",
+  "vazrazhdane": "23/23",
   "zad-kanala": "20/20"
  },
  "shows": {
   "how": {
-   "TMDB poster": 1,
-   "own page: key": 168,
+   "TMDB poster": 2,
+   "own page: key": 173,
    "own page: photo": 4,
-   "own page: poster": 246
+   "own page: poster": 251
   },
-  "pct": 94.4,
-  "upcoming": 444,
-  "with": 419
+  "pct": 94.5,
+  "upcoming": 455,
+  "with": 430
  },
- "shows_displayed": 437,
+ "shows_displayed": 448,
  "target": 95.0
 }
