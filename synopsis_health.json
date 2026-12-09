@@ -1,12 +1,12 @@
 {
- "date": "2026-12-08",
+ "date": "2026-12-09",
  "threshold": 280,
  "shows": {
-  "titles": 455,
-  "thin": 95,
-  "empty": 62,
-  "thin_en": 122,
-  "linked": 86,
+  "titles": 451,
+  "thin": 93,
+  "empty": 59,
+  "thin_en": 120,
+  "linked": 84,
   "by_theatre": {
    "artvent": {
     "titles": 22,
@@ -25,7 +25,7 @@
     "name": "Театър „Ателие 313“"
    },
    "citymark": {
-    "titles": 13,
+    "titles": 12,
     "thin": 3,
     "empty": 2,
     "thin_en": 3,
@@ -33,7 +33,7 @@
     "name": "Артцентър Сити Марк"
    },
    "iam": {
-    "titles": 12,
+    "titles": 11,
     "thin": 3,
     "empty": 2,
     "thin_en": 3,
@@ -49,11 +49,11 @@
     "name": "Столичен куклен театър"
    },
    "mladezhki": {
-    "titles": 41,
-    "thin": 7,
-    "empty": 2,
-    "thin_en": 9,
-    "linked": 7,
+    "titles": 40,
+    "thin": 6,
+    "empty": 1,
+    "thin_en": 8,
+    "linked": 6,
     "name": "Младежки театър „Николай Бинев“"
    },
    "natfiz": {
@@ -73,11 +73,11 @@
     "name": "Народен театър „Иван Вазов“"
    },
    "salzaismyah": {
-    "titles": 38,
-    "thin": 11,
-    "empty": 8,
-    "thin_en": 10,
-    "linked": 11,
+    "titles": 36,
+    "thin": 10,
+    "empty": 7,
+    "thin_en": 9,
+    "linked": 10,
     "name": "Театър „Сълза и смях“"
    },
    "satira": {
@@ -90,10 +90,10 @@
    },
    "sfumato": {
     "titles": 27,
-    "thin": 6,
-    "empty": 4,
-    "thin_en": 9,
-    "linked": 6,
+    "thin": 5,
+    "empty": 3,
+    "thin_en": 8,
+    "linked": 5,
     "name": "Театрална работилница „Сфумато“"
    },
    "sofia-th": {
@@ -114,14 +114,14 @@
    },
    "th199": {
     "titles": 25,
-    "thin": 5,
+    "thin": 6,
     "empty": 3,
-    "thin_en": 10,
-    "linked": 2,
+    "thin_en": 11,
+    "linked": 3,
     "name": "Театър 199 „Валентин Стойчев“"
    },
    "toplo": {
-    "titles": 36,
+    "titles": 37,
     "thin": 3,
     "empty": 0,
     "thin_en": 3,
@@ -147,30 +147,30 @@
   }
  },
  "opera": {
-  "titles": 33,
-  "thin": 17,
-  "empty": 14,
-  "thin_en": 17,
-  "linked": 17
+  "titles": 32,
+  "thin": 16,
+  "empty": 13,
+  "thin_en": 16,
+  "linked": 16
  },
  "films": {
-  "titles": 130,
-  "thin": 55,
-  "empty": 31,
-  "thin_en": 75
+  "titles": 138,
+  "thin": 65,
+  "empty": 41,
+  "thin_en": 85
  },
  "routes": {
   "overrides": 0,
-  "theatre_art_fills": 95,
-  "own_page_fills": 307,
-  "link_to_theatre": 86,
+  "theatre_art_fills": 93,
+  "own_page_fills": 308,
+  "link_to_theatre": 84,
   "own_page_misses": {
-   "cast / credits / practical lines only": 32,
+   "cast / credits / practical lines only": 30,
    "the text is about another listed production": 9,
    "biography / interview / reviews, no description before it": 7,
    "no description paragraph": 7,
-   "description under 120 characters": 5,
    "no description block on the page": 5,
+   "description under 120 characters": 4,
    "reviews / interview only": 3,
    "the page's headings do not name the play": 2
   }

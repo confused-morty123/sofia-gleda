@@ -1163,6 +1163,28 @@
     "source": "lumiere"
    }
   },
+  "taxi-za-raya-2": {
+   "into": "taksi-za-raya",
+   "rule": "same-id",
+   "reason": "the same TMDB id tmdb:1866527",
+   "since": "2026-12-09",
+   "record": {
+    "id": "taxi-za-raya-2",
+    "bg": "TAXI ЗА РАЯ",
+    "en": "",
+    "genres": [
+     "Комедия"
+    ],
+    "g": [
+     "#1B2733",
+     "#27485F"
+    ],
+    "source": "cineland",
+    "runtime": 95,
+    "year": 2026,
+    "originalTitle": "A TAXI FOR PARADISE"
+   }
+  },
   "vsichki-vlyubeni-v-noshtta-sinelibri": {
    "into": "sinelibri-2026-vsichki-vlyubeni-v-noshtta",
    "rule": "same-key",

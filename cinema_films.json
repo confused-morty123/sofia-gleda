@@ -5368,22 +5368,6 @@
   "runtime": 95,
   "year": 2026
  },
- "taxi-za-raya-2": {
-  "id": "taxi-za-raya-2",
-  "bg": "TAXI ЗА РАЯ",
-  "en": "",
-  "genres": [
-   "Комедия"
-  ],
-  "g": [
-   "#1B2733",
-   "#27485F"
-  ],
-  "source": "cineland",
-  "runtime": 95,
-  "year": 2026,
-  "originalTitle": "A TAXI FOR PARADISE"
- },
  "shemet": {
   "id": "shemet",
   "bg": "Шемет",
@@ -5781,5 +5765,162 @@
   ],
   "source": "dom-kino",
   "runtime": 72
+ },
+ "rabotilnitsata-na-dyado-koleda": {
+  "id": "rabotilnitsata-na-dyado-koleda",
+  "bg": "Работилницата на Дядо Коледа",
+  "en": "",
+  "genres": [
+   "Анимация"
+  ],
+  "g": [
+   "#2B1B33",
+   "#50275F"
+  ],
+  "source": "arena-mega",
+  "runtime": 71,
+  "year": 2026,
+  "originalTitle": "SANTA'S WORKSHOP"
+ },
+ "akiko-letyashtata-maymuna": {
+  "id": "akiko-letyashtata-maymuna",
+  "bg": "АКИКО, ЛЕТЯЩАТА МАЙМУНА",
+  "en": "",
+  "genres": [],
+  "g": [
+   "#332A1B",
+   "#5F4527"
+  ],
+  "source": "vlaikova"
+ },
+ "shouto-na-improduce-me-kratka-forma-vav-vlaykova": {
+  "id": "shouto-na-improduce-me-kratka-forma-vav-vlaykova",
+  "bg": "Шоуто на Improduce Me – кратка форма във „Влайкова“",
+  "en": "",
+  "genres": [],
+  "g": [
+   "#1B331F",
+   "#275F3A"
+  ],
+  "source": "vlaikova"
+ },
+ "hubava-zhena": {
+  "id": "hubava-zhena",
+  "bg": "Хубава жена",
+  "en": "",
+  "genres": [
+   "Романтика"
+  ],
+  "g": [
+   "#1B331F",
+   "#275F3A"
+  ],
+  "source": "dom-kino",
+  "runtime": 114
+ },
+ "magdalena-petrovich-solo-kontsert-za-chelo-i-lupar": {
+  "id": "magdalena-petrovich-solo-kontsert-za-chelo-i-lupar",
+  "bg": "МАГДАЛЕНА ПЕТРОВИЧ СОЛО КОНЦЕРТ ЗА ЧЕЛО И ЛУПЪР",
+  "en": "",
+  "genres": [],
+  "g": [
+   "#331B1B",
+   "#5F2727"
+  ],
+  "source": "vlaikova"
+ },
+ "lavinna-bezopasnost-kak-da-se-predpazim-ot-lavina": {
+  "id": "lavinna-bezopasnost-kak-da-se-predpazim-ot-lavina",
+  "bg": "Лавинна безопасност – как да се предпазим от лавина?",
+  "en": "",
+  "genres": [],
+  "g": [
+   "#332A1B",
+   "#5F4527"
+  ],
+  "source": "vlaikova"
+ },
+ "koledno-detsko-tarzhestvo-v-kino-vlaykova": {
+  "id": "koledno-detsko-tarzhestvo-v-kino-vlaykova",
+  "bg": "Коледно детско тържество в кино „Влайкова“",
+  "en": "",
+  "genres": [],
+  "g": [
+   "#331B1B",
+   "#5F2727"
+  ],
+  "source": "vlaikova"
+ },
+ "koleden-kontsert-na-detsata-ot-studiyata-po-piano-s-prepodav": {
+  "id": "koleden-kontsert-na-detsata-ot-studiyata-po-piano-s-prepodav",
+  "bg": "Коледен концерт на децата от студията по пиано с преподавател Заря Колева",
+  "en": "",
+  "genres": [],
+  "g": [
+   "#1B2733",
+   "#27485F"
+  ],
+  "source": "vlaikova"
+ },
+ "koleden-kontsert-na-damski-hor-ran-bosilek-i-priyateli": {
+  "id": "koleden-kontsert-na-damski-hor-ran-bosilek-i-priyateli",
+  "bg": "КОЛЕДЕН КОНЦЕРТ НА ДАМСКИ ХОР „РАН БОСИЛЕК“ И ПРИЯТЕЛИ",
+  "en": "",
+  "genres": [],
+  "g": [
+   "#331B24",
+   "#5F2745"
+  ],
+  "source": "vlaikova"
+ },
+ "veshtite-sled-vazov": {
+  "id": "veshtite-sled-vazov",
+  "bg": "ВЕЩИТЕ СЛЕД ВАЗОВ",
+  "en": "",
+  "genres": [],
+  "g": [
+   "#331B1B",
+   "#5F2727"
+  ],
+  "source": "vlaikova"
+ },
+ "vecher-na-livan-vodoprovodchikat": {
+  "id": "vecher-na-livan-vodoprovodchikat",
+  "bg": "ВЕЧЕР НА ЛИВАН: Водопроводчикът",
+  "en": "",
+  "genres": [
+   "Драма"
+  ],
+  "g": [
+   "#1B3330",
+   "#275F57"
+  ],
+  "source": "dom-kino",
+  "runtime": 112
+ },
+ "vecher-na-indoneziya-otryad-ot-1000-vdovitsi": {
+  "id": "vecher-na-indoneziya-otryad-ot-1000-vdovitsi",
+  "bg": "ВЕЧЕР НА ИНДОНЕЗИЯ: Отряд от 1000 вдовици",
+  "en": "",
+  "genres": [
+   "Драма"
+  ],
+  "g": [
+   "#241B33",
+   "#45275F"
+  ],
+  "source": "dom-kino",
+  "runtime": 147
+ },
+ "12-koledni-podaraka-v-prikazen-12-ti-chas": {
+  "id": "12-koledni-podaraka-v-prikazen-12-ti-chas",
+  "bg": "„12 коледни подаръка в приказен 12-ти час“",
+  "en": "",
+  "genres": [],
+  "g": [
+   "#2B1B33",
+   "#50275F"
+  ],
+  "source": "lumiere"
  }
 }

@@ -724,10 +724,50 @@
 "bg": null,
 "t": "2026-11-23"
 },
+"1201": {
+"n": "Garry Marshall",
+"bg": null,
+"t": "2026-12-09"
+},
+"1203": {
+"n": "J.F. Lawton",
+"bg": null,
+"t": "2026-12-09"
+},
+"1204": {
+"n": "Julia Roberts",
+"bg": "Джулия Робъртс",
+"t": "2026-12-09"
+},
+"1205": {
+"n": "Richard Gere",
+"bg": "Ричард Гиър",
+"t": "2026-12-09"
+},
+"1206": {
+"n": "Jason Alexander",
+"bg": null,
+"t": "2026-12-09"
+},
+"1208": {
+"n": "Ralph Bellamy",
+"bg": null,
+"t": "2026-12-09"
+},
+"1212": {
+"n": "Laura San Giacomo",
+"bg": null,
+"t": "2026-12-09"
+},
 "1213": {
 "n": "James Newton Howard",
 "bg": null,
 "t": "2026-11-27"
+},
+"1214": {
+"n": "Charles Minsky",
+"bg": null,
+"t": "2026-12-09"
 },
 "1223": {
 "n": "Joel Coen",
@@ -3527,7 +3567,7 @@
 "20030": {
 "n": "Jacques Perrin",
 "bg": null,
-"t": "2026-11-08"
+"t": "2026-12-09"
 },
 "20089": {
 "n": "Jena Malone",
@@ -3752,7 +3792,7 @@
 "24366": {
 "n": "Philippe Noiret",
 "bg": null,
-"t": "2026-11-08"
+"t": "2026-12-09"
 },
 "24378": {
 "n": "Bernard Alane",
@@ -3862,7 +3902,7 @@
 "27643": {
 "n": "Marco Leonardi",
 "bg": null,
-"t": "2026-11-08"
+"t": "2026-12-09"
 },
 "27664": {
 "n": "Ahmed Boulane",
@@ -4212,7 +4252,7 @@
 "39614": {
 "n": "Blasco Giurato",
 "bg": null,
-"t": "2026-11-08"
+"t": "2026-12-09"
 },
 "39672": {
 "n": "Haydée Politoff",
@@ -4367,7 +4407,7 @@
 "43659": {
 "n": "Kōzō Shibazaki",
 "bg": null,
-"t": "2026-11-08"
+"t": "2026-12-09"
 },
 "43661": {
 "n": "Takeshi Kaneshiro",
@@ -5267,7 +5307,7 @@
 "68635": {
 "n": "Salvatore Cascio",
 "bg": null,
-"t": "2026-11-08"
+"t": "2026-12-09"
 },
 "68794": {
 "n": "Toby Froud",
@@ -6254,6 +6294,11 @@
 "bg": null,
 "t": "2026-10-29"
 },
+"100234": {
+"n": "Todor Chapkanov",
+"bg": null,
+"t": "2026-12-09"
+},
 "100745": {
 "n": "Amelle Chahbi",
 "bg": null,
@@ -6283,6 +6328,11 @@
 "n": "Cristi Puiu",
 "bg": null,
 "t": "2026-11-10"
+},
+"107543": {
+"n": "Jan Gunnar Røise",
+"bg": null,
+"t": "2026-12-09"
 },
 "107571": {
 "n": "Olaf Lubaszenko",
@@ -6437,7 +6487,7 @@
 "120152": {
 "n": "Agnese Nano",
 "bg": null,
-"t": "2026-11-08"
+"t": "2026-12-09"
 },
 "120229": {
 "n": "Jafar Panahi",
@@ -7839,6 +7889,11 @@
 "bg": null,
 "t": "2026-11-24"
 },
+"941321": {
+"n": "Ivan Nitchev",
+"bg": null,
+"t": "2026-12-09"
+},
 "954664": {
 "n": "María Alfonsa Rosso",
 "bg": null,
@@ -7949,6 +8004,11 @@
 "bg": null,
 "t": "2026-12-04"
 },
+"1000983": {
+"n": "Dessi Morales",
+"bg": "Деси Моралес",
+"t": "2026-12-09"
+},
 "1002482": {
 "n": "Sofian El Fani",
 "bg": null,
@@ -8058,6 +8118,11 @@
 "n": "Marc Chouarain",
 "bg": null,
 "t": "2026-10-28"
+},
+"1034331": {
+"n": "Sissel Kyrkjebø",
+"bg": null,
+"t": "2026-12-09"
 },
 "1038247": {
 "n": "Itzhak Finzi",
@@ -8609,6 +8674,11 @@
 "bg": null,
 "t": "2026-11-24"
 },
+"1154162": {
+"n": "Ivar Nørve",
+"bg": null,
+"t": "2026-12-09"
+},
 "1155982": {
 "n": "Aaron Morton",
 "bg": null,
@@ -9088,6 +9158,11 @@
 "n": "Marius Kurkinsky",
 "bg": null,
 "t": "2026-12-08"
+},
+"1260705": {
+"n": "Daniel Vladimirov",
+"bg": "Даниел Владимиров",
+"t": "2026-12-09"
 },
 "1260747": {
 "n": "Anton Radichev",
@@ -9969,6 +10044,11 @@
 "bg": null,
 "t": "2026-11-25"
 },
+"1443392": {
+"n": "Lene Kongsvik Johansen",
+"bg": null,
+"t": "2026-12-09"
+},
 "1443615": {
 "n": "Javier Calvo",
 "bg": null,
@@ -10143,6 +10223,11 @@
 "n": "Frida Kempff",
 "bg": null,
 "t": "2026-11-25"
+},
+"1488942": {
+"n": "Mette Tange",
+"bg": null,
+"t": "2026-12-09"
 },
 "1489177": {
 "n": "Natalia Druyts",
@@ -12194,6 +12279,11 @@
 "bg": null,
 "t": "2026-11-25"
 },
+"2417764": {
+"n": "Stoyan Doychev",
+"bg": "Стоян Дойчев",
+"t": "2026-12-09"
+},
 "2418983": {
 "n": "Viktor Chichov",
 "bg": null,
@@ -12248,6 +12338,11 @@
 "n": "Thanos Tokakis",
 "bg": null,
 "t": "2026-12-05"
+},
+"2451465": {
+"n": "Ingrid Haukelidsæter",
+"bg": null,
+"t": "2026-12-09"
 },
 "2456581": {
 "n": "Lorenzo Adorisio",
@@ -13347,7 +13442,7 @@
 "4124423": {
 "n": "Ha Jung-jae",
 "bg": null,
-"t": "2026-11-08"
+"t": "2026-12-09"
 },
 "4127112": {
 "n": "Celeste Dalla Porta",
@@ -13999,6 +14094,11 @@
 "bg": null,
 "t": "2026-11-25"
 },
+"5788937": {
+"n": "Hennie Vanay-Almaas",
+"bg": null,
+"t": "2026-12-09"
+},
 "5801537": {
 "n": "Jesús del Moral",
 "bg": null,
@@ -14398,5 +14498,15 @@
 "n": "Tony Patler",
 "bg": null,
 "t": "2026-11-30"
+},
+"6724510": {
+"n": "Boyan Feradzhiev",
+"bg": null,
+"t": "2026-12-09"
+},
+"6724515": {
+"n": "Lazarina Kotkova",
+"bg": null,
+"t": "2026-12-09"
 }
 }

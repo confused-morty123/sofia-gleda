@@ -9173,13 +9173,13 @@
   "facts": {
    "duration": "- 2:30 Антракти - 1",
    "prices_url": "https://www.operasofia.bg/buy-tickets/3659",
-   "prices_read": "2026-12-02",
+   "prices_read": "2026-12-09",
    "prices_eur": [
-    "22",
-    "20",
-    "25",
     "60",
+    "22",
+    "25",
     "40",
+    "20",
     "30"
    ]
   }
@@ -9212,7 +9212,7 @@
    "conductor": "Светослав Лазаров",
    "director": "Юлия Кръстева",
    "prices_url": "https://www.operasofia.bg/buy-tickets/3661",
-   "prices_read": "2026-12-02",
+   "prices_read": "2026-12-09",
    "prices_eur": [
     "35",
     "40",
@@ -9357,7 +9357,7 @@
   "subtitleEn": "Ballet by Mikis Theodorakis",
   "facts": {
    "prices_url": "https://www.operasofia.bg/buy-tickets/3710",
-   "prices_read": "2026-12-02",
+   "prices_read": "2026-12-09",
    "prices_eur": [
     "35",
     "40",
@@ -9868,8 +9868,12 @@
   "synEn": "",
   "source": "opera",
   "source_id": "1138",
-  "subtitle": "Спектакъл за деца /Премиера/",
-  "subtitleEn": "Children's performance /Premiere/"
+  "subtitle": "Мюзикъл в едно действие за деца и за възрастни от ЕМЕЛИНА ГОРЧЕВА /Премиера/",
+  "subtitleEn": "Children's performance /Premiere/",
+  "facts": {
+   "conductor": "Светослав Лазаров",
+   "director": "Виолета Горчева"
+  }
  },
  "siyaniya-otvad-tishinata": {
   "id": "siyaniya-otvad-tishinata",
@@ -10024,5 +10028,41 @@
   "synBg": "",
   "synEn": "",
   "source": "atelie313"
+ },
+ "dvama-v-delirium-2": {
+  "id": "dvama-v-delirium-2",
+  "title": "Двама в делириум",
+  "titleEn": "",
+  "theatre": "toplo",
+  "author": "",
+  "director": "",
+  "cast": "",
+  "genres": [],
+  "g": [
+   "#2A331B",
+   "#4A5F27"
+  ],
+  "duration": null,
+  "synBg": "",
+  "synEn": "",
+  "source": "toplo"
+ },
+ "po-shirok-pogled-mediynata-gramotnost-prez-uchilishteto-seme": {
+  "id": "po-shirok-pogled-mediynata-gramotnost-prez-uchilishteto-seme",
+  "title": "ПО-ШИРОК ПОГЛЕД: Медийната грамотност през училището, семейството и културата",
+  "titleEn": "",
+  "theatre": "toplo",
+  "author": "",
+  "director": "",
+  "cast": "",
+  "genres": [],
+  "g": [
+   "#2A331B",
+   "#4A5F27"
+  ],
+  "duration": null,
+  "synBg": "",
+  "synEn": "",
+  "source": "toplo"
  }
 }
