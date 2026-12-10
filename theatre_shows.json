@@ -9136,7 +9136,7 @@
    "language": "Изпълнява се на италиански език, с български и английски субтитри",
    "director": "Уго Де Ана",
    "prices_url": "https://www.operasofia.bg/buy-tickets/3677",
-   "prices_read": "2026-12-03",
+   "prices_read": "2026-12-10",
    "prices_eur": [
     "50",
     "60",
@@ -9896,7 +9896,14 @@
   "source": "opera",
   "source_id": "1139",
   "subtitle": "Камерен концерт",
-  "subtitleEn": "Chamber concert"
+  "subtitleEn": "Chamber concert",
+  "facts": {
+   "prices_url": "https://www.operasofia.bg/buy-tickets/3746",
+   "prices_read": "2026-12-10",
+   "prices_eur": [
+    "15"
+   ]
+  }
  },
  "po-italianski": {
   "id": "po-italianski",
@@ -10059,6 +10066,42 @@
   "g": [
    "#2A331B",
    "#4A5F27"
+  ],
+  "duration": null,
+  "synBg": "",
+  "synEn": "",
+  "source": "toplo"
+ },
+ "beatbox-masterclass-s-footbox-g": {
+  "id": "beatbox-masterclass-s-footbox-g",
+  "title": "BEATBOX MASTERCLASS с FOOTBOX G",
+  "titleEn": "",
+  "theatre": "toplo",
+  "author": "",
+  "director": "",
+  "cast": "",
+  "genres": [],
+  "g": [
+   "#1B3330",
+   "#275F57"
+  ],
+  "duration": null,
+  "synBg": "",
+  "synEn": "",
+  "source": "toplo"
+ },
+ "lyubovartezh-otmeneno-za-26-yanuari-2027": {
+  "id": "lyubovartezh-otmeneno-za-26-yanuari-2027",
+  "title": "Любовъртеж - ОТМЕНЕНО за 26 януари 2027",
+  "titleEn": "",
+  "theatre": "toplo",
+  "author": "",
+  "director": "",
+  "cast": "",
+  "genres": [],
+  "g": [
+   "#1B331F",
+   "#275F3A"
   ],
   "duration": null,
   "synBg": "",

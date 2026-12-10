@@ -5922,5 +5922,148 @@
    "#50275F"
   ],
   "source": "lumiere"
+ },
+ "badi": {
+  "id": "badi",
+  "bg": "Бъди",
+  "en": "",
+  "genres": [
+   "Комедия",
+   "Хорър"
+  ],
+  "g": [
+   "#241B33",
+   "#45275F"
+  ],
+  "source": "cc-sofia",
+  "runtime": 96,
+  "year": 2026
+ },
+ "stenata-1984": {
+  "id": "stenata-1984",
+  "bg": "Стената (1984)",
+  "en": "",
+  "genres": [],
+  "g": [
+   "#1B2733",
+   "#27485F"
+  ],
+  "source": "odeon"
+ },
+ "sreshti-otvad-granitsite-kasometrazhna-programa": {
+  "id": "sreshti-otvad-granitsite-kasometrazhna-programa",
+  "bg": "Срещи отвъд границите - късометражна програма",
+  "en": "",
+  "genres": [],
+  "g": [
+   "#2A331B",
+   "#4A5F27"
+  ],
+  "source": "odeon"
+ },
+ "posledno-lyato": {
+  "id": "posledno-lyato",
+  "bg": "Последно лято",
+  "en": "",
+  "genres": [],
+  "g": [
+   "#331B1B",
+   "#5F2727"
+  ],
+  "source": "odeon"
+ },
+ "na-knigata-mezhdu-dva-kadara-chast-ii-avtor-dots-d-r-deyan-s": {
+  "id": "na-knigata-mezhdu-dva-kadara-chast-ii-avtor-dots-d-r-deyan-s",
+  "bg": "на книгата МЕЖДУ ДВА КАДЪРА. Част II – автор доц. д-р Деян Статулов",
+  "en": "",
+  "genres": [],
+  "g": [
+   "#1B2733",
+   "#27485F"
+  ],
+  "source": "odeon"
+ },
+ "muzeyat-baletno-teatralen-spektakal-ot-detsa-za-detsa": {
+  "id": "muzeyat-baletno-teatralen-spektakal-ot-detsa-za-detsa",
+  "bg": "„Музеят“ – балетно-театрален спектакъл от деца за деца",
+  "en": "",
+  "genres": [],
+  "g": [
+   "#331B1B",
+   "#5F2727"
+  ],
+  "source": "lumiere"
+ },
+ "kadri-ot-drugiya-svyat-kasometrazhna-programa": {
+  "id": "kadri-ot-drugiya-svyat-kasometrazhna-programa",
+  "bg": "Кадри от другия свят - късометражна програма",
+  "en": "",
+  "genres": [],
+  "g": [
+   "#241B33",
+   "#45275F"
+  ],
+  "source": "odeon"
+ },
+ "domove-mitove-i-malki-chudesa-kasometrazhna-programa": {
+  "id": "domove-mitove-i-malki-chudesa-kasometrazhna-programa",
+  "bg": "Домове, митове и малки чудеса - късометражна програма",
+  "en": "",
+  "genres": [],
+  "g": [
+   "#1B331F",
+   "#275F3A"
+  ],
+  "source": "odeon"
+ },
+ "vecher-na-maroko-the-commandments": {
+  "id": "vecher-na-maroko-the-commandments",
+  "bg": "ВЕЧЕР НА МАРОКО: The Commandments",
+  "en": "",
+  "genres": [
+   "Драма"
+  ],
+  "g": [
+   "#241B33",
+   "#45275F"
+  ],
+  "source": "dom-kino",
+  "runtime": 109
+ },
+ "vecher-na-iran-v-polunosht": {
+  "id": "vecher-na-iran-v-polunosht",
+  "bg": "ВЕЧЕР НА ИРАН: В полунощ",
+  "en": "",
+  "genres": [
+   "Драма"
+  ],
+  "g": [
+   "#332A1B",
+   "#5F4527"
+  ],
+  "source": "dom-kino",
+  "runtime": 113
+ },
+ "blizki-nepoznati-kasometrazhna-programa": {
+  "id": "blizki-nepoznati-kasometrazhna-programa",
+  "bg": "Близки непознати - късометражна програма",
+  "en": "",
+  "genres": [],
+  "g": [
+   "#1B2733",
+   "#27485F"
+  ],
+  "source": "odeon"
+ },
+ "ako-imah-kraka-shtyah-da-te-ritna": {
+  "id": "ako-imah-kraka-shtyah-da-te-ritna",
+  "bg": "Ако имах крака, щях да те ритна",
+  "en": "",
+  "genres": [],
+  "g": [
+   "#332A1B",
+   "#5F4527"
+  ],
+  "source": "odeon"
  }
 }

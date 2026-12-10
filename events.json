@@ -1,13 +1,8 @@
 {
  "events": [],
- "generated": "2026-12-09T01:40:04+00:00",
+ "generated": "2026-12-10T05:39:27+00:00",
  "ok": true,
  "posts": {
-  "182222": {
-   "date": "2026-06-12T16:44:46",
-   "modified": "2026-06-12T16:44:53",
-   "verdict": "skip: no dates (the post's date field is empty and the title has none)"
-  },
   "182856": {
    "date": "2026-06-30T12:03:17",
    "modified": "2026-06-30T12:03:18",
@@ -61,11 +56,6 @@
   "186299": {
    "date": "2026-09-17T14:39:04",
    "modified": "2026-09-17T14:39:07",
-   "verdict": "skip: no dates (the post's date field is empty and the title has none)"
-  },
-  "186342": {
-   "date": "2026-09-21T16:33:23",
-   "modified": "2026-09-21T16:33:23",
    "verdict": "skip: no dates (the post's date field is empty and the title has none)"
   },
   "186611": {
@@ -130,8 +120,8 @@
   }
  },
  "read": {
-  "listed": 25,
-  "pages": 1,
+  "listed": 23,
+  "pages": 0,
   "unreadable": 0
  },
  "source": "programata.bg"
