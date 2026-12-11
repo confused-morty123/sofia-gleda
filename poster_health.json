@@ -1,89 +1,101 @@
 {
  "before": {
-  "films": 88.5,
-  "shows": 94.2
+  "films": 92.5,
+  "shows": 93.1
  },
  "below_target": [
-  "films",
-  "shows"
+  "films"
  ],
- "date": "2026-12-10",
+ "date": "2026-12-11",
  "errors": [],
  "films": {
   "how": {
-   "TMDB poster": 103,
+   "TMDB poster": 105,
    "own page: key": 2,
    "own page: poster": 29,
-   "the film's programme page": 13
+   "the film's programme page": 11
   },
-  "pct": 93.6,
-  "upcoming": 157,
+  "pct": 92.5,
+  "upcoming": 159,
   "with": 147
  },
  "fix": {
   "after": {
-   "films": 93.6,
-   "shows": 94.7
+   "films": 92.5,
+   "shows": 95.1
   },
-  "attached": 0,
-  "attempted": 31,
+  "attached": 3,
+  "attempted": 34,
   "before": {
-   "films": 93.6,
-   "shows": 94.7
+   "films": 92.5,
+   "shows": 94.8
   },
   "broken_parsers": [],
   "causes": {
    "films": {
-    "only a ticket page linked, not the title's page": 1,
-    "only an aggregator's image (the film does not link that page)": 1,
+    "only an aggregator's image (the film does not link that page)": 4,
     "own page has no usable image": 8
    },
    "shows": {
     "no own page linked": 1,
     "own page blocked (robots.txt or a bot challenge; not bypassed)": 7,
-    "own page has no usable image": 13,
+    "own page has no usable image": 12,
     "own page's images rejected by the poster policy": 2,
     "the linked page is not the title's (redirect, home page or another title)": 1
    }
   },
   "causes_before": {
    "films": {
-    "only a ticket page linked, not the title's page": 1,
-    "only an aggregator's image (the film does not link that page)": 1,
+    "only an aggregator's image (the film does not link that page)": 4,
     "own page has no usable image": 8
    },
    "shows": {
     "no own page linked": 1,
     "own page blocked (robots.txt or a bot challenge; not bypassed)": 7,
-    "own page has no usable image": 13,
+    "own page has no usable image": 12,
+    "own page or its image could not be fetched": 1,
     "own page's images rejected by the poster policy": 2,
     "the linked page is not the title's (redirect, home page or another title)": 1
    }
   },
   "counts": {
    "films": {
-    "after": "147/157",
-    "before": "147/157"
+    "after": "147/159",
+    "before": "147/159"
    },
    "shows": {
-    "after": "425/449",
-    "before": "425/449"
+    "after": "442/465",
+    "before": "441/465"
    }
   },
-  "date": "2026-12-10",
+  "date": "2026-12-11",
   "errors": [],
   "network": "ok",
   "refused": 0,
-  "requests": 43,
+  "requests": 52,
   "retried": [],
-  "seconds": 45.4,
+  "seconds": 94.1,
   "summary": {
    "film nothing": 8,
-   "show nothing": 23
+   "show nothing": 23,
+   "show photo": 1,
+   "show poster": 2
   },
   "titles": {
    "films": {
+    "akiko-letyashtata-maymuna": [
+     "only an aggregator's image (the film does not link that page)",
+     "unverified: an aggregator's image, and the film does not link its page"
+    ],
     "hroniki-za-neudobnata-istina-istinata-za-balgarskiyat-cherno": [
+     "only an aggregator's image (the film does not link that page)",
+     "unverified: an aggregator's image, and the film does not link its page"
+    ],
+    "kam-nepoznatata-zemya": [
+     "only an aggregator's image (the film does not link that page)",
+     "unverified: an aggregator's image, and the film does not link its page"
+    ],
+    "kina-i-yuk-lisitsite-ot-dalechniya-sever": [
      "only an aggregator's image (the film does not link that page)",
      "unverified: an aggregator's image, and the film does not link its page"
     ],
@@ -106,10 +118,6 @@
     "magdalena-petrovich-solo-kontsert-za-chelo-i-lupar": [
      "own page has no usable image",
      "no usable image on the page"
-    ],
-    "muzeyat-baletno-teatralen-spektakal-ot-detsa-za-detsa": [
-     "only a ticket page linked, not the title's page",
-     "epaygo.bg is a ticket page, not the title's page"
     ],
     "polyusi": [
      "own page has no usable image",
@@ -138,10 +146,6 @@
      "https://theatre.peakview.bg/theatre/photos/BIG1576240600178985808_10159064354069: 800x304, not usable as a key image"
     ],
     "da-piem-chay-ili-da-se-obesim-komediya-v-2-deystviya": [
-     "own page has no usable image",
-     "no usable image on the page"
-    ],
-    "danceperimental-your-story-moves-us-na-angliyski-ezik": [
      "own page has no usable image",
      "no usable image on the page"
     ],
@@ -230,28 +234,30 @@
   ]
  },
  "fixed_this_run": {
-  "film already has a poster": 4,
-  "film key": 1,
-  "film nothing": 1,
-  "film poster": 7,
-  "film replacement held for review": 6,
+  "film already has a poster": 5,
   "poster fix: film nothing": 8,
   "poster fix: show nothing": 23,
-  "show kept (page has nothing now)": 3,
-  "show key": 6,
-  "show nothing": 1,
-  "show replaced on recheck": 1,
-  "show replacement held for review": 24
+  "poster fix: show photo": 1,
+  "poster fix: show poster": 2,
+  "show kept (page has nothing now)": 2,
+  "show kept (recheck found only a key)": 2,
+  "show key": 19,
+  "show nothing": 2,
+  "show poster": 18,
+  "show replaced on recheck": 2,
+  "show replacement held for review": 5
  },
  "missing": {
   "films": {
+   "akiko-letyashtata-maymuna": "unverified: an aggregator's image, and the film does not link its page",
    "hroniki-za-neudobnata-istina-istinata-za-balgarskiyat-cherno": "unverified: an aggregator's image, and the film does not link its page",
+   "kam-nepoznatata-zemya": "unverified: an aggregator's image, and the film does not link its page",
+   "kina-i-yuk-lisitsite-ot-dalechniya-sever": "unverified: an aggregator's image, and the film does not link its page",
    "koleden-kontsert-na-damski-hor-ran-bosilek-i-priyateli": "no image: the generated art shows",
    "koleden-kontsert-na-detsata-ot-studiyata-po-piano-s-prepodav": "no image: the generated art shows",
    "koledno-detsko-tarzhestvo-v-kino-vlaykova": "no image: the generated art shows",
    "lavinna-bezopasnost-kak-da-se-predpazim-ot-lavina": "no image: the generated art shows",
    "magdalena-petrovich-solo-kontsert-za-chelo-i-lupar": "no image: the generated art shows",
-   "muzeyat-baletno-teatralen-spektakal-ot-detsa-za-detsa": "no image: the generated art shows",
    "polyusi": "no image: the generated art shows",
    "svetetsat-svetkavitsa": "no image: the generated art shows",
    "veshtite-sled-vazov": "no image: the generated art shows"
@@ -264,7 +270,6 @@
    "az-foyerbah": "unverified: no record of the page this file came from",
    "bai-ganyo": "unverified: no record of the page this file came from",
    "da-piem-chay-ili-da-se-obesim-komediya-v-2-deystviya": "no image: the generated art shows",
-   "danceperimental-your-story-moves-us-na-angliyski-ezik": "unverified: no record of the page this file came from",
    "dekameron-lyubov-i-smart-po-bokacho": "unverified: no record of the page this file came from",
    "dokato-chakame-godo": "unverified: no record of the page this file came from",
    "dokato-chakame-godo-dobrich": "no image: the generated art shows",
@@ -288,11 +293,11 @@
  },
  "opera": {
   "how": {
-   "own page: key": 31
+   "own page: key": 30
   },
-  "pct": 96.9,
-  "upcoming": 32,
-  "with": 31
+  "pct": 96.8,
+  "upcoming": 31,
+  "with": 30
  },
  "per_theatre": {
   "artvent": "22/22",
@@ -301,29 +306,29 @@
   "iam": "9/11",
   "kuklen": "24/24",
   "mladezhki": "33/41",
-  "natfiz": "9/10",
+  "natfiz": "7/8",
   "national": "56/56",
-  "salzaismyah": "36/36",
+  "salzaismyah": "38/38",
   "satira": "38/41",
   "sfumato": "26/27",
   "sofia-th": "15/15",
-  "tba": "30/36",
-  "th199": "23/24",
-  "toplo": "35/37",
+  "tba": "29/35",
+  "th199": "41/42",
+  "toplo": "35/36",
   "vazrazhdane": "23/23",
   "zad-kanala": "20/20"
  },
  "shows": {
   "how": {
    "TMDB poster": 2,
-   "own page: key": 173,
-   "own page: photo": 4,
+   "own page: key": 189,
+   "own page: photo": 5,
    "own page: poster": 246
   },
-  "pct": 94.7,
-  "upcoming": 449,
-  "with": 425
+  "pct": 95.1,
+  "upcoming": 465,
+  "with": 442
  },
- "shows_displayed": 443,
+ "shows_displayed": 459,
  "target": 95.0
 }

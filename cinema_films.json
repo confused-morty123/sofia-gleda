@@ -4498,7 +4498,8 @@
    "#5F2745"
   ],
   "source": "cg-ring",
-  "runtime": 167
+  "runtime": 167,
+  "year": 2024
  },
  "tazi-vecher-shte-ubivame": {
   "id": "tazi-vecher-shte-ubivame",
@@ -5791,7 +5792,8 @@
    "#332A1B",
    "#5F4527"
   ],
-  "source": "vlaikova"
+  "source": "vlaikova",
+  "runtime": 60
  },
  "shouto-na-improduce-me-kratka-forma-vav-vlaykova": {
   "id": "shouto-na-improduce-me-kratka-forma-vav-vlaykova",

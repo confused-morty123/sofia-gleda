@@ -1,9 +1,9 @@
-# Poster health, 2026-12-10
+# Poster health, 2026-12-11
 
-- Films: 147/157 (93.6 %) show their own poster.
-- Plays: 425/449 (94.7 %) show their own poster or a production photo from their own page (443 display some image).
-- Opera (Софийска опера и балет, its own count): 31/32 (96.9 %) show their own poster or a production photo.
-- Target: 95 % each. This run attached: film already has a poster 4, film key 1, film nothing 1, film poster 7, film replacement held for review 6, poster fix: film nothing 8, poster fix: show nothing 23, show kept (page has nothing now) 3, show key 6, show nothing 1, show replaced on recheck 1, show replacement held for review 24.
+- Films: 147/159 (92.5 %) show their own poster.
+- Plays: 442/465 (95.1 %) show their own poster or a production photo from their own page (459 display some image).
+- Opera (Софийска опера и балет, its own count): 30/31 (96.8 %) show their own poster or a production photo.
+- Target: 95 % each. This run attached: film already has a poster 5, poster fix: film nothing 8, poster fix: show nothing 23, poster fix: show photo 1, poster fix: show poster 2, show kept (page has nothing now) 2, show kept (recheck found only a key) 2, show key 19, show nothing 2, show poster 18, show replaced on recheck 2, show replacement held for review 5.
 
 ## Plays per theatre
 
@@ -15,24 +15,23 @@
 | iam | 9/11 | 2 |
 | kuklen | 24/24 | 0 |
 | mladezhki | 33/41 | 8 |
-| natfiz | 9/10 | 1 |
+| natfiz | 7/8 | 1 |
 | national | 56/56 | 0 |
-| salzaismyah | 36/36 | 0 |
+| salzaismyah | 38/38 | 0 |
 | satira | 38/41 | 3 |
 | sfumato | 26/27 | 1 |
 | sofia-th | 15/15 | 0 |
-| tba | 30/36 | 6 |
-| th199 | 23/24 | 1 |
-| toplo | 35/37 | 2 |
+| tba | 29/35 | 6 |
+| th199 | 41/42 | 1 |
+| toplo | 35/36 | 1 |
 | vazrazhdane | 23/23 | 0 |
 | zad-kanala | 20/20 | 0 |
 
 ## Plays without their own image
 
-### unverified: no record of the page this file came from (18)
+### unverified: no record of the page this file came from (17)
 - `az-foyerbah`: tried https://theatre.art.bg/x_5097_4_20 (mlt.bg not read (Cloudflare challenge): the same production on theatre.art.bg)
 - `bai-ganyo`: tried https://theatre.art.bg/x_5509_4_20 (mlt.bg not read (Cloudflare challenge): the same production on theatre.art.bg; https://theatre.peakview.bg/theatre/photos/BIG1576240600178985808_10159064354069: 800x304, not usable as a key image)
-- `danceperimental-your-story-moves-us-na-angliyski-ezik`: tried https://toplocentrala.bg/program/performance/danceperimental-define-your-story (no usable image on the page)
 - `dekameron-lyubov-i-smart-po-bokacho`: tried https://natfiz.bg/event/dekameron-lyubov-i-smart-po-bokacho/ (no usable image on the page)
 - `dokato-chakame-godo`: tried https://iamstudio.bg/produkt/dokato-chakame-godo/ (no usable image on the page)
 - `ekaterina-karavelova-vik-ot-istoriyata`: tried https://www.tba.art.bg/екатерина-каравелова-вик-от-историята___8076 (no usable image on the page)
@@ -66,38 +65,39 @@
 
 ## Films without their own image
 
-### no image: the generated art shows (9)
+### no image: the generated art shows (8)
 - `koleden-kontsert-na-damski-hor-ran-bosilek-i-priyateli`: tried https://vlaikovacinema.com/screening/%d0%ba%d0%be%d0%bb%d0%b5%d0%b4%d0%b5%d0%bd-%d0%ba%d0%be%d0%bd%d1%86%d0%b5%d1%80%d1%82-%d0%bd%d0%b0-%d0%b4%d0%b0%d0%bc%d1%81%d0%ba%d0%b8-%d1%85%d0%be%d1%80-%d1%80%d0%b0%d0%bd-%d0%b1%d0%be%d1%81%d0%b8/ (no usable image on the page)
 - `koleden-kontsert-na-detsata-ot-studiyata-po-piano-s-prepodav`: tried https://vlaikovacinema.com/screening/%d0%ba%d0%be%d0%bb%d0%b5%d0%b4%d0%b5%d0%bd-%d0%ba%d0%be%d0%bd%d1%86%d0%b5%d1%80%d1%82-%d0%bd%d0%b0-%d0%b4%d0%b5%d1%86%d0%b0%d1%82%d0%b0-%d0%be%d1%82-%d1%81%d1%82%d1%83%d0%b4%d0%b8%d1%8f%d1%82%d0%b0/ (no usable image on the page)
 - `koledno-detsko-tarzhestvo-v-kino-vlaykova`: tried https://vlaikovacinema.com/screening/%d0%ba%d0%be%d0%bb%d0%b5%d0%b4%d0%bd%d0%be-%d0%b4%d0%b5%d1%82%d1%81%d0%ba%d0%be-%d1%82%d1%8a%d1%80%d0%b6%d0%b5%d1%81%d1%82%d0%b2%d0%be-%d0%b2-%d0%ba%d0%b8%d0%bd%d0%be-%d0%b2%d0%bb%d0%b0%d0%b9%d0%ba/ (no usable image on the page)
 - `lavinna-bezopasnost-kak-da-se-predpazim-ot-lavina`: tried https://vlaikovacinema.com/screening/%d0%bb%d0%b0%d0%b2%d0%b8%d0%bd%d0%bd%d0%b0-%d0%b1%d0%b5%d0%b7%d0%be%d0%bf%d0%b0%d1%81%d0%bd%d0%be%d1%81%d1%82-%d0%ba%d0%b0%d0%ba-%d0%b4%d0%b0-%d1%81%d0%b5-%d0%bf%d1%80%d0%b5%d0%b4%d0%bf%d0%b0%d0%b7/ (no usable image on the page)
 - `magdalena-petrovich-solo-kontsert-za-chelo-i-lupar`: tried https://vlaikovacinema.com/screening/%d0%bc%d0%b0%d0%b3%d0%b4%d0%b0%d0%bb%d0%b5%d0%bd%d0%b0-%d0%bf%d0%b5%d1%82%d1%80%d0%be%d0%b2%d0%b8%d1%87-%d1%81%d0%be%d0%bb%d0%be-%d0%ba%d0%be%d0%bd%d1%86%d0%b5%d1%80%d1%82-%d0%b7%d0%b0-%d1%87%d0%b5/ (no usable image on the page)
-- `muzeyat-baletno-teatralen-spektakal-ot-detsa-za-detsa`: tried no own page linked (epaygo.bg is a ticket page, not the title's page)
 - `polyusi`: tried https://domnakinoto.com/polyusi-movie7436.html?a= (no usable image on the page)
 - `svetetsat-svetkavitsa`: tried https://vlaikovacinema.com/screening/%d1%81%d0%b2%d0%b5%d1%82%d0%b5%d1%86%d1%8a%d1%82-%d1%81%d0%b2%d0%b5%d1%82%d0%ba%d0%b0%d0%b2%d0%b8%d1%86%d0%b0/ (no usable image on the page)
 - `veshtite-sled-vazov`: tried https://vlaikovacinema.com/screening/%d0%b2%d0%b5%d1%89%d0%b8%d1%82%d0%b5-%d1%81%d0%bb%d0%b5%d0%b4-%d0%b2%d0%b0%d0%b7%d0%be%d0%b2/ (no usable image on the page)
 
-### unverified: an aggregator's image, and the film does not link its page (1)
+### unverified: an aggregator's image, and the film does not link its page (4)
+- `akiko-letyashtata-maymuna`: tried no own page linked (embed.urboapp.com is a ticket page, not the title's page)
 - `hroniki-za-neudobnata-istina-istinata-za-balgarskiyat-cherno`: tried no own page linked
+- `kam-nepoznatata-zemya`: tried no own page linked
+- `kina-i-yuk-lisitsite-ot-dalechniya-sever`: tried no own page linked
 
 ## Diagnostic and fix pass
 
 - Triggered by: shows, films under 95 %.
-- Coverage before -> after: shows 94.7 % -> 94.7 %; films 93.6 % -> 93.6 %.
-- Read 31 title(s), attached 0, retried 0; 43 request(s), 0 refused by robots.txt, 45.4 s.
+- Coverage before -> after: shows 94.8 % -> 95.1 %; films 92.5 % -> 92.5 %.
+- Read 34 title(s), attached 3, retried 0; 52 request(s), 0 refused by robots.txt, 94.1 s.
 - Network: ok.
 
 ### Missing titles by cause
 
 | cause | plays | films |
 |---|---|---|
-| own page has no usable image | 13 | 8 |
+| own page has no usable image | 12 | 8 |
 | own page blocked (robots.txt or a bot challenge; not bypassed) | 7 | 0 |
+| only an aggregator's image (the film does not link that page) | 0 | 4 |
 | own page's images rejected by the poster policy | 2 | 0 |
-| the linked page is not the title's (redirect, home page or another title) | 1 | 0 |
-| only a ticket page linked, not the title's page | 0 | 1 |
 | no own page linked | 1 | 0 |
-| only an aggregator's image (the film does not link that page) | 0 | 1 |
+| the linked page is not the title's (redirect, home page or another title) | 1 | 0 |
 
 - `show:100-godini-nch-p-beron-kontsert`: no own page linked (the programme links no page for this title)
 - `show:az-foyerbah`: own page blocked (robots.txt or a bot challenge; not bypassed) (mlt.bg not read (Cloudflare challenge): the same production on theatre.art.bg; that page has no usable image)
@@ -108,7 +108,6 @@
 - `show:sablechi-se-za-vecherya`: own page blocked (robots.txt or a bot challenge; not bypassed) (mlt.bg not read (Cloudflare challenge): the same production on theatre.art.bg; that page has no usable image)
 - `show:spetsialni-povodi`: own page blocked (robots.txt or a bot challenge; not bypassed) (mlt.bg not read (Cloudflare challenge): the same production on theatre.art.bg; that page has no usable image)
 - `show:da-piem-chay-ili-da-se-obesim-komediya-v-2-deystviya`: own page has no usable image (no usable image on the page)
-- `show:danceperimental-your-story-moves-us-na-angliyski-ezik`: own page has no usable image (no usable image on the page)
 - `show:dekameron-lyubov-i-smart-po-bokacho`: own page has no usable image (no usable image on the page)
 - `show:dokato-chakame-godo`: own page has no usable image (no usable image on the page)
 - `show:dokato-chakame-godo-dobrich`: own page has no usable image (no usable image on the page)
@@ -123,8 +122,10 @@
 - `show:bai-ganyo`: own page's images rejected by the poster policy (https://theatre.peakview.bg/theatre/photos/BIG1576240600178985808_10159064354069: 800x304, not usable as a key image)
 - `show:kotarakat-v-chizmi`: own page's images rejected by the poster policy (https://theatre.peakview.bg/theatre/photos/BIG13235023561kotarak.png: 310x213, not usable as a key image)
 - `show:kontsert-na-pim-pam`: the linked page is not the title's (redirect, home page or another title) (the page's headings do not name the title: not used (https://satirata.bg/program))
-- `film:muzeyat-baletno-teatralen-spektakal-ot-detsa-za-detsa`: only a ticket page linked, not the title's page (epaygo.bg is a ticket page, not the title's page)
+- `film:akiko-letyashtata-maymuna`: only an aggregator's image (the film does not link that page) (unverified: an aggregator's image, and the film does not link its page)
 - `film:hroniki-za-neudobnata-istina-istinata-za-balgarskiyat-cherno`: only an aggregator's image (the film does not link that page) (unverified: an aggregator's image, and the film does not link its page)
+- `film:kam-nepoznatata-zemya`: only an aggregator's image (the film does not link that page) (unverified: an aggregator's image, and the film does not link its page)
+- `film:kina-i-yuk-lisitsite-ot-dalechniya-sever`: only an aggregator's image (the film does not link that page) (unverified: an aggregator's image, and the film does not link its page)
 - `film:koleden-kontsert-na-damski-hor-ran-bosilek-i-priyateli`: own page has no usable image (no usable image on the page)
 - `film:koleden-kontsert-na-detsata-ot-studiyata-po-piano-s-prepodav`: own page has no usable image (no usable image on the page)
 - `film:koledno-detsko-tarzhestvo-v-kino-vlaykova`: own page has no usable image (no usable image on the page)

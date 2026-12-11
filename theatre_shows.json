@@ -8443,7 +8443,17 @@
    "duration": "3:00 Антракти 1",
    "language": "Изпълнява се на френски език, с български и английски субтитри",
    "conductor": "Жорж Димитров",
-   "director": "Пламен Карталов"
+   "director": "Пламен Карталов",
+   "prices_url": "https://www.operasofia.bg/buy-tickets/3529",
+   "prices_read": "2026-12-11",
+   "prices_eur": [
+    "50",
+    "60",
+    "40",
+    "35",
+    "30",
+    "25"
+   ]
   }
  },
  "karnavalat-na-zhivotnite": {
@@ -8688,7 +8698,13 @@
    "duration": "3:00 Антракти 1",
    "language": "Изпълнява се на италиански език, с български и английски субтитри",
    "conductor": "Диан Чобанов",
-   "director": "Пламен Карталов"
+   "director": "Пламен Карталов",
+   "prices_url": "https://www.operasofia.bg/buy-tickets/3552",
+   "prices_read": "2026-12-05",
+   "prices_eur": [
+    "25",
+    "20"
+   ]
   }
  },
  "mecho-puh": {
@@ -9721,7 +9737,7 @@
   "subtitleEn": "Musica proibita - chamber concert",
   "facts": {
    "prices_url": "https://www.operasofia.bg/buy-tickets/3725",
-   "prices_read": "2026-12-04",
+   "prices_read": "2026-12-11",
    "prices_eur": [
     "15"
    ]
@@ -9799,7 +9815,11 @@
   "source": "opera",
   "source_id": "1135",
   "subtitle": "Спектакъл за деца /ПРЕМИЕРА/",
-  "subtitleEn": "Performance for children /PREMIERE/"
+  "subtitleEn": "Performance for children /PREMIERE/",
+  "facts": {
+   "conductor": "Стефан Недялков, Жорж Димитров",
+   "director": "Юлия Кръстева"
+  }
  },
  "prichini-da-badesh-shtastliv": {
   "id": "prichini-da-badesh-shtastliv",
@@ -10107,5 +10127,131 @@
   "synBg": "",
   "synEn": "",
   "source": "toplo"
+ },
+ "destroy-me-yotam-peled-the-free-radicals": {
+  "id": "destroy-me-yotam-peled-the-free-radicals",
+  "title": "destroy me / Yotam Peled & the Free Radicals",
+  "titleEn": "",
+  "theatre": "toplo",
+  "author": "",
+  "director": "",
+  "cast": "",
+  "genres": [],
+  "g": [
+   "#1B331F",
+   "#275F3A"
+  ],
+  "duration": null,
+  "synBg": "",
+  "synEn": "",
+  "source": "toplo"
+ },
+ "embrioni": {
+  "id": "embrioni",
+  "title": "Ембриони",
+  "titleEn": "",
+  "theatre": "iam",
+  "author": "",
+  "director": "",
+  "cast": "",
+  "genres": [],
+  "g": [
+   "#1B331F",
+   "#275F3A"
+  ],
+  "duration": null,
+  "synBg": "",
+  "synEn": "",
+  "source": "iam"
+ },
+ "kakav-e-zhivotat": {
+  "id": "kakav-e-zhivotat",
+  "title": "''КАКЪВ Е ЖИВОТЪТ''",
+  "titleEn": "",
+  "theatre": "salzaismyah",
+  "author": "",
+  "director": "",
+  "cast": "",
+  "genres": [],
+  "g": [
+   "#2A331B",
+   "#4A5F27"
+  ],
+  "duration": null,
+  "synBg": "",
+  "synEn": "",
+  "source": "salzaismyah"
+ },
+ "fermata-na-zhivotnite": {
+  "id": "fermata-na-zhivotnite",
+  "title": "ФЕРМАТА НА ЖИВОТНИТЕ",
+  "titleEn": "",
+  "theatre": "th199",
+  "author": "",
+  "director": "",
+  "cast": "",
+  "genres": [],
+  "g": [
+   "#241B33",
+   "#45275F"
+  ],
+  "duration": null,
+  "synBg": "",
+  "synEn": "",
+  "source": "th199"
+ },
+ "kulata": {
+  "id": "kulata",
+  "title": "КУЛАТА",
+  "titleEn": "",
+  "theatre": "th199",
+  "author": "",
+  "director": "",
+  "cast": "",
+  "genres": [],
+  "g": [
+   "#1B331F",
+   "#275F3A"
+  ],
+  "duration": null,
+  "synBg": "",
+  "synEn": "",
+  "source": "th199"
+ },
+ "nashite-zheni": {
+  "id": "nashite-zheni",
+  "title": "НАШИТЕ ЖЕНИ",
+  "titleEn": "",
+  "theatre": "th199",
+  "author": "",
+  "director": "",
+  "cast": "",
+  "genres": [],
+  "g": [
+   "#331B24",
+   "#5F2745"
+  ],
+  "duration": null,
+  "synBg": "",
+  "synEn": "",
+  "source": "th199"
+ },
+ "vinsent-v-brikstan": {
+  "id": "vinsent-v-brikstan",
+  "title": "ВИНСЕНТ В БРИКСТЪН",
+  "titleEn": "",
+  "theatre": "th199",
+  "author": "",
+  "director": "",
+  "cast": "",
+  "genres": [],
+  "g": [
+   "#2B1B33",
+   "#50275F"
+  ],
+  "duration": null,
+  "synBg": "",
+  "synEn": "",
+  "source": "th199"
  }
 }

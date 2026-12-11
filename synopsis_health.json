@@ -1,12 +1,12 @@
 {
- "date": "2026-12-10",
+ "date": "2026-12-11",
  "threshold": 280,
  "shows": {
-  "titles": 449,
-  "thin": 93,
-  "empty": 58,
-  "thin_en": 119,
-  "linked": 84,
+  "titles": 465,
+  "thin": 94,
+  "empty": 59,
+  "thin_en": 120,
+  "linked": 81,
   "by_theatre": {
    "artvent": {
     "titles": 22,
@@ -34,10 +34,10 @@
    },
    "iam": {
     "titles": 11,
-    "thin": 3,
-    "empty": 2,
-    "thin_en": 3,
-    "linked": 3,
+    "thin": 2,
+    "empty": 1,
+    "thin_en": 2,
+    "linked": 2,
     "name": "I AM Studio"
    },
    "kuklen": {
@@ -57,11 +57,11 @@
     "name": "Младежки театър „Николай Бинев“"
    },
    "natfiz": {
-    "titles": 10,
-    "thin": 5,
-    "empty": 4,
-    "thin_en": 5,
-    "linked": 5,
+    "titles": 8,
+    "thin": 3,
+    "empty": 3,
+    "thin_en": 3,
+    "linked": 3,
     "name": "Учебен театър на НАТФИЗ „Кръстьо Сарафов“"
    },
    "national": {
@@ -73,7 +73,7 @@
     "name": "Народен театър „Иван Вазов“"
    },
    "salzaismyah": {
-    "titles": 36,
+    "titles": 38,
     "thin": 11,
     "empty": 7,
     "thin_en": 9,
@@ -105,7 +105,7 @@
     "name": "Театър „София“"
    },
    "tba": {
-    "titles": 36,
+    "titles": 35,
     "thin": 5,
     "empty": 5,
     "thin_en": 9,
@@ -113,15 +113,15 @@
     "name": "Театър „Българска армия“"
    },
    "th199": {
-    "titles": 24,
-    "thin": 6,
-    "empty": 3,
-    "thin_en": 11,
+    "titles": 42,
+    "thin": 10,
+    "empty": 6,
+    "thin_en": 15,
     "linked": 3,
     "name": "Театър 199 „Валентин Стойчев“"
    },
    "toplo": {
-    "titles": 37,
+    "titles": 36,
     "thin": 3,
     "empty": 0,
     "thin_en": 3,
@@ -147,30 +147,30 @@
   }
  },
  "opera": {
-  "titles": 32,
+  "titles": 31,
   "thin": 15,
   "empty": 12,
   "thin_en": 15,
   "linked": 15
  },
  "films": {
-  "titles": 157,
-  "thin": 79,
+  "titles": 159,
+  "thin": 82,
   "empty": 45,
-  "thin_en": 96
+  "thin_en": 97
  },
  "routes": {
   "overrides": 0,
-  "theatre_art_fills": 93,
-  "own_page_fills": 308,
-  "link_to_theatre": 84,
+  "theatre_art_fills": 104,
+  "own_page_fills": 311,
+  "link_to_theatre": 81,
   "own_page_misses": {
    "cast / credits / practical lines only": 30,
-   "the text is about another listed production": 8,
    "biography / interview / reviews, no description before it": 7,
    "no description paragraph": 7,
-   "description under 120 characters": 4,
+   "the text is about another listed production": 7,
    "no description block on the page": 4,
+   "description under 120 characters": 3,
    "reviews / interview only": 3,
    "the page's headings do not name the play": 2
   }
