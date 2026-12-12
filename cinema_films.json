@@ -4259,7 +4259,8 @@
    "#50275F"
   ],
   "source": "dom-kino",
-  "runtime": 155
+  "runtime": 155,
+  "year": 2021
  },
  "umiray-trudno": {
   "id": "umiray-trudno",
@@ -6067,5 +6068,33 @@
    "#5F4527"
   ],
   "source": "odeon"
+ },
+ "sinyo-kadife": {
+  "id": "sinyo-kadife",
+  "bg": "Синьо кадифе",
+  "en": "",
+  "genres": [
+   "Трилър"
+  ],
+  "g": [
+   "#331B24",
+   "#5F2745"
+  ],
+  "source": "dom-kino",
+  "runtime": 120
+ },
+ "vecher-na-maroko-sobstveni-zakoni": {
+  "id": "vecher-na-maroko-sobstveni-zakoni",
+  "bg": "ВЕЧЕР НА МАРОКО: Собствени закони",
+  "en": "",
+  "genres": [
+   "Драма"
+  ],
+  "g": [
+   "#331B1B",
+   "#5F2727"
+  ],
+  "source": "dom-kino",
+  "runtime": 109
  }
 }

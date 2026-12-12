@@ -10253,5 +10253,59 @@
   "synBg": "",
   "synEn": "",
   "source": "th199"
+ },
+ "albena": {
+  "id": "albena",
+  "title": "АЛБЕНА",
+  "titleEn": "",
+  "theatre": "national",
+  "author": "",
+  "director": "",
+  "cast": "",
+  "genres": [],
+  "g": [
+   "#241B33",
+   "#45275F"
+  ],
+  "duration": null,
+  "synBg": "",
+  "synEn": "",
+  "source": "national"
+ },
+ "between-dancing-and-fighting-workshop-with-yotam-peled": {
+  "id": "between-dancing-and-fighting-workshop-with-yotam-peled",
+  "title": "Between dancing and fighting workshop with Yotam Peled",
+  "titleEn": "",
+  "theatre": "toplo",
+  "author": "",
+  "director": "",
+  "cast": "",
+  "genres": [],
+  "g": [
+   "#2B1B33",
+   "#50275F"
+  ],
+  "duration": null,
+  "synBg": "",
+  "synEn": "",
+  "source": "toplo"
+ },
+ "ayvar-ili-lyutenitsa-otmeneno": {
+  "id": "ayvar-ili-lyutenitsa-otmeneno",
+  "title": "Айвар или лютеница -ОТМЕНЕНО",
+  "titleEn": "",
+  "theatre": "toplo",
+  "author": "",
+  "director": "",
+  "cast": "",
+  "genres": [],
+  "g": [
+   "#331B1B",
+   "#5F2727"
+  ],
+  "duration": null,
+  "synBg": "",
+  "synEn": "",
+  "source": "toplo"
  }
 }

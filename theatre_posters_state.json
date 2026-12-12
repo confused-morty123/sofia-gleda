@@ -1,15 +1,15 @@
 {
  "100-godini-nch-p-beron-kontsert": {
   "first_missing": "2026-12-02",
-  "last_try": "2026-12-11",
+  "last_try": "2026-12-12",
   "link": null,
-  "tries": 11
+  "tries": 12
  },
  "da-piem-chay-ili-da-se-obesim-komediya-v-2-deystviya": {
   "first_missing": "2026-12-03",
-  "last_try": "2026-12-11",
+  "last_try": "2026-12-12",
   "link": "https://satirata.bg/show/da-piem-chai-ili-da-se-obesim",
-  "tries": 10
+  "tries": 11
  },
  "dokato-chakame-godo-dobrich": {
   "first_missing": "2026-11-13",
@@ -19,9 +19,9 @@
  },
  "dokato-smartta": {
   "first_missing": "2026-11-14",
-  "last_try": "2026-12-05",
+  "last_try": "2026-12-12",
   "link": "https://satirata.bg/show/dokato-smurtta",
-  "tries": 23
+  "tries": 24
  },
  "kontsert-na-pim-pam": {
   "first_missing": "2026-11-13",
@@ -31,8 +31,8 @@
  },
  "punctum-atelie-spektakal": {
   "first_missing": "2026-11-28",
-  "last_try": "2026-12-11",
+  "last_try": "2026-12-12",
   "link": "http://sfumato.info/punctum-ателие-спектакъл-премиера___8110",
-  "tries": 15
+  "tries": 16
  }
 }

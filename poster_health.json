@@ -1,34 +1,34 @@
 {
  "before": {
-  "films": 92.5,
-  "shows": 93.1
+  "films": 92.2,
+  "shows": 94.6
  },
  "below_target": [
   "films"
  ],
- "date": "2026-12-11",
+ "date": "2026-12-12",
  "errors": [],
  "films": {
   "how": {
    "TMDB poster": 105,
    "own page: key": 2,
-   "own page: poster": 29,
+   "own page: poster": 23,
    "the film's programme page": 11
   },
-  "pct": 92.5,
-  "upcoming": 159,
-  "with": 147
+  "pct": 92.2,
+  "upcoming": 153,
+  "with": 141
  },
  "fix": {
   "after": {
-   "films": 92.5,
-   "shows": 95.1
+   "films": 92.2,
+   "shows": 95.0
   },
-  "attached": 3,
-  "attempted": 34,
+  "attached": 0,
+  "attempted": 29,
   "before": {
-   "films": 92.5,
-   "shows": 94.8
+   "films": 92.2,
+   "shows": 95.0
   },
   "broken_parsers": [],
   "causes": {
@@ -39,8 +39,8 @@
    "shows": {
     "no own page linked": 1,
     "own page blocked (robots.txt or a bot challenge; not bypassed)": 7,
-    "own page has no usable image": 12,
-    "own page's images rejected by the poster policy": 2,
+    "own page has no usable image": 13,
+    "own page's images rejected by the poster policy": 1,
     "the linked page is not the title's (redirect, home page or another title)": 1
    }
   },
@@ -52,34 +52,31 @@
    "shows": {
     "no own page linked": 1,
     "own page blocked (robots.txt or a bot challenge; not bypassed)": 7,
-    "own page has no usable image": 12,
-    "own page or its image could not be fetched": 1,
-    "own page's images rejected by the poster policy": 2,
+    "own page has no usable image": 13,
+    "own page's images rejected by the poster policy": 1,
     "the linked page is not the title's (redirect, home page or another title)": 1
    }
   },
   "counts": {
    "films": {
-    "after": "147/159",
-    "before": "147/159"
+    "after": "141/153",
+    "before": "141/153"
    },
    "shows": {
-    "after": "442/465",
-    "before": "441/465"
+    "after": "438/461",
+    "before": "438/461"
    }
   },
-  "date": "2026-12-11",
+  "date": "2026-12-12",
   "errors": [],
   "network": "ok",
   "refused": 0,
-  "requests": 52,
+  "requests": 37,
   "retried": [],
-  "seconds": 94.1,
+  "seconds": 34.7,
   "summary": {
-   "film nothing": 8,
-   "show nothing": 23,
-   "show photo": 1,
-   "show poster": 2
+   "film nothing": 7,
+   "show nothing": 22
   },
   "titles": {
    "films": {
@@ -123,7 +120,7 @@
      "own page has no usable image",
      "no usable image on the page"
     ],
-    "svetetsat-svetkavitsa": [
+    "vecher-na-maroko-sobstveni-zakoni": [
      "own page has no usable image",
      "no usable image on the page"
     ],
@@ -136,6 +133,10 @@
     "100-godini-nch-p-beron-kontsert": [
      "no own page linked",
      "the programme links no page for this title"
+    ],
+    "ayvar-ili-lyutenitsa-otmeneno": [
+     "own page has no usable image",
+     "no usable image on the page"
     ],
     "az-foyerbah": [
      "own page blocked (robots.txt or a bot challenge; not bypassed)",
@@ -176,10 +177,6 @@
     "kontsert-na-pim-pam": [
      "the linked page is not the title's (redirect, home page or another title)",
      "the page's headings do not name the title: not used (https://satirata.bg/program)"
-    ],
-    "kotarakat-v-chizmi": [
-     "own page's images rejected by the poster policy",
-     "https://theatre.peakview.bg/theatre/photos/BIG13235023561kotarak.png: 310x213, not usable as a key image"
     ],
     "lyubovartezh-otmeneno-za-26-yanuari-2027": [
      "own page has no usable image",
@@ -229,23 +226,20 @@
   },
   "trigger": 95.0,
   "triggered_by": [
-   "shows",
    "films"
   ]
  },
  "fixed_this_run": {
-  "film already has a poster": 5,
-  "poster fix: film nothing": 8,
-  "poster fix: show nothing": 23,
-  "poster fix: show photo": 1,
-  "poster fix: show poster": 2,
-  "show kept (page has nothing now)": 2,
-  "show kept (recheck found only a key)": 2,
-  "show key": 19,
-  "show nothing": 2,
-  "show poster": 18,
-  "show replaced on recheck": 2,
-  "show replacement held for review": 5
+  "film already has a poster": 7,
+  "film nothing": 1,
+  "film replacement held for review": 2,
+  "poster fix: film nothing": 7,
+  "poster fix: show nothing": 22,
+  "show kept (page has nothing now)": 3,
+  "show key": 9,
+  "show nothing": 1,
+  "show poster": 10,
+  "show replacement held for review": 15
  },
  "missing": {
   "films": {
@@ -259,7 +253,7 @@
    "lavinna-bezopasnost-kak-da-se-predpazim-ot-lavina": "no image: the generated art shows",
    "magdalena-petrovich-solo-kontsert-za-chelo-i-lupar": "no image: the generated art shows",
    "polyusi": "no image: the generated art shows",
-   "svetetsat-svetkavitsa": "no image: the generated art shows",
+   "vecher-na-maroko-sobstveni-zakoni": "no image: the generated art shows",
    "veshtite-sled-vazov": "no image: the generated art shows"
   },
   "opera": {
@@ -267,6 +261,7 @@
   },
   "shows": {
    "100-godini-nch-p-beron-kontsert": "no image: the generated art shows",
+   "ayvar-ili-lyutenitsa-otmeneno": "unverified: no record of the page this file came from",
    "az-foyerbah": "unverified: no record of the page this file came from",
    "bai-ganyo": "unverified: no record of the page this file came from",
    "da-piem-chay-ili-da-se-obesim-komediya-v-2-deystviya": "no image: the generated art shows",
@@ -277,7 +272,6 @@
    "ekaterina-karavelova-vik-ot-istoriyata": "unverified: no record of the page this file came from",
    "gnyav-po-stivan-king": "unverified: no record of the page this file came from",
    "kontsert-na-pim-pam": "no image: the generated art shows",
-   "kotarakat-v-chizmi": "unverified: no record of the page this file came from",
    "lyubovartezh-otmeneno-za-26-yanuari-2027": "unverified: no record of the page this file came from",
    "malkata-rusalka": "unverified: no record of the page this file came from",
    "maystora-i-margarita": "unverified: no record of the page this file came from",
@@ -293,11 +287,11 @@
  },
  "opera": {
   "how": {
-   "own page: key": 30
+   "own page: key": 29
   },
-  "pct": 96.8,
-  "upcoming": 31,
-  "with": 30
+  "pct": 96.7,
+  "upcoming": 30,
+  "with": 29
  },
  "per_theatre": {
   "artvent": "22/22",
@@ -306,29 +300,29 @@
   "iam": "9/11",
   "kuklen": "24/24",
   "mladezhki": "33/41",
-  "natfiz": "7/8",
+  "natfiz": "6/7",
   "national": "56/56",
-  "salzaismyah": "38/38",
-  "satira": "38/41",
+  "salzaismyah": "39/39",
+  "satira": "37/40",
   "sfumato": "26/27",
   "sofia-th": "15/15",
   "tba": "29/35",
-  "th199": "41/42",
-  "toplo": "35/36",
+  "th199": "41/41",
+  "toplo": "32/34",
   "vazrazhdane": "23/23",
   "zad-kanala": "20/20"
  },
  "shows": {
   "how": {
    "TMDB poster": 2,
-   "own page: key": 189,
+   "own page: key": 186,
    "own page: photo": 5,
-   "own page: poster": 246
+   "own page: poster": 245
   },
-  "pct": 95.1,
-  "upcoming": 465,
-  "with": 442
+  "pct": 95.0,
+  "upcoming": 461,
+  "with": 438
  },
- "shows_displayed": 459,
+ "shows_displayed": 455,
  "target": 95.0
 }

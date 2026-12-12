@@ -1,12 +1,12 @@
 {
- "date": "2026-12-11",
+ "date": "2026-12-12",
  "threshold": 280,
  "shows": {
-  "titles": 465,
+  "titles": 461,
   "thin": 94,
-  "empty": 59,
+  "empty": 60,
   "thin_en": 120,
-  "linked": 81,
+  "linked": 83,
   "by_theatre": {
    "artvent": {
     "titles": 22,
@@ -57,7 +57,7 @@
     "name": "Младежки театър „Николай Бинев“"
    },
    "natfiz": {
-    "titles": 8,
+    "titles": 7,
     "thin": 3,
     "empty": 3,
     "thin_en": 3,
@@ -66,22 +66,22 @@
    },
    "national": {
     "titles": 56,
-    "thin": 9,
+    "thin": 8,
     "empty": 2,
-    "thin_en": 17,
-    "linked": 9,
+    "thin_en": 16,
+    "linked": 8,
     "name": "Народен театър „Иван Вазов“"
    },
    "salzaismyah": {
-    "titles": 38,
-    "thin": 11,
-    "empty": 7,
-    "thin_en": 9,
-    "linked": 11,
+    "titles": 39,
+    "thin": 13,
+    "empty": 9,
+    "thin_en": 11,
+    "linked": 13,
     "name": "Театър „Сълза и смях“"
    },
    "satira": {
-    "titles": 41,
+    "titles": 40,
     "thin": 16,
     "empty": 16,
     "thin_en": 16,
@@ -113,15 +113,15 @@
     "name": "Театър „Българска армия“"
    },
    "th199": {
-    "titles": 42,
-    "thin": 10,
-    "empty": 6,
-    "thin_en": 15,
-    "linked": 3,
+    "titles": 41,
+    "thin": 9,
+    "empty": 5,
+    "thin_en": 14,
+    "linked": 4,
     "name": "Театър 199 „Валентин Стойчев“"
    },
    "toplo": {
-    "titles": 36,
+    "titles": 34,
     "thin": 3,
     "empty": 0,
     "thin_en": 3,
@@ -147,27 +147,27 @@
   }
  },
  "opera": {
-  "titles": 31,
+  "titles": 30,
   "thin": 15,
   "empty": 12,
   "thin_en": 15,
   "linked": 15
  },
  "films": {
-  "titles": 159,
-  "thin": 82,
-  "empty": 45,
-  "thin_en": 97
+  "titles": 153,
+  "thin": 78,
+  "empty": 40,
+  "thin_en": 92
  },
  "routes": {
   "overrides": 0,
   "theatre_art_fills": 104,
-  "own_page_fills": 311,
-  "link_to_theatre": 81,
+  "own_page_fills": 306,
+  "link_to_theatre": 83,
   "own_page_misses": {
-   "cast / credits / practical lines only": 30,
+   "cast / credits / practical lines only": 31,
+   "no description paragraph": 8,
    "biography / interview / reviews, no description before it": 7,
-   "no description paragraph": 7,
    "the text is about another listed production": 7,
    "no description block on the page": 4,
    "description under 120 characters": 3,
