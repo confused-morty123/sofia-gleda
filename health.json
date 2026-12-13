@@ -22,26 +22,26 @@
  {
   "level": "warning",
   "venue": "atelie313",
-  "message": "no official programme: all 20 performances are preliminary, from theatre.art.bg"
+  "message": "no official programme: all 19 performances are preliminary, from theatre.art.bg"
  },
  {
   "level": "warn",
   "venue": "omdb",
-  "message": "OMDb: 265/351 films with an IMDb rating (86 have none, mostly new films without votes yet); 339 call(s), 24 cached, 2 OMDb error(s) with nothing cached"
+  "message": "OMDb: 265/351 films with an IMDb rating (86 have none, mostly new films without votes yet); 171 call(s), 192 cached, 2 OMDb error(s) with nothing cached"
  },
  {
   "level": "warning",
   "venue": "theatre-posters",
-  "message": "theatre posters: 485/491 upcoming shows have a poster; missing for more than 7 days: 100-godini-nch-p-beron-kontsert (10 days), da-piem-chay-ili-da-se-obesim-komediya-v-2-deystviya (9 days), dokato-chakame-godo-dobrich (29 days), dokato-smartta (28 days), kontsert-na-pim-pam (29 days), punctum-atelie-spektakal (14 days)"
+  "message": "theatre posters: 476/482 upcoming shows have a poster; missing for more than 7 days: 100-godini-nch-p-beron-kontsert (11 days), da-piem-chay-ili-da-se-obesim-komediya-v-2-deystviya (10 days), dokato-chakame-godo-dobrich (30 days), dokato-smartta (29 days), kontsert-na-pim-pam (30 days), punctum-atelie-spektakal (15 days)"
  },
  {
   "level": "warning",
   "venue": "poster-fix",
-  "message": "poster diagnostic and fix pass (own-image coverage under 95 %): plays 95.0 % -> 95.0 %, films 92.2 % -> 92.2 %; attached 0; causes: own page has no usable image 21, own page blocked (robots.txt or a bot challenge; not bypassed) 7, only an aggregator's image (the film does not link that page) 4, no own page linked 1 (poster_health.md)"
+  "message": "poster diagnostic and fix pass (own-image coverage under 95 %): plays 94.9 % -> 95.2 %, films 92.4 % -> 92.4 %; attached 1; causes: own page has no usable image 19, own page blocked (robots.txt or a bot challenge; not bypassed) 7, only an aggregator's image (the film does not link that page) 3, no own page linked 1 (poster_health.md)"
  },
  {
   "level": "warning",
   "venue": "publish-gate",
-  "message": "5c2 poster coverage (films, own image): 141/153 (92.2 %); missing: akiko-letyashtata-maymuna, hroniki-za-neudobnata-istina-istinata-za-balgarskiyat-cherno, kam-nepoznatata-zemya, kina-i-yuk-lisitsite-ot-dalechniya-sever, koleden-kontsert-na-damski-hor-ran-bosilek-i-priyateli, koleden-kontsert-na-detsata-ot-studiyata-po-piano-s-prepodav, koledno-detsko-tarzhestvo-v-kino-vlaykova, lavinna-bezopasnost-kak-da-se-predpazim-ot-lavina, magdalena-petrovich-solo-kontsert-za-chelo-i-lupar, polyusi, vecher-na-maroko-sobstveni-zakoni, veshtite-sled-vazov — below 95 %: a poster source has probably stopped working (poster_health.md lists every title and its cause)"
+  "message": "5c2 poster coverage (films, own image): 134/145 (92.4 %); missing: akiko-letyashtata-maymuna, hroniki-za-neudobnata-istina-istinata-za-balgarskiyat-cherno, kam-nepoznatata-zemya, koleden-kontsert-na-damski-hor-ran-bosilek-i-priyateli, koleden-kontsert-na-detsata-ot-studiyata-po-piano-s-prepodav, koledno-detsko-tarzhestvo-v-kino-vlaykova, lavinna-bezopasnost-kak-da-se-predpazim-ot-lavina, polyusi, ulitsa-targovska-3-sabitie-beseda-ot-poreditsata-sofiya-razk, vecher-na-maroko-sobstveni-zakoni, veshtite-sled-vazov — below 95 %: a poster source has probably stopped working (poster_health.md lists every title and its cause)"
  }
 ]

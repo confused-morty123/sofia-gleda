@@ -4,8 +4,8 @@
   "from": "2026-12-07",
   "to": "2026-12-13",
   "cinema": "koledni-agenti",
-  "theatre": "magichna-nosht-predi-koleda",
-  "opera": "koleden-kontsert-nuti"
+  "theatre": "podaraci-za-dyado-koleda",
+  "opera": "groznoto-patentse"
  },
  "weeks": [
   {
@@ -54,12 +54,12 @@
      "seasonal:christmas"
     ],
     "opera": [
-     "seasonal:christmas"
+     "most screenings"
     ]
    },
    "cinema": "koledni-agenti",
-   "theatre": "magichna-nosht-predi-koleda",
-   "opera": "koleden-kontsert-nuti"
+   "theatre": "podaraci-za-dyado-koleda",
+   "opera": "groznoto-patentse"
   }
  ]
 }

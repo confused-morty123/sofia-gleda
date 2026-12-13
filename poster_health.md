@@ -1,9 +1,9 @@
-# Poster health, 2026-12-12
+# Poster health, 2026-12-13
 
-- Films: 141/153 (92.2 %) show their own poster.
-- Plays: 438/461 (95.0 %) show their own poster or a production photo from their own page (455 display some image).
-- Opera (Софийска опера и балет, its own count): 29/30 (96.7 %) show their own poster or a production photo.
-- Target: 95 % each. This run attached: film already has a poster 7, film nothing 1, film replacement held for review 2, poster fix: film nothing 7, poster fix: show nothing 22, show kept (page has nothing now) 3, show key 9, show nothing 1, show poster 10, show replacement held for review 15.
+- Films: 134/145 (92.4 %) show their own poster.
+- Plays: 433/455 (95.2 %) show their own poster or a production photo from their own page (450 display some image).
+- Opera (Софийска опера и балет, its own count): 26/27 (96.3 %) show their own poster or a production photo.
+- Target: 95 % each. This run attached: film already has a poster 6, film nothing 1, film poster 6, poster fix: film nothing 7, poster fix: show nothing 22, poster fix: show poster 1, show key 12, show poster 12, show replaced on recheck 2, show replacement held for review 7.
 
 ## Plays per theatre
 
@@ -15,15 +15,15 @@
 | iam | 9/11 | 2 |
 | kuklen | 24/24 | 0 |
 | mladezhki | 33/41 | 8 |
-| natfiz | 6/7 | 1 |
-| national | 56/56 | 0 |
-| salzaismyah | 39/39 | 0 |
-| satira | 37/40 | 3 |
+| natfiz | 5/6 | 1 |
+| national | 55/55 | 0 |
+| salzaismyah | 38/38 | 0 |
+| satira | 37/39 | 2 |
 | sfumato | 26/27 | 1 |
 | sofia-th | 15/15 | 0 |
 | tba | 29/35 | 6 |
-| th199 | 41/41 | 0 |
-| toplo | 32/34 | 2 |
+| th199 | 40/40 | 0 |
+| toplo | 31/33 | 2 |
 | vazrazhdane | 23/23 | 0 |
 | zad-kanala | 20/20 | 0 |
 
@@ -48,11 +48,10 @@
 - `spetsialni-povodi`: tried https://theatre.art.bg/x_4673_4_20 (mlt.bg not read (Cloudflare challenge): the same production on theatre.art.bg)
 - `v-polite-na-vitosha`: tried https://www.tba.art.bg/в-полите-на-витоша-гостува-дкт-хасково___8114 (no usable image on the page)
 
-### no image: the generated art shows (6)
+### no image: the generated art shows (5)
 - `100-godini-nch-p-beron-kontsert`: tried no own page linked (no own page linked)
 - `da-piem-chay-ili-da-se-obesim-komediya-v-2-deystviya`: tried https://satirata.bg/show/da-piem-chai-ili-da-se-obesim (no usable image on the page)
 - `dokato-chakame-godo-dobrich`: tried https://iamstudio.bg/produkt/dokato-chakame-godo-dobrich/ (no usable image on the page)
-- `dokato-smartta`: tried https://satirata.bg/show/dokato-smurtta (no usable image on the page)
 - `kontsert-na-pim-pam`: tried https://satirata.bg/program (the page's headings do not name the title: not used (https://satirata.bg/program))
 - `punctum-atelie-spektakal`: tried http://sfumato.info/punctum-ателие-спектакъл-премиера___8110 (no usable image on the page)
 
@@ -70,33 +69,33 @@
 - `koleden-kontsert-na-detsata-ot-studiyata-po-piano-s-prepodav`: tried https://vlaikovacinema.com/screening/%d0%ba%d0%be%d0%bb%d0%b5%d0%b4%d0%b5%d0%bd-%d0%ba%d0%be%d0%bd%d1%86%d0%b5%d1%80%d1%82-%d0%bd%d0%b0-%d0%b4%d0%b5%d1%86%d0%b0%d1%82%d0%b0-%d0%be%d1%82-%d1%81%d1%82%d1%83%d0%b4%d0%b8%d1%8f%d1%82%d0%b0/ (no usable image on the page)
 - `koledno-detsko-tarzhestvo-v-kino-vlaykova`: tried https://vlaikovacinema.com/screening/%d0%ba%d0%be%d0%bb%d0%b5%d0%b4%d0%bd%d0%be-%d0%b4%d0%b5%d1%82%d1%81%d0%ba%d0%be-%d1%82%d1%8a%d1%80%d0%b6%d0%b5%d1%81%d1%82%d0%b2%d0%be-%d0%b2-%d0%ba%d0%b8%d0%bd%d0%be-%d0%b2%d0%bb%d0%b0%d0%b9%d0%ba/ (no usable image on the page)
 - `lavinna-bezopasnost-kak-da-se-predpazim-ot-lavina`: tried https://vlaikovacinema.com/screening/%d0%bb%d0%b0%d0%b2%d0%b8%d0%bd%d0%bd%d0%b0-%d0%b1%d0%b5%d0%b7%d0%be%d0%bf%d0%b0%d1%81%d0%bd%d0%be%d1%81%d1%82-%d0%ba%d0%b0%d0%ba-%d0%b4%d0%b0-%d1%81%d0%b5-%d0%bf%d1%80%d0%b5%d0%b4%d0%bf%d0%b0%d0%b7/ (no usable image on the page)
-- `magdalena-petrovich-solo-kontsert-za-chelo-i-lupar`: tried https://vlaikovacinema.com/screening/%d0%bc%d0%b0%d0%b3%d0%b4%d0%b0%d0%bb%d0%b5%d0%bd%d0%b0-%d0%bf%d0%b5%d1%82%d1%80%d0%be%d0%b2%d0%b8%d1%87-%d1%81%d0%be%d0%bb%d0%be-%d0%ba%d0%be%d0%bd%d1%86%d0%b5%d1%80%d1%82-%d0%b7%d0%b0-%d1%87%d0%b5/ (no usable image on the page)
 - `polyusi`: tried https://domnakinoto.com/polyusi-movie7436.html?a= (no usable image on the page)
+- `ulitsa-targovska-3-sabitie-beseda-ot-poreditsata-sofiya-razk`: tried no own page linked (embed.urboapp.com is a ticket page, not the title's page)
 - `vecher-na-maroko-sobstveni-zakoni`: tried https://domnakinoto.com/vecher-na-maroko-sobstveni-zakoni-movie7655.html?a= (no usable image on the page)
 - `veshtite-sled-vazov`: tried https://vlaikovacinema.com/screening/%d0%b2%d0%b5%d1%89%d0%b8%d1%82%d0%b5-%d1%81%d0%bb%d0%b5%d0%b4-%d0%b2%d0%b0%d0%b7%d0%be%d0%b2/ (no usable image on the page)
 
-### unverified: an aggregator's image, and the film does not link its page (4)
+### unverified: an aggregator's image, and the film does not link its page (3)
 - `akiko-letyashtata-maymuna`: tried no own page linked (embed.urboapp.com is a ticket page, not the title's page)
 - `hroniki-za-neudobnata-istina-istinata-za-balgarskiyat-cherno`: tried no own page linked
 - `kam-nepoznatata-zemya`: tried no own page linked
-- `kina-i-yuk-lisitsite-ot-dalechniya-sever`: tried no own page linked
 
 ## Diagnostic and fix pass
 
-- Triggered by: films under 95 %.
-- Coverage before -> after: shows 95.0 % -> 95.0 %; films 92.2 % -> 92.2 %.
-- Read 29 title(s), attached 0, retried 0; 37 request(s), 0 refused by robots.txt, 34.7 s.
+- Triggered by: shows, films under 95 %.
+- Coverage before -> after: shows 94.9 % -> 95.2 %; films 92.4 % -> 92.4 %.
+- Read 30 title(s), attached 1, retried 0; 44 request(s), 0 refused by robots.txt, 45.1 s.
 - Network: ok.
 
 ### Missing titles by cause
 
 | cause | plays | films |
 |---|---|---|
-| own page has no usable image | 13 | 8 |
+| own page has no usable image | 12 | 7 |
 | own page blocked (robots.txt or a bot challenge; not bypassed) | 7 | 0 |
-| only an aggregator's image (the film does not link that page) | 0 | 4 |
-| the linked page is not the title's (redirect, home page or another title) | 1 | 0 |
+| only an aggregator's image (the film does not link that page) | 0 | 3 |
+| only a ticket page linked, not the title's page | 0 | 1 |
 | own page's images rejected by the poster policy | 1 | 0 |
+| the linked page is not the title's (redirect, home page or another title) | 1 | 0 |
 | no own page linked | 1 | 0 |
 
 - `show:100-godini-nch-p-beron-kontsert`: no own page linked (the programme links no page for this title)
@@ -112,7 +111,6 @@
 - `show:dekameron-lyubov-i-smart-po-bokacho`: own page has no usable image (no usable image on the page)
 - `show:dokato-chakame-godo`: own page has no usable image (no usable image on the page)
 - `show:dokato-chakame-godo-dobrich`: own page has no usable image (no usable image on the page)
-- `show:dokato-smartta`: own page has no usable image (no usable image on the page)
 - `show:ekaterina-karavelova-vik-ot-istoriyata`: own page has no usable image (no usable image on the page)
 - `show:gnyav-po-stivan-king`: own page has no usable image (no usable image on the page)
 - `show:lyubovartezh-otmeneno-za-26-yanuari-2027`: own page has no usable image (no usable image on the page)
@@ -122,15 +120,14 @@
 - `show:v-polite-na-vitosha`: own page has no usable image (no usable image on the page)
 - `show:bai-ganyo`: own page's images rejected by the poster policy (https://theatre.peakview.bg/theatre/photos/BIG1576240600178985808_10159064354069: 800x304, not usable as a key image)
 - `show:kontsert-na-pim-pam`: the linked page is not the title's (redirect, home page or another title) (the page's headings do not name the title: not used (https://satirata.bg/program))
+- `film:ulitsa-targovska-3-sabitie-beseda-ot-poreditsata-sofiya-razk`: only a ticket page linked, not the title's page (embed.urboapp.com is a ticket page, not the title's page)
 - `film:akiko-letyashtata-maymuna`: only an aggregator's image (the film does not link that page) (unverified: an aggregator's image, and the film does not link its page)
 - `film:hroniki-za-neudobnata-istina-istinata-za-balgarskiyat-cherno`: only an aggregator's image (the film does not link that page) (unverified: an aggregator's image, and the film does not link its page)
 - `film:kam-nepoznatata-zemya`: only an aggregator's image (the film does not link that page) (unverified: an aggregator's image, and the film does not link its page)
-- `film:kina-i-yuk-lisitsite-ot-dalechniya-sever`: only an aggregator's image (the film does not link that page) (unverified: an aggregator's image, and the film does not link its page)
 - `film:koleden-kontsert-na-damski-hor-ran-bosilek-i-priyateli`: own page has no usable image (no usable image on the page)
 - `film:koleden-kontsert-na-detsata-ot-studiyata-po-piano-s-prepodav`: own page has no usable image (no usable image on the page)
 - `film:koledno-detsko-tarzhestvo-v-kino-vlaykova`: own page has no usable image (no usable image on the page)
 - `film:lavinna-bezopasnost-kak-da-se-predpazim-ot-lavina`: own page has no usable image (no usable image on the page)
-- `film:magdalena-petrovich-solo-kontsert-za-chelo-i-lupar`: own page has no usable image (no usable image on the page)
 - `film:polyusi`: own page has no usable image (no usable image on the page)
 - `film:vecher-na-maroko-sobstveni-zakoni`: own page has no usable image (no usable image on the page)
 - `film:veshtite-sled-vazov`: own page has no usable image (no usable image on the page)

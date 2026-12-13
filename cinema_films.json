@@ -4610,7 +4610,8 @@
    "#4A5F27"
   ],
   "source": "vlaikova",
-  "runtime": 85
+  "runtime": 85,
+  "year": 2026
  },
  "pastir": {
   "id": "pastir",
@@ -6096,5 +6097,16 @@
   ],
   "source": "dom-kino",
   "runtime": 109
+ },
+ "ulitsa-targovska-3-sabitie-beseda-ot-poreditsata-sofiya-razk": {
+  "id": "ulitsa-targovska-3-sabitie-beseda-ot-poreditsata-sofiya-razk",
+  "bg": "„УЛИЦА ”ТЪРГОВСКА” – 3 събитие-беседа от поредицата „СОФИЯ РАЗКАЗВА – ХОРА И УЛИЦИ, ЧИТАЛИЩЕ И КИНО“",
+  "en": "",
+  "genres": [],
+  "g": [
+   "#1B3330",
+   "#275F57"
+  ],
+  "source": "vlaikova"
  }
 }
