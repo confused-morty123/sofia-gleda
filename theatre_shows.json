@@ -8944,13 +8944,10 @@
    "language": "Изпълнява се на италиански, с български и английски субтитри",
    "conductor": "Федерико Тибоне",
    "prices_url": "https://www.operasofia.bg/buy-tickets/3622",
-   "prices_read": "2026-12-07",
+   "prices_read": "2026-12-14",
    "prices_eur": [
-    "40",
-    "50",
-    "30",
-    "25",
-    "20"
+    "20",
+    "25"
    ]
   }
  },
@@ -9035,14 +9032,13 @@
    "conductor": "Велизар Генчев",
    "director": "Пламен Карталов",
    "prices_url": "https://www.operasofia.bg/buy-tickets/3625",
-   "prices_read": "2026-12-07",
+   "prices_read": "2026-12-14",
    "prices_eur": [
     "50",
     "35",
-    "40",
     "30",
-    "60",
     "25",
+    "40",
     "20"
    ]
   }
@@ -10307,5 +10303,23 @@
   "synBg": "",
   "synEn": "",
   "source": "toplo"
+ },
+ "neteatar-s-patrashkova-spektakal-na-zhivo-za-politika-i-kult": {
+  "id": "neteatar-s-patrashkova-spektakal-na-zhivo-za-politika-i-kult",
+  "title": "„НЕтеатър с Патрашкова\" - спектакъл на живо за политика и култура",
+  "titleEn": "",
+  "theatre": "salzaismyah",
+  "author": "",
+  "director": "",
+  "cast": "",
+  "genres": [],
+  "g": [
+   "#1B331F",
+   "#275F3A"
+  ],
+  "duration": null,
+  "synBg": "",
+  "synEn": "",
+  "source": "salzaismyah"
  }
 }

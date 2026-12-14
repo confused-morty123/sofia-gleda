@@ -6108,5 +6108,27 @@
    "#275F57"
   ],
   "source": "vlaikova"
+ },
+ "printsesata-i-svinaryat": {
+  "id": "printsesata-i-svinaryat",
+  "bg": "Принцесата и Свинарят",
+  "en": "",
+  "genres": [],
+  "g": [
+   "#331B1B",
+   "#5F2727"
+  ],
+  "source": "lumiere"
+ },
+ "koledna-pletenitsa-predstavya-horat-na-sofiyskite-momcheta-i": {
+  "id": "koledna-pletenitsa-predstavya-horat-na-sofiyskite-momcheta-i",
+  "bg": "КОЛЕДНА ПЛЕТЕНИЦА-ПРЕДСТАВЯ ХОРЪТ НА СОФИЙСКИТЕ МОМЧЕТА И ФОЛКЛОРЕН ТАНЦОВ АНСАМБЪЛ БАЛКАН ПРИ НЧ ЦАР БОРИС III-1928",
+  "en": "",
+  "genres": [],
+  "g": [
+   "#1B331F",
+   "#275F3A"
+  ],
+  "source": "lumiere"
  }
 }

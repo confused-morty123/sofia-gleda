@@ -1,11 +1,11 @@
 {
  "current": {
-  "week": "2026-12-07",
-  "from": "2026-12-07",
-  "to": "2026-12-13",
-  "cinema": "koledni-agenti",
-  "theatre": "podaraci-za-dyado-koleda",
-  "opera": "groznoto-patentse"
+  "week": "2026-12-14",
+  "from": "2026-12-14",
+  "to": "2026-12-20",
+  "cinema": "rabotilnitsata-na-dyado-koleda",
+  "theatre": "magichna-nosht-predi-koleda",
+  "opera": "leshnikotroshachkata"
  },
  "weeks": [
   {
@@ -60,6 +60,23 @@
    "cinema": "koledni-agenti",
    "theatre": "podaraci-za-dyado-koleda",
    "opera": "groznoto-patentse"
+  },
+  {
+   "week": "2026-12-14",
+   "why": {
+    "cinema": [
+     "seasonal:christmas"
+    ],
+    "theatre": [
+     "seasonal:christmas"
+    ],
+    "opera": [
+     "seasonal:christmas"
+    ]
+   },
+   "cinema": "rabotilnitsata-na-dyado-koleda",
+   "theatre": "magichna-nosht-predi-koleda",
+   "opera": "leshnikotroshachkata"
   }
  ]
 }
