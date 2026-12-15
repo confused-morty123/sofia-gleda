@@ -1,86 +1,84 @@
 {
  "before": {
-  "films": 91.8,
-  "shows": 95.1
+  "films": 92.3,
+  "shows": 95.4
  },
  "below_target": [
   "films"
  ],
- "date": "2026-12-14",
+ "date": "2026-12-15",
  "errors": [],
  "films": {
   "how": {
-   "TMDB poster": 94,
+   "TMDB poster": 92,
    "own page: key": 1,
-   "own page: poster": 20,
+   "own page: poster": 19,
    "the film's programme page": 8
   },
-  "pct": 91.8,
-  "upcoming": 134,
-  "with": 123
+  "pct": 92.3,
+  "upcoming": 130,
+  "with": 120
  },
  "fix": {
   "after": {
-   "films": 91.8,
-   "shows": 95.3
+   "films": 92.3,
+   "shows": 95.6
   },
-  "attached": 0,
-  "attempted": 28,
+  "attached": 1,
+  "attempted": 27,
   "before": {
-   "films": 91.8,
-   "shows": 95.3
+   "films": 92.3,
+   "shows": 95.6
   },
   "broken_parsers": [],
   "causes": {
    "films": {
     "only a ticket page linked, not the title's page": 2,
-    "only an aggregator's image (the film does not link that page)": 3,
-    "own page has no usable image": 2,
-    "the linked page is not the title's (redirect, home page or another title)": 4
-   },
-   "shows": {
-    "no own page linked": 1,
-    "own page blocked (robots.txt or a bot challenge; not bypassed)": 7,
-    "own page has no usable image": 7,
-    "own page's images rejected by the poster policy": 1,
-    "robots.txt unreachable (5xx or no answer): the host is not read this run": 3,
-    "the linked page is not the title's (redirect, home page or another title)": 2
-   }
-  },
-  "causes_before": {
-   "films": {
-    "only a ticket page linked, not the title's page": 2,
-    "only an aggregator's image (the film does not link that page)": 3,
+    "only an aggregator's image (the film does not link that page)": 2,
     "own page has no usable image": 6
    },
    "shows": {
-    "no own page linked": 1,
     "own page blocked (robots.txt or a bot challenge; not bypassed)": 7,
     "own page has no usable image": 11,
     "own page's images rejected by the poster policy": 1,
     "the linked page is not the title's (redirect, home page or another title)": 1
    }
   },
-  "counts": {
+  "causes_before": {
    "films": {
-    "after": "123/134",
-    "before": "123/134"
+    "only a ticket page linked, not the title's page": 2,
+    "only an aggregator's image (the film does not link that page)": 2,
+    "own page has no usable image": 3,
+    "the linked page is not the title's (redirect, home page or another title)": 3
    },
    "shows": {
-    "after": "430/451",
-    "before": "430/451"
+    "own page blocked (robots.txt or a bot challenge; not bypassed)": 7,
+    "own page has no usable image": 7,
+    "own page or its image could not be fetched": 3,
+    "own page's images rejected by the poster policy": 1,
+    "the linked page is not the title's (redirect, home page or another title)": 2
    }
   },
-  "date": "2026-12-14",
+  "counts": {
+   "films": {
+    "after": "120/130",
+    "before": "120/130"
+   },
+   "shows": {
+    "after": "435/455",
+    "before": "435/455"
+   }
+  },
+  "date": "2026-12-15",
   "errors": [],
   "network": "ok",
-  "refused": 4,
-  "requests": 35,
+  "refused": 0,
+  "requests": 40,
   "retried": [],
-  "seconds": 39.5,
+  "seconds": 32.6,
   "summary": {
-   "film nothing": 6,
-   "show kept (page has nothing now)": 1,
+   "film nothing": 5,
+   "show key": 1,
    "show nothing": 21
   },
   "titles": {
@@ -93,27 +91,19 @@
      "only an aggregator's image (the film does not link that page)",
      "unverified: an aggregator's image, and the film does not link its page"
     ],
-    "kam-nepoznatata-zemya": [
-     "only an aggregator's image (the film does not link that page)",
-     "unverified: an aggregator's image, and the film does not link its page"
-    ],
-    "koleden-kontsert-na-damski-hor-ran-bosilek-i-priyateli": [
-     "the linked page is not the title's (redirect, home page or another title)",
-     "the page's headings do not name the title: not used (https://vlaikovacinema.com/screening/%d0%ba%d0%be%d0%bb%d0%b5%d0%b4%d0)"
-    ],
     "koleden-kontsert-na-detsata-ot-studiyata-po-piano-s-prepodav": [
-     "the linked page is not the title's (redirect, home page or another title)",
-     "the page's headings do not name the title: not used (https://vlaikovacinema.com/screening/%d0%ba%d0%be%d0%bb%d0%b5%d0%b4%d0)"
-    ],
-    "koledna-pletenitsa-predstavya-horat-na-sofiyskite-momcheta-i": [
-     "only a ticket page linked, not the title's page",
-     "epaygo.bg is a ticket page, not the title's page"
+     "own page has no usable image",
+     "no usable image on the page"
     ],
     "lavinna-bezopasnost-kak-da-se-predpazim-ot-lavina": [
-     "the linked page is not the title's (redirect, home page or another title)",
-     "the page's headings do not name the title: not used (https://vlaikovacinema.com/screening/%d0%bb%d0%b0%d0%b2%d0%b8%d0%bd%d0)"
+     "own page has no usable image",
+     "no usable image on the page"
     ],
     "polyusi": [
+     "own page has no usable image",
+     "no usable image on the page"
+    ],
+    "predizvikatelstvoto-kasometrazhna-programa": [
      "own page has no usable image",
      "no usable image on the page"
     ],
@@ -126,15 +116,15 @@
      "no usable image on the page"
     ],
     "veshtite-sled-vazov": [
-     "the linked page is not the title's (redirect, home page or another title)",
-     "the page's headings do not name the title: not used (https://vlaikovacinema.com/screening/%d0%b2%d0%b5%d1%89%d0%b8%d1%82%d0)"
+     "own page has no usable image",
+     "no usable image on the page"
+    ],
+    "voynata-na-spaich": [
+     "only a ticket page linked, not the title's page",
+     "embed.urboapp.com is a ticket page, not the title's page"
     ]
    },
    "shows": {
-    "100-godini-nch-p-beron-kontsert": [
-     "no own page linked",
-     "the programme links no page for this title"
-    ],
     "az-foyerbah": [
      "own page blocked (robots.txt or a bot challenge; not bypassed)",
      "mlt.bg not read (Cloudflare challenge): the same production on theatre.art.bg; that page has no usable image"
@@ -144,20 +134,20 @@
      "https://theatre.peakview.bg/theatre/photos/BIG1576240600178985808_10159064354069: 800x304, not usable as a key image"
     ],
     "da-piem-chay-ili-da-se-obesim-komediya-v-2-deystviya": [
-     "robots.txt unreachable (5xx or no answer): the host is not read this run",
-     "https://satirata.bg/show/da-piem-chai-ili-da-se-obesim: robots: robots.txt unreachable (HTTPSConnectionPool(host='satirata.bg', port=443): Max retri)"
+     "own page has no usable image",
+     "no usable image on the page"
     ],
     "dekameron-lyubov-i-smart-po-bokacho": [
      "own page has no usable image",
      "no usable image on the page"
     ],
     "dokato-chakame-godo": [
-     "the linked page is not the title's (redirect, home page or another title)",
-     "the page's headings do not name the title: not used (https://iamstudio.bg/produkt/dokato-chakame-godo/)"
+     "own page has no usable image",
+     "no usable image on the page"
     ],
     "dokato-chakame-godo-dobrich": [
-     "the linked page is not the title's (redirect, home page or another title)",
-     "the page's headings do not name the title: not used (https://iamstudio.bg/produkt/dokato-chakame-godo-dobrich/)"
+     "own page has no usable image",
+     "no usable image on the page"
     ],
     "ekaterina-karavelova-vik-ot-istoriyata": [
      "own page has no usable image",
@@ -168,12 +158,12 @@
      "no usable image on the page"
     ],
     "kontsert-na-pim-pam": [
-     "robots.txt unreachable (5xx or no answer): the host is not read this run",
-     "https://satirata.bg/program: robots: robots.txt unreachable (HTTPSConnectionPool(host='satirata.bg', port=443): Max retri)"
+     "the linked page is not the title's (redirect, home page or another title)",
+     "the page's headings do not name the title: not used (https://satirata.bg/program)"
     ],
     "lyubovartezh-otmeneno-za-26-yanuari-2027": [
-     "robots.txt unreachable (5xx or no answer): the host is not read this run",
-     "https://toplocentrala.bg/program/performance/lyubovartej: robots: robots.txt unreachable (HTTPSConnectionPool(host='toplocentrala.bg', port=443): Max )"
+     "own page has no usable image",
+     "no usable image on the page"
     ],
     "malkata-rusalka": [
      "own page blocked (robots.txt or a bot challenge; not bypassed)",
@@ -223,37 +213,37 @@
   ]
  },
  "fixed_this_run": {
-  "film already has a poster": 5,
+  "film already has a poster": 4,
   "film nothing": 2,
-  "poster fix: film nothing": 6,
-  "poster fix: show kept (page has nothing now)": 1,
+  "film poster": 2,
+  "film replacement held for review": 1,
+  "poster fix: film nothing": 5,
+  "poster fix: show key": 1,
   "poster fix: show nothing": 21,
-  "show kept (page has nothing now)": 10,
-  "show key": 4,
-  "show nothing": 1,
-  "show poster": 1,
+  "show kept (page has nothing now)": 4,
+  "show key": 7,
+  "show photo": 1,
+  "show poster": 5,
   "show replaced on recheck": 2,
-  "show replacement held for review": 23
+  "show replacement held for review": 19
  },
  "missing": {
   "films": {
    "akiko-letyashtata-maymuna": "unverified: an aggregator's image, and the film does not link its page",
    "hroniki-za-neudobnata-istina-istinata-za-balgarskiyat-cherno": "unverified: an aggregator's image, and the film does not link its page",
-   "kam-nepoznatata-zemya": "unverified: an aggregator's image, and the film does not link its page",
-   "koleden-kontsert-na-damski-hor-ran-bosilek-i-priyateli": "no image: the generated art shows",
    "koleden-kontsert-na-detsata-ot-studiyata-po-piano-s-prepodav": "no image: the generated art shows",
-   "koledna-pletenitsa-predstavya-horat-na-sofiyskite-momcheta-i": "no image: the generated art shows",
    "lavinna-bezopasnost-kak-da-se-predpazim-ot-lavina": "no image: the generated art shows",
    "polyusi": "no image: the generated art shows",
+   "predizvikatelstvoto-kasometrazhna-programa": "no image: the generated art shows",
    "ulitsa-targovska-3-sabitie-beseda-ot-poreditsata-sofiya-razk": "no image: the generated art shows",
    "vecher-na-maroko-sobstveni-zakoni": "no image: the generated art shows",
-   "veshtite-sled-vazov": "no image: the generated art shows"
+   "veshtite-sled-vazov": "no image: the generated art shows",
+   "voynata-na-spaich": "no image: the generated art shows"
   },
   "opera": {
    "medeya-2": "unverified: no record of the page this file came from"
   },
   "shows": {
-   "100-godini-nch-p-beron-kontsert": "no image: the generated art shows",
    "az-foyerbah": "unverified: no record of the page this file came from",
    "bai-ganyo": "unverified: no record of the page this file came from",
    "da-piem-chay-ili-da-se-obesim-komediya-v-2-deystviya": "no image: the generated art shows",
@@ -288,32 +278,32 @@
   "artvent": "22/22",
   "atelie313": "14/14",
   "citymark": "12/12",
-  "iam": "8/10",
+  "iam": "9/11",
   "kuklen": "24/24",
   "mladezhki": "34/42",
   "natfiz": "5/6",
-  "national": "55/55",
+  "national": "57/57",
   "salzaismyah": "38/38",
   "satira": "37/39",
   "sfumato": "26/27",
   "sofia-th": "15/15",
-  "tba": "28/34",
+  "tba": "29/34",
   "th199": "40/40",
-  "toplo": "30/31",
-  "vazrazhdane": "22/22",
-  "zad-kanala": "20/20"
+  "toplo": "29/30",
+  "vazrazhdane": "23/23",
+  "zad-kanala": "21/21"
  },
  "shows": {
   "how": {
    "TMDB poster": 2,
-   "own page: key": 184,
+   "own page: key": 181,
    "own page: photo": 5,
-   "own page: poster": 239
+   "own page: poster": 247
   },
-  "pct": 95.3,
-  "upcoming": 451,
-  "with": 430
+  "pct": 95.6,
+  "upcoming": 455,
+  "with": 435
  },
- "shows_displayed": 446,
+ "shows_displayed": 451,
  "target": 95.0
 }

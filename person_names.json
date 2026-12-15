@@ -187,7 +187,7 @@
 "183": {
 "n": "Koji Morimoto",
 "bg": null,
-"t": "2026-11-14"
+"t": "2026-12-15"
 },
 "194": {
 "n": "Richard Harris",
@@ -1762,7 +1762,7 @@
 "4949": {
 "n": "Don Davis",
 "bg": null,
-"t": "2026-11-14"
+"t": "2026-12-15"
 },
 "4956": {
 "n": "Bernardo Bertolucci",
@@ -2773,6 +2773,11 @@
 "n": "Peter Biziou",
 "bg": null,
 "t": "2026-11-23"
+},
+"10757": {
+"n": "Jane Campion",
+"bg": null,
+"t": "2026-12-15"
 },
 "10759": {
 "n": "Michael Nyman",
@@ -3947,7 +3952,7 @@
 "28249": {
 "n": "Peter Chung",
 "bg": null,
-"t": "2026-11-14"
+"t": "2026-12-15"
 },
 "28379": {
 "n": "Olga Odanović",
@@ -4822,42 +4827,47 @@
 "56338": {
 "n": "Andrew R. Jones",
 "bg": null,
-"t": "2026-11-14"
+"t": "2026-12-15"
 },
 "56339": {
 "n": "Yoshiaki Kawajiri",
 "bg": null,
-"t": "2026-11-14"
+"t": "2026-12-15"
 },
 "56340": {
 "n": "Takeshi Koike",
 "bg": null,
-"t": "2026-11-14"
+"t": "2026-12-15"
 },
 "56341": {
 "n": "Mahiro Maeda",
 "bg": null,
-"t": "2026-11-14"
+"t": "2026-12-15"
 },
 "56342": {
 "n": "Shinichiro Watanabe",
 "bg": null,
-"t": "2026-11-14"
+"t": "2026-12-15"
 },
 "56345": {
 "n": "Machine Head",
 "bg": null,
-"t": "2026-11-14"
+"t": "2026-12-15"
 },
 "56346": {
 "n": "Photek",
 "bg": null,
-"t": "2026-11-14"
+"t": "2026-12-15"
 },
 "56347": {
 "n": "Clayton Watson",
 "bg": null,
-"t": "2026-11-14"
+"t": "2026-12-15"
+},
+"56370": {
+"n": "Ruben Östlund",
+"bg": null,
+"t": "2026-12-15"
 },
 "56376": {
 "n": "Annemarie Jacir",
@@ -6102,7 +6112,7 @@
 "89251": {
 "n": "Melinda Clarke",
 "bg": null,
-"t": "2026-11-14"
+"t": "2026-12-15"
 },
 "89430": {
 "n": "Eliza Hindmarch",
@@ -8184,6 +8194,16 @@
 "bg": null,
 "t": "2026-11-24"
 },
+"1046508": {
+"n": "Tizza Covi",
+"bg": null,
+"t": "2026-12-15"
+},
+"1046509": {
+"n": "Rainer Frimmel",
+"bg": null,
+"t": "2026-12-15"
+},
 "1046612": {
 "n": "Bradford Young",
 "bg": null,
@@ -9028,6 +9048,11 @@
 "n": "Nikola Todev",
 "bg": null,
 "t": "2026-11-19"
+},
+"1201345": {
+"n": "Paolo Civati",
+"bg": null,
+"t": "2026-12-15"
 },
 "1202317": {
 "n": "Aleksandar Aleksiev",
@@ -13909,6 +13934,16 @@
 "bg": null,
 "t": "2026-11-04"
 },
+"5216546": {
+"n": "Alois Koch",
+"bg": null,
+"t": "2026-12-15"
+},
+"5216553": {
+"n": "Brigitte Meduna",
+"bg": null,
+"t": "2026-12-15"
+},
 "5232152": {
 "n": "Tommy White",
 "bg": null,
@@ -13998,6 +14033,11 @@
 "n": "Doychin Vasilev",
 "bg": null,
 "t": "2026-12-07"
+},
+"5359741": {
+"n": "Flurina Schneider",
+"bg": null,
+"t": "2026-12-15"
 },
 "5362709": {
 "n": "Stefania Gadda",
@@ -14268,6 +14308,16 @@
 "n": "Teddybear",
 "bg": null,
 "t": "2026-12-08"
+},
+"5950813": {
+"n": "Alfred Blechinger",
+"bg": null,
+"t": "2026-12-15"
+},
+"5950814": {
+"n": "Sarah Morrissette",
+"bg": null,
+"t": "2026-12-15"
 },
 "5974398": {
 "n": "Владлен Пупков",

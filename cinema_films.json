@@ -795,7 +795,8 @@
    "#275F3A"
   ],
   "source": "dom-kino",
-  "runtime": 139
+  "runtime": 139,
+  "year": 2026
  },
  "oldboy": {
   "id": "oldboy",
@@ -4393,7 +4394,8 @@
    "#275F57"
   ],
   "source": "arena-mega",
-  "runtime": 100
+  "runtime": 100,
+  "year": 2025
  },
  "pochivkata-re-release": {
   "id": "pochivkata-re-release",
@@ -6130,5 +6132,38 @@
    "#275F3A"
   ],
   "source": "lumiere"
+ },
+ "nay-samotniyat-chovek-v-grada": {
+  "id": "nay-samotniyat-chovek-v-grada",
+  "bg": "НАЙ-САМОТНИЯТ ЧОВЕК В ГРАДА",
+  "en": "",
+  "genres": [],
+  "g": [
+   "#1B2733",
+   "#27485F"
+  ],
+  "source": "vlaikova"
+ },
+ "predizvikatelstvoto-kasometrazhna-programa": {
+  "id": "predizvikatelstvoto-kasometrazhna-programa",
+  "bg": "Предизвикателството - късометражна програма",
+  "en": "",
+  "genres": [],
+  "g": [
+   "#332A1B",
+   "#5F4527"
+  ],
+  "source": "odeon"
+ },
+ "voynata-na-spaich": {
+  "id": "voynata-na-spaich",
+  "bg": "ВОЙНАТА НА СПАИЧ",
+  "en": "",
+  "genres": [],
+  "g": [
+   "#2A331B",
+   "#4A5F27"
+  ],
+  "source": "vlaikova"
  }
 }

@@ -8290,13 +8290,12 @@
    "duration": "1:45 Антракти 1",
    "conductor": "Андрей Галанов",
    "prices_url": "https://www.operasofia.bg/buy-tickets/3628",
-   "prices_read": "2026-12-08",
+   "prices_read": "2026-12-15",
    "prices_eur": [
     "50",
-    "60",
-    "35",
     "40",
     "30",
+    "60",
     "25",
     "20"
    ]
@@ -8443,17 +8442,7 @@
    "duration": "3:00 Антракти 1",
    "language": "Изпълнява се на френски език, с български и английски субтитри",
    "conductor": "Жорж Димитров",
-   "director": "Пламен Карталов",
-   "prices_url": "https://www.operasofia.bg/buy-tickets/3529",
-   "prices_read": "2026-12-11",
-   "prices_eur": [
-    "50",
-    "60",
-    "40",
-    "35",
-    "30",
-    "25"
-   ]
+   "director": "Пламен Карталов"
   }
  },
  "karnavalat-na-zhivotnite": {
@@ -8669,7 +8658,18 @@
   "subtitleEn": "Ballet by Pyotr Ilyich Tchaikovsky",
   "facts": {
    "duration": "2:00 Антракт 1",
-   "conductor": "Жорж Димитров"
+   "conductor": "Жорж Димитров",
+   "prices_url": "https://www.operasofia.bg/buy-tickets/3570",
+   "prices_read": "2026-12-15",
+   "prices_eur": [
+    "50",
+    "60",
+    "25",
+    "40",
+    "30",
+    "20",
+    "22"
+   ]
   }
  },
  "madam-baterflay": {
@@ -8765,13 +8765,11 @@
    "conductor": "Франческо Иван Чампа",
    "director": "Уго Де Ана",
    "prices_url": "https://www.operasofia.bg/buy-tickets/3631",
-   "prices_read": "2026-12-08",
+   "prices_read": "2026-12-15",
    "prices_eur": [
     "35",
     "30",
     "25",
-    "60",
-    "50",
     "40",
     "20"
    ]
@@ -9259,6 +9257,7 @@
   "facts": {
    "duration": "2:30 с антракт",
    "language": "Изпълнява се на италиански със субтитри на български и английски език",
+   "conductor": "Леонардо Сини",
    "director": "Пламен Карталов",
    "prices_url": "https://www.operasofia.bg/buy-tickets/3658",
    "prices_read": "2026-12-08",

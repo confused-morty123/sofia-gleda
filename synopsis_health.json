@@ -1,12 +1,12 @@
 {
- "date": "2026-12-14",
+ "date": "2026-12-15",
  "threshold": 280,
  "shows": {
-  "titles": 451,
-  "thin": 91,
-  "empty": 57,
-  "thin_en": 117,
-  "linked": 85,
+  "titles": 455,
+  "thin": 93,
+  "empty": 58,
+  "thin_en": 119,
+  "linked": 84,
   "by_theatre": {
    "artvent": {
     "titles": 22,
@@ -33,11 +33,11 @@
     "name": "Артцентър Сити Марк"
    },
    "iam": {
-    "titles": 10,
-    "thin": 2,
+    "titles": 11,
+    "thin": 3,
     "empty": 1,
-    "thin_en": 2,
-    "linked": 2,
+    "thin_en": 3,
+    "linked": 3,
     "name": "I AM Studio"
    },
    "kuklen": {
@@ -65,7 +65,7 @@
     "name": "Учебен театър на НАТФИЗ „Кръстьо Сарафов“"
    },
    "national": {
-    "titles": 55,
+    "titles": 57,
     "thin": 9,
     "empty": 2,
     "thin_en": 17,
@@ -109,19 +109,19 @@
     "thin": 4,
     "empty": 4,
     "thin_en": 8,
-    "linked": 3,
+    "linked": 4,
     "name": "Театър „Българска армия“"
    },
    "th199": {
     "titles": 40,
-    "thin": 8,
-    "empty": 4,
-    "thin_en": 13,
-    "linked": 8,
+    "thin": 7,
+    "empty": 3,
+    "thin_en": 12,
+    "linked": 3,
     "name": "Театър 199 „Валентин Стойчев“"
    },
    "toplo": {
-    "titles": 31,
+    "titles": 30,
     "thin": 2,
     "empty": 0,
     "thin_en": 2,
@@ -129,15 +129,15 @@
     "name": "Топлоцентрала"
    },
    "vazrazhdane": {
-    "titles": 22,
-    "thin": 2,
-    "empty": 1,
-    "thin_en": 4,
-    "linked": 2,
+    "titles": 23,
+    "thin": 4,
+    "empty": 3,
+    "thin_en": 6,
+    "linked": 4,
     "name": "Театър „Възраждане“"
    },
    "zad-kanala": {
-    "titles": 20,
+    "titles": 21,
     "thin": 6,
     "empty": 5,
     "thin_en": 9,
@@ -148,32 +148,32 @@
  },
  "opera": {
   "titles": 28,
-  "thin": 12,
-  "empty": 9,
-  "thin_en": 12,
-  "linked": 12
+  "thin": 11,
+  "empty": 8,
+  "thin_en": 11,
+  "linked": 11
  },
  "films": {
-  "titles": 134,
-  "thin": 64,
-  "empty": 35,
-  "thin_en": 81
+  "titles": 130,
+  "thin": 60,
+  "empty": 34,
+  "thin_en": 79
  },
  "routes": {
   "overrides": 0,
-  "theatre_art_fills": 105,
-  "own_page_fills": 298,
-  "link_to_theatre": 85,
+  "theatre_art_fills": 104,
+  "own_page_fills": 303,
+  "link_to_theatre": 84,
   "own_page_misses": {
    "cast / credits / practical lines only": 22,
    "biography / interview / reviews, no description before it": 9,
-   "no description paragraph": 8,
    "page not read (robots.txt, an HTTP error or no answer)": 8,
-   "the text is about another listed production": 5,
+   "no description paragraph": 7,
+   "the text is about another listed production": 6,
+   "description under 120 characters": 3,
    "reviews / interview only": 3,
    "no description block on the page": 2,
-   "the page's headings do not name the play": 2,
-   "description under 120 characters": 1
+   "the page's headings do not name the play": 2
   }
  }
 }
