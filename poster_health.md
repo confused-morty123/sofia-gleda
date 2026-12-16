@@ -1,9 +1,9 @@
-# Poster health, 2026-12-15
+# Poster health, 2026-12-16
 
-- Films: 120/130 (92.3 %) show their own poster.
-- Plays: 435/455 (95.6 %) show their own poster or a production photo from their own page (451 display some image).
+- Films: 112/122 (91.8 %) show their own poster.
+- Plays: 435/456 (95.4 %) show their own poster or a production photo from their own page (451 display some image).
 - Opera (Софийска опера и балет, its own count): 27/28 (96.4 %) show their own poster or a production photo.
-- Target: 95 % each. This run attached: film already has a poster 4, film nothing 2, film poster 2, film replacement held for review 1, poster fix: film nothing 5, poster fix: show key 1, poster fix: show nothing 21, show kept (page has nothing now) 4, show key 7, show photo 1, show poster 5, show replaced on recheck 2, show replacement held for review 19.
+- Target: 95 % each. This run attached: film already has a poster 4, film nothing 1, poster fix: film nothing 6, poster fix: show nothing 21, show key 3, show nothing 1, show poster 4, show replacement held for review 30.
 
 ## Plays per theatre
 
@@ -12,11 +12,11 @@
 | artvent | 22/22 | 0 |
 | atelie313 | 14/14 | 0 |
 | citymark | 12/12 | 0 |
-| iam | 9/11 | 2 |
+| iam | 8/10 | 2 |
 | kuklen | 24/24 | 0 |
 | mladezhki | 34/42 | 8 |
-| natfiz | 5/6 | 1 |
-| national | 57/57 | 0 |
+| natfiz | 4/5 | 1 |
+| national | 58/58 | 0 |
 | salzaismyah | 38/38 | 0 |
 | satira | 37/39 | 2 |
 | sfumato | 26/27 | 1 |
@@ -24,8 +24,8 @@
 | tba | 29/34 | 5 |
 | th199 | 40/40 | 0 |
 | toplo | 29/30 | 1 |
-| vazrazhdane | 23/23 | 0 |
-| zad-kanala | 21/21 | 0 |
+| vazrazhdane | 24/24 | 0 |
+| zad-kanala | 21/22 | 1 |
 
 ## Plays without their own image
 
@@ -47,10 +47,11 @@
 - `spetsialni-povodi`: tried https://theatre.art.bg/x_4673_4_20 (mlt.bg not read (Cloudflare challenge): the same production on theatre.art.bg)
 - `v-polite-na-vitosha`: tried https://www.tba.art.bg/в-полите-на-витоша-гостува-дкт-хасково___8114 (no usable image on the page)
 
-### no image: the generated art shows (4)
+### no image: the generated art shows (5)
 - `da-piem-chay-ili-da-se-obesim-komediya-v-2-deystviya`: tried https://satirata.bg/show/da-piem-chai-ili-da-se-obesim (no usable image on the page)
 - `dokato-chakame-godo-dobrich`: tried https://iamstudio.bg/produkt/dokato-chakame-godo-dobrich/ (no usable image on the page)
 - `kontsert-na-pim-pam`: tried https://satirata.bg/program (the page's headings do not name the title: not used (https://satirata.bg/program))
+- `lov-na-veshtitsi`: tried https://zadkanala.bg/spektakli/lov-na-veshtitzi (no usable image on the page)
 - `punctum-atelie-spektakal`: tried http://sfumato.info/punctum-ателие-спектакъл-премиера___8110 (no usable image on the page)
 
 
@@ -79,18 +80,18 @@
 ## Diagnostic and fix pass
 
 - Triggered by: films under 95 %.
-- Coverage before -> after: shows 95.6 % -> 95.6 %; films 92.3 % -> 92.3 %.
-- Read 27 title(s), attached 1, retried 0; 40 request(s), 0 refused by robots.txt, 32.6 s.
+- Coverage before -> after: shows 95.4 % -> 95.4 %; films 91.8 % -> 91.8 %.
+- Read 27 title(s), attached 0, retried 0; 40 request(s), 0 refused by robots.txt, 57.1 s.
 - Network: ok.
 
 ### Missing titles by cause
 
 | cause | plays | films |
 |---|---|---|
-| own page has no usable image | 11 | 6 |
+| own page has no usable image | 12 | 6 |
 | own page blocked (robots.txt or a bot challenge; not bypassed) | 7 | 0 |
-| only an aggregator's image (the film does not link that page) | 0 | 2 |
 | only a ticket page linked, not the title's page | 0 | 2 |
+| only an aggregator's image (the film does not link that page) | 0 | 2 |
 | the linked page is not the title's (redirect, home page or another title) | 1 | 0 |
 | own page's images rejected by the poster policy | 1 | 0 |
 
@@ -107,6 +108,7 @@
 - `show:dokato-chakame-godo-dobrich`: own page has no usable image (no usable image on the page)
 - `show:ekaterina-karavelova-vik-ot-istoriyata`: own page has no usable image (no usable image on the page)
 - `show:gnyav-po-stivan-king`: own page has no usable image (no usable image on the page)
+- `show:lov-na-veshtitsi`: own page has no usable image (no usable image on the page)
 - `show:lyubovartezh-otmeneno-za-26-yanuari-2027`: own page has no usable image (no usable image on the page)
 - `show:po-italianski`: own page has no usable image (no usable image on the page)
 - `show:predi-da-otletim`: own page has no usable image (no usable image on the page)

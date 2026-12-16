@@ -9183,13 +9183,12 @@
   "facts": {
    "duration": "- 2:30 Антракти - 1",
    "prices_url": "https://www.operasofia.bg/buy-tickets/3659",
-   "prices_read": "2026-12-09",
+   "prices_read": "2026-12-16",
    "prices_eur": [
-    "60",
     "22",
     "25",
-    "40",
     "20",
+    "40",
     "30"
    ]
   }
@@ -9260,7 +9259,7 @@
    "conductor": "Леонардо Сини",
    "director": "Пламен Карталов",
    "prices_url": "https://www.operasofia.bg/buy-tickets/3658",
-   "prices_read": "2026-12-08",
+   "prices_read": "2026-12-16",
    "prices_eur": [
     "100",
     "120",
@@ -9368,7 +9367,7 @@
   "subtitleEn": "Ballet by Mikis Theodorakis",
   "facts": {
    "prices_url": "https://www.operasofia.bg/buy-tickets/3710",
-   "prices_read": "2026-12-09",
+   "prices_read": "2026-12-16",
    "prices_eur": [
     "35",
     "40",
@@ -9886,6 +9885,7 @@
   "subtitle": "Мюзикъл в едно действие за деца и за възрастни от ЕМЕЛИНА ГОРЧЕВА /Премиера/",
   "subtitleEn": "Children's performance /Premiere/",
   "facts": {
+   "age": "Подходящо за деца над 6 години",
    "conductor": "Светослав Лазаров",
    "director": "Виолета Горчева"
   }
@@ -10320,5 +10320,41 @@
   "synBg": "",
   "synEn": "",
   "source": "salzaismyah"
+ },
+ "obraz-i-podobie": {
+  "id": "obraz-i-podobie",
+  "title": "ОБРАЗ И ПОДОБИЕ",
+  "titleEn": "",
+  "theatre": "national",
+  "author": "",
+  "director": "",
+  "cast": "",
+  "genres": [],
+  "g": [
+   "#2B1B33",
+   "#50275F"
+  ],
+  "duration": null,
+  "synBg": "",
+  "synEn": "",
+  "source": "national"
+ },
+ "lov-na-veshtitsi": {
+  "id": "lov-na-veshtitsi",
+  "title": "Лов на вещици",
+  "titleEn": "",
+  "theatre": "zad-kanala",
+  "author": "",
+  "director": "",
+  "cast": "",
+  "genres": [],
+  "g": [
+   "#332A1B",
+   "#5F4527"
+  ],
+  "duration": null,
+  "synBg": "",
+  "synEn": "",
+  "source": "zad-kanala"
  }
 }

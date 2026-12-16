@@ -1,11 +1,11 @@
 {
- "date": "2026-12-15",
+ "date": "2026-12-16",
  "threshold": 280,
  "shows": {
-  "titles": 455,
+  "titles": 456,
   "thin": 93,
   "empty": 58,
-  "thin_en": 119,
+  "thin_en": 118,
   "linked": 84,
   "by_theatre": {
    "artvent": {
@@ -33,11 +33,11 @@
     "name": "Артцентър Сити Марк"
    },
    "iam": {
-    "titles": 11,
-    "thin": 3,
+    "titles": 10,
+    "thin": 2,
     "empty": 1,
-    "thin_en": 3,
-    "linked": 3,
+    "thin_en": 2,
+    "linked": 2,
     "name": "I AM Studio"
    },
    "kuklen": {
@@ -50,14 +50,14 @@
    },
    "mladezhki": {
     "titles": 42,
-    "thin": 6,
+    "thin": 7,
     "empty": 1,
-    "thin_en": 8,
-    "linked": 6,
+    "thin_en": 9,
+    "linked": 7,
     "name": "Младежки театър „Николай Бинев“"
    },
    "natfiz": {
-    "titles": 6,
+    "titles": 5,
     "thin": 2,
     "empty": 2,
     "thin_en": 2,
@@ -65,7 +65,7 @@
     "name": "Учебен театър на НАТФИЗ „Кръстьо Сарафов“"
    },
    "national": {
-    "titles": 57,
+    "titles": 58,
     "thin": 9,
     "empty": 2,
     "thin_en": 17,
@@ -122,22 +122,22 @@
    },
    "toplo": {
     "titles": 30,
-    "thin": 2,
+    "thin": 1,
     "empty": 0,
-    "thin_en": 2,
-    "linked": 2,
+    "thin_en": 1,
+    "linked": 1,
     "name": "Топлоцентрала"
    },
    "vazrazhdane": {
-    "titles": 23,
-    "thin": 4,
+    "titles": 24,
+    "thin": 5,
     "empty": 3,
     "thin_en": 6,
-    "linked": 4,
+    "linked": 5,
     "name": "Театър „Възраждане“"
    },
    "zad-kanala": {
-    "titles": 21,
+    "titles": 22,
     "thin": 6,
     "empty": 5,
     "thin_en": 9,
@@ -154,15 +154,15 @@
   "linked": 11
  },
  "films": {
-  "titles": 130,
-  "thin": 60,
+  "titles": 122,
+  "thin": 55,
   "empty": 34,
-  "thin_en": 79
+  "thin_en": 76
  },
  "routes": {
   "overrides": 0,
   "theatre_art_fills": 104,
-  "own_page_fills": 303,
+  "own_page_fills": 304,
   "link_to_theatre": 84,
   "own_page_misses": {
    "cast / credits / practical lines only": 22,
