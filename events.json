@@ -1,6 +1,6 @@
 {
  "events": [],
- "generated": "2026-12-16T07:38:47+00:00",
+ "generated": "2026-12-17T11:04:42+00:00",
  "ok": true,
  "posts": {
   "182856": {
@@ -52,11 +52,6 @@
    "date": "2026-09-15T16:01:11",
    "modified": "2026-09-15T16:01:12",
    "verdict": "skip: not in Sofia (the post does not place it in Sofia)"
-  },
-  "186299": {
-   "date": "2026-09-17T14:39:04",
-   "modified": "2026-09-17T14:39:07",
-   "verdict": "skip: no dates (the post's date field is empty and the title has none)"
   },
   "186611": {
    "date": "2026-09-24T16:49:22",
@@ -120,7 +115,7 @@
   }
  },
  "read": {
-  "listed": 23,
+  "listed": 22,
   "pages": 0,
   "unreadable": 0
  },

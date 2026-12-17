@@ -8658,18 +8658,7 @@
   "subtitleEn": "Ballet by Pyotr Ilyich Tchaikovsky",
   "facts": {
    "duration": "2:00 Антракт 1",
-   "conductor": "Жорж Димитров",
-   "prices_url": "https://www.operasofia.bg/buy-tickets/3570",
-   "prices_read": "2026-12-15",
-   "prices_eur": [
-    "50",
-    "60",
-    "25",
-    "40",
-    "30",
-    "20",
-    "22"
-   ]
+   "conductor": "Жорж Димитров"
   }
  },
  "madam-baterflay": {
@@ -9146,7 +9135,7 @@
    "language": "Изпълнява се на италиански език, с български и английски субтитри",
    "director": "Уго Де Ана",
    "prices_url": "https://www.operasofia.bg/buy-tickets/3677",
-   "prices_read": "2026-12-10",
+   "prices_read": "2026-12-17",
    "prices_eur": [
     "50",
     "60",
@@ -9221,7 +9210,7 @@
    "conductor": "Светослав Лазаров",
    "director": "Юлия Кръстева",
    "prices_url": "https://www.operasofia.bg/buy-tickets/3661",
-   "prices_read": "2026-12-09",
+   "prices_read": "2026-12-17",
    "prices_eur": [
     "35",
     "40",
@@ -9914,7 +9903,7 @@
   "subtitleEn": "Chamber concert",
   "facts": {
    "prices_url": "https://www.operasofia.bg/buy-tickets/3746",
-   "prices_read": "2026-12-10",
+   "prices_read": "2026-12-17",
    "prices_eur": [
     "15"
    ]
@@ -10356,5 +10345,131 @@
   "synBg": "",
   "synEn": "",
   "source": "zad-kanala"
+ },
+ "za-vseobshtata-prosvetata-spektakal-na-kamen-donev": {
+  "id": "za-vseobshtata-prosvetata-spektakal-na-kamen-donev",
+  "title": "ЗА ВСЕОБЩАТА ПРОСВЕТАТА спектакъл на Камен Донев",
+  "titleEn": "",
+  "theatre": "tba",
+  "author": "",
+  "director": "",
+  "cast": "",
+  "genres": [],
+  "g": [
+   "#2B1B33",
+   "#50275F"
+  ],
+  "duration": null,
+  "synBg": "",
+  "synEn": "",
+  "source": "tba"
+ },
+ "za-narodnoto-tvorchestvoto-spektakal-na-kamen-donev": {
+  "id": "za-narodnoto-tvorchestvoto-spektakal-na-kamen-donev",
+  "title": "ЗА НАРОДНОТО ТВОРЧЕСТВОТО спектакъл на Камен Донев",
+  "titleEn": "",
+  "theatre": "tba",
+  "author": "",
+  "director": "",
+  "cast": "",
+  "genres": [],
+  "g": [
+   "#331B1B",
+   "#5F2727"
+  ],
+  "duration": null,
+  "synBg": "",
+  "synEn": "",
+  "source": "tba"
+ },
+ "trimata-musketari": {
+  "id": "trimata-musketari",
+  "title": "Тримата мускетари",
+  "titleEn": "",
+  "theatre": "tba",
+  "author": "",
+  "director": "",
+  "cast": "",
+  "genres": [],
+  "g": [
+   "#241B33",
+   "#45275F"
+  ],
+  "duration": null,
+  "synBg": "",
+  "synEn": "",
+  "source": "tba"
+ },
+ "uyut": {
+  "id": "uyut",
+  "title": "УЮТ",
+  "titleEn": "",
+  "theatre": "tba",
+  "author": "",
+  "director": "",
+  "cast": "",
+  "genres": [],
+  "g": [
+   "#2A331B",
+   "#4A5F27"
+  ],
+  "duration": null,
+  "synBg": "",
+  "synEn": "",
+  "source": "tba"
+ },
+ "granitsky-simurgh-dreamtime": {
+  "id": "granitsky-simurgh-dreamtime",
+  "title": "Granitsky - SIMURGH: Dreamtime",
+  "titleEn": "",
+  "theatre": "toplo",
+  "author": "",
+  "director": "",
+  "cast": "",
+  "genres": [],
+  "g": [
+   "#1B331F",
+   "#275F3A"
+  ],
+  "duration": null,
+  "synBg": "",
+  "synEn": "",
+  "source": "toplo"
+ },
+ "razgovor-bezkraen-proektat-makedoniya-otmenya-se": {
+  "id": "razgovor-bezkraen-proektat-makedoniya-otmenya-se",
+  "title": "Разговор безкраен. Проектът: Македония - ОТМЕНЯ СЕ",
+  "titleEn": "",
+  "theatre": "toplo",
+  "author": "",
+  "director": "",
+  "cast": "",
+  "genres": [],
+  "g": [
+   "#331B1B",
+   "#5F2727"
+  ],
+  "duration": null,
+  "synBg": "",
+  "synEn": "",
+  "source": "toplo"
+ },
+ "chudnoto-patuvane-na-gospodin-bianki": {
+  "id": "chudnoto-patuvane-na-gospodin-bianki",
+  "title": "Чудното пътуване на господин Бианки",
+  "titleEn": "",
+  "theatre": "toplo",
+  "author": "",
+  "director": "",
+  "cast": "",
+  "genres": [],
+  "g": [
+   "#2A331B",
+   "#4A5F27"
+  ],
+  "duration": null,
+  "synBg": "",
+  "synEn": "",
+  "source": "toplo"
  }
 }

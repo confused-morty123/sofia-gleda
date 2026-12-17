@@ -6179,5 +6179,50 @@
   ],
   "source": "dom-kino",
   "runtime": 105
+ },
+ "obarkanite-prikazki": {
+  "id": "obarkanite-prikazki",
+  "bg": "ОБЪРКАНИТЕ ПРИКАЗКИ",
+  "en": "",
+  "genres": [],
+  "g": [
+   "#331B1B",
+   "#5F2727"
+  ],
+  "source": "vlaikova"
+ },
+ "koledno-matine": {
+  "id": "koledno-matine",
+  "bg": "КОЛЕДНО МАТИНЕ",
+  "en": "",
+  "genres": [],
+  "g": [
+   "#1B2733",
+   "#27485F"
+  ],
+  "source": "vlaikova"
+ },
+ "kazino-royal": {
+  "id": "kazino-royal",
+  "bg": "Казино Роял",
+  "en": "",
+  "genres": [],
+  "g": [
+   "#1B3330",
+   "#275F57"
+  ],
+  "source": "dom-kino",
+  "runtime": 144
+ },
+ "dyado-koleda-shou": {
+  "id": "dyado-koleda-shou",
+  "bg": "Дядо Коледа Шоу",
+  "en": "",
+  "genres": [],
+  "g": [
+   "#331B24",
+   "#5F2745"
+  ],
+  "source": "lumiere"
  }
 }
