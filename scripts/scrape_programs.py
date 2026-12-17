@@ -4568,8 +4568,12 @@ def main():
             # Collect premiere-flagged dates from official rows (status=="official").
             # premiere=True is set by official_theatres.py mkrow when the title
             # contains "премиер" but not "предпремиер".
+            # Only dates the run keeps: a source row beyond the covered window
+            # (floor..end, clipped to the programme's coverage) never becomes a
+            # PERFORMANCES row, so a premiere flag there fails verify's P3A check.
+            _pw_lo, _pw_hi = max(res["covered_from"], floor), min(res["covered_to"], end)
             for sid, d, _t, m, _title in rr.get("rows", []):
-                if m.get("premiere") and sid:
+                if m.get("premiere") and sid and _pw_lo <= d <= _pw_hi:
                     key = f"show:{sid}"
                     premiere_dates.setdefault(key, set()).add(d)
             # Hall carry-over: when this run's rows all lack a hall (ticket-list
