@@ -4104,6 +4104,11 @@
 "bg": null,
 "t": "2026-11-24"
 },
+"30404": {
+"n": "Elena Yakovleva",
+"bg": null,
+"t": "2026-12-18"
+},
 "30573": {
 "n": "Brian Probyn",
 "bg": null,
@@ -5894,6 +5899,11 @@
 "bg": null,
 "t": "2026-11-24"
 },
+"81000": {
+"n": "Sergey Garmash",
+"bg": null,
+"t": "2026-12-18"
+},
 "81051": {
 "n": "Tahar Rahim",
 "bg": "Таар Раим",
@@ -6523,6 +6533,11 @@
 "n": "Eric Heisserer",
 "bg": null,
 "t": "2026-11-24"
+},
+"115122": {
+"n": "Dmitry Dyachenko",
+"bg": null,
+"t": "2026-12-18"
 },
 "115214": {
 "n": "Lars Simonsen",
@@ -8769,6 +8784,11 @@
 "bg": null,
 "t": "2026-11-24"
 },
+"1144896": {
+"n": "Bobby Taylor",
+"bg": null,
+"t": "2026-12-18"
+},
 "1146623": {
 "n": "Steve Willaert",
 "bg": null,
@@ -9298,6 +9318,21 @@
 "n": "Alexandr Yakin",
 "bg": null,
 "t": "2026-12-07"
+},
+"1257122": {
+"n": "Olga Kuzmina",
+"bg": null,
+"t": "2026-12-18"
+},
+"1257123": {
+"n": "Sergey Lavygin",
+"bg": null,
+"t": "2026-12-18"
+},
+"1257132": {
+"n": "Vasily Kutsenko",
+"bg": null,
+"t": "2026-12-18"
 },
 "1257180": {
 "n": "Roman Kurtsyn",
@@ -10029,10 +10064,20 @@
 "bg": null,
 "t": "2026-11-25"
 },
+"1397027": {
+"n": "Polina Maksimova",
+"bg": null,
+"t": "2026-12-18"
+},
 "1397749": {
 "n": "Aaron Altaras",
 "bg": null,
 "t": "2026-11-25"
+},
+"1398444": {
+"n": "Valentina Summa",
+"bg": null,
+"t": "2026-12-18"
 },
 "1399526": {
 "n": "Maisie Richardson-Sellers",
@@ -10648,6 +10693,11 @@
 "n": "Valentin Hadjadj",
 "bg": null,
 "t": "2026-12-05"
+},
+"1539699": {
+"n": "Igor Grinyakin",
+"bg": null,
+"t": "2026-12-18"
 },
 "1541367": {
 "n": "Dimitar Kotzev",
@@ -12294,6 +12344,11 @@
 "bg": null,
 "t": "2026-11-30"
 },
+"2265231": {
+"n": "Ivan Lebedev",
+"bg": null,
+"t": "2026-12-18"
+},
 "2269143": {
 "n": "Elizabeth Holmes",
 "bg": null,
@@ -12519,6 +12574,16 @@
 "bg": null,
 "t": "2026-11-25"
 },
+"2417150": {
+"n": "Vyacheslav Zub",
+"bg": null,
+"t": "2026-12-18"
+},
+"2417151": {
+"n": "Anatoly Molchanov",
+"bg": null,
+"t": "2026-12-18"
+},
 "2417764": {
 "n": "Stoyan Doychev",
 "bg": "Стоян Дойчев",
@@ -12738,6 +12803,11 @@
 "n": "Andrey Burmistrov",
 "bg": null,
 "t": "2026-10-29"
+},
+"2548542": {
+"n": "Ivan Kanaev",
+"bg": null,
+"t": "2026-12-18"
 },
 "2548881": {
 "n": "Sharif Andoura",

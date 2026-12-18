@@ -9720,7 +9720,7 @@
   "subtitleEn": "Musica proibita - chamber concert",
   "facts": {
    "prices_url": "https://www.operasofia.bg/buy-tickets/3725",
-   "prices_read": "2026-12-11",
+   "prices_read": "2026-12-18",
    "prices_eur": [
     "15"
    ]
@@ -10471,5 +10471,41 @@
   "synBg": "",
   "synEn": "",
   "source": "toplo"
+ },
+ "zaveshtanieto-na-negovo-blagorodie": {
+  "id": "zaveshtanieto-na-negovo-blagorodie",
+  "title": "Завещанието на негово благородие",
+  "titleEn": "",
+  "theatre": "tba",
+  "author": "",
+  "director": "",
+  "cast": "",
+  "genres": [],
+  "g": [
+   "#332A1B",
+   "#5F4527"
+  ],
+  "duration": null,
+  "synBg": "",
+  "synEn": "",
+  "source": "tba"
+ },
+ "lektsiya-2-za-vseobshtata-prosveta": {
+  "id": "lektsiya-2-za-vseobshtata-prosveta",
+  "title": "Лекция № 2 за всеобщата просвета",
+  "titleEn": "",
+  "theatre": "tba",
+  "author": "",
+  "director": "",
+  "cast": "",
+  "genres": [],
+  "g": [
+   "#332A1B",
+   "#5F4527"
+  ],
+  "duration": null,
+  "synBg": "",
+  "synEn": "",
+  "source": "tba"
  }
 }

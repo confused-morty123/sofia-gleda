@@ -1,32 +1,32 @@
-# Synopsis health — 2026-12-17
+# Synopsis health — 2026-12-18
 
 Thin = Bulgarian synopsis shorter than 280 characters (or none).
 
-- Plays: 94 of 463 thin (61 with none); 83 of them link the theatre's own page under the text.
+- Plays: 95 of 463 thin (62 with none); 85 of them link the theatre's own page under the text.
 - Opera (Софийска опера и балет, its own count): 11 of 27 thin (7 with none).
-- Films: 58 of 129 thin (34 with none).
-- Routes: 0 owner override(s) (scripts/synopsis_overrides.json), 308 fill(s) from the plays' own production pages, 104 fill(s) from theatre.art.bg production pages.
-- Own pages read that gave no text: 62 (21 cast / credits / practical lines only; 9 biography / interview / reviews, no description before it; 9 page not read (robots.txt, an HTTP error or no answer); 7 no description paragraph; 6 the text is about another listed production; 3 description under 120 characters; 3 reviews / interview only; 2 no description block on the page; 2 the page's headings do not name the play).
+- Films: 55 of 126 thin (32 with none).
+- Routes: 0 owner override(s) (scripts/synopsis_overrides.json), 307 fill(s) from the plays' own production pages, 104 fill(s) from theatre.art.bg production pages.
+- Own pages read that gave no text: 64 (22 cast / credits / practical lines only; 9 biography / interview / reviews, no description before it; 9 page not read (robots.txt, an HTTP error or no answer); 7 no description paragraph; 6 the text is about another listed production; 4 description under 120 characters; 3 reviews / interview only; 2 no description block on the page; 2 the page's headings do not name the play).
 
 | Theatre | Plays | Thin | None | Own-page link |
 |---|---:|---:|---:|---:|
 | Театър ARTVENT | 22 | 3 | 1 | 3 |
-| Театър „Ателие 313“ | 14 | 5 | 4 | 0 |
+| Театър „Ателие 313“ | 13 | 4 | 3 | 0 |
 | Артцентър Сити Марк | 12 | 3 | 2 | 3 |
-| I AM Studio | 9 | 1 | 1 | 1 |
+| I AM Studio | 8 | 1 | 1 | 1 |
 | Столичен куклен театър | 24 | 2 | 1 | 2 |
 | Младежки театър „Николай Бинев“ | 42 | 7 | 1 | 7 |
-| Учебен театър на НАТФИЗ „Кръстьо Сарафов“ | 4 | 2 | 2 | 2 |
-| Народен театър „Иван Вазов“ | 59 | 9 | 2 | 9 |
+| Учебен театър на НАТФИЗ „Кръстьо Сарафов“ | 3 | 2 | 2 | 2 |
+| Народен театър „Иван Вазов“ | 58 | 9 | 2 | 9 |
 | Театър „Сълза и смях“ | 37 | 13 | 9 | 13 |
 | Сатиричен театър „Алеко Константинов“ | 39 | 16 | 16 | 16 |
 | Театрална работилница „Сфумато“ | 27 | 5 | 3 | 5 |
 | Театър „София“ | 15 | 3 | 1 | 3 |
-| Театър „Българска армия“ | 37 | 6 | 6 | 4 |
+| Театър „Българска армия“ | 40 | 7 | 7 | 5 |
 | Театър 199 „Валентин Стойчев“ | 39 | 6 | 3 | 2 |
 | Топлоцентрала | 36 | 1 | 0 | 1 |
 | Театър „Възраждане“ | 25 | 6 | 4 | 6 |
-| МГТ „Зад канала“ | 22 | 6 | 5 | 6 |
+| МГТ „Зад канала“ | 23 | 7 | 6 | 7 |
 
 ## Thin plays
 
@@ -57,6 +57,7 @@ Thin = Bulgarian synopsis shorter than 280 characters (or none).
 - `dostoevski` (sfumato) Програма Достоевски: Изгонването на бесовете. Бесове — 111 chars — http://sfumato.info/програма-достоевски-изгонването-на-бесовете-бесове___4202
 - `edna-ispanska-piesa` (zad-kanala) ЕДНА ИСПАНСКА ПИЕСА — 0 chars — https://zadkanala.bg/spektakli/edna-ispanska-piesa
 - `ee` (mladezhki) E.E. — 30 chars — https://mlt.bg/ee___8013
+- `fitsroy` (zad-kanala) ФИЦРОЙ — 0 chars — https://zadkanala.bg/spektakli/fitzroy
 - `gospodin-nosht` (th199) ГОСПОДИН НОЩ — 0 chars
 - `gramofonat` (salzaismyah) ГРАМОФОНЪТ — 245 chars — https://www.salzaismyah.bg/site/play/219
 - `henzel-i-gretel-2` (mladezhki) Хензел и Гретел — 0 chars — https://mlt.bg/xензел-и-гретел___4206
@@ -68,7 +69,6 @@ Thin = Bulgarian synopsis shorter than 280 characters (or none).
 - `izneveri-v-poveche` (salzaismyah) ИЗНЕВЕРИ В ПОВЕЧЕ — 0 chars — https://www.salzaismyah.bg/site/play/187
 - `izvanzemni-strasti` (satira) Извънземни страсти — 0 chars — https://satirata.bg/show/izvanzemni-strasti
 - `izvnredno-lyubovno` (artvent) Извънредно ЛЮБОВНО — 253 chars — https://artvent.bg/event/izvnredno-lyubovno
-- `kak-hubavo-losho-zhivyahme` (atelie313) КАК ХУБАВО ЛОШО ЖИВЯХМЕ — 0 chars
 - `kapan-za-samoten-mazh` (zad-kanala) Капан за самотен мъж — 0 chars — https://zadkanala.bg/spektakli/kapan-za-samoten-myzh-0
 - `kolko-e-vazhno` (national) Колко е важно да бъдеш сериозен (Години по-късно) — 40 chars — https://www.nationaltheatre.bg/bg/predstavlenie/kolko-e-vazhno-da-bdesh-seriozen-godini-po-ksno
 - `kontsert-na-pim-pam` (satira) Концерт на "ПИМ-ПАМ" — 0 chars — https://satirata.bg/program
@@ -76,6 +76,7 @@ Thin = Bulgarian synopsis shorter than 280 characters (or none).
 - `kuche-na-ime-kote` (mladezhki) Куче на име Коте — 242 chars — https://mlt.bg/куче-на-име-коте___8098
 - `l-po-lolita` (atelie313) "L" ПО ЛОЛИТА — 0 chars
 - `leche-buboleche` (atelie313) ЛЕЧЕ - БУБОЛЕЧЕ — 210 chars
+- `lektsiya-2-za-vseobshtata-prosveta` (tba) Лекция № 2 за всеобщата просвета — 0 chars — https://www.tba.art.bg/лекция-№-2-за-всеобщата-просвета___1751
 - `malkata-angliya` (national) Малката Англия — 100 chars — https://www.nationaltheatre.bg/bg/predstavlenie/malkata-angliya
 - `malkata-elfa` (mladezhki) Малката Елфа — 225 chars — https://mlt.bg/малката-елфа___7822
 - `mazhat-na-zhena-mi` (salzaismyah) МЪЖЪТ НА ЖЕНА МИ — 0 chars — https://www.salzaismyah.bg/site/play/168
@@ -159,8 +160,6 @@ Thin = Bulgarian synopsis shorter than 280 characters (or none).
 - `kazino-royal` Казино Роял — 183 chars
 - `kina-i-yuk-lisitsite-ot-dalechniya-sever` Кина и Юк, лисиците от далечния север — 170 chars
 - `kinoklas-2026` КиноКлас 2026 — 0 chars
-- `koleden-kontsert-na-detsata-ot-studiyata-po-piano-s-prepodav` Коледен концерт на децата от студията по пиано с преподавател Заря Колева — 0 chars
-- `koledna-pletenitsa-predstavya-horat-na-sofiyskite-momcheta-i` КОЛЕДНА ПЛЕТЕНИЦА-ПРЕДСТАВЯ ХОРЪТ НА СОФИЙСКИТЕ МОМЧЕТА И ФОЛКЛОРЕН ТАНЦОВ АНСАМБЪЛ БАЛКАН ПРИ НЧ ЦАР БОРИС III-1928 — 0 chars
 - `koledno-matine` КОЛЕДНО МАТИНЕ — 0 chars
 - `kosa` Коса — 105 chars
 - `kotki-v-muzeya-2-sakrovishtata-na-egipet` Котки в музея 2: Съкровищата на Египет — 258 chars
@@ -176,7 +175,6 @@ Thin = Bulgarian synopsis shorter than 280 characters (or none).
 - `minoni` Миньони и чудовища — 61 chars
 - `minotavar` Минотавър — 242 chars
 - `obarkanite-prikazki` ОБЪРКАНИТЕ ПРИКАЗКИ — 0 chars
-- `odiseya` Одисея — 162 chars
 - `palestina-36` Палестина 36 — 91 chars
 - `pastir` ПАСТИР — 121 chars
 - `perfektno-sinyo` Перфектно синьо — 0 chars
@@ -189,7 +187,7 @@ Thin = Bulgarian synopsis shorter than 280 characters (or none).
 - `sedmiyat-pechat` Седмият печат — 33 chars
 - `shopen` Шопен — соната в Париж — 58 chars
 - `sinyo-kadife` Синьо кадифе — 178 chars
-- `taxi-za-raya` Таxi за рая — 0 chars
+- `varkolak` Върколак — 0 chars
 - `vecher-na-indoneziya-otryad-ot-1000-vdovitsi` ВЕЧЕР НА ИНДОНЕЗИЯ: Отряд от 1000 вдовици — 0 chars
 - `vecher-na-iran-v-polunosht` ВЕЧЕР НА ИРАН: В полунощ — 0 chars
 - `vecher-na-livan-vodoprovodchikat` ВЕЧЕР НА ЛИВАН: Водопроводчикът — 0 chars

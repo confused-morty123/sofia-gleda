@@ -1622,7 +1622,16 @@
   "img": "https://www.cinelibri.com/wp-content/uploads/2026/09/mastilo4.jpg",
   "fsrc": "https://www.cinelibri.com/mastilo/",
   "title_bg": "Мастило",
-  "title_en": "Ink"
+  "title_en": "Ink",
+  "genres": [
+   "Драма",
+   "Трилър"
+  ],
+  "country": "САЩ",
+  "year": 2026,
+  "runtime": 116,
+  "src": "https://vlaikovacinema.com/screening/%d0%bc%d0%b0%d1%81%d1%82%d0%b8%d0%bb%d0%be/",
+  "pv": 6
  },
  "minotavar": {
   "synBg": "Русия, 2022 г. Глеб е успешен корпоративен директор, чийто привидно подреден живот започва да се разпада под тежестта на нарастващия професионален натиск и все по-нестабилната действителност. Неизбежният срив го тласка към спирала от насилие.",
@@ -4313,5 +4322,18 @@
   "runtime": 94,
   "src": "https://programata.bg/kino/filmi/opasni-zemi/",
   "pv": 6
+ },
+ "obarkanite-prikazki": {
+  "src": "https://vlaikovacinema.com/events/%d0%be%d0%b1%d1%8a%d1%80%d0%ba%d0%b0%d0%bd%d0%b8%d1%82%d0%b5-%d0%bf%d1%80%d0%b8%d0%ba%d0%b0%d0%b7%d0%ba%d0%b8/",
+  "pv": 6
+ },
+ "koledno-matine": {
+  "src": "https://vlaikovacinema.com/events/%d0%ba%d0%be%d0%bb%d0%b5%d0%b4%d0%bd%d0%be-%d0%bc%d0%b0%d1%82%d0%b8%d0%bd%d0%b5/",
+  "pv": 6
+ },
+ "dyado-koleda-shou": {
+  "src": "https://www.ndk.bg/en/event/diado-koleda-sou-2",
+  "pv": 6,
+  "img": "https://ndk.bg/storage/thumbnails/2026/12/09/38730/file-jRjLfzAb_resize1000x1000.jpg?v=1796890718"
  }
 }

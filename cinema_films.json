@@ -6224,5 +6224,19 @@
    "#5F2745"
   ],
   "source": "lumiere"
+ },
+ "varkolak": {
+  "id": "varkolak",
+  "bg": "Върколак",
+  "en": "",
+  "genres": [
+   "Хорър"
+  ],
+  "g": [
+   "#331B1B",
+   "#5F2727"
+  ],
+  "source": "dom-kino",
+  "runtime": 120
  }
 }
