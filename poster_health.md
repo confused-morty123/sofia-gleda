@@ -1,9 +1,9 @@
-# Poster health, 2026-12-18
+# Poster health, 2026-12-19
 
-- Films: 118/126 (93.7 %) show their own poster.
-- Plays: 439/463 (94.8 %) show their own poster or a production photo from their own page (458 display some image).
+- Films: 114/123 (92.7 %) show their own poster.
+- Plays: 437/461 (94.8 %) show their own poster or a production photo from their own page (456 display some image).
 - Opera (Софийска опера и балет, its own count): 26/27 (96.3 %) show their own poster or a production photo.
-- Target: 95 % each. This run attached: film already has a poster 4, film nothing 1, film poster 1, poster fix: film nothing 3, poster fix: show nothing 20, poster fix: show poster 1, show key 8, show nothing 3, show poster 7, show replaced on recheck 2, show replacement held for review 22.
+- Target: 95 % each. This run attached: film already has a poster 4, film nothing 2, poster fix: film nothing 3, poster fix: show nothing 23, show key 9, show poster 20, show replaced on recheck 2, show replacement held for review 8.
 
 ## Plays per theatre
 
@@ -15,11 +15,11 @@
 | iam | 8/8 | 0 |
 | kuklen | 24/24 | 0 |
 | mladezhki | 34/42 | 8 |
-| natfiz | 2/3 | 1 |
+| natfiz | 1/2 | 1 |
 | national | 58/58 | 0 |
 | salzaismyah | 37/37 | 0 |
 | satira | 37/39 | 2 |
-| sfumato | 26/27 | 1 |
+| sfumato | 25/26 | 1 |
 | sofia-th | 15/15 | 0 |
 | tba | 29/40 | 11 |
 | th199 | 39/39 | 0 |
@@ -66,12 +66,13 @@
 
 ## Films without their own image
 
-### no image: the generated art shows (7)
+### no image: the generated art shows (8)
 - `koledno-matine`: tried no own page linked (embed.urboapp.com is a ticket page, not the title's page)
 - `obarkanite-prikazki`: tried no own page linked (embed.urboapp.com is a ticket page, not the title's page)
 - `polyusi`: tried https://domnakinoto.com/polyusi-movie7436.html?a= (no usable image on the page)
 - `predizvikatelstvoto-kasometrazhna-programa`: tried http://bnf.bg/bg/odeon/movies/6147/ (no usable image on the page)
 - `ulitsa-targovska-3-sabitie-beseda-ot-poreditsata-sofiya-razk`: tried no own page linked (embed.urboapp.com is a ticket page, not the title's page)
+- `vchera-den-na-balgarskoto-kino`: tried no own page linked (embed.urboapp.com is a ticket page, not the title's page)
 - `vecher-na-maroko-sobstveni-zakoni`: tried https://domnakinoto.com/vecher-na-maroko-sobstveni-zakoni-movie7655.html?a= (no usable image on the page)
 - `voynata-na-spaich`: tried no own page linked (embed.urboapp.com is a ticket page, not the title's page)
 
@@ -81,8 +82,8 @@
 ## Diagnostic and fix pass
 
 - Triggered by: shows, films under 95 %.
-- Coverage before -> after: shows 94.6 % -> 94.8 %; films 93.7 % -> 93.7 %.
-- Read 24 title(s), attached 1, retried 0; 36 request(s), 0 refused by robots.txt, 38.4 s.
+- Coverage before -> after: shows 94.8 % -> 94.8 %; films 92.7 % -> 92.7 %.
+- Read 26 title(s), attached 0, retried 0; 36 request(s), 0 refused by robots.txt, 35.6 s.
 - Network: ok.
 
 ### Missing titles by cause
@@ -91,10 +92,10 @@
 |---|---|---|
 | own page has no usable image | 13 | 3 |
 | own page blocked (robots.txt or a bot challenge; not bypassed) | 7 | 0 |
-| only a ticket page linked, not the title's page | 0 | 4 |
+| only a ticket page linked, not the title's page | 0 | 5 |
 | no own page linked | 2 | 0 |
-| only an aggregator's image (the film does not link that page) | 0 | 1 |
 | own page's images rejected by the poster policy | 1 | 0 |
+| only an aggregator's image (the film does not link that page) | 0 | 1 |
 | the linked page is not the title's (redirect, home page or another title) | 1 | 0 |
 
 - `show:za-narodnoto-tvorchestvoto-spektakal-na-kamen-donev`: no own page linked (the programme links no page for this title)
@@ -124,6 +125,7 @@
 - `film:koledno-matine`: only a ticket page linked, not the title's page (embed.urboapp.com is a ticket page, not the title's page)
 - `film:obarkanite-prikazki`: only a ticket page linked, not the title's page (embed.urboapp.com is a ticket page, not the title's page)
 - `film:ulitsa-targovska-3-sabitie-beseda-ot-poreditsata-sofiya-razk`: only a ticket page linked, not the title's page (embed.urboapp.com is a ticket page, not the title's page)
+- `film:vchera-den-na-balgarskoto-kino`: only a ticket page linked, not the title's page (embed.urboapp.com is a ticket page, not the title's page)
 - `film:voynata-na-spaich`: only a ticket page linked, not the title's page (embed.urboapp.com is a ticket page, not the title's page)
 - `film:hroniki-za-neudobnata-istina-istinata-za-balgarskiyat-cherno`: only an aggregator's image (the film does not link that page) (unverified: an aggregator's image, and the film does not link its page)
 - `film:polyusi`: own page has no usable image (no usable image on the page)

@@ -6238,5 +6238,30 @@
   ],
   "source": "dom-kino",
   "runtime": 120
+ },
+ "zabranenata-gora": {
+  "id": "zabranenata-gora",
+  "bg": "ЗАБРАНЕНАТА ГОРА",
+  "en": "",
+  "genres": [
+   "Анимация"
+  ],
+  "g": [
+   "#331B24",
+   "#5F2745"
+  ],
+  "source": "dom-kino",
+  "runtime": 130
+ },
+ "vchera-den-na-balgarskoto-kino": {
+  "id": "vchera-den-na-balgarskoto-kino",
+  "bg": "ВЧЕРА – ДЕН НА БЪЛГАРСКОТО КИНО",
+  "en": "",
+  "genres": [],
+  "g": [
+   "#331B1B",
+   "#5F2727"
+  ],
+  "source": "vlaikova"
  }
 }

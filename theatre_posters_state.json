@@ -1,9 +1,9 @@
 {
  "da-piem-chay-ili-da-se-obesim-komediya-v-2-deystviya": {
   "first_missing": "2026-12-03",
-  "last_try": "2026-12-18",
+  "last_try": "2026-12-19",
   "link": "https://satirata.bg/show/da-piem-chai-ili-da-se-obesim",
-  "tries": 17
+  "tries": 18
  },
  "kontsert-na-pim-pam": {
   "first_missing": "2026-11-13",
@@ -13,20 +13,20 @@
  },
  "punctum-atelie-spektakal": {
   "first_missing": "2026-11-28",
-  "last_try": "2026-12-18",
+  "last_try": "2026-12-19",
   "link": "http://sfumato.info/punctum-ателие-спектакъл-премиера___8110",
-  "tries": 22
+  "tries": 23
  },
  "za-narodnoto-tvorchestvoto-spektakal-na-kamen-donev": {
   "first_missing": "2026-12-17",
-  "last_try": "2026-12-18",
+  "last_try": "2026-12-19",
   "link": null,
-  "tries": 2
+  "tries": 3
  },
  "za-vseobshtata-prosvetata-spektakal-na-kamen-donev": {
   "first_missing": "2026-12-17",
-  "last_try": "2026-12-18",
+  "last_try": "2026-12-19",
   "link": null,
-  "tries": 2
+  "tries": 3
  }
 }

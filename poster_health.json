@@ -1,39 +1,39 @@
 {
  "before": {
-  "films": 92.9,
-  "shows": 94.6
+  "films": 92.7,
+  "shows": 94.8
  },
  "below_target": [
   "films",
   "shows"
  ],
- "date": "2026-12-18",
+ "date": "2026-12-19",
  "errors": [],
  "films": {
   "how": {
-   "TMDB poster": 90,
+   "TMDB poster": 88,
    "own page: poster": 19,
-   "the film's programme page": 9
+   "the film's programme page": 7
   },
-  "pct": 93.7,
-  "upcoming": 126,
-  "with": 118
+  "pct": 92.7,
+  "upcoming": 123,
+  "with": 114
  },
  "fix": {
   "after": {
-   "films": 93.7,
+   "films": 92.7,
    "shows": 94.8
   },
-  "attached": 1,
-  "attempted": 24,
+  "attached": 0,
+  "attempted": 26,
   "before": {
-   "films": 93.7,
-   "shows": 94.6
+   "films": 92.7,
+   "shows": 94.8
   },
   "broken_parsers": [],
   "causes": {
    "films": {
-    "only a ticket page linked, not the title's page": 4,
+    "only a ticket page linked, not the title's page": 5,
     "only an aggregator's image (the film does not link that page)": 1,
     "own page has no usable image": 3
    },
@@ -47,39 +47,38 @@
   },
   "causes_before": {
    "films": {
-    "only a ticket page linked, not the title's page": 4,
+    "only a ticket page linked, not the title's page": 5,
     "only an aggregator's image (the film does not link that page)": 1,
     "own page has no usable image": 3
    },
    "shows": {
     "no own page linked": 2,
     "own page blocked (robots.txt or a bot challenge; not bypassed)": 7,
-    "own page has no usable image": 14,
+    "own page has no usable image": 13,
     "own page's images rejected by the poster policy": 1,
     "the linked page is not the title's (redirect, home page or another title)": 1
    }
   },
   "counts": {
    "films": {
-    "after": "118/126",
-    "before": "118/126"
+    "after": "114/123",
+    "before": "114/123"
    },
    "shows": {
-    "after": "439/463",
-    "before": "438/463"
+    "after": "437/461",
+    "before": "437/461"
    }
   },
-  "date": "2026-12-18",
+  "date": "2026-12-19",
   "errors": [],
   "network": "ok",
   "refused": 0,
   "requests": 36,
   "retried": [],
-  "seconds": 38.4,
+  "seconds": 35.6,
   "summary": {
    "film nothing": 3,
-   "show nothing": 20,
-   "show poster": 1
+   "show nothing": 23
   },
   "titles": {
    "films": {
@@ -104,6 +103,10 @@
      "no usable image on the page"
     ],
     "ulitsa-targovska-3-sabitie-beseda-ot-poreditsata-sofiya-razk": [
+     "only a ticket page linked, not the title's page",
+     "embed.urboapp.com is a ticket page, not the title's page"
+    ],
+    "vchera-den-na-balgarskoto-kino": [
      "only a ticket page linked, not the title's page",
      "embed.urboapp.com is a ticket page, not the title's page"
     ],
@@ -223,16 +226,13 @@
  },
  "fixed_this_run": {
   "film already has a poster": 4,
-  "film nothing": 1,
-  "film poster": 1,
+  "film nothing": 2,
   "poster fix: film nothing": 3,
-  "poster fix: show nothing": 20,
-  "poster fix: show poster": 1,
-  "show key": 8,
-  "show nothing": 3,
-  "show poster": 7,
+  "poster fix: show nothing": 23,
+  "show key": 9,
+  "show poster": 20,
   "show replaced on recheck": 2,
-  "show replacement held for review": 22
+  "show replacement held for review": 8
  },
  "missing": {
   "films": {
@@ -242,6 +242,7 @@
    "polyusi": "no image: the generated art shows",
    "predizvikatelstvoto-kasometrazhna-programa": "no image: the generated art shows",
    "ulitsa-targovska-3-sabitie-beseda-ot-poreditsata-sofiya-razk": "no image: the generated art shows",
+   "vchera-den-na-balgarskoto-kino": "no image: the generated art shows",
    "vecher-na-maroko-sobstveni-zakoni": "no image: the generated art shows",
    "voynata-na-spaich": "no image: the generated art shows"
   },
@@ -290,11 +291,11 @@
   "iam": "8/8",
   "kuklen": "24/24",
   "mladezhki": "34/42",
-  "natfiz": "2/3",
+  "natfiz": "1/2",
   "national": "58/58",
   "salzaismyah": "37/37",
   "satira": "37/39",
-  "sfumato": "26/27",
+  "sfumato": "25/26",
   "sofia-th": "15/15",
   "tba": "29/40",
   "th199": "39/39",
@@ -305,14 +306,14 @@
  "shows": {
   "how": {
    "TMDB poster": 2,
-   "own page: key": 186,
+   "own page: key": 185,
    "own page: photo": 4,
-   "own page: poster": 247
+   "own page: poster": 246
   },
   "pct": 94.8,
-  "upcoming": 463,
-  "with": 439
+  "upcoming": 461,
+  "with": 437
  },
- "shows_displayed": 458,
+ "shows_displayed": 456,
  "target": 95.0
 }

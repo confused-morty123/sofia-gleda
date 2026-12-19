@@ -1,12 +1,12 @@
-# Synopsis health — 2026-12-18
+# Synopsis health — 2026-12-19
 
 Thin = Bulgarian synopsis shorter than 280 characters (or none).
 
-- Plays: 95 of 463 thin (62 with none); 85 of them link the theatre's own page under the text.
+- Plays: 94 of 461 thin (61 with none); 84 of them link the theatre's own page under the text.
 - Opera (Софийска опера и балет, its own count): 11 of 27 thin (7 with none).
-- Films: 55 of 126 thin (32 with none).
-- Routes: 0 owner override(s) (scripts/synopsis_overrides.json), 307 fill(s) from the plays' own production pages, 104 fill(s) from theatre.art.bg production pages.
-- Own pages read that gave no text: 64 (22 cast / credits / practical lines only; 9 biography / interview / reviews, no description before it; 9 page not read (robots.txt, an HTTP error or no answer); 7 no description paragraph; 6 the text is about another listed production; 4 description under 120 characters; 3 reviews / interview only; 2 no description block on the page; 2 the page's headings do not name the play).
+- Films: 54 of 123 thin (32 with none).
+- Routes: 0 owner override(s) (scripts/synopsis_overrides.json), 306 fill(s) from the plays' own production pages, 104 fill(s) from theatre.art.bg production pages.
+- Own pages read that gave no text: 63 (21 cast / credits / practical lines only; 9 biography / interview / reviews, no description before it; 9 page not read (robots.txt, an HTTP error or no answer); 7 no description paragraph; 6 the text is about another listed production; 4 description under 120 characters; 3 reviews / interview only; 2 no description block on the page; 2 the page's headings do not name the play).
 
 | Theatre | Plays | Thin | None | Own-page link |
 |---|---:|---:|---:|---:|
@@ -16,11 +16,11 @@ Thin = Bulgarian synopsis shorter than 280 characters (or none).
 | I AM Studio | 8 | 1 | 1 | 1 |
 | Столичен куклен театър | 24 | 2 | 1 | 2 |
 | Младежки театър „Николай Бинев“ | 42 | 7 | 1 | 7 |
-| Учебен театър на НАТФИЗ „Кръстьо Сарафов“ | 3 | 2 | 2 | 2 |
+| Учебен театър на НАТФИЗ „Кръстьо Сарафов“ | 2 | 2 | 2 | 2 |
 | Народен театър „Иван Вазов“ | 58 | 9 | 2 | 9 |
 | Театър „Сълза и смях“ | 37 | 13 | 9 | 13 |
-| Сатиричен театър „Алеко Константинов“ | 39 | 16 | 16 | 16 |
-| Театрална работилница „Сфумато“ | 27 | 5 | 3 | 5 |
+| Сатиричен театър „Алеко Константинов“ | 39 | 15 | 15 | 15 |
+| Театрална работилница „Сфумато“ | 26 | 5 | 3 | 5 |
 | Театър „София“ | 15 | 3 | 1 | 3 |
 | Театър „Българска армия“ | 40 | 7 | 7 | 5 |
 | Театър 199 „Валентин Стойчев“ | 39 | 6 | 3 | 2 |
@@ -53,7 +53,6 @@ Thin = Bulgarian synopsis shorter than 280 characters (or none).
 - `cherveno` (th199) ЧЕРВЕНО — 0 chars
 - `da-piem-chay-ili-da-se-obesim-komediya-v-2-deystviya` (satira) Да пием чай или да се обесим (комедия в 2 действия) — 0 chars — https://satirata.bg/show/da-piem-chai-ili-da-se-obesim
 - `dekameron-lyubov-i-smart-po-bokacho` (natfiz) Декамерон Любов и Смърт по Бокачо — 0 chars — https://natfiz.bg/event/
-- `dokato-smartta` (satira) Докато смъртта... — 0 chars — https://satirata.bg/show/dokato-smurtta
 - `dostoevski` (sfumato) Програма Достоевски: Изгонването на бесовете. Бесове — 111 chars — http://sfumato.info/програма-достоевски-изгонването-на-бесовете-бесове___4202
 - `edna-ispanska-piesa` (zad-kanala) ЕДНА ИСПАНСКА ПИЕСА — 0 chars — https://zadkanala.bg/spektakli/edna-ispanska-piesa
 - `ee` (mladezhki) E.E. — 30 chars — https://mlt.bg/ee___8013
@@ -150,7 +149,6 @@ Thin = Bulgarian synopsis shorter than 280 characters (or none).
 - `bunt-za-dvama` Бунт за двама — 0 chars
 - `cvetovete-na-vremeto` Цветовете на времето — 105 chars
 - `da-umresh-za-kauzata` Да умреш за каузата — 0 chars
-- `divi-yagodi` Диви ягоди — 99 chars
 - `dyado-koleda-shou` Дядо Коледа Шоу — 0 chars
 - `dzhumandzhi-bez-granitsi` ДЖУМАНДЖИ: БЕЗ ГРАНИЦИ — 201 chars
 - `film-kontsert-s-bratya-vladigerovi-trio` Филм-концерт с Братя Владигерови Трио — 0 chars
@@ -176,18 +174,17 @@ Thin = Bulgarian synopsis shorter than 280 characters (or none).
 - `minotavar` Минотавър — 242 chars
 - `obarkanite-prikazki` ОБЪРКАНИТЕ ПРИКАЗКИ — 0 chars
 - `palestina-36` Палестина 36 — 91 chars
-- `pastir` ПАСТИР — 121 chars
 - `perfektno-sinyo` Перфектно синьо — 0 chars
 - `piperlivi-lazhi` Пиперливи лъжи — 0 chars
 - `pol-bouls-i-dzheyn-v-tanzher` Пол Боулс и Джейн в Танжер — 0 chars
 - `polyusi` Полюси — 0 chars
 - `posledniyat-viking` Последният викинг — 119 chars
 - `predizvikatelstvoto-kasometrazhna-programa` Предизвикателството - късометражна програма — 0 chars
-- `printsesata-i-svinaryat` Принцесата и Свинарят — 0 chars
 - `sedmiyat-pechat` Седмият печат — 33 chars
 - `shopen` Шопен — соната в Париж — 58 chars
 - `sinyo-kadife` Синьо кадифе — 178 chars
 - `varkolak` Върколак — 0 chars
+- `vchera-den-na-balgarskoto-kino` ВЧЕРА – ДЕН НА БЪЛГАРСКОТО КИНО — 0 chars
 - `vecher-na-indoneziya-otryad-ot-1000-vdovitsi` ВЕЧЕР НА ИНДОНЕЗИЯ: Отряд от 1000 вдовици — 0 chars
 - `vecher-na-iran-v-polunosht` ВЕЧЕР НА ИРАН: В полунощ — 0 chars
 - `vecher-na-livan-vodoprovodchikat` ВЕЧЕР НА ЛИВАН: Водопроводчикът — 0 chars
@@ -197,3 +194,4 @@ Thin = Bulgarian synopsis shorter than 280 characters (or none).
 - `vlastelinat-na-prastenite-zadrugata-na-prastena` Властелинът на пръстените: Задругата на пръстена — 119 chars
 - `voynata-na-spaich` ВОЙНАТА НА СПАИЧ — 0 chars
 - `vsichki-mazhe-sa-loshi` Всички мъже са лоши — 0 chars
+- `zabranenata-gora` ЗАБРАНЕНАТА ГОРА — 148 chars

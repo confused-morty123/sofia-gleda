@@ -5,7 +5,7 @@
   "to": "2026-12-20",
   "cinema": "rabotilnitsata-na-dyado-koleda",
   "theatre": "magichna-nosht-predi-koleda",
-  "opera": "leshnikotroshachkata"
+  "opera": "karnavalat-na-zhivotnite-2"
  },
  "weeks": [
   {
@@ -71,12 +71,12 @@
      "seasonal:christmas"
     ],
     "opera": [
-     "seasonal:christmas"
+     "most screenings"
     ]
    },
    "cinema": "rabotilnitsata-na-dyado-koleda",
    "theatre": "magichna-nosht-predi-koleda",
-   "opera": "leshnikotroshachkata"
+   "opera": "karnavalat-na-zhivotnite-2"
   }
  ]
 }

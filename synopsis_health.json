@@ -1,12 +1,12 @@
 {
- "date": "2026-12-18",
+ "date": "2026-12-19",
  "threshold": 280,
  "shows": {
-  "titles": 463,
-  "thin": 95,
-  "empty": 62,
-  "thin_en": 119,
-  "linked": 85,
+  "titles": 461,
+  "thin": 94,
+  "empty": 61,
+  "thin_en": 118,
+  "linked": 84,
   "by_theatre": {
    "artvent": {
     "titles": 22,
@@ -57,7 +57,7 @@
     "name": "Младежки театър „Николай Бинев“"
    },
    "natfiz": {
-    "titles": 3,
+    "titles": 2,
     "thin": 2,
     "empty": 2,
     "thin_en": 2,
@@ -82,14 +82,14 @@
    },
    "satira": {
     "titles": 39,
-    "thin": 16,
-    "empty": 16,
-    "thin_en": 16,
-    "linked": 16,
+    "thin": 15,
+    "empty": 15,
+    "thin_en": 15,
+    "linked": 15,
     "name": "Сатиричен театър „Алеко Константинов“"
    },
    "sfumato": {
-    "titles": 27,
+    "titles": 26,
     "thin": 5,
     "empty": 3,
     "thin_en": 8,
@@ -154,18 +154,18 @@
   "linked": 11
  },
  "films": {
-  "titles": 126,
-  "thin": 55,
+  "titles": 123,
+  "thin": 54,
   "empty": 32,
   "thin_en": 76
  },
  "routes": {
   "overrides": 0,
   "theatre_art_fills": 104,
-  "own_page_fills": 307,
-  "link_to_theatre": 85,
+  "own_page_fills": 306,
+  "link_to_theatre": 84,
   "own_page_misses": {
-   "cast / credits / practical lines only": 22,
+   "cast / credits / practical lines only": 21,
    "biography / interview / reviews, no description before it": 9,
    "page not read (robots.txt, an HTTP error or no answer)": 9,
    "no description paragraph": 7,
