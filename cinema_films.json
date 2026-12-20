@@ -6263,5 +6263,30 @@
    "#5F2727"
   ],
   "source": "vlaikova"
+ },
+ "angry-birds-filmat-3": {
+  "id": "angry-birds-filmat-3",
+  "bg": "ANGRY BIRDS: ФИЛМЪТ 3",
+  "en": "",
+  "genres": [],
+  "g": [
+   "#331B24",
+   "#5F2745"
+  ],
+  "source": "vlaikova"
+ },
+ "swans-live-berlin": {
+  "id": "swans-live-berlin",
+  "bg": "SWANS LIVE BERLIN",
+  "en": "",
+  "genres": [
+   "Музикален"
+  ],
+  "g": [
+   "#331B24",
+   "#5F2745"
+  ],
+  "source": "dom-kino",
+  "runtime": 150
  }
 }
