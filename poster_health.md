@@ -1,30 +1,30 @@
-# Poster health, 2026-12-20
+# Poster health, 2026-12-21
 
-- Films: 107/115 (93.0 %) show their own poster.
-- Plays: 431/454 (94.9 %) show their own poster or a production photo from their own page (449 display some image).
+- Films: 101/105 (96.2 %) show their own poster.
+- Plays: 426/449 (94.9 %) show their own poster or a production photo from their own page (444 display some image).
 - Opera (Софийска опера и балет, its own count): 24/25 (96.0 %) show their own poster or a production photo.
-- Target: 95 % each. This run attached: film already has a poster 3, film nothing 1, film poster 1, poster fix: film nothing 3, poster fix: show nothing 22, show key 12, show nothing 2, show poster 5, show replaced on recheck 4, show replacement held for review 21.
+- Target: 95 % each. This run attached: film already has a poster 3, poster fix: film nothing 1, poster fix: show nothing 22, show kept (page has nothing now) 4, show kept (recheck found only a key) 1, show key 16, show poster 10, show replaced on recheck 3, show replacement held for review 10.
 
 ## Plays per theatre
 
 | theatre | own image | missing |
 |---|---|---|
 | artvent | 22/22 | 0 |
-| atelie313 | 13/13 | 0 |
-| citymark | 11/11 | 0 |
+| atelie313 | 12/12 | 0 |
+| citymark | 10/10 | 0 |
 | iam | 8/8 | 0 |
-| kuklen | 24/24 | 0 |
-| mladezhki | 34/42 | 8 |
+| kuklen | 23/23 | 0 |
+| mladezhki | 35/43 | 8 |
 | natfiz | 1/1 | 0 |
-| national | 58/58 | 0 |
-| salzaismyah | 34/34 | 0 |
+| national | 60/60 | 0 |
+| salzaismyah | 32/32 | 0 |
 | satira | 36/38 | 2 |
 | sfumato | 24/25 | 1 |
 | sofia-th | 15/15 | 0 |
 | tba | 29/40 | 11 |
-| th199 | 39/39 | 0 |
-| toplo | 35/36 | 1 |
-| vazrazhdane | 25/25 | 0 |
+| th199 | 38/38 | 0 |
+| toplo | 34/35 | 1 |
+| vazrazhdane | 24/24 | 0 |
 | zad-kanala | 23/23 | 0 |
 
 ## Plays without their own image
@@ -65,36 +65,32 @@
 
 ## Films without their own image
 
-### no image: the generated art shows (7)
-- `obarkanite-prikazki`: tried no own page linked (embed.urboapp.com is a ticket page, not the title's page)
-- `polyusi`: tried https://domnakinoto.com/polyusi-movie7436.html?a= (no usable image on the page)
-- `predizvikatelstvoto-kasometrazhna-programa`: tried http://bnf.bg/bg/odeon/movies/6147/ (no usable image on the page)
+### no image: the generated art shows (3)
 - `ulitsa-targovska-3-sabitie-beseda-ot-poreditsata-sofiya-razk`: tried no own page linked (embed.urboapp.com is a ticket page, not the title's page)
 - `vchera-den-na-balgarskoto-kino`: tried no own page linked (embed.urboapp.com is a ticket page, not the title's page)
 - `vecher-na-maroko-sobstveni-zakoni`: tried https://domnakinoto.com/vecher-na-maroko-sobstveni-zakoni-movie7655.html?a= (no usable image on the page)
-- `voynata-na-spaich`: tried no own page linked (embed.urboapp.com is a ticket page, not the title's page)
 
 ### unverified: an aggregator's image, and the film does not link its page (1)
 - `hroniki-za-neudobnata-istina-istinata-za-balgarskiyat-cherno`: tried no own page linked
 
 ## Diagnostic and fix pass
 
-- Triggered by: shows, films under 95 %.
-- Coverage before -> after: shows 94.9 % -> 94.9 %; films 93.0 % -> 93.0 %.
-- Read 25 title(s), attached 0, retried 0; 35 request(s), 0 refused by robots.txt, 35.5 s.
+- Triggered by: shows under 95 %.
+- Coverage before -> after: shows 94.9 % -> 94.9 %; films 96.2 % -> 96.2 %.
+- Read 23 title(s), attached 0, retried 0; 30 request(s), 0 refused by robots.txt, 42.9 s.
 - Network: ok.
 
 ### Missing titles by cause
 
 | cause | plays | films |
 |---|---|---|
-| own page has no usable image | 12 | 3 |
+| own page has no usable image | 12 | 1 |
 | own page blocked (robots.txt or a bot challenge; not bypassed) | 7 | 0 |
-| only a ticket page linked, not the title's page | 0 | 4 |
 | no own page linked | 2 | 0 |
+| only a ticket page linked, not the title's page | 0 | 2 |
 | the linked page is not the title's (redirect, home page or another title) | 1 | 0 |
-| only an aggregator's image (the film does not link that page) | 0 | 1 |
 | own page's images rejected by the poster policy | 1 | 0 |
+| only an aggregator's image (the film does not link that page) | 0 | 1 |
 
 - `show:za-narodnoto-tvorchestvoto-spektakal-na-kamen-donev`: no own page linked (the programme links no page for this title)
 - `show:za-vseobshtata-prosvetata-spektakal-na-kamen-donev`: no own page linked (the programme links no page for this title)
@@ -119,11 +115,7 @@
 - `show:zaveshtanieto-na-negovo-blagorodie`: own page has no usable image (no usable image on the page)
 - `show:bai-ganyo`: own page's images rejected by the poster policy (https://theatre.peakview.bg/theatre/photos/BIG1576240600178985808_10159064354069: 800x304, not usable as a key image)
 - `show:kontsert-na-pim-pam`: the linked page is not the title's (redirect, home page or another title) (the page's headings do not name the title: not used (https://satirata.bg/program))
-- `film:obarkanite-prikazki`: only a ticket page linked, not the title's page (embed.urboapp.com is a ticket page, not the title's page)
 - `film:ulitsa-targovska-3-sabitie-beseda-ot-poreditsata-sofiya-razk`: only a ticket page linked, not the title's page (embed.urboapp.com is a ticket page, not the title's page)
 - `film:vchera-den-na-balgarskoto-kino`: only a ticket page linked, not the title's page (embed.urboapp.com is a ticket page, not the title's page)
-- `film:voynata-na-spaich`: only a ticket page linked, not the title's page (embed.urboapp.com is a ticket page, not the title's page)
 - `film:hroniki-za-neudobnata-istina-istinata-za-balgarskiyat-cherno`: only an aggregator's image (the film does not link that page) (unverified: an aggregator's image, and the film does not link its page)
-- `film:polyusi`: own page has no usable image (no usable image on the page)
-- `film:predizvikatelstvoto-kasometrazhna-programa`: own page has no usable image (no usable image on the page)
 - `film:vecher-na-maroko-sobstveni-zakoni`: own page has no usable image (no usable image on the page)

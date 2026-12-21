@@ -1,41 +1,40 @@
 {
  "before": {
-  "films": 92.2,
-  "shows": 94.9
+  "films": 96.2,
+  "shows": 94.4
  },
  "below_target": [
-  "films",
   "shows"
  ],
- "date": "2026-12-20",
+ "date": "2026-12-21",
  "errors": [],
  "films": {
   "how": {
-   "TMDB poster": 81,
-   "own page: poster": 19,
-   "the film's programme page": 7
+   "TMDB poster": 78,
+   "own page: poster": 17,
+   "the film's programme page": 6
   },
-  "pct": 93.0,
-  "upcoming": 115,
-  "with": 107
+  "pct": 96.2,
+  "upcoming": 105,
+  "with": 101
  },
  "fix": {
   "after": {
-   "films": 93.0,
+   "films": 96.2,
    "shows": 94.9
   },
   "attached": 0,
-  "attempted": 25,
+  "attempted": 23,
   "before": {
-   "films": 93.0,
+   "films": 96.2,
    "shows": 94.9
   },
   "broken_parsers": [],
   "causes": {
    "films": {
-    "only a ticket page linked, not the title's page": 4,
+    "only a ticket page linked, not the title's page": 2,
     "only an aggregator's image (the film does not link that page)": 1,
-    "own page has no usable image": 3
+    "own page has no usable image": 1
    },
    "shows": {
     "no own page linked": 2,
@@ -47,9 +46,9 @@
   },
   "causes_before": {
    "films": {
-    "only a ticket page linked, not the title's page": 4,
+    "only a ticket page linked, not the title's page": 2,
     "only an aggregator's image (the film does not link that page)": 1,
-    "own page has no usable image": 3
+    "own page has no usable image": 1
    },
    "shows": {
     "no own page linked": 2,
@@ -61,23 +60,23 @@
   },
   "counts": {
    "films": {
-    "after": "107/115",
-    "before": "107/115"
+    "after": "101/105",
+    "before": "101/105"
    },
    "shows": {
-    "after": "431/454",
-    "before": "431/454"
+    "after": "426/449",
+    "before": "426/449"
    }
   },
-  "date": "2026-12-20",
+  "date": "2026-12-21",
   "errors": [],
   "network": "ok",
   "refused": 0,
-  "requests": 35,
+  "requests": 30,
   "retried": [],
-  "seconds": 35.5,
+  "seconds": 42.9,
   "summary": {
-   "film nothing": 3,
+   "film nothing": 1,
    "show nothing": 22
   },
   "titles": {
@@ -85,18 +84,6 @@
     "hroniki-za-neudobnata-istina-istinata-za-balgarskiyat-cherno": [
      "only an aggregator's image (the film does not link that page)",
      "unverified: an aggregator's image, and the film does not link its page"
-    ],
-    "obarkanite-prikazki": [
-     "only a ticket page linked, not the title's page",
-     "embed.urboapp.com is a ticket page, not the title's page"
-    ],
-    "polyusi": [
-     "own page has no usable image",
-     "no usable image on the page"
-    ],
-    "predizvikatelstvoto-kasometrazhna-programa": [
-     "own page has no usable image",
-     "no usable image on the page"
     ],
     "ulitsa-targovska-3-sabitie-beseda-ot-poreditsata-sofiya-razk": [
      "only a ticket page linked, not the title's page",
@@ -109,10 +96,6 @@
     "vecher-na-maroko-sobstveni-zakoni": [
      "own page has no usable image",
      "no usable image on the page"
-    ],
-    "voynata-na-spaich": [
-     "only a ticket page linked, not the title's page",
-     "embed.urboapp.com is a ticket page, not the title's page"
     ]
    },
    "shows": {
@@ -212,32 +195,26 @@
   },
   "trigger": 95.0,
   "triggered_by": [
-   "shows",
-   "films"
+   "shows"
   ]
  },
  "fixed_this_run": {
   "film already has a poster": 3,
-  "film nothing": 1,
-  "film poster": 1,
-  "poster fix: film nothing": 3,
+  "poster fix: film nothing": 1,
   "poster fix: show nothing": 22,
-  "show key": 12,
-  "show nothing": 2,
-  "show poster": 5,
-  "show replaced on recheck": 4,
-  "show replacement held for review": 21
+  "show kept (page has nothing now)": 4,
+  "show kept (recheck found only a key)": 1,
+  "show key": 16,
+  "show poster": 10,
+  "show replaced on recheck": 3,
+  "show replacement held for review": 10
  },
  "missing": {
   "films": {
    "hroniki-za-neudobnata-istina-istinata-za-balgarskiyat-cherno": "unverified: an aggregator's image, and the film does not link its page",
-   "obarkanite-prikazki": "no image: the generated art shows",
-   "polyusi": "no image: the generated art shows",
-   "predizvikatelstvoto-kasometrazhna-programa": "no image: the generated art shows",
    "ulitsa-targovska-3-sabitie-beseda-ot-poreditsata-sofiya-razk": "no image: the generated art shows",
    "vchera-den-na-balgarskoto-kino": "no image: the generated art shows",
-   "vecher-na-maroko-sobstveni-zakoni": "no image: the generated art shows",
-   "voynata-na-spaich": "no image: the generated art shows"
+   "vecher-na-maroko-sobstveni-zakoni": "no image: the generated art shows"
   },
   "opera": {
    "medeya-2": "unverified: no record of the page this file came from"
@@ -278,34 +255,34 @@
  },
  "per_theatre": {
   "artvent": "22/22",
-  "atelie313": "13/13",
-  "citymark": "11/11",
+  "atelie313": "12/12",
+  "citymark": "10/10",
   "iam": "8/8",
-  "kuklen": "24/24",
-  "mladezhki": "34/42",
+  "kuklen": "23/23",
+  "mladezhki": "35/43",
   "natfiz": "1/1",
-  "national": "58/58",
-  "salzaismyah": "34/34",
+  "national": "60/60",
+  "salzaismyah": "32/32",
   "satira": "36/38",
   "sfumato": "24/25",
   "sofia-th": "15/15",
   "tba": "29/40",
-  "th199": "39/39",
-  "toplo": "35/36",
-  "vazrazhdane": "25/25",
+  "th199": "38/38",
+  "toplo": "34/35",
+  "vazrazhdane": "24/24",
   "zad-kanala": "23/23"
  },
  "shows": {
   "how": {
    "TMDB poster": 2,
-   "own page: key": 183,
+   "own page: key": 181,
    "own page: photo": 4,
-   "own page: poster": 242
+   "own page: poster": 239
   },
   "pct": 94.9,
-  "upcoming": 454,
-  "with": 431
+  "upcoming": 449,
+  "with": 426
  },
- "shows_displayed": 449,
+ "shows_displayed": 444,
  "target": 95.0
 }

@@ -8929,13 +8929,7 @@
   "facts": {
    "duration": "- 3:00 Антракти 1",
    "language": "Изпълнява се на италиански, с български и английски субтитри",
-   "conductor": "Федерико Тибоне",
-   "prices_url": "https://www.operasofia.bg/buy-tickets/3622",
-   "prices_read": "2026-12-14",
-   "prices_eur": [
-    "20",
-    "25"
-   ]
+   "conductor": "Федерико Тибоне"
   }
  },
  "snezhanka": {
@@ -9019,9 +9013,8 @@
    "conductor": "Велизар Генчев",
    "director": "Пламен Карталов",
    "prices_url": "https://www.operasofia.bg/buy-tickets/3625",
-   "prices_read": "2026-12-14",
+   "prices_read": "2026-12-21",
    "prices_eur": [
-    "50",
     "35",
     "30",
     "25",
@@ -10507,5 +10500,64 @@
   "synBg": "",
   "synEn": "",
   "source": "tba"
+ },
+ "ideyata-mi-e-genialna": {
+  "id": "ideyata-mi-e-genialna",
+  "title": "Идеята ми е гениална",
+  "titleEn": "",
+  "theatre": "mladezhki",
+  "author": "",
+  "director": "",
+  "cast": "",
+  "genres": [],
+  "g": [
+   "#331B24",
+   "#5F2745"
+  ],
+  "duration": null,
+  "synBg": "",
+  "synEn": "",
+  "source": "mladezhki"
+ },
+ "teatar-za-malki-mechtateli-sabotni-kukleni-spektakli-za-dets": {
+  "id": "teatar-za-malki-mechtateli-sabotni-kukleni-spektakli-za-dets",
+  "title": "Театър за малки мечтатели - съботни куклени спектакли за деца: Малката русалка",
+  "titleEn": "",
+  "theatre": "toplo",
+  "author": "",
+  "director": "",
+  "cast": "",
+  "genres": [],
+  "g": [
+   "#331B1B",
+   "#5F2727"
+  ],
+  "duration": null,
+  "synBg": "",
+  "synEn": "",
+  "source": "toplo"
+ },
+ "novogodishna-banitsa-s-kontsert-2": {
+  "id": "novogodishna-banitsa-s-kontsert-2",
+  "title": "НОВОГОДИШНА БАНИЦА С КОНЦЕРТ",
+  "titleEn": "THE NEW YEAR'S BANITSA WITH A CONCERT",
+  "theatre": "opera",
+  "author": "",
+  "director": "",
+  "cast": "",
+  "genres": [
+   "Детски"
+  ],
+  "g": [
+   "#1B2733",
+   "#27485F"
+  ],
+  "duration": null,
+  "synBg": "",
+  "synEn": "",
+  "source": "opera",
+  "source_id": "1143",
+  "subtitle": "Спектакъл за деца",
+  "subtitleEn": "A Performance for Children"
  }
 }

@@ -1,11 +1,11 @@
 {
  "current": {
-  "week": "2026-12-14",
-  "from": "2026-12-14",
-  "to": "2026-12-20",
-  "cinema": "rabotilnitsata-na-dyado-koleda",
-  "theatre": "magichna-nosht-predi-koleda",
-  "opera": "karnavalat-na-zhivotnite-2"
+  "week": "2026-12-21",
+  "from": "2026-12-21",
+  "to": "2026-12-27",
+  "cinema": "dyun-chast-treta",
+  "theatre": "biskvitko-spasyava-koleda",
+  "opera": "leshnikotroshachkata"
  },
  "weeks": [
   {
@@ -77,6 +77,23 @@
    "cinema": "rabotilnitsata-na-dyado-koleda",
    "theatre": "magichna-nosht-predi-koleda",
    "opera": "karnavalat-na-zhivotnite-2"
+  },
+  {
+   "week": "2026-12-21",
+   "why": {
+    "cinema": [
+     "rated:7.9"
+    ],
+    "theatre": [
+     "seasonal:christmas"
+    ],
+    "opera": [
+     "seasonal:christmas"
+    ]
+   },
+   "cinema": "dyun-chast-treta",
+   "theatre": "biskvitko-spasyava-koleda",
+   "opera": "leshnikotroshachkata"
   }
  ]
 }
