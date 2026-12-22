@@ -8290,12 +8290,12 @@
    "duration": "1:45 Антракти 1",
    "conductor": "Андрей Галанов",
    "prices_url": "https://www.operasofia.bg/buy-tickets/3628",
-   "prices_read": "2026-12-15",
+   "prices_read": "2026-12-22",
    "prices_eur": [
     "50",
+    "60",
     "40",
     "30",
-    "60",
     "25",
     "20"
    ]
@@ -8754,12 +8754,10 @@
    "conductor": "Франческо Иван Чампа",
    "director": "Уго Де Ана",
    "prices_url": "https://www.operasofia.bg/buy-tickets/3631",
-   "prices_read": "2026-12-15",
+   "prices_read": "2026-12-22",
    "prices_eur": [
-    "35",
-    "30",
     "25",
-    "40",
+    "30",
     "20"
    ]
   }
@@ -10395,7 +10393,7 @@
  },
  "uyut": {
   "id": "uyut",
-  "title": "УЮТ",
+  "title": "Уют",
   "titleEn": "",
   "theatre": "tba",
   "author": "",
@@ -10559,5 +10557,167 @@
   "source_id": "1143",
   "subtitle": "Спектакъл за деца",
   "subtitleEn": "A Performance for Children"
+ },
+ "angeli-i-karakondzhuli": {
+  "id": "angeli-i-karakondzhuli",
+  "title": "Ангели и караконджули",
+  "titleEn": "",
+  "theatre": "tba",
+  "author": "",
+  "director": "",
+  "cast": "",
+  "genres": [],
+  "g": [
+   "#241B33",
+   "#45275F"
+  ],
+  "duration": null,
+  "synBg": "",
+  "synEn": "",
+  "source": "tba"
+ },
+ "vetrishta": {
+  "id": "vetrishta",
+  "title": "Ветрища",
+  "titleEn": "",
+  "theatre": "tba",
+  "author": "",
+  "director": "",
+  "cast": "",
+  "genres": [],
+  "g": [
+   "#1B331F",
+   "#275F3A"
+  ],
+  "duration": null,
+  "synBg": "",
+  "synEn": "",
+  "source": "tba"
+ },
+ "taynata-vecherya-na-dyakona-levski": {
+  "id": "taynata-vecherya-na-dyakona-levski",
+  "title": "Тайната вечеря на дякона Левски",
+  "titleEn": "",
+  "theatre": "tba",
+  "author": "",
+  "director": "",
+  "cast": "",
+  "genres": [],
+  "g": [
+   "#331B1B",
+   "#5F2727"
+  ],
+  "duration": null,
+  "synBg": "",
+  "synEn": "",
+  "source": "tba"
+ },
+ "tramvay-zhelanie-2": {
+  "id": "tramvay-zhelanie-2",
+  "title": "Трамвай \"Желание\"",
+  "titleEn": "",
+  "theatre": "tba",
+  "author": "",
+  "director": "",
+  "cast": "",
+  "genres": [],
+  "g": [
+   "#241B33",
+   "#45275F"
+  ],
+  "duration": null,
+  "synBg": "",
+  "synEn": "",
+  "source": "tba"
+ },
+ "eraserhead-1977-na-deyvid-linch-na-50-godini-predi-eraserhea": {
+  "id": "eraserhead-1977-na-deyvid-linch-na-50-godini-predi-eraserhea",
+  "title": "ERASERHEAD (1977) на Дейвид Линч на 50 години преди ERASERHEAD XIU XIU (2026)",
+  "titleEn": "",
+  "theatre": "toplo",
+  "author": "",
+  "director": "",
+  "cast": "",
+  "genres": [],
+  "g": [
+   "#2B1B33",
+   "#50275F"
+  ],
+  "duration": null,
+  "synBg": "",
+  "synEn": "",
+  "source": "toplo"
+ },
+ "sofia-future-space-station": {
+  "id": "sofia-future-space-station",
+  "title": "SOFIA FUTURE SPACE STATION",
+  "titleEn": "",
+  "theatre": "toplo",
+  "author": "",
+  "director": "",
+  "cast": "",
+  "genres": [],
+  "g": [
+   "#331B1B",
+   "#5F2727"
+  ],
+  "duration": null,
+  "synBg": "",
+  "synEn": "",
+  "source": "toplo"
+ },
+ "golyamoto-karane-na-kanki-v-toplotsentrala": {
+  "id": "golyamoto-karane-na-kanki-v-toplotsentrala",
+  "title": "Голямото каране на кънки в Топлоцентрала!",
+  "titleEn": "",
+  "theatre": "toplo",
+  "author": "",
+  "director": "",
+  "cast": "",
+  "genres": [],
+  "g": [
+   "#2A331B",
+   "#4A5F27"
+  ],
+  "duration": null,
+  "synBg": "",
+  "synEn": "",
+  "source": "toplo"
+ },
+ "kose-bose-2": {
+  "id": "kose-bose-2",
+  "title": "КОСЕ БОСЕ",
+  "titleEn": "",
+  "theatre": "citymark",
+  "author": "",
+  "director": "",
+  "cast": "",
+  "genres": [],
+  "g": [
+   "#1B331F",
+   "#275F3A"
+  ],
+  "duration": null,
+  "synBg": "",
+  "synEn": "",
+  "source": "citymark"
+ },
+ "tri-prikazki-za-lyubovta": {
+  "id": "tri-prikazki-za-lyubovta",
+  "title": "Три приказки за любовта",
+  "titleEn": "",
+  "theatre": "iam",
+  "author": "",
+  "director": "",
+  "cast": "",
+  "genres": [],
+  "g": [
+   "#1B3330",
+   "#275F57"
+  ],
+  "duration": null,
+  "synBg": "",
+  "synEn": "",
+  "source": "iam"
  }
 }

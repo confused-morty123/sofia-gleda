@@ -1,12 +1,12 @@
 {
- "date": "2026-12-21",
+ "date": "2026-12-22",
  "threshold": 280,
  "shows": {
-  "titles": 449,
-  "thin": 88,
-  "empty": 56,
-  "thin_en": 112,
-  "linked": 82,
+  "titles": 453,
+  "thin": 86,
+  "empty": 57,
+  "thin_en": 110,
+  "linked": 80,
   "by_theatre": {
    "artvent": {
     "titles": 22,
@@ -25,11 +25,11 @@
     "name": "Театър „Ателие 313“"
    },
    "citymark": {
-    "titles": 10,
-    "thin": 2,
-    "empty": 1,
-    "thin_en": 2,
-    "linked": 2,
+    "titles": 11,
+    "thin": 3,
+    "empty": 2,
+    "thin_en": 3,
+    "linked": 3,
     "name": "Артцентър Сити Марк"
    },
    "iam": {
@@ -73,11 +73,11 @@
     "name": "Народен театър „Иван Вазов“"
    },
    "salzaismyah": {
-    "titles": 32,
-    "thin": 11,
+    "titles": 31,
+    "thin": 10,
     "empty": 7,
-    "thin_en": 9,
-    "linked": 11,
+    "thin_en": 8,
+    "linked": 10,
     "name": "Театър „Сълза и смях“"
    },
    "satira": {
@@ -105,7 +105,7 @@
     "name": "Театър „София“"
    },
    "tba": {
-    "titles": 40,
+    "titles": 41,
     "thin": 7,
     "empty": 7,
     "thin_en": 11,
@@ -113,23 +113,23 @@
     "name": "Театър „Българска армия“"
    },
    "th199": {
-    "titles": 38,
-    "thin": 5,
+    "titles": 37,
+    "thin": 4,
     "empty": 3,
-    "thin_en": 10,
-    "linked": 5,
+    "thin_en": 9,
+    "linked": 4,
     "name": "Театър 199 „Валентин Стойчев“"
    },
    "toplo": {
-    "titles": 35,
-    "thin": 1,
+    "titles": 38,
+    "thin": 0,
     "empty": 0,
-    "thin_en": 1,
-    "linked": 1,
+    "thin_en": 0,
+    "linked": 0,
     "name": "Топлоцентрала"
    },
    "vazrazhdane": {
-    "titles": 24,
+    "titles": 25,
     "thin": 6,
     "empty": 4,
     "thin_en": 7,
@@ -155,15 +155,15 @@
  },
  "films": {
   "titles": 105,
-  "thin": 42,
+  "thin": 41,
   "empty": 24,
-  "thin_en": 63
+  "thin_en": 62
  },
  "routes": {
   "overrides": 0,
   "theatre_art_fills": 102,
-  "own_page_fills": 298,
-  "link_to_theatre": 82,
+  "own_page_fills": 301,
+  "link_to_theatre": 80,
   "own_page_misses": {
    "cast / credits / practical lines only": 27,
    "biography / interview / reviews, no description before it": 8,

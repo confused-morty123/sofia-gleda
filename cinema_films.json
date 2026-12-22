@@ -6288,5 +6288,19 @@
   ],
   "source": "dom-kino",
   "runtime": 150
+ },
+ "berlin-simfoniyata-na-golemiya-grad": {
+  "id": "berlin-simfoniyata-na-golemiya-grad",
+  "bg": "Берлин – симфонията на големия град",
+  "en": "",
+  "genres": [
+   "Документален"
+  ],
+  "g": [
+   "#2A331B",
+   "#4A5F27"
+  ],
+  "source": "dom-kino",
+  "runtime": 64
  }
 }
