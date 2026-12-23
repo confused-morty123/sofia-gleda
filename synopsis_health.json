@@ -1,12 +1,12 @@
 {
- "date": "2026-12-22",
+ "date": "2026-12-23",
  "threshold": 280,
  "shows": {
-  "titles": 453,
-  "thin": 86,
-  "empty": 57,
-  "thin_en": 110,
-  "linked": 80,
+  "titles": 452,
+  "thin": 84,
+  "empty": 55,
+  "thin_en": 108,
+  "linked": 78,
   "by_theatre": {
    "artvent": {
     "titles": 22,
@@ -49,31 +49,23 @@
     "name": "Столичен куклен театър"
    },
    "mladezhki": {
-    "titles": 43,
+    "titles": 44,
     "thin": 7,
     "empty": 1,
     "thin_en": 9,
     "linked": 7,
     "name": "Младежки театър „Николай Бинев“"
    },
-   "natfiz": {
-    "titles": 1,
-    "thin": 1,
-    "empty": 1,
-    "thin_en": 1,
-    "linked": 1,
-    "name": "Учебен театър на НАТФИЗ „Кръстьо Сарафов“"
-   },
    "national": {
-    "titles": 60,
-    "thin": 10,
-    "empty": 2,
-    "thin_en": 17,
-    "linked": 10,
+    "titles": 61,
+    "thin": 9,
+    "empty": 1,
+    "thin_en": 16,
+    "linked": 9,
     "name": "Народен театър „Иван Вазов“"
    },
    "salzaismyah": {
-    "titles": 31,
+    "titles": 30,
     "thin": 10,
     "empty": 7,
     "thin_en": 8,
@@ -105,7 +97,7 @@
     "name": "Театър „София“"
    },
    "tba": {
-    "titles": 41,
+    "titles": 40,
     "thin": 7,
     "empty": 7,
     "thin_en": 11,
@@ -147,30 +139,30 @@
   }
  },
  "opera": {
-  "titles": 25,
-  "thin": 12,
-  "empty": 8,
-  "thin_en": 12,
-  "linked": 12
+  "titles": 28,
+  "thin": 15,
+  "empty": 10,
+  "thin_en": 14,
+  "linked": 15
  },
  "films": {
-  "titles": 105,
-  "thin": 41,
+  "titles": 98,
+  "thin": 40,
   "empty": 24,
-  "thin_en": 62
+  "thin_en": 58
  },
  "routes": {
   "overrides": 0,
-  "theatre_art_fills": 102,
-  "own_page_fills": 301,
-  "link_to_theatre": 80,
+  "theatre_art_fills": 103,
+  "own_page_fills": 302,
+  "link_to_theatre": 78,
   "own_page_misses": {
    "cast / credits / practical lines only": 27,
-   "biography / interview / reviews, no description before it": 8,
+   "biography / interview / reviews, no description before it": 7,
    "no description paragraph": 6,
-   "the text is about another listed production": 5,
-   "description under 120 characters": 4,
-   "no description block on the page": 4,
+   "description under 120 characters": 5,
+   "no description block on the page": 5,
+   "the text is about another listed production": 4,
    "reviews / interview only": 3,
    "the page's headings do not name the play": 2,
    "page not read (robots.txt, an HTTP error or no answer)": 1

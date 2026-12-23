@@ -47,12 +47,17 @@
  {
   "level": "warning",
   "venue": "g8",
-  "message": "official source unreachable (G8 week 2026-12-18..2026-12-24: no screenings parsed); last read 2026-12-13, 9 days ago — 34 screenings kept and shown as preliminary (removed after 14 days)"
+  "message": "official source unreachable (G8 week 2026-12-18..2026-12-24: no screenings parsed); last read 2026-12-13, 10 days ago — 14 screenings kept and shown as preliminary (removed after 14 days)"
  },
  {
   "level": "warning",
   "venue": "th199",
-  "message": "official source unreachable (th199: unreadable schedule card); last read 2026-12-19, 3 days ago — 55 performances kept and shown as preliminary (removed after 14 days)"
+  "message": "official source unreachable (th199: unreadable schedule card); last read 2026-12-19, 4 days ago — 54 performances kept and shown as preliminary (removed after 14 days)"
+ },
+ {
+  "level": "warning",
+  "venue": "natfiz",
+  "message": "official source unreachable (natfiz: unreadable event card); last read 2026-12-22, 1 day ago — 0 performances kept and shown as preliminary (removed after 14 days)"
  },
  {
   "level": "warning",
@@ -72,21 +77,26 @@
  {
   "level": "warn",
   "venue": "omdb",
-  "message": "OMDb: 273/358 films with an IMDb rating (85 have none, mostly new films without votes yet); 173 call(s), 196 cached, 1 OMDb error(s) with nothing cached"
+  "message": "OMDb: 274/359 films with an IMDb rating (85 have none, mostly new films without votes yet); 184 call(s), 186 cached, 1 OMDb error(s) with nothing cached"
  },
  {
   "level": "warning",
   "venue": "theatre-posters",
-  "message": "theatre posters: 473/478 upcoming shows have a poster; missing for more than 7 days: da-piem-chay-ili-da-se-obesim-komediya-v-2-deystviya (19 days), kontsert-na-pim-pam (39 days), punctum-atelie-spektakal (24 days)"
+  "message": "theatre posters: 473/480 upcoming shows have a poster; missing for more than 7 days: da-piem-chay-ili-da-se-obesim-komediya-v-2-deystviya (20 days), kontsert-na-pim-pam (40 days), punctum-atelie-spektakal (25 days)"
  },
  {
   "level": "warning",
   "venue": "poster-fix",
-  "message": "poster diagnostic and fix pass (own-image coverage under 95 %): plays 94.5 % -> 94.5 %, films 96.2 % -> 96.2 %; attached 0; causes: own page has no usable image 15, own page blocked (robots.txt or a bot challenge; not bypassed) 7, no own page linked 2, only a ticket page linked, not the title's page 2 (poster_health.md)"
+  "message": "poster diagnostic and fix pass (own-image coverage under 95 %): plays 94.7 % -> 94.7 %, films 95.9 % -> 95.9 %; attached 0; causes: own page has no usable image 14, own page blocked (robots.txt or a bot challenge; not bypassed) 7, no own page linked 2, only a ticket page linked, not the title's page 2 (poster_health.md)"
  },
  {
   "level": "warning",
   "venue": "publish-gate",
-  "message": "5c2 poster coverage (plays, own image): 428/453 (94.5 %); missing: az-foyerbah, bai-ganyo, da-piem-chay-ili-da-se-obesim-komediya-v-2-deystviya, danceperimental-your-story-moves-us-na-angliyski-ezik, ekaterina-karavelova-vik-ot-istoriyata, gnyav-po-stivan-king, kontsert-na-pim-pam, lektsiya-2-za-vseobshtata-prosveta, lyubovartezh-otmeneno-za-26-yanuari-2027, malkata-rusalka, maystora-i-margarita, pepelyashka; 473/478 display some image — below 95 %: a poster source has probably stopped working (poster_health.md lists every title and its cause)"
+  "message": "5c2 poster coverage (plays, own image): 428/452 (94.7 %); missing: az-foyerbah, bai-ganyo, da-piem-chay-ili-da-se-obesim-komediya-v-2-deystviya, danceperimental-your-story-moves-us-na-angliyski-ezik, ekaterina-karavelova-vik-ot-istoriyata, gnyav-po-stivan-king, kontsert-na-pim-pam, lektsiya-2-za-vseobshtata-prosveta, malkata-rusalka, maystora-i-margarita, pepelyashka, po-italianski; 474/480 display some image — below 95 %: a poster source has probably stopped working (poster_health.md lists every title and its cause)"
+ },
+ {
+  "level": "warning",
+  "venue": "publish-gate",
+  "message": "5c2 poster coverage (opera, own image): 26/28 (92.9 %); missing: malkiyat-prints-ili-patuvaneto-na-rozata, medeya-2"
  }
 ]

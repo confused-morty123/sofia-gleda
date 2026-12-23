@@ -1,9 +1,9 @@
-# Poster health, 2026-12-22
+# Poster health, 2026-12-23
 
-- Films: 101/105 (96.2 %) show their own poster.
-- Plays: 428/453 (94.5 %) show their own poster or a production photo from their own page (448 display some image).
-- Opera (Софийска опера и балет, its own count): 24/25 (96.0 %) show their own poster or a production photo.
-- Target: 95 % each. This run attached: film already has a poster 3, film key 1, film nothing 2, film replacement held for review 2, poster fix: film nothing 1, poster fix: show nothing 22, show kept (page has nothing now) 4, show kept (recheck found only a key) 1, show key 4, show nothing 2, show poster 9, show replacement held for review 23.
+- Films: 94/98 (95.9 %) show their own poster.
+- Plays: 428/452 (94.7 %) show their own poster or a production photo from their own page (447 display some image).
+- Opera (Софийска опера и балет, its own count): 26/28 (92.9 %) show their own poster or a production photo.
+- Target: 95 % each. This run attached: film already has a poster 3, poster fix: film nothing 1, poster fix: show nothing 23, show kept (recheck found only a key) 1, show key 10, show nothing 3, show poster 13, show replacement held for review 16.
 
 ## Plays per theatre
 
@@ -14,29 +14,27 @@
 | citymark | 11/11 | 0 |
 | iam | 8/8 | 0 |
 | kuklen | 23/23 | 0 |
-| mladezhki | 35/43 | 8 |
-| natfiz | 1/1 | 0 |
-| national | 60/60 | 0 |
-| salzaismyah | 31/31 | 0 |
+| mladezhki | 36/44 | 8 |
+| national | 61/61 | 0 |
+| salzaismyah | 30/30 | 0 |
 | satira | 36/38 | 2 |
 | sfumato | 24/25 | 1 |
 | sofia-th | 15/15 | 0 |
-| tba | 29/41 | 12 |
+| tba | 28/40 | 12 |
 | th199 | 37/37 | 0 |
-| toplo | 36/38 | 2 |
+| toplo | 37/38 | 1 |
 | vazrazhdane | 25/25 | 0 |
 | zad-kanala | 23/23 | 0 |
 
 ## Plays without their own image
 
-### unverified: no record of the page this file came from (20)
+### unverified: no record of the page this file came from (19)
 - `az-foyerbah`: tried https://theatre.art.bg/x_5097_4_20 (mlt.bg not read (Cloudflare challenge): the same production on theatre.art.bg)
 - `bai-ganyo`: tried https://theatre.art.bg/x_5509_4_20 (mlt.bg not read (Cloudflare challenge): the same production on theatre.art.bg; https://theatre.peakview.bg/theatre/photos/BIG1576240600178985808_10159064354069: 800x304, not usable as a key image)
 - `danceperimental-your-story-moves-us-na-angliyski-ezik`: tried https://toplocentrala.bg/program/performance/danceperimental-define-your-story (no usable image on the page)
 - `ekaterina-karavelova-vik-ot-istoriyata`: tried https://www.tba.art.bg/екатерина-каравелова-вик-от-историята___8076 (no usable image on the page)
 - `gnyav-po-stivan-king`: tried https://www.tba.art.bg/гняв-по-стивън-кинг___8075 (no usable image on the page)
 - `lektsiya-2-za-vseobshtata-prosveta`: tried https://www.tba.art.bg/лекция-№-2-за-всеобщата-просвета___1751 (no usable image on the page)
-- `lyubovartezh-otmeneno-za-26-yanuari-2027`: tried https://toplocentrala.bg/program/performance/lyubovartej (no usable image on the page)
 - `malkata-rusalka`: tried https://theatre.art.bg/x_7020_4_20 (mlt.bg not read (Cloudflare challenge): the same production on theatre.art.bg)
 - `maystora-i-margarita`: tried https://theatre.art.bg/x_6386_4_20 (mlt.bg not read (Cloudflare challenge): the same production on theatre.art.bg)
 - `pepelyashka`: tried https://theatre.art.bg/x_6765_4_20 (mlt.bg not read (Cloudflare challenge): the same production on theatre.art.bg)
@@ -61,6 +59,9 @@
 
 ## Opera without their own image
 
+### no image: the generated art shows (1)
+- `malkiyat-prints-ili-patuvaneto-na-rozata`: tried https://www.operasofia.bg/repertoire/1138 (no usable image on the page)
+
 ### unverified: no record of the page this file came from (1)
 - `medeya-2`: tried https://www.operasofia.bg/repertoire/1112 (the page's headings do not name the title: not used (https://www.operasofia.bg/repertoire/1112))
 
@@ -78,21 +79,21 @@
 ## Diagnostic and fix pass
 
 - Triggered by: shows under 95 %.
-- Coverage before -> after: shows 94.5 % -> 94.5 %; films 96.2 % -> 96.2 %.
-- Read 23 title(s), attached 0, retried 0; 31 request(s), 0 refused by robots.txt, 42.1 s.
+- Coverage before -> after: shows 94.7 % -> 94.7 %; films 95.9 % -> 95.9 %.
+- Read 24 title(s), attached 0, retried 0; 32 request(s), 0 refused by robots.txt, 41.9 s.
 - Network: ok.
 
 ### Missing titles by cause
 
 | cause | plays | films |
 |---|---|---|
-| own page has no usable image | 14 | 1 |
+| own page has no usable image | 13 | 1 |
 | own page blocked (robots.txt or a bot challenge; not bypassed) | 7 | 0 |
-| no own page linked | 2 | 0 |
 | only a ticket page linked, not the title's page | 0 | 2 |
-| the linked page is not the title's (redirect, home page or another title) | 1 | 0 |
-| only an aggregator's image (the film does not link that page) | 0 | 1 |
+| no own page linked | 2 | 0 |
 | own page's images rejected by the poster policy | 1 | 0 |
+| only an aggregator's image (the film does not link that page) | 0 | 1 |
+| the linked page is not the title's (redirect, home page or another title) | 1 | 0 |
 
 - `show:za-narodnoto-tvorchestvoto-spektakal-na-kamen-donev`: no own page linked (the programme links no page for this title)
 - `show:za-vseobshtata-prosvetata-spektakal-na-kamen-donev`: no own page linked (the programme links no page for this title)
@@ -108,7 +109,6 @@
 - `show:ekaterina-karavelova-vik-ot-istoriyata`: own page has no usable image (no usable image on the page)
 - `show:gnyav-po-stivan-king`: own page has no usable image (no usable image on the page)
 - `show:lektsiya-2-za-vseobshtata-prosveta`: own page has no usable image (no usable image on the page)
-- `show:lyubovartezh-otmeneno-za-26-yanuari-2027`: own page has no usable image (no usable image on the page)
 - `show:po-italianski`: own page has no usable image (no usable image on the page)
 - `show:predi-da-otletim`: own page has no usable image (no usable image on the page)
 - `show:punctum-atelie-spektakal`: own page has no usable image (no usable image on the page)

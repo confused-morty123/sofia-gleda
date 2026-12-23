@@ -9163,13 +9163,11 @@
   "facts": {
    "duration": "- 2:30 Антракти - 1",
    "prices_url": "https://www.operasofia.bg/buy-tickets/3659",
-   "prices_read": "2026-12-16",
+   "prices_read": "2026-12-23",
    "prices_eur": [
-    "22",
-    "25",
-    "20",
     "40",
-    "30"
+    "20",
+    "22"
    ]
   }
  },
@@ -9239,14 +9237,13 @@
    "conductor": "Леонардо Сини",
    "director": "Пламен Карталов",
    "prices_url": "https://www.operasofia.bg/buy-tickets/3658",
-   "prices_read": "2026-12-16",
+   "prices_read": "2026-12-23",
    "prices_eur": [
-    "100",
-    "120",
-    "80",
-    "90",
     "70",
+    "120",
+    "100",
     "60",
+    "90",
     "50"
    ]
   }
@@ -9347,7 +9344,7 @@
   "subtitleEn": "Ballet by Mikis Theodorakis",
   "facts": {
    "prices_url": "https://www.operasofia.bg/buy-tickets/3710",
-   "prices_read": "2026-12-16",
+   "prices_read": "2026-12-23",
    "prices_eur": [
     "35",
     "40",
@@ -9865,9 +9862,10 @@
   "subtitle": "Мюзикъл в едно действие за деца и за възрастни от ЕМЕЛИНА ГОРЧЕВА /Премиера/",
   "subtitleEn": "Children's performance /Premiere/",
   "facts": {
-   "age": "Подходящо за деца над 6 години",
+   "age": "Подходящо за деца над 6 годишна възраст!",
    "conductor": "Светослав Лазаров",
-   "director": "Виолета Горчева"
+   "director": "Виолета Горчева",
+   "prices": "Цени за възрастен 8 €., дете над една година 8 €."
   }
  },
  "siyaniya-otvad-tishinata": {
@@ -10719,5 +10717,23 @@
   "synBg": "",
   "synEn": "",
   "source": "iam"
+ },
+ "teorema-leme": {
+  "id": "teorema-leme",
+  "title": "TEOREMA, LEME",
+  "titleEn": "",
+  "theatre": "toplo",
+  "author": "",
+  "director": "",
+  "cast": "",
+  "genres": [],
+  "g": [
+   "#332A1B",
+   "#5F4527"
+  ],
+  "duration": null,
+  "synBg": "",
+  "synEn": "",
+  "source": "toplo"
  }
 }

@@ -445,7 +445,8 @@
    "#5F4527"
   ],
   "source": "odeon",
-  "runtime": 91
+  "runtime": 91,
+  "year": 2026
  },
  "bez-konkurentsiya": {
   "id": "bez-konkurentsiya",
@@ -6273,7 +6274,8 @@
    "#331B24",
    "#5F2745"
   ],
-  "source": "vlaikova"
+  "source": "vlaikova",
+  "runtime": 98
  },
  "swans-live-berlin": {
   "id": "swans-live-berlin",
@@ -6302,5 +6304,19 @@
   ],
   "source": "dom-kino",
   "runtime": 64
+ },
+ "good-time": {
+  "id": "good-time",
+  "bg": "Good Time",
+  "en": "",
+  "genres": [
+   "Криминален"
+  ],
+  "g": [
+   "#1B3330",
+   "#275F57"
+  ],
+  "source": "dom-kino",
+  "runtime": 101
  }
 }
