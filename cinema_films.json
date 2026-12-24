@@ -171,7 +171,8 @@
    "#275F3A"
   ],
   "source": "vlaikova",
-  "runtime": 90
+  "runtime": 90,
+  "year": 2025
  },
  "sradlyo": {
   "id": "sradlyo",
@@ -4324,7 +4325,8 @@
    "#45275F"
   ],
   "source": "vlaikova",
-  "runtime": 99
+  "runtime": 99,
+  "year": 2025
  },
  "evropeyski-kinoklasiki-v-kino-vlaykova-ilyuziya-1980": {
   "id": "evropeyski-kinoklasiki-v-kino-vlaykova-ilyuziya-1980",
@@ -6318,5 +6320,104 @@
   ],
   "source": "dom-kino",
   "runtime": 101
+ },
+ "ponedelnik-sutrin": {
+  "id": "ponedelnik-sutrin",
+  "bg": "Понеделник сутрин",
+  "en": "",
+  "genres": [],
+  "g": [
+   "#2A331B",
+   "#4A5F27"
+  ],
+  "source": "odeon"
+ },
+ "otklonenie": {
+  "id": "otklonenie",
+  "bg": "Отклонение",
+  "en": "",
+  "genres": [],
+  "g": [
+   "#1B3330",
+   "#275F57"
+  ],
+  "source": "odeon"
+ },
+ "madam": {
+  "id": "madam",
+  "bg": "Мадам",
+  "en": "",
+  "genres": [],
+  "g": [
+   "#241B33",
+   "#45275F"
+  ],
+  "source": "g8"
+ },
+ "za-tsyal-zhivot": {
+  "id": "za-tsyal-zhivot",
+  "bg": "За цял живот",
+  "en": "",
+  "genres": [],
+  "g": [
+   "#331B1B",
+   "#5F2727"
+  ],
+  "source": "g8"
+ },
+ "kazandzakis": {
+  "id": "kazandzakis",
+  "bg": "Казандзакис",
+  "en": "",
+  "genres": [],
+  "g": [
+   "#1B331F",
+   "#275F3A"
+  ],
+  "source": "g8"
+ },
+ "predi-kafeto-da-izstine": {
+  "id": "predi-kafeto-da-izstine",
+  "bg": "Преди кафето да изстине",
+  "en": "",
+  "genres": [],
+  "g": [
+   "#1B331F",
+   "#275F3A"
+  ],
+  "source": "g8"
+ },
+ "v-ochakvane-na-dali": {
+  "id": "v-ochakvane-na-dali",
+  "bg": "В очакване на Дали",
+  "en": "",
+  "genres": [],
+  "g": [
+   "#241B33",
+   "#45275F"
+  ],
+  "source": "g8"
+ },
+ "limonov-sladkish-s-makovo-seme": {
+  "id": "limonov-sladkish-s-makovo-seme",
+  "bg": "Лимонов сладкиш с маково семе",
+  "en": "",
+  "genres": [],
+  "g": [
+   "#1B3330",
+   "#275F57"
+  ],
+  "source": "g8"
+ },
+ "poklonnichestvo": {
+  "id": "poklonnichestvo",
+  "bg": "Поклонничество",
+  "en": "",
+  "genres": [],
+  "g": [
+   "#1B331F",
+   "#275F3A"
+  ],
+  "source": "g8"
  }
 }

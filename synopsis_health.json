@@ -1,11 +1,11 @@
 {
- "date": "2026-12-23",
+ "date": "2026-12-24",
  "threshold": 280,
  "shows": {
   "titles": 452,
   "thin": 84,
-  "empty": 55,
-  "thin_en": 108,
+  "empty": 54,
+  "thin_en": 107,
   "linked": 78,
   "by_theatre": {
    "artvent": {
@@ -33,7 +33,7 @@
     "name": "Артцентър Сити Марк"
    },
    "iam": {
-    "titles": 8,
+    "titles": 7,
     "thin": 1,
     "empty": 1,
     "thin_en": 1,
@@ -49,7 +49,7 @@
     "name": "Столичен куклен театър"
    },
    "mladezhki": {
-    "titles": 44,
+    "titles": 45,
     "thin": 7,
     "empty": 1,
     "thin_en": 9,
@@ -57,7 +57,7 @@
     "name": "Младежки театър „Николай Бинев“"
    },
    "national": {
-    "titles": 61,
+    "titles": 62,
     "thin": 9,
     "empty": 1,
     "thin_en": 16,
@@ -65,19 +65,19 @@
     "name": "Народен театър „Иван Вазов“"
    },
    "salzaismyah": {
-    "titles": 30,
-    "thin": 10,
+    "titles": 31,
+    "thin": 11,
     "empty": 7,
     "thin_en": 8,
-    "linked": 10,
+    "linked": 11,
     "name": "Театър „Сълза и смях“"
    },
    "satira": {
-    "titles": 38,
-    "thin": 14,
-    "empty": 14,
-    "thin_en": 14,
-    "linked": 14,
+    "titles": 37,
+    "thin": 13,
+    "empty": 13,
+    "thin_en": 13,
+    "linked": 13,
     "name": "Сатиричен театър „Алеко Константинов“"
    },
    "sfumato": {
@@ -97,7 +97,7 @@
     "name": "Театър „София“"
    },
    "tba": {
-    "titles": 40,
+    "titles": 41,
     "thin": 7,
     "empty": 7,
     "thin_en": 11,
@@ -113,7 +113,7 @@
     "name": "Театър 199 „Валентин Стойчев“"
    },
    "toplo": {
-    "titles": 38,
+    "titles": 36,
     "thin": 0,
     "empty": 0,
     "thin_en": 0,
@@ -146,26 +146,25 @@
   "linked": 15
  },
  "films": {
-  "titles": 98,
-  "thin": 40,
-  "empty": 24,
-  "thin_en": 58
+  "titles": 126,
+  "thin": 58,
+  "empty": 26,
+  "thin_en": 73
  },
  "routes": {
   "overrides": 0,
-  "theatre_art_fills": 103,
+  "theatre_art_fills": 104,
   "own_page_fills": 302,
   "link_to_theatre": 78,
   "own_page_misses": {
-   "cast / credits / practical lines only": 27,
+   "cast / credits / practical lines only": 26,
    "biography / interview / reviews, no description before it": 7,
    "no description paragraph": 6,
    "description under 120 characters": 5,
-   "no description block on the page": 5,
-   "the text is about another listed production": 4,
+   "the text is about another listed production": 5,
+   "no description block on the page": 4,
    "reviews / interview only": 3,
-   "the page's headings do not name the play": 2,
-   "page not read (robots.txt, an HTTP error or no answer)": 1
+   "the page's headings do not name the play": 3
   }
  }
 }

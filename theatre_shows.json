@@ -9126,7 +9126,7 @@
    "language": "Изпълнява се на италиански език, с български и английски субтитри",
    "director": "Уго Де Ана",
    "prices_url": "https://www.operasofia.bg/buy-tickets/3677",
-   "prices_read": "2026-12-17",
+   "prices_read": "2026-12-24",
    "prices_eur": [
     "50",
     "60",
@@ -9199,7 +9199,7 @@
    "conductor": "Светослав Лазаров",
    "director": "Юлия Кръстева",
    "prices_url": "https://www.operasofia.bg/buy-tickets/3661",
-   "prices_read": "2026-12-17",
+   "prices_read": "2026-12-24",
    "prices_eur": [
     "35",
     "40",
@@ -9892,7 +9892,7 @@
   "subtitleEn": "Chamber concert",
   "facts": {
    "prices_url": "https://www.operasofia.bg/buy-tickets/3746",
-   "prices_read": "2026-12-17",
+   "prices_read": "2026-12-24",
    "prices_eur": [
     "15"
    ]
@@ -10735,5 +10735,41 @@
   "synBg": "",
   "synEn": "",
   "source": "toplo"
+ },
+ "kazhi-si-dumata": {
+  "id": "kazhi-si-dumata",
+  "title": "Кажи си Думата!",
+  "titleEn": "",
+  "theatre": "salzaismyah",
+  "author": "",
+  "director": "",
+  "cast": "",
+  "genres": [],
+  "g": [
+   "#332A1B",
+   "#5F4527"
+  ],
+  "duration": null,
+  "synBg": "",
+  "synEn": "",
+  "source": "salzaismyah"
+ },
+ "nashata-golyama-frenska-svatba-predstavlenie": {
+  "id": "nashata-golyama-frenska-svatba-predstavlenie",
+  "title": "НАШАТА ГОЛЯМА ФРЕНСКА СВАТБА - ПРЕДСТАВЛЕНИЕ",
+  "titleEn": "",
+  "theatre": "salzaismyah",
+  "author": "",
+  "director": "",
+  "cast": "",
+  "genres": [],
+  "g": [
+   "#2A331B",
+   "#4A5F27"
+  ],
+  "duration": null,
+  "synBg": "",
+  "synEn": "",
+  "source": "salzaismyah"
  }
 }

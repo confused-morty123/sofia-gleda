@@ -1,21 +1,15 @@
 {
  "da-piem-chay-ili-da-se-obesim-komediya-v-2-deystviya": {
   "first_missing": "2026-12-03",
-  "last_try": "2026-12-23",
+  "last_try": "2026-12-24",
   "link": "https://satirata.bg/show/da-piem-chai-ili-da-se-obesim",
-  "tries": 22
- },
- "kontsert-na-pim-pam": {
-  "first_missing": "2026-11-13",
-  "last_try": "2026-12-18",
-  "link": "https://satirata.bg/program",
-  "tries": 25
+  "tries": 23
  },
  "malkiyat-prints-ili-patuvaneto-na-rozata": {
   "first_missing": "2026-12-23",
-  "last_try": "2026-12-23",
+  "last_try": "2026-12-24",
   "link": "https://www.operasofia.bg/repertoire/1138",
-  "tries": 1
+  "tries": 2
  },
  "punctum-atelie-spektakal": {
   "first_missing": "2026-11-28",
@@ -23,22 +17,16 @@
   "link": "http://sfumato.info/punctum-ателие-спектакъл-премиера___8110",
   "tries": 23
  },
- "siyaniya-otvad-tishinata": {
-  "first_missing": "2026-12-23",
-  "last_try": "2026-12-23",
-  "link": "https://www.operasofia.bg/repertoire/1139",
-  "tries": 1
- },
  "za-narodnoto-tvorchestvoto-spektakal-na-kamen-donev": {
   "first_missing": "2026-12-17",
-  "last_try": "2026-12-23",
+  "last_try": "2026-12-24",
   "link": null,
-  "tries": 7
+  "tries": 8
  },
  "za-vseobshtata-prosvetata-spektakal-na-kamen-donev": {
   "first_missing": "2026-12-17",
-  "last_try": "2026-12-23",
+  "last_try": "2026-12-24",
   "link": null,
-  "tries": 7
+  "tries": 8
  }
 }
