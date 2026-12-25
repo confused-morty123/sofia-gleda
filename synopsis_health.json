@@ -1,12 +1,12 @@
 {
- "date": "2026-12-24",
+ "date": "2026-12-25",
  "threshold": 280,
  "shows": {
-  "titles": 452,
-  "thin": 84,
+  "titles": 456,
+  "thin": 85,
   "empty": 54,
-  "thin_en": 107,
-  "linked": 78,
+  "thin_en": 109,
+  "linked": 79,
   "by_theatre": {
    "artvent": {
     "titles": 22,
@@ -33,15 +33,15 @@
     "name": "Артцентър Сити Марк"
    },
    "iam": {
-    "titles": 7,
-    "thin": 1,
+    "titles": 10,
+    "thin": 2,
     "empty": 1,
-    "thin_en": 1,
-    "linked": 1,
+    "thin_en": 2,
+    "linked": 2,
     "name": "I AM Studio"
    },
    "kuklen": {
-    "titles": 23,
+    "titles": 22,
     "thin": 2,
     "empty": 1,
     "thin_en": 4,
@@ -57,10 +57,10 @@
     "name": "Младежки театър „Николай Бинев“"
    },
    "national": {
-    "titles": 62,
+    "titles": 63,
     "thin": 9,
     "empty": 1,
-    "thin_en": 16,
+    "thin_en": 17,
     "linked": 9,
     "name": "Народен театър „Иван Вазов“"
    },
@@ -121,7 +121,7 @@
     "name": "Топлоцентрала"
    },
    "vazrazhdane": {
-    "titles": 25,
+    "titles": 26,
     "thin": 6,
     "empty": 4,
     "thin_en": 7,
@@ -146,16 +146,16 @@
   "linked": 15
  },
  "films": {
-  "titles": 126,
-  "thin": 58,
-  "empty": 26,
-  "thin_en": 73
+  "titles": 124,
+  "thin": 60,
+  "empty": 24,
+  "thin_en": 72
  },
  "routes": {
   "overrides": 0,
-  "theatre_art_fills": 104,
-  "own_page_fills": 302,
-  "link_to_theatre": 78,
+  "theatre_art_fills": 103,
+  "own_page_fills": 307,
+  "link_to_theatre": 79,
   "own_page_misses": {
    "cast / credits / practical lines only": 26,
    "biography / interview / reviews, no description before it": 7,

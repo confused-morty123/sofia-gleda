@@ -9708,7 +9708,7 @@
   "subtitleEn": "Musica proibita - chamber concert",
   "facts": {
    "prices_url": "https://www.operasofia.bg/buy-tickets/3725",
-   "prices_read": "2026-12-18",
+   "prices_read": "2026-12-25",
    "prices_eur": [
     "15"
    ]
@@ -9788,8 +9788,10 @@
   "subtitle": "Спектакъл за деца /ПРЕМИЕРА/",
   "subtitleEn": "Performance for children /PREMIERE/",
   "facts": {
-   "conductor": "Стефан Недялков, Жорж Димитров",
-   "director": "Юлия Кръстева"
+   "age": "Подходящо за деца над 3 годишна възраст!",
+   "conductor": "Жорж Димитров",
+   "director": "Юлия Кръстева",
+   "prices": "Цени за възрастен 8 €., дете над една година 8 €."
   }
  },
  "prichini-da-badesh-shtastliv": {
@@ -10771,5 +10773,69 @@
   "synBg": "",
   "synEn": "",
   "source": "salzaismyah"
+ },
+ "ima-li-zhivot-sled-braka-za-sofiya": {
+  "id": "ima-li-zhivot-sled-braka-za-sofiya",
+  "title": "ИМА ЛИ ЖИВОТ СЛЕД БРАКА? за София",
+  "titleEn": "",
+  "theatre": "iam",
+  "author": "",
+  "director": "",
+  "cast": "",
+  "genres": [],
+  "g": [
+   "#2B1B33",
+   "#50275F"
+  ],
+  "duration": null,
+  "synBg": "",
+  "synEn": "",
+  "source": "iam"
+ },
+ "dashteryata-na-polka": {
+  "id": "dashteryata-na-polka",
+  "title": "ДЪЩЕРЯТА НА ПОЛКА",
+  "titleEn": "LA FILLE DU RÉGIMENT",
+  "theatre": "opera",
+  "author": "",
+  "director": "",
+  "cast": "",
+  "genres": [
+   "Опера"
+  ],
+  "g": [
+   "#332A1B",
+   "#5F4527"
+  ],
+  "duration": null,
+  "synBg": "",
+  "synEn": "",
+  "source": "opera",
+  "source_id": "1129",
+  "subtitle": "Опера от Гаетано Доницети / ИСТОРИЧЕСКА ПОСТАНОВКА НА ФРАНКО ДЗЕФИРЕЛИ /ПРЕМИЕРА/",
+  "subtitleEn": "Opera by Gaetano Donizetti / FRANCO ZEFFIRELLI’S HISTORIC PRODUCTION /PREMIERE/"
+ },
+ "tri-litsa": {
+  "id": "tri-litsa",
+  "title": "ТРИ ЛИЦА",
+  "titleEn": "THREE FACES",
+  "theatre": "opera",
+  "author": "",
+  "director": "",
+  "cast": "",
+  "genres": [
+   "Балет"
+  ],
+  "g": [
+   "#1B2733",
+   "#27485F"
+  ],
+  "duration": null,
+  "synBg": "",
+  "synEn": "",
+  "source": "opera",
+  "source_id": "1128",
+  "subtitle": "Хореографи – Джордж Баланчин, Иржи Килиан и Гарет Смит /ПРЕМИЕРА/",
+  "subtitleEn": "Choreographers – George Balanchine, Jiří Kylián, and Garrett Smith /PREMIERE/"
  }
 }

@@ -1,13 +1,12 @@
 {
  "before": {
-  "films": 93.7,
-  "shows": 94.2
+  "films": 95.2,
+  "shows": 94.1
  },
  "below_target": [
-  "films",
   "shows"
  ],
- "date": "2026-12-24",
+ "date": "2026-12-25",
  "errors": [],
  "films": {
   "how": {
@@ -16,26 +15,38 @@
    "own page: poster": 16,
    "the film's programme page": 8
   },
-  "pct": 93.7,
-  "upcoming": 126,
+  "pct": 95.2,
+  "upcoming": 124,
   "with": 118
  },
  "fix": {
   "after": {
-   "films": 93.7,
+   "films": 95.2,
    "shows": 94.7
   },
-  "attached": 0,
-  "attempted": 30,
+  "attached": 6,
+  "attempted": 31,
   "before": {
-   "films": 93.7,
+   "films": 95.2,
    "shows": 94.7
   },
   "broken_parsers": [],
   "causes": {
    "films": {
-    "no own page linked": 4,
-    "only a ticket page linked, not the title's page": 2,
+    "only a ticket page linked, not the title's page": 4,
+    "only an aggregator's image (the film does not link that page)": 1,
+    "own page has no usable image": 1
+   },
+   "shows": {
+    "no own page linked": 2,
+    "own page blocked (robots.txt or a bot challenge; not bypassed)": 7,
+    "own page has no usable image": 14,
+    "own page's images rejected by the poster policy": 1
+   }
+  },
+  "causes_before": {
+   "films": {
+    "only a ticket page linked, not the title's page": 4,
     "only an aggregator's image (the film does not link that page)": 1,
     "own page has no usable image": 1
    },
@@ -47,41 +58,28 @@
     "the linked page is not the title's (redirect, home page or another title)": 2
    }
   },
-  "causes_before": {
-   "films": {
-    "no own page linked": 4,
-    "only a ticket page linked, not the title's page": 2,
-    "only an aggregator's image (the film does not link that page)": 1,
-    "own page has no usable image": 1
-   },
-   "shows": {
-    "no own page linked": 2,
-    "own page blocked (robots.txt or a bot challenge; not bypassed)": 7,
-    "own page has no usable image": 14,
-    "own page's images rejected by the poster policy": 1
-   }
-  },
   "counts": {
    "films": {
-    "after": "118/126",
-    "before": "118/126"
+    "after": "118/124",
+    "before": "118/124"
    },
    "shows": {
-    "after": "428/452",
-    "before": "428/452"
+    "after": "432/456",
+    "before": "432/456"
    }
   },
-  "date": "2026-12-24",
+  "date": "2026-12-25",
   "errors": [],
   "network": "ok",
   "refused": 0,
-  "requests": 34,
+  "requests": 48,
   "retried": [],
-  "seconds": 36.8,
+  "seconds": 71.6,
   "summary": {
    "film nothing": 1,
-   "show kept (page has nothing now)": 6,
-   "show nothing": 23
+   "show key": 1,
+   "show nothing": 24,
+   "show poster": 5
   },
   "titles": {
    "films": {
@@ -89,25 +87,17 @@
      "only an aggregator's image (the film does not link that page)",
      "unverified: an aggregator's image, and the film does not link its page"
     ],
-    "limonov-sladkish-s-makovo-seme": [
-     "no own page linked",
-     "the programme links no page for this title"
+    "menar-2027-chovek": [
+     "only a ticket page linked, not the title's page",
+     "embed.urboapp.com is a ticket page, not the title's page"
     ],
-    "poklonnichestvo": [
-     "no own page linked",
-     "the programme links no page for this title"
-    ],
-    "predi-kafeto-da-izstine": [
-     "no own page linked",
-     "the programme links no page for this title"
+    "menar-2027-tisalatin-skali-nasred-pustinyata": [
+     "only a ticket page linked, not the title's page",
+     "embed.urboapp.com is a ticket page, not the title's page"
     ],
     "ulitsa-targovska-3-sabitie-beseda-ot-poreditsata-sofiya-razk": [
      "only a ticket page linked, not the title's page",
      "embed.urboapp.com is a ticket page, not the title's page"
-    ],
-    "v-ochakvane-na-dali": [
-     "no own page linked",
-     "the programme links no page for this title"
     ],
     "vchera-den-na-balgarskoto-kino": [
      "only a ticket page linked, not the title's page",
@@ -128,12 +118,12 @@
      "https://theatre.peakview.bg/theatre/photos/BIG1576240600178985808_10159064354069: 800x304, not usable as a key image"
     ],
     "da-piem-chay-ili-da-se-obesim-komediya-v-2-deystviya": [
-     "the linked page is not the title's (redirect, home page or another title)",
-     "the page's headings do not name the title: not used (https://satirata.bg/show/da-piem-chai-ili-da-se-obesim)"
+     "own page has no usable image",
+     "no usable image on the page"
     ],
     "danceperimental-your-story-moves-us-na-angliyski-ezik": [
-     "the linked page is not the title's (redirect, home page or another title)",
-     "the page's headings do not name the title: not used (https://toplocentrala.bg/program/performance/danceperimental-define-yo)"
+     "own page has no usable image",
+     "no usable image on the page"
     ],
     "ekaterina-karavelova-vik-ot-istoriyata": [
      "own page has no usable image",
@@ -219,31 +209,29 @@
   },
   "trigger": 95.0,
   "triggered_by": [
-   "shows",
-   "films"
+   "shows"
   ]
  },
  "fixed_this_run": {
   "film already has a poster": 3,
   "film nothing": 4,
+  "film poster": 2,
   "poster fix: film nothing": 1,
-  "poster fix: show kept (page has nothing now)": 6,
-  "poster fix: show nothing": 23,
-  "show kept (page has nothing now)": 21,
-  "show key": 1,
-  "show nothing": 1,
-  "show photo": 1,
-  "show poster": 4,
-  "show replacement held for review": 13
+  "poster fix: show key": 1,
+  "poster fix: show nothing": 24,
+  "poster fix: show poster": 5,
+  "show kept (page has nothing now)": 1,
+  "show key": 13,
+  "show poster": 13,
+  "show replaced on recheck": 3,
+  "show replacement held for review": 12
  },
  "missing": {
   "films": {
    "hroniki-za-neudobnata-istina-istinata-za-balgarskiyat-cherno": "unverified: an aggregator's image, and the film does not link its page",
-   "limonov-sladkish-s-makovo-seme": "no image: the generated art shows",
-   "poklonnichestvo": "no image: the generated art shows",
-   "predi-kafeto-da-izstine": "no image: the generated art shows",
+   "menar-2027-chovek": "no image: the generated art shows",
+   "menar-2027-tisalatin-skali-nasred-pustinyata": "no image: the generated art shows",
    "ulitsa-targovska-3-sabitie-beseda-ot-poreditsata-sofiya-razk": "no image: the generated art shows",
-   "v-ochakvane-na-dali": "no image: the generated art shows",
    "vchera-den-na-balgarskoto-kino": "no image: the generated art shows",
    "vecher-na-maroko-sobstveni-zakoni": "no image: the generated art shows"
   },
@@ -290,10 +278,10 @@
   "artvent": "22/22",
   "atelie313": "12/12",
   "citymark": "11/11",
-  "iam": "7/7",
-  "kuklen": "23/23",
+  "iam": "10/10",
+  "kuklen": "22/22",
   "mladezhki": "37/45",
-  "national": "62/62",
+  "national": "63/63",
   "salzaismyah": "31/31",
   "satira": "36/37",
   "sfumato": "24/25",
@@ -301,20 +289,20 @@
   "tba": "28/41",
   "th199": "37/37",
   "toplo": "35/36",
-  "vazrazhdane": "25/25",
+  "vazrazhdane": "26/26",
   "zad-kanala": "23/23"
  },
  "shows": {
   "how": {
    "TMDB poster": 2,
-   "own page: key": 183,
-   "own page: photo": 5,
-   "own page: poster": 238
+   "own page: key": 182,
+   "own page: photo": 4,
+   "own page: poster": 244
   },
   "pct": 94.7,
-  "upcoming": 452,
-  "with": 428
+  "upcoming": 456,
+  "with": 432
  },
- "shows_displayed": 448,
+ "shows_displayed": 452,
  "target": 95.0
 }

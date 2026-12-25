@@ -6419,5 +6419,27 @@
    "#275F3A"
   ],
   "source": "g8"
+ },
+ "menar-2027-chovek": {
+  "id": "menar-2027-chovek",
+  "bg": "🕌 MENAR 2027: ЧОВЕК",
+  "en": "",
+  "genres": [],
+  "g": [
+   "#1B331F",
+   "#275F3A"
+  ],
+  "source": "vlaikova"
+ },
+ "menar-2027-tisalatin-skali-nasred-pustinyata": {
+  "id": "menar-2027-tisalatin-skali-nasred-pustinyata",
+  "bg": "🕌 MENAR 2027: ТИСАЛАТИН: СКАЛИ НАСРЕД ПУСТИНЯТА",
+  "en": "",
+  "genres": [],
+  "g": [
+   "#241B33",
+   "#45275F"
+  ],
+  "source": "vlaikova"
  }
 }

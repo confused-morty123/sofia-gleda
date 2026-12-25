@@ -11,48 +11,38 @@
  },
  {
   "level": "warning",
-  "venue": "vlaikova",
-  "message": "official source unreachable (Влайкова: no dated grid parsed); last read 2026-12-23, 1 day ago — 34 screenings kept and shown as preliminary (removed after 14 days)"
+  "venue": "cineland",
+  "message": "official source unreachable (Cineland API unreachable); last read 2026-12-24, 1 day ago — 221 screenings kept and shown as preliminary (removed after 14 days)"
+ },
+ {
+  "level": "warning",
+  "venue": "odeon",
+  "message": "official source unreachable (Одеон: no programme rows parsed); last read 2026-12-24, 1 day ago — 19 screenings kept and shown as preliminary (removed after 14 days)"
  },
  {
   "level": "warning",
   "venue": "dom-kino",
-  "message": "official source unreachable (Дом на киното: no programme); last read 2026-12-23, 1 day ago — 64 screenings kept and shown as preliminary (removed after 14 days)"
+  "message": "official source unreachable (Дом на киното: no programme); last read 2026-12-23, 2 days ago — 64 screenings kept and shown as preliminary (removed after 14 days)"
  },
  {
   "level": "warning",
   "venue": "g8",
-  "message": "official source unreachable (G8 week 2026-12-18..2026-12-24: no screenings parsed); last read 2026-12-13, 11 days ago — 218 screenings kept and shown as preliminary (removed after 14 days)"
+  "message": "official source unreachable (G8 week 2026-12-25..2026-12-31: no screenings parsed); last read 2026-12-13, 12 days ago — 218 screenings kept and shown as preliminary (removed after 14 days)"
  },
  {
   "level": "warning",
   "venue": "th199",
-  "message": "official source unreachable (th199: empty schedule); last read 2026-12-19, 5 days ago — 53 performances kept and shown as preliminary (removed after 14 days)"
- },
- {
-  "level": "warning",
-  "venue": "zad-kanala",
-  "message": "official source unreachable (no performances parsed (implausibly empty)); last read 2026-12-23, 1 day ago — 53 performances kept and shown as preliminary (removed after 14 days)"
- },
- {
-  "level": "warning",
-  "venue": "vazrazhdane",
-  "message": "official source unreachable (no performances parsed (implausibly empty)); last read 2026-12-23, 1 day ago — 54 performances kept and shown as preliminary (removed after 14 days)"
- },
- {
-  "level": "warning",
-  "venue": "toplo",
-  "message": "official source unreachable (no performances parsed (implausibly empty)); last read 2026-12-23, 1 day ago — 54 performances kept and shown as preliminary (removed after 14 days)"
+  "message": "official source unreachable (th199: unreadable schedule card); last read 2026-12-19, 6 days ago — 53 performances kept and shown as preliminary (removed after 14 days)"
  },
  {
   "level": "warning",
   "venue": "satira",
-  "message": "official source unreachable (satira: no __NEXT_DATA__); last read 2026-12-23, 1 day ago — 47 performances kept and shown as preliminary (removed after 14 days)"
+  "message": "official source unreachable (no performances parsed (implausibly empty)); last read 2026-12-23, 2 days ago — 47 performances kept and shown as preliminary (removed after 14 days)"
  },
  {
   "level": "warning",
   "venue": "natfiz",
-  "message": "official source unreachable (natfiz: unreadable event card); last read 2026-12-22, 2 days ago — 0 performances kept and shown as preliminary (removed after 14 days)"
+  "message": "official source unreachable (natfiz: unreadable event card); last read 2026-12-22, 3 days ago — 0 performances kept and shown as preliminary (removed after 14 days)"
  },
  {
   "level": "warning",
@@ -66,43 +56,28 @@
  },
  {
   "level": "warning",
-  "venue": "iam",
-  "message": "official source unreachable (no performances parsed (implausibly empty)); last read 2026-12-23, 1 day ago — 11 performances kept and shown as preliminary (removed after 14 days)"
- },
- {
-  "level": "warning",
   "venue": "atelie313",
   "message": "no official programme: all 14 performances are preliminary, from theatre.art.bg"
  },
  {
-  "level": "warning",
-  "venue": "artvent",
-  "message": "official source unreachable (artvent: empty venue programme); last read 2026-12-23, 1 day ago — 40 performances kept and shown as preliminary (removed after 14 days)"
- },
- {
   "level": "warn",
   "venue": "omdb",
-  "message": "OMDb: 279/365 films with an IMDb rating (86 have none, mostly new films without votes yet); 343 call(s), 33 cached, 1 OMDb error(s) with nothing cached"
+  "message": "OMDb: 283/368 films with an IMDb rating (85 have none, mostly new films without votes yet); 178 call(s), 202 cached, 1 OMDb error(s) with nothing cached"
  },
  {
   "level": "warning",
   "venue": "theatre-posters",
-  "message": "theatre posters: 475/480 upcoming shows have a poster; missing for more than 7 days: da-piem-chay-ili-da-se-obesim-komediya-v-2-deystviya (21 days), punctum-atelie-spektakal (26 days)"
+  "message": "theatre posters: 479/484 upcoming shows have a poster; missing for more than 7 days: da-piem-chay-ili-da-se-obesim-komediya-v-2-deystviya (22 days), punctum-atelie-spektakal (27 days), za-narodnoto-tvorchestvoto-spektakal-na-kamen-donev (8 days), za-vseobshtata-prosvetata-spektakal-na-kamen-donev (8 days)"
  },
  {
   "level": "warning",
   "venue": "poster-fix",
-  "message": "poster diagnostic and fix pass (own-image coverage under 95 %): plays 94.7 % -> 94.7 %, films 93.7 % -> 93.7 %; attached 0; causes: own page has no usable image 13, own page blocked (robots.txt or a bot challenge; not bypassed) 7, no own page linked 6, the linked page is not the title's (redirect, home page or another title) 2 (poster_health.md)"
+  "message": "poster diagnostic and fix pass (own-image coverage under 95 %): plays 94.7 % -> 94.7 %, films 95.2 % -> 95.2 %; attached 6; causes: own page has no usable image 15, own page blocked (robots.txt or a bot challenge; not bypassed) 7, only a ticket page linked, not the title's page 4, no own page linked 2 (poster_health.md)"
  },
  {
   "level": "warning",
   "venue": "publish-gate",
-  "message": "5c2 poster coverage (plays, own image): 428/452 (94.7 %); missing: az-foyerbah, bai-ganyo, da-piem-chay-ili-da-se-obesim-komediya-v-2-deystviya, danceperimental-your-story-moves-us-na-angliyski-ezik, ekaterina-karavelova-vik-ot-istoriyata, gnyav-po-stivan-king, lektsiya-2-za-vseobshtata-prosveta, malkata-rusalka, maystora-i-margarita, pepelyashka, po-italianski, predi-da-otletim; 475/480 display some image — below 95 %: a poster source has probably stopped working (poster_health.md lists every title and its cause)"
- },
- {
-  "level": "warning",
-  "venue": "publish-gate",
-  "message": "5c2 poster coverage (films, own image): 118/126 (93.7 %); missing: hroniki-za-neudobnata-istina-istinata-za-balgarskiyat-cherno, limonov-sladkish-s-makovo-seme, poklonnichestvo, predi-kafeto-da-izstine, ulitsa-targovska-3-sabitie-beseda-ot-poreditsata-sofiya-razk, v-ochakvane-na-dali, vchera-den-na-balgarskoto-kino, vecher-na-maroko-sobstveni-zakoni — below 95 %: a poster source has probably stopped working (poster_health.md lists every title and its cause)"
+  "message": "5c2 poster coverage (plays, own image): 432/456 (94.7 %); missing: az-foyerbah, bai-ganyo, da-piem-chay-ili-da-se-obesim-komediya-v-2-deystviya, danceperimental-your-story-moves-us-na-angliyski-ezik, ekaterina-karavelova-vik-ot-istoriyata, gnyav-po-stivan-king, lektsiya-2-za-vseobshtata-prosveta, malkata-rusalka, maystora-i-margarita, pepelyashka, po-italianski, predi-da-otletim; 479/484 display some image — below 95 %: a poster source has probably stopped working (poster_health.md lists every title and its cause)"
  },
  {
   "level": "warning",
