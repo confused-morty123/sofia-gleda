@@ -1,8 +1,8 @@
 {
- "date": "2026-12-25",
+ "date": "2026-12-26",
  "threshold": 280,
  "shows": {
-  "titles": 456,
+  "titles": 455,
   "thin": 85,
   "empty": 54,
   "thin_en": 109,
@@ -41,7 +41,7 @@
     "name": "I AM Studio"
    },
    "kuklen": {
-    "titles": 22,
+    "titles": 21,
     "thin": 2,
     "empty": 1,
     "thin_en": 4,
@@ -153,18 +153,18 @@
  },
  "routes": {
   "overrides": 0,
-  "theatre_art_fills": 103,
+  "theatre_art_fills": 102,
   "own_page_fills": 307,
   "link_to_theatre": 79,
   "own_page_misses": {
-   "cast / credits / practical lines only": 26,
+   "cast / credits / practical lines only": 24,
    "biography / interview / reviews, no description before it": 7,
-   "no description paragraph": 6,
-   "description under 120 characters": 5,
+   "the page's headings do not name the play": 7,
+   "no description paragraph": 5,
    "the text is about another listed production": 5,
+   "description under 120 characters": 4,
    "no description block on the page": 4,
-   "reviews / interview only": 3,
-   "the page's headings do not name the play": 3
+   "reviews / interview only": 3
   }
  }
 }

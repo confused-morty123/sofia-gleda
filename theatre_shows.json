@@ -10813,7 +10813,11 @@
   "source": "opera",
   "source_id": "1129",
   "subtitle": "Опера от Гаетано Доницети / ИСТОРИЧЕСКА ПОСТАНОВКА НА ФРАНКО ДЗЕФИРЕЛИ /ПРЕМИЕРА/",
-  "subtitleEn": "Opera by Gaetano Donizetti / FRANCO ZEFFIRELLI’S HISTORIC PRODUCTION /PREMIERE/"
+  "subtitleEn": "Opera by Gaetano Donizetti / FRANCO ZEFFIRELLI’S HISTORIC PRODUCTION /PREMIERE/",
+  "facts": {
+   "conductor": "Фабрицио Мария Карминати",
+   "director": "Марко Гандини"
+  }
  },
  "tri-litsa": {
   "id": "tri-litsa",

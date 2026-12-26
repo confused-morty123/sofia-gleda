@@ -7,26 +7,26 @@
  },
  "malkiyat-prints-ili-patuvaneto-na-rozata": {
   "first_missing": "2026-12-23",
-  "last_try": "2026-12-25",
+  "last_try": "2026-12-26",
   "link": "https://www.operasofia.bg/repertoire/1138",
-  "tries": 3
+  "tries": 4
  },
  "punctum-atelie-spektakal": {
   "first_missing": "2026-11-28",
-  "last_try": "2026-12-19",
+  "last_try": "2026-12-26",
   "link": "http://sfumato.info/punctum-ателие-спектакъл-премиера___8110",
-  "tries": 23
+  "tries": 24
  },
  "za-narodnoto-tvorchestvoto-spektakal-na-kamen-donev": {
   "first_missing": "2026-12-17",
-  "last_try": "2026-12-25",
+  "last_try": "2026-12-26",
   "link": null,
-  "tries": 9
+  "tries": 10
  },
  "za-vseobshtata-prosvetata-spektakal-na-kamen-donev": {
   "first_missing": "2026-12-17",
-  "last_try": "2026-12-25",
+  "last_try": "2026-12-26",
   "link": null,
-  "tries": 9
+  "tries": 10
  }
 }

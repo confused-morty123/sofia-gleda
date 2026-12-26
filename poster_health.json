@@ -1,12 +1,12 @@
 {
  "before": {
   "films": 95.2,
-  "shows": 94.1
+  "shows": 94.7
  },
  "below_target": [
   "shows"
  ],
- "date": "2026-12-25",
+ "date": "2026-12-26",
  "errors": [],
  "films": {
   "how": {
@@ -24,8 +24,8 @@
    "films": 95.2,
    "shows": 94.7
   },
-  "attached": 6,
-  "attempted": 31,
+  "attached": 0,
+  "attempted": 30,
   "before": {
    "films": 95.2,
    "shows": 94.7
@@ -40,8 +40,9 @@
    "shows": {
     "no own page linked": 2,
     "own page blocked (robots.txt or a bot challenge; not bypassed)": 7,
-    "own page has no usable image": 14,
-    "own page's images rejected by the poster policy": 1
+    "own page has no usable image": 12,
+    "own page's images rejected by the poster policy": 1,
+    "the linked page is not the title's (redirect, home page or another title)": 2
    }
   },
   "causes_before": {
@@ -53,9 +54,8 @@
    "shows": {
     "no own page linked": 2,
     "own page blocked (robots.txt or a bot challenge; not bypassed)": 7,
-    "own page has no usable image": 12,
-    "own page's images rejected by the poster policy": 1,
-    "the linked page is not the title's (redirect, home page or another title)": 2
+    "own page has no usable image": 14,
+    "own page's images rejected by the poster policy": 1
    }
   },
   "counts": {
@@ -64,22 +64,21 @@
     "before": "118/124"
    },
    "shows": {
-    "after": "432/456",
-    "before": "432/456"
+    "after": "431/455",
+    "before": "431/455"
    }
   },
-  "date": "2026-12-25",
+  "date": "2026-12-26",
   "errors": [],
   "network": "ok",
   "refused": 0,
-  "requests": 48,
+  "requests": 33,
   "retried": [],
-  "seconds": 71.6,
+  "seconds": 34.0,
   "summary": {
    "film nothing": 1,
-   "show key": 1,
-   "show nothing": 24,
-   "show poster": 5
+   "show kept (page has nothing now)": 5,
+   "show nothing": 24
   },
   "titles": {
    "films": {
@@ -118,12 +117,12 @@
      "https://theatre.peakview.bg/theatre/photos/BIG1576240600178985808_10159064354069: 800x304, not usable as a key image"
     ],
     "da-piem-chay-ili-da-se-obesim-komediya-v-2-deystviya": [
-     "own page has no usable image",
-     "no usable image on the page"
+     "the linked page is not the title's (redirect, home page or another title)",
+     "the page's headings do not name the title: not used (https://satirata.bg/show/da-piem-chai-ili-da-se-obesim)"
     ],
     "danceperimental-your-story-moves-us-na-angliyski-ezik": [
-     "own page has no usable image",
-     "no usable image on the page"
+     "the linked page is not the title's (redirect, home page or another title)",
+     "the page's headings do not name the title: not used (https://toplocentrala.bg/program/performance/danceperimental-define-yo)"
     ],
     "ekaterina-karavelova-vik-ot-istoriyata": [
      "own page has no usable image",
@@ -214,17 +213,14 @@
  },
  "fixed_this_run": {
   "film already has a poster": 3,
-  "film nothing": 4,
-  "film poster": 2,
   "poster fix: film nothing": 1,
-  "poster fix: show key": 1,
+  "poster fix: show kept (page has nothing now)": 5,
   "poster fix: show nothing": 24,
-  "poster fix: show poster": 5,
-  "show kept (page has nothing now)": 1,
-  "show key": 13,
-  "show poster": 13,
-  "show replaced on recheck": 3,
-  "show replacement held for review": 12
+  "show kept (page has nothing now)": 14,
+  "show key": 5,
+  "show nothing": 2,
+  "show poster": 6,
+  "show replacement held for review": 13
  },
  "missing": {
   "films": {
@@ -279,7 +275,7 @@
   "atelie313": "12/12",
   "citymark": "11/11",
   "iam": "10/10",
-  "kuklen": "22/22",
+  "kuklen": "21/21",
   "mladezhki": "37/45",
   "national": "63/63",
   "salzaismyah": "31/31",
@@ -295,14 +291,14 @@
  "shows": {
   "how": {
    "TMDB poster": 2,
-   "own page: key": 182,
+   "own page: key": 181,
    "own page: photo": 4,
    "own page: poster": 244
   },
   "pct": 94.7,
-  "upcoming": 456,
-  "with": 432
+  "upcoming": 455,
+  "with": 431
  },
- "shows_displayed": 452,
+ "shows_displayed": 451,
  "target": 95.0
 }

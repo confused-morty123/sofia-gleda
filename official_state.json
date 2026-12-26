@@ -3,21 +3,21 @@
  "venues": {
   "arena-mall": {
    "source": "official",
-   "last_ok": "2026-12-25",
+   "last_ok": "2026-12-26",
    "covered_to": "2026-12-31",
    "failing_since": null,
    "last_error": null
   },
   "arena-mega": {
    "source": "official",
-   "last_ok": "2026-12-25",
+   "last_ok": "2026-12-26",
    "covered_to": "2026-12-31",
    "failing_since": null,
    "last_error": null
   },
   "arena-serdika": {
    "source": "official",
-   "last_ok": "2026-12-25",
+   "last_ok": "2026-12-26",
    "covered_to": "2026-12-31",
    "failing_since": null,
    "last_error": null
@@ -26,15 +26,14 @@
    "source": "official",
    "last_ok": "2026-12-25",
    "covered_to": "2027-02-28",
-   "failing_since": null,
-   "last_error": null,
+   "failing_since": "2026-12-26",
+   "last_error": "artvent: empty venue programme",
    "seen": {
     "stages": [
      ""
     ],
-    "observed": "2026-11-20..2027-01-01",
+    "observed": "2026-11-21..2027-01-01",
     "days": {
-     "2026-11-20": "19:30/0",
      "2026-11-21": "19:30/0",
      "2026-11-22": "19:30/0",
      "2026-11-23": "19:00/0",
@@ -68,49 +67,49 @@
   },
   "atelie313": {
    "source": "theatre.art.bg",
-   "last_ok": "2026-12-25",
+   "last_ok": "2026-12-26",
    "covered_to": null,
    "failing_since": null,
    "last_error": null
   },
   "cc-paradise": {
    "source": "official",
-   "last_ok": "2026-12-25",
+   "last_ok": "2026-12-26",
    "covered_to": "2026-12-31",
    "failing_since": null,
    "last_error": null
   },
   "cc-sofia": {
    "source": "official",
-   "last_ok": "2026-12-25",
+   "last_ok": "2026-12-26",
    "covered_to": "2026-12-31",
    "failing_since": null,
    "last_error": null
   },
   "cg-park": {
    "source": "official",
-   "last_ok": "2026-12-25",
+   "last_ok": "2026-12-26",
    "covered_to": "2026-12-31",
    "failing_since": null,
    "last_error": null
   },
   "cg-ring": {
    "source": "official",
-   "last_ok": "2026-12-25",
+   "last_ok": "2026-12-26",
    "covered_to": "2026-12-31",
    "failing_since": null,
    "last_error": null
   },
   "cineland": {
    "source": "official",
-   "last_ok": "2026-12-24",
+   "last_ok": "2026-12-26",
    "covered_to": "2026-12-31",
-   "failing_since": "2026-12-25",
-   "last_error": "Cineland API unreachable"
+   "failing_since": null,
+   "last_error": null
   },
   "citymark": {
    "source": "official",
-   "last_ok": "2026-12-25",
+   "last_ok": "2026-12-26",
    "covered_to": "2027-01-31",
    "failing_since": null,
    "last_error": null,
@@ -118,9 +117,8 @@
     "stages": [
      ""
     ],
-    "observed": "2026-11-20..2027-01-01",
+    "observed": "2026-11-21..2027-01-02",
     "days": {
-     "2026-11-20": "19:00/0",
      "2026-11-21": "11:00/0",
      "2026-11-22": "11:00/0 17:00/0",
      "2026-11-23": "19:30/0",
@@ -135,23 +133,24 @@
      "2026-12-13": "11:00/0",
      "2026-12-19": "12:30/0",
      "2026-12-20": "11:00/0",
-     "2026-12-28": "19:30/0"
+     "2026-12-28": "19:30/0",
+     "2027-01-02": "11:00/0"
     }
    }
   },
   "derida": {
    "source": "theatre.art.bg",
-   "last_ok": "2026-12-25",
+   "last_ok": "2026-12-26",
    "covered_to": null,
    "failing_since": null,
    "last_error": null
   },
   "dom-kino": {
    "source": "official",
-   "last_ok": "2026-12-23",
-   "covered_to": "2026-12-23",
-   "failing_since": "2026-12-24",
-   "last_error": "Дом на киното: no programme"
+   "last_ok": "2026-12-26",
+   "covered_to": "2026-12-30",
+   "failing_since": null,
+   "last_error": null
   },
   "euro-cinema": {
    "source": "festival",
@@ -178,13 +177,13 @@
    "source": "official",
    "last_ok": "2026-12-25",
    "covered_to": "2027-01-31",
-   "failing_since": null,
-   "last_error": null,
+   "failing_since": "2026-12-26",
+   "last_error": "no performances parsed (implausibly empty)",
    "seen": {
     "stages": [
      ""
     ],
-    "observed": "2026-11-20..2027-01-01",
+    "observed": "2026-11-21..2027-01-01",
     "days": {
      "2026-11-23": "19:30/0",
      "2026-11-25": "19:30/0",
@@ -211,7 +210,7 @@
   },
   "kuklen": {
    "source": "official",
-   "last_ok": "2026-12-25",
+   "last_ok": "2026-12-26",
    "covered_to": "2026-12-27",
    "failing_since": null,
    "last_error": null,
@@ -221,7 +220,7 @@
      "салон “ген. гурко 14”",
      "салон “я. сакъзов 19”"
     ],
-    "observed": "2026-11-20..2026-12-27",
+    "observed": "2026-11-21..2026-12-27",
     "days": {
      "2026-11-21": "11:00/2 19:00/1",
      "2026-11-22": "11:00/1 11:00/2",
@@ -250,12 +249,8 @@
     }
    },
    "halls": {
-    "read": "2026-12-25",
+    "read": "2026-12-26",
     "rows": {
-     "2026-12-25 11:00": {
-      "snezhnata-kralitsa": "Салон “Ген. Гурко 14”",
-      "stana-neshto-neobiknoveno": "Салон “Я. Сакъзов 19”"
-     },
      "2026-12-26 11:00": {
       "biskvitko-spasyava-koleda": "Салон “Ген. Гурко 14”",
       "trimata-snezhkovtsi": "Салон “Я. Сакъзов 19”"
@@ -327,14 +322,14 @@
   },
   "lumiere": {
    "source": "official",
-   "last_ok": "2026-12-25",
+   "last_ok": "2026-12-26",
    "covered_to": "2027-02-09",
    "failing_since": null,
    "last_error": null
   },
   "mladezhki": {
    "source": "official",
-   "last_ok": "2026-12-25",
+   "last_ok": "2026-12-26",
    "covered_to": "2027-02-28",
    "failing_since": null,
    "last_error": null,
@@ -345,9 +340,8 @@
      "голяма сцена",
      "камерна сцена"
     ],
-    "observed": "2026-11-20..2027-01-01",
+    "observed": "2026-11-21..2027-01-02",
     "days": {
-     "2026-11-20": "19:00/2 19:00/3",
      "2026-11-21": "11:00/2 11:00/3 12:30/1 12:30/3 19:00/3",
      "2026-11-22": "11:00/2 11:00/3 12:30/3 19:00/3",
      "2026-11-24": "19:00/2 19:00/3",
@@ -380,7 +374,7 @@
     }
    },
    "halls": {
-    "read": "2026-12-25",
+    "read": "2026-12-26",
     "rows": {
      "2026-12-27 11:00": {
       "hrabriyat-oloven-voynik": "Камерна сцена"
@@ -668,9 +662,8 @@
      "голяма сцена",
      "сцена 47"
     ],
-    "observed": "2026-11-20..2026-12-22",
+    "observed": "2026-11-21..2026-12-22",
     "days": {
-     "2026-11-20": "19:30/2",
      "2026-11-21": "19:00/1 19:30/2",
      "2026-11-24": "19:30/2",
      "2026-11-25": "19:30/2",
@@ -693,8 +686,8 @@
   },
   "national": {
    "source": "official",
-   "last_ok": "2026-12-25",
-   "covered_to": "2027-03-01",
+   "last_ok": "2026-12-26",
+   "covered_to": "2027-03-02",
    "failing_since": null,
    "last_error": null,
    "seen": {
@@ -707,9 +700,8 @@
      "музите",
      "сцена „апостол карамитев“"
     ],
-    "observed": "2026-11-20..2027-01-01",
+    "observed": "2026-11-21..2027-01-02",
     "days": {
-     "2026-11-20": "19:00/1 19:00/4 19:30/6",
      "2026-11-21": "19:00/1 19:00/4 19:30/6",
      "2026-11-22": "19:00/2 19:00/4 19:30/6",
      "2026-11-23": "16:00/5 19:00/1",
@@ -746,7 +738,7 @@
     }
    },
    "halls": {
-    "read": "2026-12-25",
+    "read": "2026-12-26",
     "rows": {
      "2026-12-29 19:00": {
       "bogat-na-kasapnicata": "Камерна сцена",
@@ -1225,7 +1217,7 @@
   },
   "new-ndk": {
    "source": "theatre.art.bg",
-   "last_ok": "2026-12-25",
+   "last_ok": "2026-12-26",
    "covered_to": null,
    "failing_since": null,
    "last_error": null
@@ -1382,7 +1374,7 @@
      "conductor": "Жорж Димитров",
      "age": "Подходящо за деца над 3 годишна възраст!",
      "prices": "Цени за възрастен 8 €, дете над една година 8 €.",
-     "read": "2026-12-19"
+     "read": "2026-12-26"
     },
     "1058": {
      "duration": "3:00 Антракти 1",
@@ -1404,7 +1396,7 @@
     "1073": {
      "duration": "2:00 Антракт 1",
      "conductor": "Жорж Димитров",
-     "read": "2026-12-19",
+     "read": "2026-12-26",
      "prices_url": "https://www.operasofia.bg/buy-tickets/3570",
      "prices_read": "2026-12-15",
      "prices_eur": [
@@ -1649,10 +1641,18 @@
     },
     "1143": {
      "read": "2026-12-21"
+    },
+    "1128": {
+     "read": "2026-12-26"
+    },
+    "1129": {
+     "conductor": "Фабрицио Мария Карминати",
+     "director": "Марко Гандини",
+     "read": "2026-12-26"
     }
    },
    "halls": {
-    "read": "2026-12-25",
+    "read": "2026-12-26",
     "rows": {
      "2026-12-26 11:00": {
       "leshnikotroshachkata": "Голяма зрителна зала"
@@ -1874,7 +1874,7 @@
     }
    },
    "source": "official",
-   "last_ok": "2026-12-25",
+   "last_ok": "2026-12-26",
    "covered_to": "2026-12-31",
    "failing_since": null,
    "last_error": null,
@@ -1918,7 +1918,7 @@
   },
   "salzaismyah": {
    "source": "official",
-   "last_ok": "2026-12-25",
+   "last_ok": "2026-12-26",
    "covered_to": "2027-01-31",
    "failing_since": null,
    "last_error": null,
@@ -1928,9 +1928,8 @@
      "камерна сцена славянска беседа",
      "открита сцена сълза и смях"
     ],
-    "observed": "2026-11-20..2027-01-01",
+    "observed": "2026-11-21..2027-01-02",
     "days": {
-     "2026-11-20": "19:00/2",
      "2026-11-21": "11:30/2 19:00/2",
      "2026-11-22": "11:00/2 19:00/2",
      "2026-11-23": "19:00/2",
@@ -1967,7 +1966,7 @@
     }
    },
    "halls": {
-    "read": "2026-12-25",
+    "read": "2026-12-26",
     "rows": {
      "2026-12-27 15:00": {
       "bella-donna": "Открита сцена"
@@ -2082,7 +2081,7 @@
    "last_ok": "2026-12-23",
    "covered_to": "2027-01-31",
    "failing_since": "2026-12-24",
-   "last_error": "no performances parsed (implausibly empty)",
+   "last_error": "satira: no __NEXT_DATA__",
    "seen": {
     "stages": [
      "",
@@ -2090,9 +2089,8 @@
      "камерна зала „методи андонов“",
      "сцена „comedy bar happy сатира“"
     ],
-    "observed": "2026-11-20..2026-12-30",
+    "observed": "2026-11-21..2026-12-30",
     "days": {
-     "2026-11-20": "19:30/1 19:30/2 20:00/3",
      "2026-11-21": "19:30/1 19:30/2 20:00/3",
      "2026-11-22": "11:30/2 17:30/1 17:30/2",
      "2026-11-24": "19:30/1 20:00/3",
@@ -2257,7 +2255,7 @@
   },
   "sfumato": {
    "source": "official",
-   "last_ok": "2026-12-25",
+   "last_ok": "2026-12-26",
    "covered_to": "2027-01-30",
    "failing_since": null,
    "last_error": null,
@@ -2268,9 +2266,8 @@
      "камерна зала",
      "основна сцена"
     ],
-    "observed": "2026-11-20..2027-01-01",
+    "observed": "2026-11-21..2027-01-02",
     "days": {
-     "2026-11-20": "19:00/3",
      "2026-11-21": "19:00/3",
      "2026-11-23": "19:00/3",
      "2026-11-24": "19:00/2",
@@ -2305,7 +2302,7 @@
     }
    },
    "halls": {
-    "read": "2026-12-25",
+    "read": "2026-12-26",
     "rows": {
      "2026-12-29 19:00": {
       "virhova-prikazka": "Зала Underground"
@@ -2396,7 +2393,7 @@
   },
   "sofia-th": {
    "source": "official",
-   "last_ok": "2026-12-25",
+   "last_ok": "2026-12-26",
    "covered_to": "2027-02-28",
    "failing_since": null,
    "last_error": null,
@@ -2406,7 +2403,7 @@
      "голяма сцена",
      "камерна сцена"
     ],
-    "observed": "2026-11-20..2027-01-01",
+    "observed": "2026-11-21..2027-01-02",
     "days": {
      "2026-11-21": "19:00/1",
      "2026-11-22": "19:00/2",
@@ -2437,7 +2434,7 @@
     }
    },
    "halls": {
-    "read": "2026-12-25",
+    "read": "2026-12-26",
     "rows": {
      "2026-12-29 19:00": {
       "tiramisu": "Голяма сцена"
@@ -2597,8 +2594,8 @@
   },
   "tba": {
    "source": "official",
-   "last_ok": "2026-12-25",
-   "covered_to": "2027-03-01",
+   "last_ok": "2026-12-26",
+   "covered_to": "2027-03-02",
    "failing_since": null,
    "last_error": null,
    "seen": {
@@ -2608,9 +2605,8 @@
      "камерна сцена \"миракъл\"",
      "сцена-клуб \"максим\""
     ],
-    "observed": "2026-11-20..2027-01-01",
+    "observed": "2026-11-21..2027-01-02",
     "days": {
-     "2026-11-20": "19:00/1 19:30/2",
      "2026-11-21": "19:00/0 19:00/1 19:30/2",
      "2026-11-22": "19:00/1",
      "2026-11-23": "19:00/1",
@@ -2647,7 +2643,7 @@
     }
    },
    "halls": {
-    "read": "2026-12-25",
+    "read": "2026-12-26",
     "rows": {
      "2027-01-06 19:00": {
       "seks-narkotici-rokendrol": "Голяма сцена"
@@ -2973,14 +2969,13 @@
    "last_ok": "2026-12-19",
    "covered_to": "2026-12-29",
    "failing_since": "2026-12-20",
-   "last_error": "th199: unreadable schedule card",
+   "last_error": "th199: empty schedule",
    "seen": {
     "stages": [
      ""
     ],
-    "observed": "2026-11-20..2026-12-26",
+    "observed": "2026-11-21..2026-12-26",
     "days": {
-     "2026-11-20": "19:30/0",
      "2026-11-21": "11:30/0 19:30/0",
      "2026-11-22": "11:30/0 15:00/0 19:30/0",
      "2026-11-23": "19:30/0",
@@ -3022,8 +3017,8 @@
    "source": "official",
    "last_ok": "2026-12-25",
    "covered_to": "2027-03-01",
-   "failing_since": null,
-   "last_error": null,
+   "failing_since": "2026-12-26",
+   "last_error": "no performances parsed (implausibly empty)",
    "seen": {
     "stages": [
      "",
@@ -3032,9 +3027,8 @@
      "зала 4",
      "сцена бар"
     ],
-    "observed": "2026-11-20..2027-01-01",
+    "observed": "2026-11-21..2027-01-01",
     "days": {
-     "2026-11-20": "19:30/1 19:30/2 20:00/1",
      "2026-11-21": "10:00/1 13:30/1 14:00/3 19:00/2 21:00/1",
      "2026-11-22": "10:00/1 14:00/3 18:30/1 19:00/2 20:00/1",
      "2026-11-23": "16:00/1 19:30/1",
@@ -3331,15 +3325,14 @@
    "source": "official",
    "last_ok": "2026-12-25",
    "covered_to": "2027-02-27",
-   "failing_since": null,
-   "last_error": null,
+   "failing_since": "2026-12-26",
+   "last_error": "no performances parsed (implausibly empty)",
    "seen": {
     "stages": [
      ""
     ],
-    "observed": "2026-11-20..2027-01-01",
+    "observed": "2026-11-21..2027-01-01",
     "days": {
-     "2026-11-20": "19:00/0",
      "2026-11-21": "11:00/0 12:30/0 18:00/0 21:00/0",
      "2026-11-22": "11:00/0 12:30/0 17:00/0",
      "2026-11-24": "19:00/0",
@@ -3370,22 +3363,21 @@
    "source": "official",
    "last_ok": "2026-12-25",
    "covered_to": "2027-01-17",
-   "failing_since": null,
-   "last_error": null
+   "failing_since": "2026-12-26",
+   "last_error": "Влайкова: no dated grid parsed"
   },
   "zad-kanala": {
    "source": "official",
    "last_ok": "2026-12-25",
    "covered_to": "2027-02-28",
-   "failing_since": null,
-   "last_error": null,
+   "failing_since": "2026-12-26",
+   "last_error": "no performances parsed (implausibly empty)",
    "seen": {
     "stages": [
      ""
     ],
-    "observed": "2026-11-20..2027-01-01",
+    "observed": "2026-11-21..2027-01-01",
     "days": {
-     "2026-11-20": "19:00/0",
      "2026-11-21": "19:00/0",
      "2026-11-22": "19:00/0",
      "2026-11-23": "19:00/0",
@@ -3423,5 +3415,5 @@
    }
   }
  },
- "updated": "2026-12-25T03:20:15+02:00"
+ "updated": "2026-12-26T03:17:28+02:00"
 }

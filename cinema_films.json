@@ -6418,7 +6418,8 @@
    "#1B331F",
    "#275F3A"
   ],
-  "source": "g8"
+  "source": "g8",
+  "runtime": 111
  },
  "menar-2027-chovek": {
   "id": "menar-2027-chovek",

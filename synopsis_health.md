@@ -1,12 +1,12 @@
-# Synopsis health — 2026-12-25
+# Synopsis health — 2026-12-26
 
 Thin = Bulgarian synopsis shorter than 280 characters (or none).
 
-- Plays: 85 of 456 thin (54 with none); 79 of them link the theatre's own page under the text.
+- Plays: 85 of 455 thin (54 with none); 79 of them link the theatre's own page under the text.
 - Opera (Софийска опера и балет, its own count): 15 of 28 thin (10 with none).
 - Films: 60 of 124 thin (24 with none).
-- Routes: 0 owner override(s) (scripts/synopsis_overrides.json), 307 fill(s) from the plays' own production pages, 103 fill(s) from theatre.art.bg production pages.
-- Own pages read that gave no text: 59 (26 cast / credits / practical lines only; 7 biography / interview / reviews, no description before it; 6 no description paragraph; 5 description under 120 characters; 5 the text is about another listed production; 4 no description block on the page; 3 reviews / interview only; 3 the page's headings do not name the play).
+- Routes: 0 owner override(s) (scripts/synopsis_overrides.json), 307 fill(s) from the plays' own production pages, 102 fill(s) from theatre.art.bg production pages.
+- Own pages read that gave no text: 59 (24 cast / credits / practical lines only; 7 biography / interview / reviews, no description before it; 7 the page's headings do not name the play; 5 no description paragraph; 5 the text is about another listed production; 4 description under 120 characters; 4 no description block on the page; 3 reviews / interview only).
 
 | Theatre | Plays | Thin | None | Own-page link |
 |---|---:|---:|---:|---:|
@@ -14,7 +14,7 @@ Thin = Bulgarian synopsis shorter than 280 characters (or none).
 | Театър „Ателие 313“ | 12 | 4 | 3 | 0 |
 | Артцентър Сити Марк | 11 | 3 | 2 | 3 |
 | I AM Studio | 10 | 2 | 1 | 2 |
-| Столичен куклен театър | 22 | 2 | 1 | 2 |
+| Столичен куклен театър | 21 | 2 | 1 | 2 |
 | Младежки театър „Николай Бинев“ | 45 | 7 | 1 | 7 |
 | Народен театър „Иван Вазов“ | 63 | 9 | 1 | 9 |
 | Театър „Сълза и смях“ | 31 | 11 | 7 | 11 |
