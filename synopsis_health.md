@@ -1,11 +1,11 @@
-# Synopsis health — 2026-12-26
+# Synopsis health — 2026-12-27
 
 Thin = Bulgarian synopsis shorter than 280 characters (or none).
 
-- Plays: 85 of 455 thin (54 with none); 79 of them link the theatre's own page under the text.
-- Opera (Софийска опера и балет, its own count): 15 of 28 thin (10 with none).
-- Films: 60 of 124 thin (24 with none).
-- Routes: 0 owner override(s) (scripts/synopsis_overrides.json), 307 fill(s) from the plays' own production pages, 102 fill(s) from theatre.art.bg production pages.
+- Plays: 85 of 454 thin (54 with none); 79 of them link the theatre's own page under the text.
+- Opera (Софийска опера и балет, its own count): 15 of 27 thin (10 with none).
+- Films: 59 of 125 thin (23 with none).
+- Routes: 0 owner override(s) (scripts/synopsis_overrides.json), 306 fill(s) from the plays' own production pages, 101 fill(s) from theatre.art.bg production pages.
 - Own pages read that gave no text: 59 (24 cast / credits / practical lines only; 7 biography / interview / reviews, no description before it; 7 the page's headings do not name the play; 5 no description paragraph; 5 the text is about another listed production; 4 description under 120 characters; 4 no description block on the page; 3 reviews / interview only).
 
 | Theatre | Plays | Thin | None | Own-page link |
@@ -14,7 +14,7 @@ Thin = Bulgarian synopsis shorter than 280 characters (or none).
 | Театър „Ателие 313“ | 12 | 4 | 3 | 0 |
 | Артцентър Сити Марк | 11 | 3 | 2 | 3 |
 | I AM Studio | 10 | 2 | 1 | 2 |
-| Столичен куклен театър | 21 | 2 | 1 | 2 |
+| Столичен куклен театър | 20 | 2 | 1 | 2 |
 | Младежки театър „Николай Бинев“ | 45 | 7 | 1 | 7 |
 | Народен театър „Иван Вазов“ | 63 | 9 | 1 | 9 |
 | Театър „Сълза и смях“ | 31 | 11 | 7 | 11 |
@@ -166,8 +166,7 @@ Thin = Bulgarian synopsis shorter than 280 characters (or none).
 - `magiyata-na-gorata` Магията на гората — 272 chars
 - `magyosnika` Магьосникът от Кремъл — 111 chars
 - `malkata-ameli` Малката Амели — 142 chars
-- `menar-2027-chovek` 🕌 MENAR 2027: ЧОВЕК — 0 chars
-- `menar-2027-tisalatin-skali-nasred-pustinyata` 🕌 MENAR 2027: ТИСАЛАТИН: СКАЛИ НАСРЕД ПУСТИНЯТА — 0 chars
+- `menar-2027-vodoprovodchikat` 🕌 MENAR 2027: ВОДОПРОВОДЧИКЪТ — 0 chars
 - `menar-glasat-na-kongo` Менар: Гласът на Конго — 0 chars
 - `menar-istorii-ot-kayro` Менар: Истории от Кайро — 0 chars
 - `minotavar` Минотавър — 242 chars

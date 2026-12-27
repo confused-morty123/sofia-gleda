@@ -1,39 +1,52 @@
 {
  "before": {
-  "films": 95.2,
+  "films": 96.0,
   "shows": 94.7
  },
  "below_target": [
   "shows"
  ],
- "date": "2026-12-26",
+ "date": "2026-12-27",
  "errors": [],
  "films": {
   "how": {
-   "TMDB poster": 93,
+   "TMDB poster": 95,
    "own page: key": 1,
    "own page: poster": 16,
    "the film's programme page": 8
   },
-  "pct": 95.2,
-  "upcoming": 124,
-  "with": 118
+  "pct": 96.0,
+  "upcoming": 125,
+  "with": 120
  },
  "fix": {
   "after": {
-   "films": 95.2,
+   "films": 96.0,
    "shows": 94.7
   },
-  "attached": 0,
+  "attached": 5,
   "attempted": 30,
   "before": {
-   "films": 95.2,
+   "films": 96.0,
    "shows": 94.7
   },
   "broken_parsers": [],
   "causes": {
    "films": {
-    "only a ticket page linked, not the title's page": 4,
+    "only a ticket page linked, not the title's page": 3,
+    "only an aggregator's image (the film does not link that page)": 1,
+    "own page has no usable image": 1
+   },
+   "shows": {
+    "no own page linked": 2,
+    "own page blocked (robots.txt or a bot challenge; not bypassed)": 7,
+    "own page has no usable image": 14,
+    "own page's images rejected by the poster policy": 1
+   }
+  },
+  "causes_before": {
+   "films": {
+    "only a ticket page linked, not the title's page": 3,
     "only an aggregator's image (the film does not link that page)": 1,
     "own page has no usable image": 1
    },
@@ -45,40 +58,28 @@
     "the linked page is not the title's (redirect, home page or another title)": 2
    }
   },
-  "causes_before": {
-   "films": {
-    "only a ticket page linked, not the title's page": 4,
-    "only an aggregator's image (the film does not link that page)": 1,
-    "own page has no usable image": 1
-   },
-   "shows": {
-    "no own page linked": 2,
-    "own page blocked (robots.txt or a bot challenge; not bypassed)": 7,
-    "own page has no usable image": 14,
-    "own page's images rejected by the poster policy": 1
-   }
-  },
   "counts": {
    "films": {
-    "after": "118/124",
-    "before": "118/124"
+    "after": "120/125",
+    "before": "120/125"
    },
    "shows": {
-    "after": "431/455",
-    "before": "431/455"
+    "after": "430/454",
+    "before": "430/454"
    }
   },
-  "date": "2026-12-26",
+  "date": "2026-12-27",
   "errors": [],
   "network": "ok",
   "refused": 0,
-  "requests": 33,
+  "requests": 43,
   "retried": [],
-  "seconds": 34.0,
+  "seconds": 50.2,
   "summary": {
    "film nothing": 1,
-   "show kept (page has nothing now)": 5,
-   "show nothing": 24
+   "show key": 1,
+   "show nothing": 24,
+   "show poster": 4
   },
   "titles": {
    "films": {
@@ -86,11 +87,7 @@
      "only an aggregator's image (the film does not link that page)",
      "unverified: an aggregator's image, and the film does not link its page"
     ],
-    "menar-2027-chovek": [
-     "only a ticket page linked, not the title's page",
-     "embed.urboapp.com is a ticket page, not the title's page"
-    ],
-    "menar-2027-tisalatin-skali-nasred-pustinyata": [
+    "menar-2027-vodoprovodchikat": [
      "only a ticket page linked, not the title's page",
      "embed.urboapp.com is a ticket page, not the title's page"
     ],
@@ -117,12 +114,12 @@
      "https://theatre.peakview.bg/theatre/photos/BIG1576240600178985808_10159064354069: 800x304, not usable as a key image"
     ],
     "da-piem-chay-ili-da-se-obesim-komediya-v-2-deystviya": [
-     "the linked page is not the title's (redirect, home page or another title)",
-     "the page's headings do not name the title: not used (https://satirata.bg/show/da-piem-chai-ili-da-se-obesim)"
+     "own page has no usable image",
+     "no usable image on the page"
     ],
     "danceperimental-your-story-moves-us-na-angliyski-ezik": [
-     "the linked page is not the title's (redirect, home page or another title)",
-     "the page's headings do not name the title: not used (https://toplocentrala.bg/program/performance/danceperimental-define-yo)"
+     "own page has no usable image",
+     "no usable image on the page"
     ],
     "ekaterina-karavelova-vik-ot-istoriyata": [
      "own page has no usable image",
@@ -213,20 +210,22 @@
  },
  "fixed_this_run": {
   "film already has a poster": 3,
+  "film nothing": 1,
+  "film replacement held for review": 2,
   "poster fix: film nothing": 1,
-  "poster fix: show kept (page has nothing now)": 5,
+  "poster fix: show key": 1,
   "poster fix: show nothing": 24,
-  "show kept (page has nothing now)": 14,
-  "show key": 5,
-  "show nothing": 2,
-  "show poster": 6,
-  "show replacement held for review": 13
+  "poster fix: show poster": 4,
+  "show kept (page has nothing now)": 4,
+  "show key": 7,
+  "show poster": 5,
+  "show replaced on recheck": 2,
+  "show replacement held for review": 20
  },
  "missing": {
   "films": {
    "hroniki-za-neudobnata-istina-istinata-za-balgarskiyat-cherno": "unverified: an aggregator's image, and the film does not link its page",
-   "menar-2027-chovek": "no image: the generated art shows",
-   "menar-2027-tisalatin-skali-nasred-pustinyata": "no image: the generated art shows",
+   "menar-2027-vodoprovodchikat": "no image: the generated art shows",
    "ulitsa-targovska-3-sabitie-beseda-ot-poreditsata-sofiya-razk": "no image: the generated art shows",
    "vchera-den-na-balgarskoto-kino": "no image: the generated art shows",
    "vecher-na-maroko-sobstveni-zakoni": "no image: the generated art shows"
@@ -264,18 +263,18 @@
  },
  "opera": {
   "how": {
-   "own page: key": 26
+   "own page: key": 25
   },
-  "pct": 92.9,
-  "upcoming": 28,
-  "with": 26
+  "pct": 92.6,
+  "upcoming": 27,
+  "with": 25
  },
  "per_theatre": {
   "artvent": "22/22",
   "atelie313": "12/12",
   "citymark": "11/11",
   "iam": "10/10",
-  "kuklen": "21/21",
+  "kuklen": "20/20",
   "mladezhki": "37/45",
   "national": "63/63",
   "salzaismyah": "31/31",
@@ -291,14 +290,14 @@
  "shows": {
   "how": {
    "TMDB poster": 2,
-   "own page: key": 181,
+   "own page: key": 180,
    "own page: photo": 4,
    "own page: poster": 244
   },
   "pct": 94.7,
-  "upcoming": 455,
-  "with": 431
+  "upcoming": 454,
+  "with": 430
  },
- "shows_displayed": 451,
+ "shows_displayed": 450,
  "target": 95.0
 }

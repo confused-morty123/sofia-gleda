@@ -4,8 +4,8 @@
   "from": "2026-12-21",
   "to": "2026-12-27",
   "cinema": "dyun-chast-treta",
-  "theatre": "biskvitko-spasyava-koleda",
-  "opera": "leshnikotroshachkata"
+  "theatre": "stana-neshto-neobiknoveno",
+  "opera": "mecho-puh"
  },
  "weeks": [
   {
@@ -88,12 +88,12 @@
      "seasonal:christmas"
     ],
     "opera": [
-     "seasonal:christmas"
+     "most screenings"
     ]
    },
    "cinema": "dyun-chast-treta",
-   "theatre": "biskvitko-spasyava-koleda",
-   "opera": "leshnikotroshachkata"
+   "theatre": "stana-neshto-neobiknoveno",
+   "opera": "mecho-puh"
   }
  ]
 }

@@ -1,8 +1,8 @@
 {
- "date": "2026-12-26",
+ "date": "2026-12-27",
  "threshold": 280,
  "shows": {
-  "titles": 455,
+  "titles": 454,
   "thin": 85,
   "empty": 54,
   "thin_en": 109,
@@ -41,7 +41,7 @@
     "name": "I AM Studio"
    },
    "kuklen": {
-    "titles": 21,
+    "titles": 20,
     "thin": 2,
     "empty": 1,
     "thin_en": 4,
@@ -139,22 +139,22 @@
   }
  },
  "opera": {
-  "titles": 28,
+  "titles": 27,
   "thin": 15,
   "empty": 10,
   "thin_en": 14,
   "linked": 15
  },
  "films": {
-  "titles": 124,
-  "thin": 60,
-  "empty": 24,
-  "thin_en": 72
+  "titles": 125,
+  "thin": 59,
+  "empty": 23,
+  "thin_en": 71
  },
  "routes": {
   "overrides": 0,
-  "theatre_art_fills": 102,
-  "own_page_fills": 307,
+  "theatre_art_fills": 101,
+  "own_page_fills": 306,
   "link_to_theatre": 79,
   "own_page_misses": {
    "cast / credits / practical lines only": 24,
