@@ -1,13 +1,8 @@
 {
  "events": [],
- "generated": "2026-12-27T01:36:50+00:00",
+ "generated": "2026-12-28T01:42:28+00:00",
  "ok": true,
  "posts": {
-  "182856": {
-   "date": "2026-06-30T12:03:17",
-   "modified": "2026-06-30T12:03:18",
-   "verdict": "skip: no dates (the post's date field is empty and the title has none)"
-  },
   "183492": {
    "date": "2026-07-16T17:50:40",
    "modified": "2026-07-16T17:50:40",
@@ -115,7 +110,7 @@
   }
  },
  "read": {
-  "listed": 22,
+  "listed": 21,
   "pages": 0,
   "unreadable": 0
  },

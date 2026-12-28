@@ -8783,7 +8783,10 @@
   "source": "opera",
   "source_id": "1110",
   "subtitle": "Традиционен новогодишен концерт",
-  "subtitleEn": "Traditional New Years Gala Concert"
+  "subtitleEn": "Traditional New Years Gala Concert",
+  "facts": {
+   "conductor": "Александра Любчански, Велизар Генчев, Жорж Димитров"
+  }
  },
  "pepelyashka-3": {
   "id": "pepelyashka-3",
@@ -9011,12 +9014,10 @@
    "conductor": "Велизар Генчев",
    "director": "Пламен Карталов",
    "prices_url": "https://www.operasofia.bg/buy-tickets/3625",
-   "prices_read": "2026-12-21",
+   "prices_read": "2026-12-28",
    "prices_eur": [
-    "35",
     "30",
     "25",
-    "40",
     "20"
    ]
   }
@@ -9939,7 +9940,12 @@
   "source": "opera",
   "source_id": "1140",
   "subtitle": "Спектакъл за деца",
-  "subtitleEn": "A Performance for Children"
+  "subtitleEn": "A Performance for Children",
+  "facts": {
+   "age": "Подходящо за деца над 3 годишна възраст!",
+   "conductor": "Светослав Лазаров",
+   "prices": "Цени за възрастен 8 €., дете над една година 8 €."
+  }
  },
  "koledna-tvorcheska-rabotilnitsa": {
   "id": "koledna-tvorcheska-rabotilnitsa",
@@ -10556,7 +10562,12 @@
   "source": "opera",
   "source_id": "1143",
   "subtitle": "Спектакъл за деца",
-  "subtitleEn": "A Performance for Children"
+  "subtitleEn": "A Performance for Children",
+  "facts": {
+   "age": "Подходящо за деца над 3 годишна възраст!",
+   "conductor": "Светослав Лазаров",
+   "prices": "Цени за възрастен 8 €., дете над една година 8 €."
+  }
  },
  "angeli-i-karakondzhuli": {
   "id": "angeli-i-karakondzhuli",

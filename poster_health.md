@@ -1,22 +1,22 @@
-# Poster health, 2026-12-27
+# Poster health, 2026-12-28
 
 - Films: 120/125 (96.0 %) show their own poster.
-- Plays: 430/454 (94.7 %) show their own poster or a production photo from their own page (450 display some image).
-- Opera (Софийска опера и балет, its own count): 25/27 (92.6 %) show their own poster or a production photo.
-- Target: 95 % each. This run attached: film already has a poster 3, film nothing 1, film replacement held for review 2, poster fix: film nothing 1, poster fix: show key 1, poster fix: show nothing 24, poster fix: show poster 4, show kept (page has nothing now) 4, show key 7, show poster 5, show replaced on recheck 2, show replacement held for review 20.
+- Plays: 428/452 (94.7 %) show their own poster or a production photo from their own page (448 display some image).
+- Opera (Софийска опера и балет, its own count): 25/28 (89.3 %) show their own poster or a production photo.
+- Target: 95 % each. This run attached: film already has a poster 3, film nothing 3, poster fix: film nothing 1, poster fix: show nothing 24, show kept (recheck found only a key) 1, show key 4, show nothing 1, show poster 9, show replaced on recheck 1, show replacement held for review 24.
 
 ## Plays per theatre
 
 | theatre | own image | missing |
 |---|---|---|
 | artvent | 22/22 | 0 |
-| atelie313 | 12/12 | 0 |
+| atelie313 | 13/13 | 0 |
 | citymark | 11/11 | 0 |
 | iam | 10/10 | 0 |
-| kuklen | 20/20 | 0 |
+| kuklen | 18/18 | 0 |
 | mladezhki | 37/45 | 8 |
 | national | 63/63 | 0 |
-| salzaismyah | 31/31 | 0 |
+| salzaismyah | 30/30 | 0 |
 | satira | 36/37 | 1 |
 | sfumato | 24/25 | 1 |
 | sofia-th | 15/15 | 0 |
@@ -59,8 +59,9 @@
 
 ## Opera without their own image
 
-### no image: the generated art shows (1)
+### no image: the generated art shows (2)
 - `malkiyat-prints-ili-patuvaneto-na-rozata`: tried https://www.operasofia.bg/repertoire/1138 (no usable image on the page)
+- `tri-litsa`: tried https://www.operasofia.bg/repertoire/1128 (https://operasofia.bg/uploads/events/1128.jpg?_=1794833703: the same image is another title's of this site: not used)
 
 ### unverified: no record of the page this file came from (1)
 - `medeya-2`: tried https://www.operasofia.bg/repertoire/1112 (the page's headings do not name the title: not used (https://www.operasofia.bg/repertoire/1112))
@@ -69,7 +70,7 @@
 ## Films without their own image
 
 ### no image: the generated art shows (4)
-- `menar-2027-vodoprovodchikat`: tried no own page linked (embed.urboapp.com is a ticket page, not the title's page)
+- `menar-2027-imayte-milost`: tried no own page linked (embed.urboapp.com is a ticket page, not the title's page)
 - `ulitsa-targovska-3-sabitie-beseda-ot-poreditsata-sofiya-razk`: tried no own page linked (embed.urboapp.com is a ticket page, not the title's page)
 - `vchera-den-na-balgarskoto-kino`: tried no own page linked (embed.urboapp.com is a ticket page, not the title's page)
 - `vecher-na-maroko-sobstveni-zakoni`: tried https://domnakinoto.com/vecher-na-maroko-sobstveni-zakoni-movie7655.html?a= (no usable image on the page)
@@ -81,7 +82,7 @@
 
 - Triggered by: shows under 95 %.
 - Coverage before -> after: shows 94.7 % -> 94.7 %; films 96.0 % -> 96.0 %.
-- Read 30 title(s), attached 5, retried 0; 43 request(s), 0 refused by robots.txt, 50.2 s.
+- Read 25 title(s), attached 0, retried 0; 32 request(s), 0 refused by robots.txt, 39.2 s.
 - Network: ok.
 
 ### Missing titles by cause
@@ -92,8 +93,8 @@
 | own page blocked (robots.txt or a bot challenge; not bypassed) | 7 | 0 |
 | only a ticket page linked, not the title's page | 0 | 3 |
 | no own page linked | 2 | 0 |
-| only an aggregator's image (the film does not link that page) | 0 | 1 |
 | own page's images rejected by the poster policy | 1 | 0 |
+| only an aggregator's image (the film does not link that page) | 0 | 1 |
 
 - `show:za-narodnoto-tvorchestvoto-spektakal-na-kamen-donev`: no own page linked (the programme links no page for this title)
 - `show:za-vseobshtata-prosvetata-spektakal-na-kamen-donev`: no own page linked (the programme links no page for this title)
@@ -119,7 +120,7 @@
 - `show:v-polite-na-vitosha`: own page has no usable image (no usable image on the page)
 - `show:zaveshtanieto-na-negovo-blagorodie`: own page has no usable image (no usable image on the page)
 - `show:bai-ganyo`: own page's images rejected by the poster policy (https://theatre.peakview.bg/theatre/photos/BIG1576240600178985808_10159064354069: 800x304, not usable as a key image)
-- `film:menar-2027-vodoprovodchikat`: only a ticket page linked, not the title's page (embed.urboapp.com is a ticket page, not the title's page)
+- `film:menar-2027-imayte-milost`: only a ticket page linked, not the title's page (embed.urboapp.com is a ticket page, not the title's page)
 - `film:ulitsa-targovska-3-sabitie-beseda-ot-poreditsata-sofiya-razk`: only a ticket page linked, not the title's page (embed.urboapp.com is a ticket page, not the title's page)
 - `film:vchera-den-na-balgarskoto-kino`: only a ticket page linked, not the title's page (embed.urboapp.com is a ticket page, not the title's page)
 - `film:hroniki-za-neudobnata-istina-istinata-za-balgarskiyat-cherno`: only an aggregator's image (the film does not link that page) (unverified: an aggregator's image, and the film does not link its page)

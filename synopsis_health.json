@@ -1,12 +1,12 @@
 {
- "date": "2026-12-27",
+ "date": "2026-12-28",
  "threshold": 280,
  "shows": {
-  "titles": 454,
+  "titles": 452,
   "thin": 85,
   "empty": 54,
   "thin_en": 109,
-  "linked": 79,
+  "linked": 78,
   "by_theatre": {
    "artvent": {
     "titles": 22,
@@ -17,10 +17,10 @@
     "name": "Театър ARTVENT"
    },
    "atelie313": {
-    "titles": 12,
-    "thin": 4,
-    "empty": 3,
-    "thin_en": 3,
+    "titles": 13,
+    "thin": 5,
+    "empty": 4,
+    "thin_en": 4,
     "linked": 0,
     "name": "Театър „Ателие 313“"
    },
@@ -41,7 +41,7 @@
     "name": "I AM Studio"
    },
    "kuklen": {
-    "titles": 20,
+    "titles": 18,
     "thin": 2,
     "empty": 1,
     "thin_en": 4,
@@ -65,11 +65,11 @@
     "name": "Народен театър „Иван Вазов“"
    },
    "salzaismyah": {
-    "titles": 31,
-    "thin": 11,
-    "empty": 7,
-    "thin_en": 8,
-    "linked": 11,
+    "titles": 30,
+    "thin": 10,
+    "empty": 6,
+    "thin_en": 7,
+    "linked": 10,
     "name": "Театър „Сълза и смях“"
    },
    "satira": {
@@ -139,11 +139,11 @@
   }
  },
  "opera": {
-  "titles": 27,
-  "thin": 15,
-  "empty": 10,
-  "thin_en": 14,
-  "linked": 15
+  "titles": 28,
+  "thin": 16,
+  "empty": 8,
+  "thin_en": 15,
+  "linked": 16
  },
  "films": {
   "titles": 125,
@@ -153,18 +153,18 @@
  },
  "routes": {
   "overrides": 0,
-  "theatre_art_fills": 101,
-  "own_page_fills": 306,
-  "link_to_theatre": 79,
+  "theatre_art_fills": 99,
+  "own_page_fills": 309,
+  "link_to_theatre": 78,
   "own_page_misses": {
-   "cast / credits / practical lines only": 24,
+   "cast / credits / practical lines only": 23,
    "biography / interview / reviews, no description before it": 7,
    "the page's headings do not name the play": 7,
    "no description paragraph": 5,
    "the text is about another listed production": 5,
    "description under 120 characters": 4,
-   "no description block on the page": 4,
-   "reviews / interview only": 3
+   "reviews / interview only": 3,
+   "no description block on the page": 2
   }
  }
 }

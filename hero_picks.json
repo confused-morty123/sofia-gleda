@@ -1,11 +1,11 @@
 {
  "current": {
-  "week": "2026-12-21",
-  "from": "2026-12-21",
-  "to": "2026-12-27",
-  "cinema": "dyun-chast-treta",
-  "theatre": "stana-neshto-neobiknoveno",
-  "opera": "mecho-puh"
+  "week": "2026-12-28",
+  "from": "2026-12-28",
+  "to": "2027-01-03",
+  "cinema": "royal-ballet-leshnikotroshachkata",
+  "theatre": "ariya-na-sapernicata",
+  "opera": "novogodishna-banitsa-s-kontsert-2"
  },
  "weeks": [
   {
@@ -94,6 +94,23 @@
    "cinema": "dyun-chast-treta",
    "theatre": "stana-neshto-neobiknoveno",
    "opera": "mecho-puh"
+  },
+  {
+   "week": "2026-12-28",
+   "why": {
+    "cinema": [
+     "seasonal:christmas"
+    ],
+    "theatre": [
+     "most screenings"
+    ],
+    "opera": [
+     "seasonal:christmas"
+    ]
+   },
+   "cinema": "royal-ballet-leshnikotroshachkata",
+   "theatre": "ariya-na-sapernicata",
+   "opera": "novogodishna-banitsa-s-kontsert-2"
   }
  ]
 }
