@@ -1,39 +1,39 @@
 {
  "before": {
-  "films": 96.0,
+  "films": 94.4,
   "shows": 94.7
  },
  "below_target": [
   "shows"
  ],
- "date": "2026-12-28",
+ "date": "2026-12-29",
  "errors": [],
  "films": {
   "how": {
-   "TMDB poster": 96,
+   "TMDB poster": 94,
    "own page: key": 1,
-   "own page: poster": 16,
+   "own page: poster": 17,
    "the film's programme page": 7
   },
-  "pct": 96.0,
+  "pct": 95.2,
   "upcoming": 125,
-  "with": 120
+  "with": 119
  },
  "fix": {
   "after": {
-   "films": 96.0,
+   "films": 95.2,
    "shows": 94.7
   },
   "attached": 0,
-  "attempted": 25,
+  "attempted": 26,
   "before": {
-   "films": 96.0,
+   "films": 95.2,
    "shows": 94.7
   },
   "broken_parsers": [],
   "causes": {
    "films": {
-    "only a ticket page linked, not the title's page": 3,
+    "only a ticket page linked, not the title's page": 4,
     "only an aggregator's image (the film does not link that page)": 1,
     "own page has no usable image": 1
    },
@@ -46,7 +46,7 @@
   },
   "causes_before": {
    "films": {
-    "only a ticket page linked, not the title's page": 3,
+    "only a ticket page linked, not the title's page": 4,
     "only an aggregator's image (the film does not link that page)": 1,
     "own page has no usable image": 1
    },
@@ -59,24 +59,24 @@
   },
   "counts": {
    "films": {
-    "after": "120/125",
-    "before": "120/125"
+    "after": "119/125",
+    "before": "119/125"
    },
    "shows": {
-    "after": "428/452",
-    "before": "428/452"
+    "after": "427/451",
+    "before": "427/451"
    }
   },
-  "date": "2026-12-28",
+  "date": "2026-12-29",
   "errors": [],
   "network": "ok",
   "refused": 0,
-  "requests": 32,
+  "requests": 36,
   "retried": [],
-  "seconds": 39.2,
+  "seconds": 41.4,
   "summary": {
    "film nothing": 1,
-   "show nothing": 24
+   "show nothing": 25
   },
   "titles": {
    "films": {
@@ -85,6 +85,10 @@
      "unverified: an aggregator's image, and the film does not link its page"
     ],
     "menar-2027-imayte-milost": [
+     "only a ticket page linked, not the title's page",
+     "embed.urboapp.com is a ticket page, not the title's page"
+    ],
+    "menar-2027-pusta-zemya-visoko-nebe": [
      "only a ticket page linked, not the title's page",
      "embed.urboapp.com is a ticket page, not the title's page"
     ],
@@ -207,20 +211,22 @@
  },
  "fixed_this_run": {
   "film already has a poster": 3,
-  "film nothing": 3,
+  "film nothing": 1,
+  "film poster": 1,
+  "film replacement held for review": 3,
   "poster fix: film nothing": 1,
-  "poster fix: show nothing": 24,
-  "show kept (recheck found only a key)": 1,
-  "show key": 4,
-  "show nothing": 1,
-  "show poster": 9,
-  "show replaced on recheck": 1,
-  "show replacement held for review": 24
+  "poster fix: show nothing": 25,
+  "show kept (page has nothing now)": 5,
+  "show key": 5,
+  "show nothing": 2,
+  "show poster": 7,
+  "show replacement held for review": 18
  },
  "missing": {
   "films": {
    "hroniki-za-neudobnata-istina-istinata-za-balgarskiyat-cherno": "unverified: an aggregator's image, and the film does not link its page",
    "menar-2027-imayte-milost": "no image: the generated art shows",
+   "menar-2027-pusta-zemya-visoko-nebe": "no image: the generated art shows",
    "ulitsa-targovska-3-sabitie-beseda-ot-poreditsata-sofiya-razk": "no image: the generated art shows",
    "vchera-den-na-balgarskoto-kino": "no image: the generated art shows",
    "vecher-na-maroko-sobstveni-zakoni": "no image: the generated art shows"
@@ -269,7 +275,7 @@
   "artvent": "22/22",
   "atelie313": "13/13",
   "citymark": "11/11",
-  "iam": "10/10",
+  "iam": "9/9",
   "kuklen": "18/18",
   "mladezhki": "37/45",
   "national": "63/63",
@@ -288,12 +294,12 @@
    "TMDB poster": 2,
    "own page: key": 179,
    "own page: photo": 4,
-   "own page: poster": 243
+   "own page: poster": 242
   },
   "pct": 94.7,
-  "upcoming": 452,
-  "with": 428
+  "upcoming": 451,
+  "with": 427
  },
- "shows_displayed": 448,
+ "shows_displayed": 447,
  "target": 95.0
 }

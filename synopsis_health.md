@@ -1,11 +1,11 @@
-# Synopsis health — 2026-12-28
+# Synopsis health — 2026-12-29
 
 Thin = Bulgarian synopsis shorter than 280 characters (or none).
 
-- Plays: 85 of 452 thin (54 with none); 78 of them link the theatre's own page under the text.
+- Plays: 85 of 451 thin (54 with none); 78 of them link the theatre's own page under the text.
 - Opera (Софийска опера и балет, its own count): 16 of 28 thin (8 with none).
-- Films: 59 of 125 thin (23 with none).
-- Routes: 0 owner override(s) (scripts/synopsis_overrides.json), 309 fill(s) from the plays' own production pages, 99 fill(s) from theatre.art.bg production pages.
+- Films: 59 of 125 thin (24 with none).
+- Routes: 0 owner override(s) (scripts/synopsis_overrides.json), 308 fill(s) from the plays' own production pages, 99 fill(s) from theatre.art.bg production pages.
 - Own pages read that gave no text: 56 (23 cast / credits / practical lines only; 7 biography / interview / reviews, no description before it; 7 the page's headings do not name the play; 5 no description paragraph; 5 the text is about another listed production; 4 description under 120 characters; 3 reviews / interview only; 2 no description block on the page).
 
 | Theatre | Plays | Thin | None | Own-page link |
@@ -13,7 +13,7 @@ Thin = Bulgarian synopsis shorter than 280 characters (or none).
 | Театър ARTVENT | 22 | 3 | 1 | 3 |
 | Театър „Ателие 313“ | 13 | 5 | 4 | 0 |
 | Артцентър Сити Марк | 11 | 3 | 2 | 3 |
-| I AM Studio | 10 | 2 | 1 | 2 |
+| I AM Studio | 9 | 2 | 1 | 2 |
 | Столичен куклен театър | 18 | 2 | 1 | 2 |
 | Младежки театър „Николай Бинев“ | 45 | 7 | 1 | 7 |
 | Народен театър „Иван Вазов“ | 63 | 9 | 1 | 9 |
@@ -156,7 +156,6 @@ Thin = Bulgarian synopsis shorter than 280 characters (or none).
 - `kazino-royal` Казино Роял — 183 chars
 - `kina-i-yuk-lisitsite-ot-dalechniya-sever` Кина и Юк, лисиците от далечния север — 170 chars
 - `kokoshka` Кокошка — 23 chars
-- `kosa` Коса — 105 chars
 - `kotki-v-muzeya-2-sakrovishtata-na-egipet` Котки в музея 2: Съкровищата на Египет — 258 chars
 - `koy-e-oshte-zhiv` Кой е още жив? — 0 chars
 - `legendi-za-strastta` Легенди за страстта — 167 chars
@@ -167,9 +166,10 @@ Thin = Bulgarian synopsis shorter than 280 characters (or none).
 - `magiyata-na-gorata` Магията на гората — 272 chars
 - `magyosnika` Магьосникът от Кремъл — 111 chars
 - `malkata-ameli` Малката Амели — 142 chars
-- `menar-2027-imayte-milost` 🕌 MENAR 2027: ИМАЙТЕ МИЛОСТ — 0 chars
+- `menar-2027-pusta-zemya-visoko-nebe` 🕌 MENAR 2027: ПУСТА ЗЕМЯ, ВИСОКО НЕБЕ — 0 chars
 - `menar-glasat-na-kongo` Менар: Гласът на Конго — 0 chars
 - `menar-istorii-ot-kayro` Менар: Истории от Кайро — 0 chars
+- `menar-tezi-koito-si-podsvirkvat-v-mraka` Менар: Тези, които си подсвиркват в мрака — 0 chars
 - `minotavar` Минотавър — 242 chars
 - `nay-bogatata-zhena` Най-богатата жена на света — 100 chars
 - `otklonenie` Отклонение — 207 chars

@@ -1,9 +1,9 @@
-# Poster health, 2026-12-28
+# Poster health, 2026-12-29
 
-- Films: 120/125 (96.0 %) show their own poster.
-- Plays: 428/452 (94.7 %) show their own poster or a production photo from their own page (448 display some image).
+- Films: 119/125 (95.2 %) show their own poster.
+- Plays: 427/451 (94.7 %) show their own poster or a production photo from their own page (447 display some image).
 - Opera (Софийска опера и балет, its own count): 25/28 (89.3 %) show their own poster or a production photo.
-- Target: 95 % each. This run attached: film already has a poster 3, film nothing 3, poster fix: film nothing 1, poster fix: show nothing 24, show kept (recheck found only a key) 1, show key 4, show nothing 1, show poster 9, show replaced on recheck 1, show replacement held for review 24.
+- Target: 95 % each. This run attached: film already has a poster 3, film nothing 1, film poster 1, film replacement held for review 3, poster fix: film nothing 1, poster fix: show nothing 25, show kept (page has nothing now) 5, show key 5, show nothing 2, show poster 7, show replacement held for review 18.
 
 ## Plays per theatre
 
@@ -12,7 +12,7 @@
 | artvent | 22/22 | 0 |
 | atelie313 | 13/13 | 0 |
 | citymark | 11/11 | 0 |
-| iam | 10/10 | 0 |
+| iam | 9/9 | 0 |
 | kuklen | 18/18 | 0 |
 | mladezhki | 37/45 | 8 |
 | national | 63/63 | 0 |
@@ -69,8 +69,9 @@
 
 ## Films without their own image
 
-### no image: the generated art shows (4)
+### no image: the generated art shows (5)
 - `menar-2027-imayte-milost`: tried no own page linked (embed.urboapp.com is a ticket page, not the title's page)
+- `menar-2027-pusta-zemya-visoko-nebe`: tried no own page linked (embed.urboapp.com is a ticket page, not the title's page)
 - `ulitsa-targovska-3-sabitie-beseda-ot-poreditsata-sofiya-razk`: tried no own page linked (embed.urboapp.com is a ticket page, not the title's page)
 - `vchera-den-na-balgarskoto-kino`: tried no own page linked (embed.urboapp.com is a ticket page, not the title's page)
 - `vecher-na-maroko-sobstveni-zakoni`: tried https://domnakinoto.com/vecher-na-maroko-sobstveni-zakoni-movie7655.html?a= (no usable image on the page)
@@ -81,8 +82,8 @@
 ## Diagnostic and fix pass
 
 - Triggered by: shows under 95 %.
-- Coverage before -> after: shows 94.7 % -> 94.7 %; films 96.0 % -> 96.0 %.
-- Read 25 title(s), attached 0, retried 0; 32 request(s), 0 refused by robots.txt, 39.2 s.
+- Coverage before -> after: shows 94.7 % -> 94.7 %; films 95.2 % -> 95.2 %.
+- Read 26 title(s), attached 0, retried 0; 36 request(s), 0 refused by robots.txt, 41.4 s.
 - Network: ok.
 
 ### Missing titles by cause
@@ -91,7 +92,7 @@
 |---|---|---|
 | own page has no usable image | 14 | 1 |
 | own page blocked (robots.txt or a bot challenge; not bypassed) | 7 | 0 |
-| only a ticket page linked, not the title's page | 0 | 3 |
+| only a ticket page linked, not the title's page | 0 | 4 |
 | no own page linked | 2 | 0 |
 | own page's images rejected by the poster policy | 1 | 0 |
 | only an aggregator's image (the film does not link that page) | 0 | 1 |
@@ -121,6 +122,7 @@
 - `show:zaveshtanieto-na-negovo-blagorodie`: own page has no usable image (no usable image on the page)
 - `show:bai-ganyo`: own page's images rejected by the poster policy (https://theatre.peakview.bg/theatre/photos/BIG1576240600178985808_10159064354069: 800x304, not usable as a key image)
 - `film:menar-2027-imayte-milost`: only a ticket page linked, not the title's page (embed.urboapp.com is a ticket page, not the title's page)
+- `film:menar-2027-pusta-zemya-visoko-nebe`: only a ticket page linked, not the title's page (embed.urboapp.com is a ticket page, not the title's page)
 - `film:ulitsa-targovska-3-sabitie-beseda-ot-poreditsata-sofiya-razk`: only a ticket page linked, not the title's page (embed.urboapp.com is a ticket page, not the title's page)
 - `film:vchera-den-na-balgarskoto-kino`: only a ticket page linked, not the title's page (embed.urboapp.com is a ticket page, not the title's page)
 - `film:hroniki-za-neudobnata-istina-istinata-za-balgarskiyat-cherno`: only an aggregator's image (the film does not link that page) (unverified: an aggregator's image, and the film does not link its page)

@@ -1,8 +1,8 @@
 {
- "date": "2026-12-28",
+ "date": "2026-12-29",
  "threshold": 280,
  "shows": {
-  "titles": 452,
+  "titles": 451,
   "thin": 85,
   "empty": 54,
   "thin_en": 109,
@@ -33,7 +33,7 @@
     "name": "Артцентър Сити Марк"
    },
    "iam": {
-    "titles": 10,
+    "titles": 9,
     "thin": 2,
     "empty": 1,
     "thin_en": 2,
@@ -148,13 +148,13 @@
  "films": {
   "titles": 125,
   "thin": 59,
-  "empty": 23,
-  "thin_en": 71
+  "empty": 24,
+  "thin_en": 70
  },
  "routes": {
   "overrides": 0,
   "theatre_art_fills": 99,
-  "own_page_fills": 309,
+  "own_page_fills": 308,
   "link_to_theatre": 78,
   "own_page_misses": {
    "cast / credits / practical lines only": 23,

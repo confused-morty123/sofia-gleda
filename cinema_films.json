@@ -6464,5 +6464,42 @@
    "#4A5F27"
   ],
   "source": "vlaikova"
+ },
+ "menar-tezi-koito-si-podsvirkvat-v-mraka": {
+  "id": "menar-tezi-koito-si-podsvirkvat-v-mraka",
+  "bg": "Менар: Тези, които си подсвиркват в мрака",
+  "en": "",
+  "genres": [],
+  "g": [
+   "#331B1B",
+   "#5F2727"
+  ],
+  "source": "dom-kino",
+  "runtime": 107
+ },
+ "sin-city-grad-na-greha": {
+  "id": "sin-city-grad-na-greha",
+  "bg": "Sin City: Град на греха",
+  "en": "",
+  "genres": [
+   "Криминален"
+  ],
+  "g": [
+   "#2A331B",
+   "#4A5F27"
+  ],
+  "source": "dom-kino",
+  "runtime": 124
+ },
+ "menar-2027-pusta-zemya-visoko-nebe": {
+  "id": "menar-2027-pusta-zemya-visoko-nebe",
+  "bg": "🕌 MENAR 2027: ПУСТА ЗЕМЯ, ВИСОКО НЕБЕ",
+  "en": "",
+  "genres": [],
+  "g": [
+   "#331B24",
+   "#5F2745"
+  ],
+  "source": "vlaikova"
  }
 }
