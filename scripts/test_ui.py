@@ -584,14 +584,16 @@ def wave_a1(browser):
               f"brand: y={brand_box['y']:.0f}+h={brand_box['height']:.0f}, seg: y={seg_box['y']:.0f}" if not seg_below else "")
 
     # c-searchup (opera DESIGN_SPEC §14.2/§15.1, every surface): search sits on the logo row,
-    # left of the logo, mirroring EN (within 4px center_y); the toggle row holds the toggle alone
+    # right of the logo, EN mirroring it on the left (within 4px center_y); the toggle row holds the toggle alone
     logo_img = box(page, ".bar-row-logo .brand-logo")
     if search_box and lang_box and logo_img:
         spread = abs((search_box["y"] + search_box["height"] / 2) - (lang_box["y"] + lang_box["height"] / 2))
-        aligned = spread <= 4 and search_box["x"] + search_box["width"] <= logo_img["x"] + 0.5
+        logo_r = logo_img["x"] + logo_img["width"]
+        lang_r = lang_box["x"] + lang_box["width"]
+        aligned = spread <= 4 and lang_r <= logo_img["x"] + 0.5 and search_box["x"] >= logo_r - 0.5
         check("controls_aligned", aligned,
-              f"search/EN centre spread={spread:.1f}px; search right {search_box['x'] + search_box['width']:.1f}, "
-              f"logo left {logo_img['x']:.1f} (search mirrors EN on the logo row)" if not aligned else "")
+              f"search/EN centre spread={spread:.1f}px; EN right {lang_r:.1f}, logo {logo_img['x']:.1f}..{logo_r:.1f}, "
+              f"search left {search_box['x']:.1f} (EN | logo | search on the logo row)" if not aligned else "")
     else:
         check("controls_aligned", False, f"search={search_box} lang={lang_box} logo={logo_img}")
 
@@ -18300,20 +18302,20 @@ def _ux_lockup(browser, base, eng):
                   f"{n} widths 761-1920; font {min(fonts or [0]):.1f}-{max(fonts or [0]):.1f}px; problems: {bad[:4]}")
         check(f"ux1_{eng}_lockup_{lang}_no_js_errors", not errs, f"errors={errs[:3]}")
         ctx.close()
-    # phones: the centred line, 10-12.5 px, at least 12 px clear of the language button
+    # phones: the centred line, 10-12.5 px, at least 12 px clear of the search button on its right
     ctx = _ux_ctx(browser, base, *PHONE, phone=True)
     page, errs = _ux_page(ctx, base + "/home/")
     ph = page.evaluate("""() => { const s = document.querySelector('.brand-sub'), g = document.createRange();
-        g.selectNodeContents(s); const r = g.getBoundingClientRect(), l = document.querySelector('[data-lang]').getBoundingClientRect();
+        g.selectNodeContents(s); const r = g.getBoundingClientRect(), l = document.querySelector('[data-search-open]').getBoundingClientRect();
         return [parseFloat(getComputedStyle(s).fontSize), Math.round(r.left + r.width / 2), Math.round(l.left - r.right)]; }""")
     # the motto that names the opera (OPERA_ON) runs under both header buttons across the row
-    # (DESIGN_SPEC §14.2), so it is below the language button, not beside it
+    # (DESIGN_SPEC §14.2), so it is below the search button, not beside it
     op3 = page.evaluate("!!document.querySelector('.bar-row-logo.op3')")
     below = page.evaluate("""() => { const s = document.querySelector('.brand-sub').getBoundingClientRect(),
-        l = document.querySelector('[data-lang]').getBoundingClientRect(); return Math.round(s.top - l.bottom); }""")
+        l = document.querySelector('[data-search-open]').getBoundingClientRect(); return Math.round(s.top - l.bottom); }""")
     check(f"ux1_{eng}_lockup_phone_unchanged", 10 <= ph[0] <= 12.5 and abs(ph[1] - PHONE[0] / 2) <= 4
           and (ph[2] >= 12 or (op3 and below >= 0)),
-          f"phone line [font, centre, clear of language button] {ph} (op3={op3}, top below the language button by {below}px)")
+          f"phone line [font, centre, clear of the search button] {ph} (op3={op3}, top below the search button by {below}px)")
     ctx.close()
 
 
@@ -22485,8 +22487,8 @@ OP_SEG_JS = r"""() => { const seg = document.querySelector('.bar .seg'); if (!se
           search: q('.bar [data-search-open]'), lang: q('.bar [data-lang]'),
           hscroll: document.documentElement.scrollWidth - innerWidth}; }"""
 
-# the phone header (c-searchup, DESIGN_SPEC §14.2/§15.1): search in the logo row's left slot,
-# mirroring EN; the toggle row holds the toggle alone and the toggle spans it
+# the phone header (c-searchup, DESIGN_SPEC §14.2/§15.1): search in the logo row's right slot,
+# EN mirroring it on the left (the owner, 2026-12-29); the toggle row holds the toggle alone and the toggle spans it
 OP_HEADER_JS = r"""() => { const bar = document.querySelector('.bar'); if (!bar) return null;
   const R = e => { if (!e) return null; const r = e.getBoundingClientRect(); return {x: r.left, y: r.top, w: r.width, h: r.height, r: r.right, b: r.bottom}; };
   const lr = bar.querySelector('.bar-row-logo'), tr = bar.querySelector('.bar-row-toggle'), ctl = bar.querySelector('.bar-controls');
@@ -22700,18 +22702,20 @@ def _op1_header_problems(hd, w):
     if not (hd["phone"] and hd["inLogoRow"]) or hd["inToggleRow"]:
         return [f"search in the logo row={hd['inLogoRow']}, in the toggle row={hd['inToggleRow']}"]
     s, lo, la, row = hd["search"], hd["logo"], hd["lang"], hd["row"]
-    if s["r"] > lo["x"] + 0.5:
-        bad.append(f"search ends at {s['r']:.1f}, the logo starts at {lo['x']:.1f}")
-    gl, gr = s["x"] - row["x"], row["r"] - la["r"]
+    if la["r"] > lo["x"] + 0.5:
+        bad.append(f"EN ends at {la['r']:.1f}, the logo starts at {lo['x']:.1f}")
+    if s["x"] < lo["r"] - 0.5:
+        bad.append(f"search starts at {s['x']:.1f}, the logo ends at {lo['r']:.1f}")
+    gl, gr = la["x"] - row["x"], row["r"] - s["r"]
     if abs(gl - gr) > 1.5:
-        bad.append(f"search {gl:.1f} px from the row's left, EN {gr:.1f} px from its right (not mirrored)")
+        bad.append(f"EN {gl:.1f} px from the row's left, search {gr:.1f} px from its right (not mirrored)")
     if abs((s["y"] + s["h"] / 2) - (la["y"] + la["h"] / 2)) > 1.5:
         bad.append(f"search centre y {s['y'] + s['h'] / 2:.1f} vs EN {la['y'] + la['h'] / 2:.1f}")
     if hd["toggleKids"] is None or len(hd["toggleKids"]) != 1 or "seg" not in hd["toggleKids"][0].split():
         bad.append(f"toggle row holds {hd['toggleKids']}")
     if hd["seg"]["w"] < hd["trow"]["w"] - 1:
         bad.append(f"toggle {hd['seg']['w']:.1f} px in a {hd['trow']['w']:.1f} px row")
-    want = ["search", "logo", "lang", "cinema", "theatre"]
+    want = ["lang", "logo", "search", "cinema", "theatre"]
     if hd["order"][:5] != want:
         bad.append(f"focus order {hd['order']}")
     return bad
@@ -22719,8 +22723,8 @@ def _op1_header_problems(hd, w):
 
 def _op1_phone_header(browser, base, eng):
     """c-searchup (DESIGN_SPEC §14.2/§15.1), on every surface (the header is shared): on
-    phones search sits in the logo row left of the logo, mirroring EN; the toggle row holds
-    the toggle alone, full width; focus order search, logo, EN, Кино, Театър (, Опера и балет).
+    phones search sits in the logo row right of the logo, EN on its left; the toggle row holds
+    the toggle alone, full width; focus order EN, logo, search, Кино, Театър (, Опера и балет).
     Desktop keeps search in .bar-controls."""
     tag = f"op1_{eng}_header"
     for flag, mode in (("", "cinema"), ("", "theatre"), (OP_Q, "cinema"), (OP_Q, "opera")):
@@ -22733,7 +22737,7 @@ def _op1_phone_header(browser, base, eng):
                 bad.append(f"focus order {hd['order']} (opera last)")
             nm = f"{tag}_{mode}{'_flag' if flag else ''}_{w}"
             check(nm, not bad, "; ".join(bad) if bad else
-                  f"search {hd['search']['x']:.1f}..{hd['search']['r']:.1f}, logo from {hd['logo']['x']:.1f}" if w <= 760 else "search in .bar-controls")
+                  f"search {hd['search']['x']:.1f}..{hd['search']['r']:.1f}, logo to {hd['logo']['r']:.1f}" if w <= 760 else "search in .bar-controls")
             check(f"{nm}_no_js_errors", not errs, f"errors={errs[:3]}")
             ctx.close()
 
@@ -22824,7 +22828,7 @@ def wave_op1(browser):
     §14.2, §15). The flag; three segments; /home/opera/ push and replace, Back/Forward through
     all three, reload, logo; aria-pressed and the ring; data-opera and the violet tokens;
     one-line labels and >= 44 px targets from 320 to 1440 px in BG and EN; the phone header
-    (search left of the logo, mirroring EN; the logo row's reveal on a scroll up); the kicker."""
+    (EN left of the logo, search right of it; the logo row's reveal on a scroll up); the kicker."""
     eng = _hf_engine(browser)
     ensure_shot_dir("OP1")
     srv, base = _ux_server(webapp_root)
