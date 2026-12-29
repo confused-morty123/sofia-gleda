@@ -16,7 +16,7 @@ stylesheet could stay stale for returning visitors.
 
 Run it again after changing:
   - the texts below;
-  - SITE_URL in scripts/site_config.py (the domain move);
+  - SITE_URL, OWNER_NAME or OWNER_EMAIL in scripts/site_config.py;
   - CONSENT_VERSION in src/sofia-screen.artifact.html (a policy change: the policies show it
     as their date and the banner asks again);
   - the font block (here or in the app: the privacy policy names Google Fonts only while a
@@ -26,16 +26,16 @@ Run it again after changing:
     describe Google Analytics 4: GA_SECTION and GA_EDITS below; without one they say the
     site keeps no visitor statistics).
 verify_build.py fails while a page holds a leftover placeholder ({CONTACT_…} or {OPERATOR_…}),
-misses the TMDB logo, or is out of step with the app (version, links, CSP, documented storage).
+does not name the owner and the contact email, misses the TMDB logo, or is out of step with
+the app (version, links, CSP, documented storage).
 
-The site is maintained by a private individual, free and without ads or payments. By the
-owner's decisions the texts name no person and give no email address (2026-10-15), and the site
-offers no contact channel at all (2026-10-22: the GitHub issues page is no longer named). The
-privacy policy says so plainly and explains how a visitor exercises their rights themselves
-(clearing the site's data in the browser), that GitHub (the host), TMDB and the venues' sites
-have their own policies, and that the right to complain to the КЗЛД stays. The GitHub Pages
-hosting disclosure stays: it is where the site runs and who logs visits, not a contact. They
-claim no duty that only a trader or company would have. A lawyer should review them.
+The site is created and run by a natural person, free and without ads. Since 2026-12-29, by the
+owner's decision, the texts name that person as creator, administrator and data controller, give
+a contact email (Article 13(1)(a) GDPR) and speak as "I"; no postal address is given. This
+replaces the decisions of 2026-10-15 and 2026-10-22 to name nobody and offer no contact channel.
+The Bulgarian texts avoid gendered first-person forms ("съм задал"). They claim no duty that
+only a trader or company would have. When a way to support the site goes live, describe the
+payment service in the privacy policy. A lawyer should review the texts.
 """
 import html
 import pathlib
@@ -44,12 +44,12 @@ import sys
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "scripts"))
-from site_config import SITE_URL, ga_measurement_id, consent_version as _policy_version  # noqa: E402
+from site_config import OWNER_EMAIL, OWNER_NAME, SITE_URL, ga_measurement_id, consent_version as _policy_version  # noqa: E402
 
 UI_SRC = ROOT / "src" / "sofia-screen.artifact.html"
 OUT = ROOT / "legal"
 TMDB_LOGO = ROOT / "icons" / "tmdb.svg"
-TERMS_UPDATED = "2026-10-22"
+TERMS_UPDATED = "2026-12-29"
 
 DOCS = ("terms", "privacy", "cookies")
 LANGS = ("bg", "en")
@@ -109,6 +109,7 @@ BODY = """<body>
 <a href="[[ROOT]]">[[BACK]]</a>
 <a href="[[ROOT]]#cookies">[[COOKIE_SETTINGS]]</a>
 </nav>
+<p>[[OWNER_LINE]] [[OWNER]], [[EMAIL]]</p>
 <p>[[FOOT_LINE]]</p>
 </div></footer>
 </body>
@@ -121,6 +122,7 @@ UI = {
         "other_name": "English", "docs_label": "Правна информация", "foot_label": "Връзки",
         "updated": "Последна актуализация:", "back": "Към програмата",
         "cookie_settings": "Настройки за бисквитки",
+        "owner_line": "Създател и администратор на сайта:",
         "foot_line": "Sofia Gleda е агрегатор и не е свързан с кината и театрите, чиито програми показва.",
         "months": ["януари", "февруари", "март", "април", "май", "юни", "юли", "август",
                    "септември", "октомври", "ноември", "декември"],
@@ -140,6 +142,7 @@ UI = {
         "other_name": "Български", "docs_label": "Legal", "foot_label": "Links",
         "updated": "Last updated:", "back": "Back to the listings",
         "cookie_settings": "Cookie settings",
+        "owner_line": "Created and run by",
         "foot_line": "Sofia Gleda is an aggregator and is not affiliated with the cinemas and theatres "
                      "whose programmes it shows.",
         "months": ["January", "February", "March", "April", "May", "June", "July", "August",
@@ -166,22 +169,23 @@ TERMS_BG = """
 <h2 id="nakratko">Накратко</h2>
 <ul>
 <li>Sofia Gleda е агрегатор: събира на едно място програмите на кината и театрите в София от техните сайтове и от други публични източници.</li>
-<li>Не сме свързани с никое кино, театър, фестивал или билетна система. Имената и марките им принадлежат на съответните притежатели.</li>
+<li>Сайтът не е свързан с никое кино, театър, фестивал или билетна система. Имената и марките им принадлежат на съответните притежатели.</li>
 <li>Сайтът е създаден с помощта на изкуствен интелект, а програмата се събира и обработва автоматично. Затова в нея може да има грешки.</li>
 <li>Билети се купуват на сайтовете на кината, театрите и билетните системи и по техните условия.</li>
-<li>Доколкото българското право допуска това, не отговаряме за грешки в програмата или при покупката на билети. Отговорността за умисъл и груба небрежност не може да бъде изключена.</li>
+<li>Доколкото българското право допуска това, не отговарям за грешки в програмата или при покупката на билети. Отговорността за умисъл и груба небрежност не може да бъде изключена.</li>
 <li>Преди да купите билет или да тръгнете, проверете датата, часа и мястото при организатора.</li>
 </ul>
 </section>
 
-<h2 id="koy">1. Кой поддържа сайта</h2>
-<p>Sofia Gleda се поддържа от физическо лице, без търговска цел. Сайтът е безплатен, няма реклами и не приема плащания. В тези условия „ние“ означава лицето, което поддържа сайта. Сайтът не посочва име, имейл адрес или друг начин за връзка (вижте т. 14).</p>
+<h2 id="koy">1. Кой създава и поддържа сайта</h2>
+<p>Създател и администратор на Sofia Gleda е [[OWNER]], физическо лице. В тези условия „аз“ означава [[OWNER]]. Зад сайта не стои търговско дружество или друга организация.</p>
+<p>Поддържам сайта без търговска цел. Ползването му е безплатно и в него няма реклами. Ако сайтът предложи възможност за доброволна подкрепа, тя няма да е условие за ползването му и няма да дава допълнителни права или функции. Можете да ми пишете на [[EMAIL]] (вижте т. 14).</p>
 
 <h2 id="kakvo">2. Какво предлага сайтът</h2>
-<p>Sofia Gleda показва програмата на кината и театрите в София: заглавия, дати, часове, зали, цени (когато са известни), описания, плакати и оценки. Не продаваме билети, не приемаме резервации и не организираме прожекции или представления. Не е нужна регистрация.</p>
-<p>Сайтът се предоставя във вида, в който е. Можем да променяме съдържанието и функциите му, както и временно или окончателно да спрем работата му.</p>
+<p>Sofia Gleda показва програмата на кината и театрите в София: заглавия, дати, часове, зали, цени (когато са известни), описания, плакати и оценки. Не продавам билети, не приемам резервации и не организирам прожекции или представления. Не е нужна регистрация.</p>
+<p>Сайтът се предоставя във вида, в който е. Мога да променям съдържанието и функциите му, както и временно или окончателно да спра работата му.</p>
 
-<h2 id="svarzanost">3. Не сме свързани с кината и театрите</h2>
+<h2 id="svarzanost">3. Сайтът не е свързан с кината и театрите</h2>
 <p>Sofia Gleda не е свързан с кината, театрите, фестивалите, разпространителите и билетните системи, чиито програми показва, и не действа от тяхно име. Те не са одобрили сайта и не отговарят за съдържанието му. Имената, логата, марките, плакатите и снимките принадлежат на съответните притежатели и се показват само за да се посочи какво, къде и кога се играе.</p>
 
 <h2 id="iztochnik">4. Откъде идва информацията</h2>
@@ -195,10 +199,10 @@ TERMS_BG = """
 <p>Сайтът е създаден и се поддържа с помощта на инструменти с изкуствен интелект. С тях са написани кодът и голяма част от логиката, която събира, свързва и подрежда програмата. Програмата се публикува автоматично, без човек да проверява всеки ред. Изкуственият интелект може да греши, затова ползвайте сайта като удобен ориентир, а не като официален източник.</p>
 
 <h2 id="bileti">7. Билети и други сайтове</h2>
-<p>Бутоните и връзките като „Купи билет“, „Покажи на картата“ и „Добави в календара“ водят към сайтове и услуги на други лица. Билетите се купуват там, на цените и по условията на продавача. Ние не сме страна по договора за покупка, не приемаме плащания и не отговаряме за наличността на места, цените, отмяната и връщането на билети, нито за съдържанието и работата на тези сайтове.</p>
+<p>Бутоните и връзките като „Купи билет“, „Покажи на картата“ и „Добави в календара“ водят към сайтове и услуги на други лица. Билетите се купуват там, на цените и по условията на продавача. Не съм страна по договора за покупка, не приемам плащания за билети и не отговарям за наличността на места, цените, отмяната и връщането на билети, нито за съдържанието и работата на тези сайтове.</p>
 
 <h2 id="otgovornost">8. Отговорност</h2>
-<p>Доколкото приложимото право позволява, не отговаряме за вреди от грешки, непълноти или забавяне на информацията в сайта, от прекъсване на работата му или от решения, взети въз основа на тази информация, включително купен билет, пътуване или пропусната прожекция или представление.</p>
+<p>Доколкото приложимото право позволява, не отговарям за вреди от грешки, непълноти или забавяне на информацията в сайта, от прекъсване на работата му или от решения, взети въз основа на тази информация, включително купен билет, пътуване или пропусната прожекция или представление.</p>
 <p>Това не важи при умисъл или груба небрежност, за които отговорността не може да бъде изключена или ограничена (чл. 94 от Закона за задълженията и договорите), нито в другите случаи, в които законът не допуска ограничаване на отговорността.</p>
 
 <h2 id="iztochnici">9. Източници на данни и авторски права</h2>
@@ -207,7 +211,7 @@ TERMS_BG = """
 <p lang="en">This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.</p></div>
 <p>Оценки от IMDb и Rotten Tomatoes: чрез OMDb API (<a href="https://www.omdbapi.com/">omdbapi.com</a>), чието съдържание се разпространява под лиценз <a href="https://creativecommons.org/licenses/by-nc/4.0/">CC BY-NC 4.0</a>. IMDb и Rotten Tomatoes са марки на съответните им притежатели.</p>
 <p>Машинни преводи на английски: DeepL (<a href="https://www.deepl.com/">deepl.com</a>).</p>
-<p>Плакатите, снимките и описанията остават собственост на авторите и притежателите на правата. Показваме ги само за да представим програмата.</p>
+<p>Плакатите, снимките и описанията остават собственост на авторите и притежателите на правата. Показват се само за да се представи програмата. Ако притежавате права върху материал в сайта и възразявате срещу показването му, пишете ми на [[EMAIL]].</p>
 
 <h2 id="danni">10. Лични данни и бисквитки</h2>
 <p>Как се обработват личните данни и какво се пази в браузъра ви, е описано в <a href="[[PRIVACY]]">Политиката за поверителност</a> и в <a href="[[COOKIES]]">Политиката за бисквитките</a>.</p>
@@ -216,13 +220,13 @@ TERMS_BG = """
 <p>Можете да ползвате сайта свободно за лични, нетърговски цели. Не го ползвайте по начин, който нарушава закона или пречи на работата му.</p>
 
 <h2 id="promeni">12. Промени в условията</h2>
-<p>Можем да променяме тези условия, когато променяме сайта или източниците на данни или когато законът го изисква. Новата версия се публикува на тази страница с новата дата на последна актуализация и се прилага от публикуването ѝ.</p>
+<p>Мога да променям тези условия, когато променям сайта или източниците на данни или когато законът го изисква. Новата версия се публикува на тази страница с новата дата на последна актуализация и се прилага от публикуването ѝ.</p>
 
 <h2 id="pravo">13. Приложимо право и спорове</h2>
 <p>За тези условия се прилага българското право. Споровете се решават от компетентния български съд. Това не засяга правата, които ви дават императивните разпоредби на държавата, в която живеете, включително правото да се обърнете към съд там, когато законът го допуска.</p>
 
-<h2 id="vrazka">14. Няма канал за връзка</h2>
-<p>Sofia Gleda няма канал за връзка: сайтът не посочва имейл адрес, телефон, пощенски адрес или страница за съобщения и не приема въпроси, сигнали или искания. За датата, часа, цената и билетите се обръщайте към съответното кино, театър или организатор (т. 5). Как да упражните правата си, свързани с личните данни, е описано в <a href="[[PRIVACY]]">Политиката за поверителност</a>.</p>
+<h2 id="vrazka">14. Връзка с мен</h2>
+<p>За въпроси, сигнали за грешки и искания, свързани със сайта, пишете на [[OWNER]] на [[EMAIL]]. За датата, часа, цената и билетите се обръщайте към съответното кино, театър или организатор (т. 5). Как да упражните правата си, свързани с личните данни, е описано в <a href="[[PRIVACY]]">Политиката за поверителност</a>.</p>
 """
 
 TERMS_EN = """
@@ -231,20 +235,21 @@ TERMS_EN = """
 <h2 id="in-short">In short</h2>
 <ul>
 <li>Sofia Gleda is an aggregator: it gathers the programmes of Sofia's cinemas and theatres in one place, from their own websites and other public sources.</li>
-<li>We are not affiliated with any cinema, theatre, festival or ticketing service. Their names and marks belong to their owners.</li>
+<li>The site is not affiliated with any cinema, theatre, festival or ticketing service. Their names and marks belong to their owners.</li>
 <li>The site is built with the help of AI, and the listings are collected and processed automatically. They can contain mistakes.</li>
 <li>Tickets are bought on the websites of the cinemas, theatres and ticket sellers, under their terms.</li>
-<li>As far as Bulgarian law allows, we are not liable for mistakes in the listings or in ticket purchases. Liability for intent and gross negligence cannot be excluded.</li>
+<li>As far as Bulgarian law allows, I am not liable for mistakes in the listings or in ticket purchases. Liability for intent and gross negligence cannot be excluded.</li>
 <li>Before you buy a ticket or set off, check the date, time and venue with the organiser.</li>
 </ul>
 </section>
 
-<h2 id="who">1. Who runs the site</h2>
-<p>Sofia Gleda is run by a private individual, on a non-commercial basis. The site is free, carries no ads and takes no payments. In these terms, “we” means the person who runs the site. The site gives no name, email address or other means of contact (see section 14).</p>
+<h2 id="who">1. Who creates and runs the site</h2>
+<p>The creator and administrator of Sofia Gleda is [[OWNER]], a natural person. In these terms, “I” means [[OWNER]]. There is no company or other organisation behind the site.</p>
+<p>I run the site on a non-commercial basis. It is free to use and carries no ads. If the site offers a way to support it voluntarily, support will not be a condition for using the site and will not give extra rights or features. You can write to me at [[EMAIL]] (see section 14).</p>
 
 <h2 id="what">2. What the site offers</h2>
-<p>Sofia Gleda shows what is on at Sofia's cinemas and theatres: titles, dates, times, halls, prices (where known), descriptions, posters and ratings. We do not sell tickets, take bookings or organise screenings or performances. No registration is needed.</p>
-<p>The site is provided as is. We may change its content and features, and we may suspend or close it.</p>
+<p>Sofia Gleda shows what is on at Sofia's cinemas and theatres: titles, dates, times, halls, prices (where known), descriptions, posters and ratings. I do not sell tickets, take bookings or organise screenings or performances. No registration is needed.</p>
+<p>The site is provided as is. I may change its content and features, and I may suspend or close it.</p>
 
 <h2 id="affiliation">3. No affiliation with cinemas and theatres</h2>
 <p>Sofia Gleda is not affiliated with the cinemas, theatres, festivals, distributors or ticketing services whose programmes it shows, and does not act on their behalf. They have not endorsed the site and are not responsible for its content. Names, logos, trademarks, posters and photos belong to their owners and are shown only to say what is on, where and when.</p>
@@ -260,10 +265,10 @@ TERMS_EN = """
 <p>The site was built and is maintained with the help of AI tools. They wrote the code and much of the logic that collects, matches and orders the listings. The listings are published automatically, without a person checking every line. AI can make mistakes, so treat the site as a handy guide, not as an official source.</p>
 
 <h2 id="tickets">7. Tickets and other websites</h2>
-<p>Buttons and links such as “Buy a ticket”, “Show on the map” and “Add to calendar” lead to websites and services run by others. Tickets are bought there, at the seller's prices and under the seller's terms. We are not a party to the purchase, take no payments and are not responsible for seat availability, prices, cancellations or refunds, or for the content and operation of those websites.</p>
+<p>Buttons and links such as “Buy a ticket”, “Show on the map” and “Add to calendar” lead to websites and services run by others. Tickets are bought there, at the seller's prices and under the seller's terms. I am not a party to the purchase, take no payments for tickets and am not responsible for seat availability, prices, cancellations or refunds, or for the content and operation of those websites.</p>
 
 <h2 id="liability">8. Liability</h2>
-<p>As far as the applicable law allows, we are not liable for loss caused by mistakes, gaps or delays in the information on the site, by interruptions of the site, or by decisions made on the basis of that information, including a ticket bought, a journey made or a screening or performance missed.</p>
+<p>As far as the applicable law allows, I am not liable for loss caused by mistakes, gaps or delays in the information on the site, by interruptions of the site, or by decisions made on the basis of that information, including a ticket bought, a journey made or a screening or performance missed.</p>
 <p>This does not apply to intent or gross negligence, for which liability cannot be excluded or limited (Article 94 of the Bulgarian Obligations and Contracts Act), or to any other case in which the law does not allow liability to be limited.</p>
 
 <h2 id="sources">9. Data sources and copyright</h2>
@@ -271,7 +276,7 @@ TERMS_EN = """
 <div class="lg-attr">[[TMDB_LOGO]]<p>Film data and images: TMDB (The Movie Database). This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.</p></div>
 <p>IMDb and Rotten Tomatoes ratings: via the OMDb API (<a href="https://www.omdbapi.com/">omdbapi.com</a>), whose content is licensed under <a href="https://creativecommons.org/licenses/by-nc/4.0/">CC BY-NC 4.0</a>. IMDb and Rotten Tomatoes are trademarks of their owners.</p>
 <p>Machine translation into English: DeepL (<a href="https://www.deepl.com/">deepl.com</a>).</p>
-<p>Posters, photos and descriptions remain the property of their authors and rights holders. We show them only to present the listings.</p>
+<p>Posters, photos and descriptions remain the property of their authors and rights holders. They are shown only to present the listings. If you hold rights in material on the site and object to its being shown, write to me at [[EMAIL]].</p>
 
 <h2 id="data">10. Personal data and cookies</h2>
 <p>How personal data is handled and what is kept in your browser is described in the <a href="[[PRIVACY]]">Privacy policy</a> and the <a href="[[COOKIES]]">Cookie policy</a>.</p>
@@ -280,13 +285,13 @@ TERMS_EN = """
 <p>You may use the site freely for personal, non-commercial purposes. Do not use it in a way that breaks the law or disrupts its operation.</p>
 
 <h2 id="changes">12. Changes to these terms</h2>
-<p>We may change these terms when we change the site or its data sources, or when the law requires it. The new version is published on this page with a new “last updated” date and applies from publication.</p>
+<p>I may change these terms when I change the site or its data sources, or when the law requires it. The new version is published on this page with a new “last updated” date and applies from publication.</p>
 
 <h2 id="law">13. Governing law and disputes</h2>
 <p>These terms are governed by Bulgarian law. Disputes are settled by the competent Bulgarian court. This does not affect the rights that mandatory rules of your country of residence give you, including the right to go to court there where the law allows it.</p>
 
-<h2 id="contact">14. No contact channel</h2>
-<p>Sofia Gleda has no contact channel: the site gives no email address, phone number, postal address or page for messages, and takes no questions, reports or requests. For dates, times, prices and tickets, contact the cinema, theatre or organiser (section 5). How to exercise your rights over personal data is described in the <a href="[[PRIVACY]]">Privacy policy</a>.</p>
+<h2 id="contact">14. Contact</h2>
+<p>For questions, error reports and requests about the site, write to [[OWNER]] at [[EMAIL]]. For dates, times, prices and tickets, contact the cinema, theatre or organiser (section 5). How to exercise your rights over personal data is described in the <a href="[[PRIVACY]]">Privacy policy</a>.</p>
 """
 
 PRIVACY_BG = """
@@ -295,55 +300,59 @@ PRIVACY_BG = """
 <h2 id="nakratko">Накратко</h2>
 <ul>
 <li>Сайтът няма потребителски профили, формуляри, статистика за посещенията и реклами.</li>
-<li>Не пазим лични данни на сървър, който управляваме. Настройките ви се пазят само в браузъра ви и не ни се изпращат.</li>
-<li>Не поставяме бисквитки.</li>
+<li>Не пазя лични данни на сървър, който управлявам. Настройките ви се пазят само в браузъра ви и не ми се изпращат.</li>
+<li>Не поставям бисквитки.</li>
 <li>При всяко посещение хостинг доставчикът GitHub записва IP адреса ви от съображения за сигурност.</li>
 <li>Плакатите се зареждат директно от TMDB и от сайтовете на кината и фестивалите, затова TMDB и тези сайтове също получават IP адреса ви.</li>
 <li>Трейлърите на филмите идват от YouTube и се зареждат едва когато натиснете бутона за пускане. Дотогава нищо не се изпраща към YouTube или Google.</li>
-<li>Сайтът няма канал за връзка. Правата си упражнявате сами, като изчистите данните на сайта в браузъра си (т. 9).</li>
+<li>Администратор на личните данни е [[OWNER]], физическо лице. За въпроси и искания, свързани с личните ви данни, пишете на [[EMAIL]] (т. 8 и т. 9).</li>
 </ul>
 </section>
 
 <h2 id="administrator">1. Администратор на личните данни</h2>
-<p>Администратор е физическото лице, което поддържа Sofia Gleda без търговска цел. Сайтът не посочва име, имейл адрес или друг начин за връзка и не приема запитвания (вижте т. 8). Длъжностно лице по защита на данните не е определено, защото чл. 37 от ОРЗД не го изисква при обработване като това.</p>
+<p>Администратор на личните данни е [[OWNER]], физическо лице, създател и администратор на Sofia Gleda. Имейл за връзка: [[EMAIL]]. В тази политика „аз“ означава [[OWNER]]. Поддържам сайта без търговска цел. Длъжностно лице по защита на данните не е определено, защото чл. 37 от ОРЗД не го изисква при обработване като това.</p>
 
-<h2 id="ne">2. Какво не правим</h2>
-<p>Не изискваме регистрация и не събираме чрез сайта имена, имейл адреси или телефони. Нямаме база данни и не пазим лични данни на сървър, който управляваме. Не използваме инструменти за статистика, проследяване или реклама. Не профилираме посетителите и не вземаме автоматизирани решения по смисъла на чл. 22 от ОРЗД. Не продаваме данни и не ги предоставяме за маркетинг.</p>
+<h2 id="ne">2. Какво не правя</h2>
+<p>Не изисквам регистрация и не събирам чрез сайта имена, имейл адреси или телефони. Нямам база данни и не пазя лични данни на сървър, който управлявам. Не използвам инструменти за статистика, проследяване или реклама. Не профилирам посетителите и не вземам автоматизирани решения по смисъла на чл. 22 от ОРЗД. Не продавам данни и не ги предоставям за маркетинг.</p>
 
 <h2 id="hosting">3. Посещение на сайта (хостинг)</h2>
-<p>Сайтът се хоства в GitHub Pages, услуга на GitHub. Когато отворите страница, браузърът ви изпраща на сървърите на GitHub IP адреса ви и технически данни, например вида на браузъра и адреса на страницата. Според документацията на GitHub IP адресът на всеки посетител се записва и съхранява от съображения за сигурност. Нямаме достъп до тези записи. GitHub ги обработва по своята <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">декларация за поверителност</a> и сам определя колко дълго да ги пази.</p>
+<p>Сайтът се хоства в GitHub Pages, услуга на GitHub. Когато отворите страница, браузърът ви изпраща на сървърите на GitHub IP адреса ви и технически данни, например вида на браузъра и адреса на страницата. Според документацията на GitHub IP адресът на всеки посетител се записва и съхранява от съображения за сигурност. Нямам достъп до тези записи. GitHub ги обработва по своята <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">декларация за поверителност</a> и сам определя колко дълго да ги пази.</p>
 <p>Основание: легитимният интерес сайтът да бъде достъпен и защитен (чл. 6, пар. 1, буква „е“ от ОРЗД).</p>
 <p>GitHub, Inc. се намира в САЩ и е сертифициран по Рамката за защита на личните данни в отношенията между ЕС и САЩ, за която Европейската комисия е приела решение за адекватност (Решение за изпълнение (ЕС) 2023/1795).</p>
 [[FONTS_NOTE]]
 
 <h2 id="izobrazhenia">4. Изображения от други сайтове</h2>
-<p>Плакатите и снимките на филмите се зареждат директно от сървърите на TMDB (image.tmdb.org), а някои плакати и от сайтовете на кината, фестивалите и programata.bg. Плакатите на театрите се зареждат от нашия сайт. За да покаже изображение от друг сайт, браузърът ви се свързва с него и му изпраща IP адреса ви, данни за браузъра и адреса на нашия сайт, без конкретната страница. Тези сайтове обработват данните по своите правила. TMDB се управлява от Xperi Inc. (САЩ).</p>
+<p>Плакатите и снимките на филмите се зареждат директно от сървърите на TMDB (image.tmdb.org), а някои плакати и от сайтовете на кината, фестивалите и programata.bg. Плакатите на театрите се зареждат от самия сайт. За да покаже изображение от друг сайт, браузърът ви се свързва с него и му изпраща IP адреса ви, данни за браузъра и адреса на този сайт, без конкретната страница. Тези сайтове обработват данните по своите правила. TMDB се управлява от Xperi Inc. (САЩ).</p>
 <p>Някои от тези сайтове поставят свои бисквитки. Подробности има в <a href="[[COOKIES]]">Политиката за бисквитките</a>.</p>
 <p>Основание: легитимният интерес към програмата да се показват оригиналните плакати (чл. 6, пар. 1, буква „е“ от ОРЗД). Ако не желаете това, можете да спрете изображенията от други сайтове в браузъра си, например с разширение за блокиране на съдържание. Сайтът продължава да работи и показва свои заместващи плакати.</p>
 
 <h2 id="trailari">5. Трейлъри от YouTube</h2>
-<p>Някои филми имат трейлър в YouTube. Докато не натиснете бутона за пускане, сайтът не зарежда нищо от YouTube или Google: виждате само плаката, който идва от TMDB (т. 4). Когато натиснете бутона, сайтът вгражда плейъра на YouTube в режима му с подобрена поверителност (www.youtube-nocookie.com). Тогава браузърът ви се свързва с YouTube, а YouTube получава IP адреса ви, данни за браузъра и адреса на нашия сайт. Според Google в този режим YouTube не използва гледането, за да персонализира какво ви показва, но може да съхранява информация в браузъра ви и да показва реклами, които не са персонализирани. Когато спрете видеото или затворите филма, плейърът се премахва от страницата.</p>
+<p>Някои филми имат трейлър в YouTube. Докато не натиснете бутона за пускане, сайтът не зарежда нищо от YouTube или Google: виждате само плаката, който идва от TMDB (т. 4). Когато натиснете бутона, сайтът вгражда плейъра на YouTube в режима му с подобрена поверителност (www.youtube-nocookie.com). Тогава браузърът ви се свързва с YouTube, а YouTube получава IP адреса ви, данни за браузъра и адреса на този сайт. Според Google в този режим YouTube не използва гледането, за да персонализира какво ви показва, но може да съхранява информация в браузъра ви и да показва реклами, които не са персонализирани. Когато спрете видеото или затворите филма, плейърът се премахва от страницата.</p>
 <p>Сайтът използва услугите на YouTube API. С пускането на трейлър се прилагат <a href="https://www.youtube.com/t/terms">Условията за ползване на YouTube</a> и <a href="https://policies.google.com/privacy">Политиката за поверителност на Google</a>. YouTube се управлява от Google Ireland Limited (Ирландия) и Google LLC (САЩ), която е сертифицирана по Рамката за защита на личните данни в отношенията между ЕС и САЩ.</p>
-<p>Основание: легитимният интерес да ви покажем трейлъра, който сами сте поискали с натискането на бутона (чл. 6, пар. 1, буква „е“ от ОРЗД). Ако не желаете връзка с YouTube, просто не пускайте трейлъра. Останалата част от сайта работи без него.</p>
+<p>Основание: легитимният интерес да ви покажа трейлъра, който сами сте поискали с натискането на бутона (чл. 6, пар. 1, буква „е“ от ОРЗД). Ако не желаете връзка с YouTube, просто не пускайте трейлъра. Останалата част от сайта работи без него.</p>
 
 <h2 id="vrazki">6. Връзки към други сайтове</h2>
-<p>Когато отворите връзка към сайт за билети, карта (Google Maps) или календар (Google Calendar, Outlook), браузърът ви се свързва директно с него и оттам нататък се прилагат неговите правила. Файлът за Apple Календар (.ics) се създава в браузъра ви и не ни се изпраща.</p>
+<p>Когато отворите връзка към сайт за билети, карта (Google Maps) или календар (Google Calendar, Outlook), браузърът ви се свързва директно с него и оттам нататък се прилагат неговите правила. Файлът за Apple Календар (.ics) се създава в браузъра ви и не ми се изпраща.</p>
 
 <h2 id="brauzar">7. Какво остава в браузъра ви</h2>
-<p>Сайтът пази в браузъра ви езика, режима (кино или театър), любимите ви кина и театри и избора ви от съобщението за бисквитките. На основния адрес на сайта (sofiagleda.com) браузърът пази и копие на сайта, за да се отваря бързо и без интернет. Тези данни не ни се изпращат и не можем да ги видим. Изтривате ги сами, като изчистите данните на сайта в настройките на браузъра. Подробности има в <a href="[[COOKIES]]">Политиката за бисквитките</a>.</p>
+<p>Сайтът пази в браузъра ви езика, режима (кино или театър), любимите ви кина и театри и избора ви от съобщението за бисквитките. На основния адрес на сайта (sofiagleda.com) браузърът пази и копие на сайта, за да се отваря бързо и без интернет. Тези данни не ми се изпращат и не мога да ги видя. Изтривате ги сами, като изчистите данните на сайта в настройките на браузъра. Подробности има в <a href="[[COOKIES]]">Политиката за бисквитките</a>.</p>
 
-<h2 id="vrazka">8. Няма канал за връзка</h2>
-<p>Sofia Gleda не предлага начин за връзка: няма имейл адрес, телефон, формуляр или страница за съобщения. Сайтът не събира лични данни и не ги пази на сървър, който управляваме (т. 2), затова при нас няма данни за вас, до които да ви дадем достъп или които да коригираме или изтрием. Това, което сайтът пази за вас, е само в браузъра ви и го управлявате сами (т. 9). Данните, които GitHub, TMDB и сайтовете на кината и театрите получават, се уреждат от техните политики.</p>
+<h2 id="vrazka">8. Когато ми пишете</h2>
+<p>Ако ми пишете на [[EMAIL]], обработвам имейл адреса ви, името ви, ако го посочите, и съдържанието на съобщението, за да ви отговоря. Не сте длъжни да ми давате тези данни, но без имейл адрес не мога да ви отговоря.</p>
+<p>Основание: легитимният интерес да отговарям на съобщенията за сайта (чл. 6, пар. 1, буква „е“ от ОРЗД), а когато упражнявате правата си по т. 9, законовото ми задължение да отговоря (чл. 6, пар. 1, буква „в“ от ОРЗД).</p>
+<p>Съобщенията се получават в Gmail, услуга на Google, която ги обработва по <a href="https://policies.google.com/privacy">Политиката за поверителност на Google</a>. Google LLC (САЩ) е сертифицирана по Рамката за защита на личните данни в отношенията между ЕС и САЩ. Не предоставям съобщенията на други лица, освен ако законът ме задължава.</p>
+<p>Срок: изтривам кореспонденцията до една година след последното съобщение, освен ако ми е необходима по-дълго за установяване, упражняване или защита на правни претенции.</p>
 
 <h2 id="prava">9. Вашите права и как да ги упражните</h2>
-<p>Имате право да поискате достъп до личните си данни, коригирането или изтриването им и ограничаване на обработването им, както и да възразите срещу обработване, основано на легитимен интерес (чл. 15, 16, 17, 18 и 21 от ОРЗД). Право на преносимост (чл. 20 от ОРЗД) имате, когато обработването се основава на съгласие или на договор; в момента такова обработване няма. Ако в бъдеще поискаме съгласието ви за нещо, ще можете да го оттеглите по всяко време.</p>
+<p>Имате право да поискате достъп до личните си данни, коригирането или изтриването им и ограничаване на обработването им, както и да възразите срещу обработване, основано на легитимен интерес (чл. 15, 16, 17, 18 и 21 от ОРЗД). Право на преносимост (чл. 20 от ОРЗД) имате, когато обработването се основава на съгласие или на договор; в момента такова обработване няма. Ако в бъдеще поискам съгласието ви за нещо, ще можете да го оттеглите по всяко време.</p>
+<p>За да упражните правата си, пишете на [[EMAIL]]. Отговарям без излишно забавяне и най-късно до един месец от получаването на искането. При сложни или многобройни искания срокът може да се удължи с още два месеца, за което ще ви уведомя (чл. 12, пар. 3 от ОРЗД). Не се плаща такса, освен ако искането е явно неоснователно или прекомерно.</p>
 <p>Ето какво означава това на практика:</p>
 <ul>
-<li>Не пазим лични данни на сървър, който управляваме, затова при нас няма данни, до които да ви дадем достъп или които да изтрием.</li>
+<li>Не пазя лични данни на сървър, който управлявам. При мен може да има само кореспонденцията ви с мен, ако сте ми писали (т. 8).</li>
 <li>Настройките, любимите ви места и копието на сайта са само в браузъра ви. Изтривате ги сами, като изчистите данните на сайта (вижте по-долу и <a href="[[COOKIES]]">Политиката за бисквитките</a>). Това е изтриването по чл. 17 от ОРЗД: друго копие няма.</li>
 <li>Записите на GitHub, хостинг доставчика на сайта, за посещенията се уреждат от <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">декларацията за поверителност на GitHub</a>; искания за тях отправяте към GitHub.</li>
 <li>Данните, които получават TMDB и сайтовете на кината и театрите при зареждане на изображения, както и YouTube (Google), когато пуснете трейлър, се уреждат от техните политики; искания за тях отправяте към тях.</li>
-<li>Тъй като сайтът няма канал за връзка и не води потребителски профили, той не приема искания. При нас няма данни, които да могат да бъдат свързани с вас (чл. 11 от ОРЗД).</li>
+<li>Сайтът не води потребителски профили. Освен кореспонденцията ви с мен при мен няма данни, които да могат да бъдат свързани с вас (чл. 11 от ОРЗД).</li>
 </ul>
 <p>Как да изчистите данните на сайта:</p>
 <ul>
@@ -359,7 +368,7 @@ PRIVACY_BG = """
 <p>Ако смятате, че правата ви са нарушени, можете да подадете жалба до Комисията за защита на личните данни: София 1592, бул. „Проф. Цветан Лазаров“ № 2, <a href="mailto:kzld@cpdp.bg">kzld@cpdp.bg</a>, <a href="https://www.cpdp.bg/">www.cpdp.bg</a>. Жалбата се подава в срок 6 месеца от узнаването на нарушението, но не по-късно от две години от извършването му (чл. 38 от Закона за защита на личните данни). Можете да се обърнете и към надзорния орган в държавата от ЕС, в която живеете или работите (чл. 77 от ОРЗД), или към съда (чл. 39 от Закона за защита на личните данни).</p>
 
 <h2 id="promeni">11. Промени</h2>
-<p>При промяна публикуваме новата версия на тази страница с новата дата. При съществена промяна съобщението за бисквитките се показва отново.</p>
+<p>При промяна публикувам новата версия на тази страница с новата дата. При съществена промяна съобщението за бисквитките се показва отново.</p>
 """
 
 PRIVACY_EN = """
@@ -368,55 +377,59 @@ PRIVACY_EN = """
 <h2 id="in-short">In short</h2>
 <ul>
 <li>The site has no user accounts, no forms, no visitor statistics and no ads.</li>
-<li>We keep no personal data on any server we control. Your settings stay in your browser and are not sent to us.</li>
-<li>We set no cookies.</li>
+<li>I keep no personal data on any server I control. Your settings stay in your browser and are not sent to me.</li>
+<li>I set no cookies.</li>
 <li>On every visit, the hosting provider GitHub logs your IP address for security purposes.</li>
 <li>Posters load directly from TMDB and from the websites of cinemas and festivals, so TMDB and those websites also receive your IP address.</li>
 <li>Film trailers come from YouTube and load only when you press the play button. Until then nothing is sent to YouTube or Google.</li>
-<li>The site has no contact channel. You exercise your rights yourself by clearing the site's data in your browser (section 9).</li>
+<li>The controller of your personal data is [[OWNER]], a natural person. For questions and requests about your personal data, write to [[EMAIL]] (section 8 and section 9).</li>
 </ul>
 </section>
 
 <h2 id="controller">1. Controller</h2>
-<p>The controller is the private individual who maintains Sofia Gleda on a non-commercial basis. The site gives no name, email address or other means of contact and takes no enquiries (see section 8). No data protection officer has been appointed, because Article 37 GDPR does not require one for processing like this.</p>
+<p>The controller is [[OWNER]], a natural person, the creator and administrator of Sofia Gleda. Contact email: [[EMAIL]]. In this policy, “I” means [[OWNER]]. I run the site on a non-commercial basis. No data protection officer has been appointed, because Article 37 GDPR does not require one for processing like this.</p>
 
-<h2 id="not">2. What we do not do</h2>
-<p>We do not require registration and do not collect names, email addresses or phone numbers through the site. We have no database and keep no personal data on any server we control. We use no analytics, tracking or advertising tools. We do not profile visitors or make automated decisions within the meaning of Article 22 GDPR. We do not sell data or share it for marketing.</p>
+<h2 id="not">2. What I do not do</h2>
+<p>I do not require registration and do not collect names, email addresses or phone numbers through the site. I have no database and keep no personal data on any server I control. I use no analytics, tracking or advertising tools. I do not profile visitors or make automated decisions within the meaning of Article 22 GDPR. I do not sell data or share it for marketing.</p>
 
 <h2 id="hosting">3. Visiting the site (hosting)</h2>
-<p>The site is hosted on GitHub Pages, a GitHub service. When you open a page, your browser sends GitHub's servers your IP address and technical data such as the browser type and the page address. According to GitHub's documentation, every visitor's IP address is logged and stored for security purposes. We have no access to these logs. GitHub processes them under its <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">privacy statement</a> and decides how long to keep them.</p>
-<p>Legal basis: our legitimate interest in keeping the site available and secure (Article 6(1)(f) GDPR).</p>
+<p>The site is hosted on GitHub Pages, a GitHub service. When you open a page, your browser sends GitHub's servers your IP address and technical data such as the browser type and the page address. According to GitHub's documentation, every visitor's IP address is logged and stored for security purposes. I have no access to these logs. GitHub processes them under its <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">privacy statement</a> and decides how long to keep them.</p>
+<p>Legal basis: my legitimate interest in keeping the site available and secure (Article 6(1)(f) GDPR).</p>
 <p>GitHub, Inc. is based in the United States and is certified under the EU-U.S. Data Privacy Framework, for which the European Commission has adopted an adequacy decision (Implementing Decision (EU) 2023/1795).</p>
 [[FONTS_NOTE]]
 
 <h2 id="images">4. Images from other websites</h2>
-<p>Film posters and photos load directly from TMDB's servers (image.tmdb.org), and some posters from the websites of cinemas, festivals and programata.bg. Theatre posters load from our own site. To show an image from another website, your browser connects to it and sends your IP address, browser details and the address of our site, without the specific page. Those websites process the data under their own rules. TMDB is run by Xperi Inc. (United States).</p>
+<p>Film posters and photos load directly from TMDB's servers (image.tmdb.org), and some posters from the websites of cinemas, festivals and programata.bg. Theatre posters load from the site itself. To show an image from another website, your browser connects to it and sends your IP address, browser details and the address of this site, without the specific page. Those websites process the data under their own rules. TMDB is run by Xperi Inc. (United States).</p>
 <p>Some of these websites set their own cookies. See the <a href="[[COOKIES]]">Cookie policy</a> for details.</p>
-<p>Legal basis: our legitimate interest in showing the original posters with the listings (Article 6(1)(f) GDPR). If you prefer not to load them, you can block images from other websites in your browser, for example with a content-blocking extension. The site keeps working and shows its own stand-in posters.</p>
+<p>Legal basis: my legitimate interest in showing the original posters with the listings (Article 6(1)(f) GDPR). If you prefer not to load them, you can block images from other websites in your browser, for example with a content-blocking extension. The site keeps working and shows its own stand-in posters.</p>
 
 <h2 id="trailers">5. Trailers from YouTube</h2>
-<p>Some films have a trailer on YouTube. Until you press the play button, the site loads nothing from YouTube or Google: you see only the poster, which comes from TMDB (section 4). When you press it, the site embeds YouTube's player in its privacy-enhanced mode (www.youtube-nocookie.com). Your browser then connects to YouTube, and YouTube receives your IP address, browser details and the address of our site. According to Google, in this mode YouTube does not use the viewing to personalise what it shows you, but it may store information in your browser and show non-personalised ads. When you stop the video or close the film, the player is removed from the page.</p>
+<p>Some films have a trailer on YouTube. Until you press the play button, the site loads nothing from YouTube or Google: you see only the poster, which comes from TMDB (section 4). When you press it, the site embeds YouTube's player in its privacy-enhanced mode (www.youtube-nocookie.com). Your browser then connects to YouTube, and YouTube receives your IP address, browser details and the address of this site. According to Google, in this mode YouTube does not use the viewing to personalise what it shows you, but it may store information in your browser and show non-personalised ads. When you stop the video or close the film, the player is removed from the page.</p>
 <p>This site uses YouTube API Services. When you play a trailer, the <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a> and the <a href="https://policies.google.com/privacy">Google Privacy Policy</a> apply. YouTube is run by Google Ireland Limited (Ireland) and Google LLC (United States), which is certified under the EU-U.S. Data Privacy Framework.</p>
-<p>Legal basis: our legitimate interest in showing you the trailer you asked for by pressing the button (Article 6(1)(f) GDPR). If you prefer no connection to YouTube, simply do not play the trailer. The rest of the site works without it.</p>
+<p>Legal basis: my legitimate interest in showing you the trailer you asked for by pressing the button (Article 6(1)(f) GDPR). If you prefer no connection to YouTube, simply do not play the trailer. The rest of the site works without it.</p>
 
 <h2 id="links">6. Links to other websites</h2>
-<p>When you open a link to a ticket website, a map (Google Maps) or a calendar (Google Calendar, Outlook), your browser connects to it directly and its own rules apply from then on. The Apple Calendar file (.ics) is created in your browser and is not sent to us.</p>
+<p>When you open a link to a ticket website, a map (Google Maps) or a calendar (Google Calendar, Outlook), your browser connects to it directly and its own rules apply from then on. The Apple Calendar file (.ics) is created in your browser and is not sent to me.</p>
 
 <h2 id="browser">7. What stays in your browser</h2>
-<p>The site keeps your language, mode (cinema or theatre), favourite cinemas and theatres and your answer to the cookie notice in your browser. On the site's main address (sofiagleda.com), the browser also keeps a copy of the site so that it opens quickly and works offline. None of this is sent to us and we cannot see it. You delete it yourself by clearing the site's data in your browser settings. See the <a href="[[COOKIES]]">Cookie policy</a> for details.</p>
+<p>The site keeps your language, mode (cinema or theatre), favourite cinemas and theatres and your answer to the cookie notice in your browser. On the site's main address (sofiagleda.com), the browser also keeps a copy of the site so that it opens quickly and works offline. None of this is sent to me and I cannot see it. You delete it yourself by clearing the site's data in your browser settings. See the <a href="[[COOKIES]]">Cookie policy</a> for details.</p>
 
-<h2 id="no-contact">8. No contact channel</h2>
-<p>Sofia Gleda offers no way to contact it: no email address, phone number, form or page for messages. The site collects no personal data and keeps none on any server we control (section 2), so there is no data about you with us to give you, correct or delete. What the site keeps for you is only in your browser, and you manage it yourself (section 9). The data that GitHub, TMDB and the cinema and theatre websites receive is covered by their own policies.</p>
+<h2 id="writing">8. When you write to me</h2>
+<p>If you write to me at [[EMAIL]], I process your email address, your name if you give it, and the content of your message in order to reply. You do not have to give me this data, but without an email address I cannot reply.</p>
+<p>Legal basis: my legitimate interest in answering messages about the site (Article 6(1)(f) GDPR) and, when you exercise your rights under section 9, my legal obligation to respond (Article 6(1)(c) GDPR).</p>
+<p>Messages arrive in Gmail, a Google service, which processes them under the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>. Google LLC (United States) is certified under the EU-U.S. Data Privacy Framework. I do not share messages with anyone else unless the law requires me to.</p>
+<p>Retention: I delete correspondence within one year of the last message, unless I need it for longer to establish, exercise or defend legal claims.</p>
 
 <h2 id="rights">9. Your rights and how to use them</h2>
-<p>You have the right to request access to your personal data, its rectification or erasure and the restriction of its processing, and to object to processing based on legitimate interest (Articles 15, 16, 17, 18 and 21 GDPR). You have the right to data portability (Article 20 GDPR) where processing is based on consent or a contract; there is no such processing at present. If we ever ask for your consent, you will be able to withdraw it at any time.</p>
+<p>You have the right to request access to your personal data, its rectification or erasure and the restriction of its processing, and to object to processing based on legitimate interest (Articles 15, 16, 17, 18 and 21 GDPR). You have the right to data portability (Article 20 GDPR) where processing is based on consent or a contract; there is no such processing at present. If I ever ask for your consent, you will be able to withdraw it at any time.</p>
+<p>To exercise your rights, write to [[EMAIL]]. I reply without undue delay and at the latest within one month of receiving your request. For complex or numerous requests this may be extended by two further months, and I will tell you if so (Article 12(3) GDPR). There is no charge, unless a request is manifestly unfounded or excessive.</p>
 <p>In practice this means:</p>
 <ul>
-<li>We keep no personal data on any server we control, so there is nothing of yours with us to give you or to delete.</li>
+<li>I keep no personal data on any server I control. All I may hold is your correspondence with me, if you have written to me (section 8).</li>
 <li>Your settings, favourite venues and the copy of the site are only in your browser. You delete them yourself by clearing the site's data (see below and the <a href="[[COOKIES]]">Cookie policy</a>). That is the erasure under Article 17 GDPR: there is no other copy.</li>
 <li>The visit logs of GitHub, the site's host, are covered by <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub's privacy statement</a>; send requests about them to GitHub.</li>
 <li>The data that TMDB and the cinema and theatre websites receive when images load, and YouTube (Google) when you play a trailer, is covered by their own policies; send requests about it to them.</li>
-<li>Because the site has no contact channel and keeps no user accounts, it takes no requests. We hold no data that could be linked to you (Article 11 GDPR).</li>
+<li>The site keeps no user accounts. Apart from your correspondence with me, I hold no data that could be linked to you (Article 11 GDPR).</li>
 </ul>
 <p>How to clear the site's data:</p>
 <ul>
@@ -432,7 +445,7 @@ PRIVACY_EN = """
 <p>If you believe your rights have been infringed, you can lodge a complaint with the Bulgarian Commission for Personal Data Protection (Комисия за защита на личните данни): 2 Prof. Tsvetan Lazarov Blvd, 1592 Sofia, Bulgaria, <a href="mailto:kzld@cpdp.bg">kzld@cpdp.bg</a>, <a href="https://www.cpdp.bg/">www.cpdp.bg</a>. Under Bulgarian law the complaint must be filed within 6 months of learning of the infringement and no later than two years after it occurred (Article 38 of the Personal Data Protection Act). You can also turn to the supervisory authority of the EU country where you live or work (Article 77 GDPR), or to the courts.</p>
 
 <h2 id="changes">11. Changes</h2>
-<p>When this policy changes, we publish the new version on this page with its new date. After a significant change, the cookie notice is shown again.</p>
+<p>When this policy changes, I publish the new version on this page with its new date. After a significant change, the cookie notice is shown again.</p>
 """
 
 COOKIES_BG = """
@@ -441,17 +454,17 @@ COOKIES_BG = """
 <h2 id="nakratko">Накратко</h2>
 <ul>
 <li>Sofia Gleda не поставя бисквитки.</li>
-<li>Не използваме статистика за посещенията, проследяване или реклама.</li>
+<li>Не използвам статистика за посещенията, проследяване или реклама.</li>
 <li>Трейлърите на филмите се зареждат от YouTube само ако ги пуснете. Тогава YouTube може да запише свои данни в браузъра ви (вижте т. 3).</li>
-<li>В браузъра ви пазим само това, без което сайтът не може да работи така, както сте поискали: езика, режима, любимите ви места, избора ви от съобщението за бисквитките и на sofiagleda.com копие на сайта за работа без интернет.</li>
+<li>В браузъра ви пазя само това, без което сайтът не може да работи така, както сте поискали: езика, режима, любимите ви места, избора ви от съобщението за бисквитките и на sofiagleda.com копие на сайта за работа без интернет.</li>
 <li>Затова съобщението за бисквитките само ви информира и няма какво да изключите.</li>
 </ul>
 </section>
 
-<h2 id="saglasie">1. Защо не искаме съгласие</h2>
-<p>Съгласие се изисква, за да се съхранява информация в устройството ви, освен когато съхраняването е строго необходимо за услуга, която сами сте поискали (чл. 5, пар. 3 от Директива 2002/58/ЕО). Такива са избраният от вас език и режим, запазените от вас любими места, записът на избора ви за бисквитките и копието на сайта, с което той се отваря бързо и работи без интернет. Друго не пазим.</p>
+<h2 id="saglasie">1. Защо не искам съгласие</h2>
+<p>Съгласие се изисква, за да се съхранява информация в устройството ви, освен когато съхраняването е строго необходимо за услуга, която сами сте поискали (чл. 5, пар. 3 от Директива 2002/58/ЕО). Такива са избраният от вас език и режим, запазените от вас любими места, записът на избора ви за бисквитките и копието на сайта, с което той се отваря бързо и работи без интернет. Друго не пазя.</p>
 
-<h2 id="spisak">2. Какво пазим в браузъра ви</h2>
+<h2 id="spisak">2. Какво пазя в браузъра ви</h2>
 <div class="lg-item">
 <h3><code>sofia-screen-v2</code></h3>
 <dl>
@@ -481,14 +494,14 @@ COOKIES_BG = """
 </div>
 
 <h2 id="drugi">3. Бисквитки на други сайтове</h2>
-<p>Част от плакатите се зареждат директно от сайтовете на кината и фестивалите. Тези сайтове могат да поставят свои бисквитки, които ние не управляваме и не можем да прочетем. Към датата на тази политика сървърът за изображения на cinemacity.bg (Cloudflare) поставя бисквитката <code>__cf_bm</code>, която служи за защита от автоматизиран трафик и изтича след 30 минути. Повече информация има в политиките на тези сайтове. Можете да блокирате бисквитките на други сайтове в настройките на браузъра си, а Sofia Gleda ще продължи да работи.</p>
-<p>Трейлърите на филмите са от YouTube. Плейърът се зарежда от www.youtube-nocookie.com (режимът на YouTube с подобрена поверителност) само когато натиснете бутона за пускане, и се премахва, когато спрете видеото или затворите филма. Дотогава YouTube и Google не получават нищо и не поставят нищо в браузъра ви. След като пуснете трейлър, YouTube може да съхранява информация в браузъра ви (бисквитки или локално хранилище) по своите правила: <a href="https://www.youtube.com/t/terms">Условия за ползване на YouTube</a> и <a href="https://policies.google.com/privacy">Политика за поверителност на Google</a>. Ние не управляваме и не можем да прочетем тези данни. Не искаме отделно съгласие за това, защото плейърът се зарежда само по ваше изрично искане: натискането на бутона. Повече има в <a href="[[PRIVACY]]">Политиката за поверителност</a>.</p>
+<p>Част от плакатите се зареждат директно от сайтовете на кината и фестивалите. Тези сайтове могат да поставят свои бисквитки, които аз не управлявам и не мога да прочета. Към датата на тази политика сървърът за изображения на cinemacity.bg (Cloudflare) поставя бисквитката <code>__cf_bm</code>, която служи за защита от автоматизиран трафик и изтича след 30 минути. Повече информация има в политиките на тези сайтове. Можете да блокирате бисквитките на други сайтове в настройките на браузъра си, а Sofia Gleda ще продължи да работи.</p>
+<p>Трейлърите на филмите са от YouTube. Плейърът се зарежда от www.youtube-nocookie.com (режимът на YouTube с подобрена поверителност) само когато натиснете бутона за пускане, и се премахва, когато спрете видеото или затворите филма. Дотогава YouTube и Google не получават нищо и не поставят нищо в браузъра ви. След като пуснете трейлър, YouTube може да съхранява информация в браузъра ви (бисквитки или локално хранилище) по своите правила: <a href="https://www.youtube.com/t/terms">Условия за ползване на YouTube</a> и <a href="https://policies.google.com/privacy">Политика за поверителност на Google</a>. Аз не управлявам и не мога да прочета тези данни. Не искам отделно съгласие за това, защото плейърът се зарежда само по ваше изрично искане: натискането на бутона. Повече има в <a href="[[PRIVACY]]">Политиката за поверителност</a>.</p>
 
 <h2 id="iztrivane">4. Как да изтриете данните</h2>
 <p>Можете да изтриете данните на сайта от настройките на браузъра (например „Изчистване на данните за сайта“). Така ще изтриете и любимите си места и настройките, а съобщението за бисквитките ще се покаже отново.</p>
 
 <h2 id="nastroyki">5. Настройки за бисквитки</h2>
-<p>Връзката „Настройки за бисквитки“ в долната част на сайта отваря отново съобщението. Ако някога добавим незадължителни инструменти, например статистика за посещенията или вход с профил, те ще се включват само след изричното ви съгласие, а съобщението ще ви попита отново.</p>
+<p>Връзката „Настройки за бисквитки“ в долната част на сайта отваря отново съобщението. Ако някога добавя незадължителни инструменти, например статистика за посещенията или вход с профил, те ще се включват само след изричното ви съгласие, а съобщението ще ви попита отново.</p>
 
 <h2 id="lichni">6. Лични данни</h2>
 <p>Повече за личните данни и за правата ви има в <a href="[[PRIVACY]]">Политиката за поверителност</a>.</p>
@@ -500,17 +513,17 @@ COOKIES_EN = """
 <h2 id="in-short">In short</h2>
 <ul>
 <li>Sofia Gleda sets no cookies.</li>
-<li>We use no visitor statistics, tracking or advertising.</li>
+<li>I use no visitor statistics, tracking or advertising.</li>
 <li>Film trailers load from YouTube only if you play them. YouTube may then store its own data in your browser (see section 3).</li>
 <li>Your browser keeps only what the site needs to work the way you asked: your language, mode, favourite venues, your answer to the cookie notice and, on sofiagleda.com, a copy of the site for offline use.</li>
 <li>That is why the cookie notice only informs you and has nothing to switch off.</li>
 </ul>
 </section>
 
-<h2 id="consent">1. Why we do not ask for consent</h2>
-<p>Consent is required to store information on your device, unless the storage is strictly necessary for a service you have asked for (Article 5(3) of Directive 2002/58/EC). Your chosen language and mode, the venues you saved as favourites, the record of your cookie choice and the copy of the site that lets it open quickly and work offline are such cases. We keep nothing else.</p>
+<h2 id="consent">1. Why I do not ask for consent</h2>
+<p>Consent is required to store information on your device, unless the storage is strictly necessary for a service you have asked for (Article 5(3) of Directive 2002/58/EC). Your chosen language and mode, the venues you saved as favourites, the record of your cookie choice and the copy of the site that lets it open quickly and work offline are such cases. I keep nothing else.</p>
 
-<h2 id="list">2. What we keep in your browser</h2>
+<h2 id="list">2. What I keep in your browser</h2>
 <div class="lg-item">
 <h3><code>sofia-screen-v2</code></h3>
 <dl>
@@ -540,14 +553,14 @@ COOKIES_EN = """
 </div>
 
 <h2 id="third-party">3. Cookies set by other websites</h2>
-<p>Some posters load directly from the websites of cinemas and festivals. Those websites may set their own cookies, which we do not control and cannot read. At the date of this policy, the image server of cinemacity.bg (Cloudflare) sets the <code>__cf_bm</code> cookie, which protects against automated traffic and expires after 30 minutes. Their own policies have more information. You can block cookies from other websites in your browser settings, and Sofia Gleda will keep working.</p>
-<p>Film trailers come from YouTube. The player loads from www.youtube-nocookie.com (YouTube's privacy-enhanced mode) only when you press the play button, and it is removed when you stop the video or close the film. Until then YouTube and Google receive nothing and store nothing in your browser. Once you play a trailer, YouTube may store information in your browser (cookies or local storage) under its own rules: the <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a> and the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>. We do not control and cannot read that data. We do not ask for separate consent for it, because the player loads only at your explicit request: pressing the button. The <a href="[[PRIVACY]]">Privacy policy</a> has more.</p>
+<p>Some posters load directly from the websites of cinemas and festivals. Those websites may set their own cookies, which I do not control and cannot read. At the date of this policy, the image server of cinemacity.bg (Cloudflare) sets the <code>__cf_bm</code> cookie, which protects against automated traffic and expires after 30 minutes. Their own policies have more information. You can block cookies from other websites in your browser settings, and Sofia Gleda will keep working.</p>
+<p>Film trailers come from YouTube. The player loads from www.youtube-nocookie.com (YouTube's privacy-enhanced mode) only when you press the play button, and it is removed when you stop the video or close the film. Until then YouTube and Google receive nothing and store nothing in your browser. Once you play a trailer, YouTube may store information in your browser (cookies or local storage) under its own rules: the <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a> and the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>. I do not control and cannot read that data. I do not ask for separate consent for it, because the player loads only at your explicit request: pressing the button. The <a href="[[PRIVACY]]">Privacy policy</a> has more.</p>
 
 <h2 id="delete">4. How to delete the data</h2>
 <p>You can delete the site's data in your browser settings (for example “Clear site data”). This also deletes your favourite venues and settings, and the cookie notice will be shown again.</p>
 
 <h2 id="settings">5. Cookie settings</h2>
-<p>The “Cookie settings” link at the bottom of the site opens the notice again. If we ever add optional tools, such as visitor statistics or signing in with an account, they will only run after you explicitly agree, and the notice will ask you again.</p>
+<p>The “Cookie settings” link at the bottom of the site opens the notice again. If I ever add optional tools, such as visitor statistics or signing in with an account, they will only run after you explicitly agree, and the notice will ask you again.</p>
 
 <h2 id="personal-data">6. Personal data</h2>
 <p>More about personal data and your rights is in the <a href="[[PRIVACY]]">Privacy policy</a>.</p>
@@ -561,14 +574,14 @@ FONTS_NOTE = {
               'текстът да се показва с шрифтовете на сайта (чл. 6, пар. 1, буква „е“ от ОРЗД). Google LLC '
               'е сертифициран по Рамката за защита на личните данни в отношенията между ЕС и САЩ.</p>',
         "en": "<p>The site's fonts load from Google Fonts, a Google service. When they load, your browser "
-              "sends your IP address to Google's servers. Legal basis: our legitimate interest in showing "
+              "sends your IP address to Google's servers. Legal basis: my legitimate interest in showing "
               "the text in the site's fonts (Article 6(1)(f) GDPR). Google LLC is certified under the "
               "EU-U.S. Data Privacy Framework.</p>",
     },
     # once the fonts are served from the site itself
     "self": {
-        "bg": "<p>Шрифтовете също се зареждат от нашия сайт, без връзка с други сървъри.</p>",
-        "en": "<p>The fonts are served from our own site too, with no request to any other server.</p>",
+        "bg": "<p>Шрифтовете също се зареждат от самия сайт, без връзка с други сървъри.</p>",
+        "en": "<p>The fonts are served from the site itself too, with no request to any other server.</p>",
     },
 }
 
@@ -586,24 +599,24 @@ FONTS_NOTE = {
 GA_SECTION = {
     "bg": """
 <h2 id="statistika">6. Статистика за посещенията (Google Analytics)</h2>
-<p>Ако в съобщението за бисквитките включите „Статистика“, сайтът зарежда Google Analytics 4, услуга на Google, за да виждаме обобщено колко са посещенията, кои страници и програми се разглеждат и от какви устройства. Без съгласието ви Google Analytics не се зарежда и към Google не се изпраща нищо.</p>
-<p>Какви данни: псевдонимен идентификатор на браузъра ви (в бисквитките <code>_ga</code> и <code>[[GA_COOKIE]]</code>), разгледаните страници и заглавия, действия в сайта (отваряне на връзка за билети, добавяне в календар, отваряне на карта, пускане на трейлър, споделяне, избран вид филтър и дължината на търсения текст, но не самият текст), езикът на сайта, видът на устройството и браузъра, приблизителното местоположение (град или държава) и времето на посещението. Не изпращаме имена, имейл адреси или текста, който търсите.</p>
+<p>Ако в съобщението за бисквитките включите „Статистика“, сайтът зарежда Google Analytics 4, услуга на Google, за да виждам обобщено колко са посещенията, кои страници и програми се разглеждат и от какви устройства. Без съгласието ви Google Analytics не се зарежда и към Google не се изпраща нищо.</p>
+<p>Какви данни: псевдонимен идентификатор на браузъра ви (в бисквитките <code>_ga</code> и <code>[[GA_COOKIE]]</code>), разгледаните страници и заглавия, действия в сайта (отваряне на връзка за билети, добавяне в календар, отваряне на карта, пускане на трейлър, споделяне, избран вид филтър и дължината на търсения текст, но не самият текст), езикът на сайта, видът на устройството и браузъра, приблизителното местоположение (град или държава) и времето на посещението. Не изпращам имена, имейл адреси или текста, който търсите.</p>
 <p>Други събития: освен разглежданията на страници и изброените действия сайтът не изпраща нищо. Автоматичното измерване на Google Analytics (превъртане, връзки към други сайтове, търсене в сайта, видео, изтегляне на файлове, формуляри) е изключено в настройките. Google Analytics сам отбелязва само началото на посещението, първото посещение и колко време страницата е била активна.</p>
 <p>IP адрес: според <a href="https://support.google.com/analytics/answer/12017362">описанието на Google за данните от ЕС</a> Google Analytics 4 не записва и не съхранява IP адреси. Данните от устройства в ЕС се събират на сървъри в ЕС, където от IP адреса ви се определя приблизителното ви местоположение; след това Google не го записва и не го пази.</p>
 <p>Основание: вашето съгласие (чл. 6, пар. 1, буква „а“ от ОРЗД и чл. 4а от Закона за електронните съобщения). Можете да го оттеглите по всяко време чрез „Настройки за бисквитки“ в долната част на сайта: събирането спира веднага, а бисквитките <code>_ga</code> и <code>[[GA_COOKIE]]</code> се изтриват. Оттеглянето не засяга обработването преди него.</p>
-<p>Обработващ лични данни: Google Ireland Limited (Gordon House, Barrow Street, Дъблин 4, Ирландия) обработва данните от наше име по условията на Google за обработване на данни. Google може да ги предава на Google LLC в САЩ, която е сертифицирана по Рамката за защита на личните данни в отношенията между ЕС и САЩ (Решение за изпълнение (ЕС) 2023/1795). Google сигналите и персонализирането на рекламите са изключени, а съгласие за реклама не се иска и не се дава.</p>
-<p>Срок: в настройките на Google Analytics сме задали срок за съхранение на данните на ниво посетител и събитие 2 месеца. След това Google ги изтрива автоматично. Обобщените отчети, от които не може да се разпознае отделен посетител, могат да останат и след това.</p>
+<p>Обработващ лични данни: Google Ireland Limited (Gordon House, Barrow Street, Дъблин 4, Ирландия) обработва данните от мое име по условията на Google за обработване на данни. Google може да ги предава на Google LLC в САЩ, която е сертифицирана по Рамката за защита на личните данни в отношенията между ЕС и САЩ (Решение за изпълнение (ЕС) 2023/1795). Google сигналите и персонализирането на рекламите са изключени, а съгласие за реклама не се иска и не се дава.</p>
+<p>Срок: в настройките на Google Analytics е зададен срок за съхранение на данните на ниво посетител и събитие 2 месеца. След това Google ги изтрива автоматично. Обобщените отчети, от които не може да се разпознае отделен посетител, могат да останат и след това.</p>
 <p>Повече: <a href="https://policies.google.com/privacy">Политиката за поверителност на Google</a> и <a href="https://support.google.com/analytics/answer/6004245">как Google Analytics защитава данните</a>. Можете да спрете Google Analytics на всички сайтове и с <a href="https://tools.google.com/dlpage/gaoptout">добавката на Google за браузъра</a>.</p>
 """,
     "en": """
 <h2 id="statistics">6. Visitor statistics (Google Analytics)</h2>
-<p>If you switch on “Statistics” in the cookie notice, the site loads Google Analytics 4, a Google service, so that we can see in aggregate how many visits there are, which pages and listings are viewed and on what kinds of device. Without your consent Google Analytics does not load and nothing is sent to Google.</p>
-<p>What data: a pseudonymous identifier of your browser (in the <code>_ga</code> and <code>[[GA_COOKIE]]</code> cookies), the pages and titles you view, actions on the site (opening a ticket link, adding to a calendar, opening a map, playing a trailer, sharing, the type of filter you choose and the length of a search, but not the search itself), the site's language, your device and browser type, your approximate location (city or country) and the time of the visit. We send no names, email addresses or search text.</p>
+<p>If you switch on “Statistics” in the cookie notice, the site loads Google Analytics 4, a Google service, so that I can see in aggregate how many visits there are, which pages and listings are viewed and on what kinds of device. Without your consent Google Analytics does not load and nothing is sent to Google.</p>
+<p>What data: a pseudonymous identifier of your browser (in the <code>_ga</code> and <code>[[GA_COOKIE]]</code> cookies), the pages and titles you view, actions on the site (opening a ticket link, adding to a calendar, opening a map, playing a trailer, sharing, the type of filter you choose and the length of a search, but not the search itself), the site's language, your device and browser type, your approximate location (city or country) and the time of the visit. I send no names, email addresses or search text.</p>
 <p>Other events: the site sends nothing beyond the page views and the actions listed above. Google Analytics' enhanced measurement (scrolls, links to other websites, site search, video, file downloads, forms) is switched off in its settings. Google Analytics itself only records the start of a visit, a first visit and how long the page was active.</p>
 <p>IP address: according to <a href="https://support.google.com/analytics/answer/12017362">Google's description of EU data</a>, Google Analytics 4 does not log or store IP addresses. Data from devices in the EU is collected on servers in the EU, where your IP address is used to work out your approximate location; after that Google does not log or store it.</p>
 <p>Legal basis: your consent (Article 6(1)(a) GDPR and Article 4a of the Bulgarian Electronic Communications Act). You can withdraw it at any time through “Cookie settings” at the bottom of the site: collection stops at once and the <code>_ga</code> and <code>[[GA_COOKIE]]</code> cookies are deleted. Withdrawal does not affect processing before it.</p>
-<p>Processor: Google Ireland Limited (Gordon House, Barrow Street, Dublin 4, Ireland) processes the data on our behalf under Google's data processing terms. Google may transfer it to Google LLC in the United States, which is certified under the EU-U.S. Data Privacy Framework (Implementing Decision (EU) 2023/1795). Google signals and ad personalisation are switched off, and no consent for advertising is asked for or given.</p>
-<p>Retention: in Google Analytics' settings we have set the retention of user-level and event-level data to 2 months. Google then deletes it automatically. Aggregated reports, from which no individual visitor can be recognised, may be kept after that.</p>
+<p>Processor: Google Ireland Limited (Gordon House, Barrow Street, Dublin 4, Ireland) processes the data on my behalf under Google's data processing terms. Google may transfer it to Google LLC in the United States, which is certified under the EU-U.S. Data Privacy Framework (Implementing Decision (EU) 2023/1795). Google signals and ad personalisation are switched off, and no consent for advertising is asked for or given.</p>
+<p>Retention: the retention of user-level and event-level data is set to 2 months in Google Analytics' settings. Google then deletes it automatically. Aggregated reports, from which no individual visitor can be recognised, may be kept after that.</p>
 <p>More: the <a href="https://policies.google.com/privacy">Google Privacy Policy</a> and <a href="https://support.google.com/analytics/answer/6004245">how Google Analytics safeguards data</a>. You can also block Google Analytics on every website with <a href="https://tools.google.com/dlpage/gaoptout">Google's browser add-on</a>.</p>
 """,
 }
@@ -657,40 +670,35 @@ GA_EDITS = {
     ("privacy", "bg"): [
         ("<li>Сайтът няма потребителски профили, формуляри, статистика за посещенията и реклами.</li>",
          "<li>Сайтът няма потребителски профили, формуляри и реклами.</li>\n"
-         "<li>Статистика за посещенията (Google Analytics) събираме само ако я включите в съобщението за "
+         "<li>Статистика за посещенията (Google Analytics) събирам само ако я включите в съобщението за "
          "бисквитките, и можете да я изключите по всяко време (т. 6).</li>"),
-        ("<li>Не поставяме бисквитки.</li>",
-         "<li>Сами не поставяме бисквитки. Ако включите статистиката, Google Analytics поставя бисквитките "
+        ("<li>Не поставям бисквитки.</li>",
+         "<li>Самият сайт не поставя бисквитки. Ако включите статистиката, Google Analytics поставя бисквитките "
          "<code>_ga</code> и <code>[[GA_COOKIE]]</code>.</li>"),
         ("Дотогава нищо не се изпраща към YouTube или Google.</li>", "Дотогава нищо не се изпраща към YouTube.</li>"),
-        ("Не използваме инструменти за статистика, проследяване или реклама.",
-         "Не използваме инструменти за реклама или за проследяване между сайтове. Статистика за посещенията "
-         "събираме само с вашето съгласие (т. 6)."),
+        ("Не използвам инструменти за статистика, проследяване или реклама.",
+         "Не използвам инструменти за реклама или за проследяване между сайтове. Статистика за посещенията "
+         "събирам само с вашето съгласие (т. 6)."),
         ("Докато не натиснете бутона за пускане, сайтът не зарежда нищо от YouTube или Google:",
          "Докато не натиснете бутона за пускане, сайтът не зарежда нищо от YouTube:"),
-        ("Тези данни не ни се изпращат и не можем да ги видим.",
-         "Тези данни не ни се изпращат и не можем да ги видим. Ако сте включили статистиката, в браузъра ви са "
+        ("Тези данни не ми се изпращат и не мога да ги видя.",
+         "Тези данни не ми се изпращат и не мога да ги видя. Ако сте включили статистиката, в браузъра ви са "
          "и бисквитките на Google Analytics (т. 6)."),
-        ("Сайтът не събира лични данни и не ги пази на сървър, който управляваме (т. 2), затова при нас няма данни "
-         "за вас, до които да ви дадем достъп или които да коригираме или изтрием.",
-         "Сайтът не събира имена или данни за контакт и не пази лични данни на сървър, който управляваме (т. 2). "
-         "Статистиката в Google Analytics (т. 6) е псевдонимна: без идентификатора от бисквитката ви не можем да "
-         "разберем кои записи са ваши, затова не можем да ви дадем достъп до тях или да ги коригираме или изтрием "
-         "поотделно. Те се изтриват автоматично след 2 месеца."),
         ("Право на преносимост (чл. 20 от ОРЗД) имате, когато обработването се основава на съгласие или на договор; "
-         "в момента такова обработване няма. Ако в бъдеще поискаме съгласието ви за нещо, ще можете да го оттеглите "
+         "в момента такова обработване няма. Ако в бъдеще поискам съгласието ви за нещо, ще можете да го оттеглите "
          "по всяко време.",
          "Право на преносимост (чл. 20 от ОРЗД) имате, когато обработването се основава на съгласие или на договор. "
          "На съгласие се основава само статистиката (т. 6). Можете да го оттеглите по всяко време чрез „Настройки за "
          "бисквитки“, без това да засяга обработването преди оттеглянето (чл. 7, пар. 3 от ОРЗД)."),
-        ("<li>Не пазим лични данни на сървър, който управляваме, затова при нас няма данни, до които да ви дадем "
-         "достъп или които да изтрием.</li>",
-         "<li>Не пазим лични данни на сървър, който управляваме. Статистиката в Google Analytics (т. 6) е "
-         "псевдонимна и се изтрива автоматично след 2 месеца. За да спрете събирането и да изтриете бисквитките "
+        ("При мен може да има само кореспонденцията ви с мен, ако сте ми писали (т. 9).</li>",
+         "При мен може да има само кореспонденцията ви с мен, ако сте ми писали (т. 9).</li>\n"
+         "<li>Статистиката в Google Analytics (т. 6) е псевдонимна: без идентификатора от бисквитката ви не мога да "
+         "разбера кои записи са ваши (чл. 11 от ОРЗД). Ако ми изпратите този идентификатор, ще мога да ги намеря и "
+         "изтрия. Те се изтриват автоматично след 2 месеца. За да спрете събирането и да изтриете бисквитките "
          "<code>_ga</code> и <code>[[GA_COOKIE]]</code>, изключете „Статистика“ в „Настройки за бисквитки“ или "
          "изчистете данните на сайта.</li>"),
-        ("При нас няма данни, които да могат да бъдат свързани с вас (чл. 11 от ОРЗД).",
-         "Без идентификатора от бисквитката ви не можем да свържем статистиката с вас (чл. 11 от ОРЗД)."),
+        ("Освен кореспонденцията ви с мен при мен няма данни, които да могат да бъдат свързани с вас (чл. 11 от ОРЗД).",
+         "Освен кореспонденцията ви с мен и псевдонимната статистика при мен няма данни за вас."),
         ("Така изтривате езика, режима, любимите места, записа за съобщението за бисквитките и копието на сайта.",
          "Така изтривате езика, режима, любимите места, записа за съобщението за бисквитките, копието на сайта и "
          "бисквитките на Google Analytics, ако сте включили статистиката."),
@@ -698,47 +706,42 @@ GA_EDITS = {
     ("privacy", "en"): [
         ("<li>The site has no user accounts, no forms, no visitor statistics and no ads.</li>",
          "<li>The site has no user accounts, no forms and no ads.</li>\n"
-         "<li>We collect visitor statistics (Google Analytics) only if you switch them on in the cookie notice, "
+         "<li>I collect visitor statistics (Google Analytics) only if you switch them on in the cookie notice, "
          "and you can switch them off at any time (section 6).</li>"),
-        ("<li>We set no cookies.</li>",
-         "<li>We set no cookies ourselves. If you switch statistics on, Google Analytics sets the <code>_ga</code> "
+        ("<li>I set no cookies.</li>",
+         "<li>The site sets no cookies itself. If you switch statistics on, Google Analytics sets the <code>_ga</code> "
          "and <code>[[GA_COOKIE]]</code> cookies.</li>"),
         ("Until then nothing is sent to YouTube or Google.</li>", "Until then nothing is sent to YouTube.</li>"),
-        ("We use no analytics, tracking or advertising tools.",
-         "We use no advertising tools and no tracking across websites. We collect visitor statistics only with "
+        ("I use no analytics, tracking or advertising tools.",
+         "I use no advertising tools and no tracking across websites. I collect visitor statistics only with "
          "your consent (section 6)."),
         ("Until you press the play button, the site loads nothing from YouTube or Google:",
          "Until you press the play button, the site loads nothing from YouTube:"),
-        ("None of this is sent to us and we cannot see it.",
-         "None of this is sent to us and we cannot see it. If you switched statistics on, your browser also keeps "
+        ("None of this is sent to me and I cannot see it.",
+         "None of this is sent to me and I cannot see it. If you switched statistics on, your browser also keeps "
          "the Google Analytics cookies (section 6)."),
-        ("The site collects no personal data and keeps none on any server we control (section 2), so there is no "
-         "data about you with us to give you, correct or delete.",
-         "The site collects no names or contact details and keeps no personal data on any server we control "
-         "(section 2). The statistics in Google Analytics (section 6) are pseudonymous: without the identifier in "
-         "your cookie we cannot tell which records are yours, so we cannot give you access to them or correct or "
-         "delete them one by one. They are deleted automatically after 2 months."),
         ("You have the right to data portability (Article 20 GDPR) where processing is based on consent or a "
-         "contract; there is no such processing at present. If we ever ask for your consent, you will be able to "
+         "contract; there is no such processing at present. If I ever ask for your consent, you will be able to "
          "withdraw it at any time.",
          "You have the right to data portability (Article 20 GDPR) where processing is based on consent or a "
          "contract. Only the statistics are based on consent (section 6). You can withdraw it at any time through "
          "“Cookie settings”, without affecting the processing before the withdrawal (Article 7(3) GDPR)."),
-        ("<li>We keep no personal data on any server we control, so there is nothing of yours with us to give you "
-         "or to delete.</li>",
-         "<li>We keep no personal data on any server we control. The statistics in Google Analytics (section 6) are "
-         "pseudonymous and deleted automatically after 2 months. To stop the collection and delete the "
+        ("All I may hold is your correspondence with me, if you have written to me (section 9).</li>",
+         "All I may hold is your correspondence with me, if you have written to me (section 9).</li>\n"
+         "<li>The statistics in Google Analytics (section 6) are pseudonymous: without the identifier in your cookie "
+         "I cannot tell which records are yours (Article 11 GDPR). If you send me that identifier, I can find and "
+         "delete them. They are deleted automatically after 2 months. To stop the collection and delete the "
          "<code>_ga</code> and <code>[[GA_COOKIE]]</code> cookies, switch off “Statistics” in “Cookie settings” or "
          "clear the site's data.</li>"),
-        ("We hold no data that could be linked to you (Article 11 GDPR).",
-         "Without the identifier in your cookie we cannot link the statistics to you (Article 11 GDPR)."),
+        ("Apart from your correspondence with me, I hold no data that could be linked to you (Article 11 GDPR).",
+         "Apart from your correspondence with me and the pseudonymous statistics, I hold no data about you."),
         ("This deletes the language, the mode, your favourite venues, the record of the cookie notice and the copy "
          "of the site.",
          "This deletes the language, the mode, your favourite venues, the record of the cookie notice, the copy of "
          "the site and the Google Analytics cookies, if you switched statistics on."),
     ],
     ("cookies", "bg"): [
-        ("<li>Sofia Gleda не поставя бисквитки.</li>\n<li>Не използваме статистика за посещенията, проследяване или реклама.</li>",
+        ("<li>Sofia Gleda не поставя бисквитки.</li>\n<li>Не използвам статистика за посещенията, проследяване или реклама.</li>",
          "<li>Sofia Gleda сама не поставя бисквитки и не използва реклама или проследяване между сайтове.</li>\n"
          "<li>Статистиката за посещенията (Google Analytics) работи само ако я включите в съобщението за "
          "бисквитките. Тогава Google Analytics поставя бисквитките <code>_ga</code> и <code>[[GA_COOKIE]]</code> "
@@ -746,47 +749,47 @@ GA_EDITS = {
         ("<li>Затова съобщението за бисквитките само ви информира и няма какво да изключите.</li>",
          "<li>Съобщението за бисквитките има един превключвател, „Статистика“. Той е изключен, докато не го "
          "включите, и можете да го изключите по всяко време.</li>"),
-        ('<h2 id="saglasie">1. Защо не искаме съгласие</h2>', '<h2 id="saglasie">1. Кога искаме съгласие</h2>'),
-        ("Друго не пазим.</p>",
-         "За тях не искаме съгласие. За статистиката (Google Analytics) искаме изричното ви съгласие, защото тя не "
+        ('<h2 id="saglasie">1. Защо не искам съгласие</h2>', '<h2 id="saglasie">1. Кога искам съгласие</h2>'),
+        ("Друго не пазя.</p>",
+         "За тях не искам съгласие. За статистиката (Google Analytics) искам изричното ви съгласие, защото тя не "
          "е необходима, за да работи сайтът (чл. 4а от Закона за електронните съобщения). Без него тя не се "
          "зарежда.</p>"),
         ("и включените незадължителни категории (засега няма такива)", "и дали сте включили „Статистика“"),
         ('\n<h2 id="drugi">3. Бисквитки на други сайтове</h2>', "\n" + "[[GA_COOKIE_ITEMS]]"),
         ("Дотогава YouTube и Google не получават нищо и не поставят нищо в браузъра ви.",
          "Дотогава YouTube не получава нищо и не поставя нищо в браузъра ви."),
-        ("Ако някога добавим незадължителни инструменти, например статистика за посещенията или вход с профил, те "
+        ("Ако някога добавя незадължителни инструменти, например статистика за посещенията или вход с профил, те "
          "ще се включват само след изричното ви съгласие, а съобщението ще ви попита отново.",
          "Там можете да включите или изключите „Статистика“ по всяко време. Когато я изключите, събирането спира "
          "веднага, бисквитките <code>_ga</code> и <code>[[GA_COOKIE]]</code> се изтриват и страницата се зарежда "
          "отново. Можете да спрете Google Analytics на всички сайтове и с "
-         '<a href="https://tools.google.com/dlpage/gaoptout">добавката на Google за браузъра</a>. Ако добавим '
+         '<a href="https://tools.google.com/dlpage/gaoptout">добавката на Google за браузъра</a>. Ако добавя '
          "други незадължителни инструменти, те ще се включват само след изричното ви съгласие, а съобщението ще "
          "ви попита отново."),
     ],
     ("cookies", "en"): [
-        ("<li>Sofia Gleda sets no cookies.</li>\n<li>We use no visitor statistics, tracking or advertising.</li>",
+        ("<li>Sofia Gleda sets no cookies.</li>\n<li>I use no visitor statistics, tracking or advertising.</li>",
          "<li>Sofia Gleda sets no cookies itself and uses no advertising or tracking across websites.</li>\n"
          "<li>Visitor statistics (Google Analytics) run only if you switch them on in the cookie notice. Google "
          "Analytics then sets the <code>_ga</code> and <code>[[GA_COOKIE]]</code> cookies (section 2).</li>"),
         ("<li>That is why the cookie notice only informs you and has nothing to switch off.</li>",
          "<li>The cookie notice has one switch, “Statistics”. It is off until you switch it on, and you can switch "
          "it off at any time.</li>"),
-        ('<h2 id="consent">1. Why we do not ask for consent</h2>', '<h2 id="consent">1. When we ask for consent</h2>'),
-        ("We keep nothing else.</p>",
-         "We do not ask for consent for these. For the statistics (Google Analytics) we ask for your explicit "
+        ('<h2 id="consent">1. Why I do not ask for consent</h2>', '<h2 id="consent">1. When I ask for consent</h2>'),
+        ("I keep nothing else.</p>",
+         "I do not ask for consent for these. For the statistics (Google Analytics) I ask for your explicit "
          "consent, because they are not needed for the site to work (Article 4a of the Bulgarian Electronic "
          "Communications Act). Without it they do not load.</p>"),
         ("and the optional categories you switched on (there are none yet)", "and whether you switched on “Statistics”"),
         ('\n<h2 id="third-party">3. Cookies set by other websites</h2>', "\n" + "[[GA_COOKIE_ITEMS]]"),
         ("Until then YouTube and Google receive nothing and store nothing in your browser.",
          "Until then YouTube receives nothing and stores nothing in your browser."),
-        ("If we ever add optional tools, such as visitor statistics or signing in with an account, they will only "
+        ("If I ever add optional tools, such as visitor statistics or signing in with an account, they will only "
          "run after you explicitly agree, and the notice will ask you again.",
          "There you can switch “Statistics” on or off at any time. When you switch it off, collection stops at "
          "once, the <code>_ga</code> and <code>[[GA_COOKIE]]</code> cookies are deleted and the page reloads. You "
          'can also block Google Analytics on every website with <a href="https://tools.google.com/dlpage/gaoptout">'
-         "Google's browser add-on</a>. If we add other optional tools, they will only run after you explicitly "
+         "Google's browser add-on</a>. If I add other optional tools, they will only run after you explicitly "
          "agree, and the notice will ask you again."),
     ],
 }
@@ -950,6 +953,9 @@ def human_date(iso, lang):
     return f"{d} {month} {y} г." if lang == "bg" else f"{d} {month} {y}"
 
 
+EMAIL_LINK = f'<a href="mailto:{OWNER_EMAIL}">{OWNER_EMAIL}</a>'
+
+
 def tmdb_logo(root):
     if not TMDB_LOGO.exists():
         return ""
@@ -965,7 +971,7 @@ def page(doc, lang, updated, google, ga_id=""):
     desc = GA_DESC.get((doc, lang), u["desc"][doc]) if ga_id else u["desc"][doc]
     content = tpl(text,
                   TERMS="../terms/", PRIVACY="../privacy/", COOKIES="../cookies/",
-                  TMDB_LOGO=tmdb_logo(root),
+                  TMDB_LOGO=tmdb_logo(root), OWNER=html.escape(OWNER_NAME[lang]), EMAIL=EMAIL_LINK,
                   FONTS_NOTE=FONTS_NOTE["google" if google else "self"][lang])
     links = "\n".join(
         f'<a href="../{d}/"' + (' aria-current="page"' if d == doc else "") + f'>{html.escape(u["nav"][d])}</a>'
@@ -982,7 +988,8 @@ def page(doc, lang, updated, google, ga_id=""):
                UPDATED_TEXT=human_date(updated, lang), CONTENT=content.strip(),
                FOOT_LABEL=html.escape(u["foot_label"]), BACK=html.escape(u["back"]),
                COOKIE_SETTINGS=html.escape(u["cookie_settings"]),
-               FOOT_LINE=html.escape(u["foot_line"]))
+               FOOT_LINE=html.escape(u["foot_line"]), OWNER_LINE=html.escape(u["owner_line"]),
+               OWNER=html.escape(OWNER_NAME[lang]), EMAIL=EMAIL_LINK)
     return here, head + body
 
 

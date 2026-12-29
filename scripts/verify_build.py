@@ -2441,9 +2441,9 @@ if _bad_times:
 # (legal/, written by scripts/gen_legal_pages.py). They must match the page they
 # describe:
 #   - each exists, has its canonical URL under SITE_URL and carries no script;
-#   - no page holds a leftover placeholder ({CONTACT_…}, {OPERATOR_…}): the site names
-#     no person and gives no email, by the owner's decision of 2026-10-15, and no page
-#     links a GitHub project or issues page: no contact channel at all (2026-10-22);
+#   - no page holds a leftover placeholder ({CONTACT_…}, {OPERATOR_…}): every legal
+#     page and the app name the owner and the contact email of site_config.py (the
+#     owner's decision of 2026-12-29), and no page links a GitHub project or issues page;
 #   - the terms show TMDB's logo (TMDB API terms, section 3; owner input: the file);
 #   - the policies carry the page's CONSENT_VERSION as their date;
 #   - every localStorage key the page uses is listed in the cookie policy, the page
@@ -2489,9 +2489,9 @@ def legal_checks():
     version = re.search(r'(?m)^const CONSENT_VERSION="([^"]*)";', js).group(1)
     try:
         sys.path.insert(0, str(ROOT / "scripts"))
-        from site_config import SITE_URL as site
+        from site_config import SITE_URL as site, OWNER_EMAIL, OWNER_NAME
     except ImportError:
-        site = None
+        site = OWNER_EMAIL = None
     pages = {}
     for rel in LEGAL_PAGES:
         p = _FILE_ROOT / rel / "index.html"
@@ -2507,11 +2507,19 @@ def legal_checks():
         left = sorted(set(re.findall(r"\{(?:CONTACT|OPERATOR)_[A-Z_]*\}", t)))
         if left:
             fail(f"{r}: placeholder(s) {', '.join(left)} left in the page")
-        # no contact channel (owner, 2026-10-22): no link to a GitHub page (the project, its
+        # the contact is the email alone: no link to a GitHub page (the project, its
         # issues); GitHub's own privacy statement (docs.github.com, the host's policy) stays
         gh = sorted(set(re.findall(r'href="(https?://(?:www\.)?github\.com(?:/[^"]*)?)"', t)))
         if gh:
-            fail(f"{r}: links {gh[0]}: the site names no contact channel (no GitHub page or issues link)")
+            fail(f"{r}: links {gh[0]}: the contact is the email alone (no GitHub page or issues link)")
+    # who runs the site (GDPR Article 13(1)(a)): every legal page and the app's footer say it
+    if OWNER_EMAIL:
+        for r, t in pages.items():
+            who = OWNER_NAME["en" if "/en/" in r else "bg"]
+            if who not in t or f'href="mailto:{OWNER_EMAIL}"' not in t:
+                fail(f"{r}: does not name the owner and the contact email: run scripts/gen_legal_pages.py")
+        if f'const OWNER_EMAIL="{OWNER_EMAIL}"' not in js or any(n not in js for n in OWNER_NAME.values()):
+            fail("the app's footer does not name the owner and contact email of site_config.py")
     if not (_FILE_ROOT / "icons" / "tmdb.svg").exists():
         owner_pending("TMDB's logo is missing: TMDB's API terms (section 3) require it: add icons/tmdb.svg "
                       "(themoviedb.org/about/logos-attribution) and run scripts/gen_legal_pages.py")

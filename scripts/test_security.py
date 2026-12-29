@@ -29,6 +29,7 @@ from functools import partial
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "scripts"))
 import csp  # noqa: E402
+from site_config import OWNER_EMAIL  # noqa: E402
 from playwright.sync_api import sync_playwright  # noqa: E402
 
 PAGE = ROOT / os.environ.get("SOFIA_HTML", "index.html")
@@ -249,6 +250,8 @@ AUDIT_JS = r"""() => {
     if (st && /javascript:|expression\(|data:text|<|>/i.test(st)) o.styles.push(el.tagName + ' ' + st.slice(0, 80));
   }
   for (const a of document.querySelectorAll('a[href]')) {
+    // the footer's own contact address is the one mailto: allowed, and only exactly as written
+    if (a.closest('.legal-owner') && a.getAttribute('href') === 'mailto:__OWNER_EMAIL__') continue;
     if (!['http:', 'https:', 'blob:', 'file:'].includes(a.protocol)) o.links.push(a.getAttribute('href').slice(0, 80));
     if (a.target === '_blank') {
       const r = (a.getAttribute('rel') || '').split(/\s+/);
@@ -263,7 +266,7 @@ AUDIT_JS = r"""() => {
     const u = el.getAttribute('data-calurl'); if (u && !/^https:\/\//.test(u)) o.calurls.push(u.slice(0, 80));
   }
   return o;
-}"""
+}""".replace("__OWNER_EMAIL__", OWNER_EMAIL)
 
 INIT_JS = """window.__xss=[];window.__x=function(t){window.__xss.push(String(t));};
 window.__cspv=[];document.addEventListener('securitypolicyviolation',function(e){

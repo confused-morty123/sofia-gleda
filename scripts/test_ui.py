@@ -8379,17 +8379,19 @@ def wave_n(browser):
     # browser ignores ("java\tscript:"); relative same-site links (the footer's legal/terms/)
     # and #anchors carry no scheme and are safe.
     print("\n=== N-2: no unsafe hrefs in rendered DOM ===")
-    bad_hrefs = page.evaluate("""() => {
+    bad_hrefs = page.evaluate("""(ownerMail) => {
         const bad = [];
         for (const a of document.querySelectorAll('a[href]')) {
             const h = a.getAttribute('href');
+            // the footer's contact address: the one mailto: allowed, exactly as written
+            if (a.closest('.legal-owner') && h === ownerMail) continue;
             const n = (h || '').replace(/[\\u0000-\\u0020\\u007f]/g, '').toLowerCase();
             if (/^[a-z][a-z0-9+.-]*:/.test(n) && !/^(https?|blob):/.test(n)) {
                 bad.push(h.slice(0, 80));
             }
         }
         return bad;
-    }""")
+    }""", f"mailto:{OWNER_EMAIL}")
     check("n2_no_unsafe_hrefs", len(bad_hrefs) == 0,
           f"{len(bad_hrefs)} unsafe href(s) in DOM: {bad_hrefs[:3]}" if bad_hrefs else "")
 
@@ -16151,6 +16153,7 @@ def wave_ev4(browser):
 # siblings as directories (legal/terms/), which only a web server resolves.
 
 LEGAL_DOCS = ("terms", "privacy", "cookies")
+from site_config import OWNER_EMAIL, OWNER_NAME  # noqa: E402
 LEGAL_PAGES = [f"legal/{d}/" for d in LEGAL_DOCS] + [f"legal/en/{d}/" for d in LEGAL_DOCS]
 LEGAL_TITLES = {"terms": ("Общи условия", "Terms of use"),
                 "privacy": ("Политика за поверителност", "Privacy policy"),
@@ -16262,6 +16265,8 @@ _LG_PROBE = """() => {
 _LG_FOOTER = """() => { const f = document.querySelector('footer'); if (!f) return null;
   const q = s => f.querySelector(s);
   return {line: q('.legal-line') ? q('.legal-line').textContent : null,
+          owner: q('.legal-owner') ? q('.legal-owner').textContent : null,
+          ownerHref: q('.legal-owner a') ? q('.legal-owner a').getAttribute('href') : null,
           attr: q('.legal-attr') ? q('.legal-attr').textContent : null,
           label: q('.legal-nav') ? q('.legal-nav').getAttribute('aria-label') : null,
           links: [...f.querySelectorAll('.legal-nav a')].map(a => [a.textContent, a.href]),
@@ -16444,6 +16449,8 @@ def wave_lg1(browser):
     ft = page.evaluate(_LG_FOOTER)
     save_shot(page, wave, "desktop_bg_footer")
     check("lg1_footer_line_bg", ft is not None and ft["line"] == T["bg"]["legalLine"], repr((ft or {}).get("line"))[:80])
+    check("lg1_footer_owner_bg", ft is not None and OWNER_NAME["bg"] in (ft["owner"] or "")
+          and ft["ownerHref"] == f"mailto:{OWNER_EMAIL}", repr((ft or {}).get("owner")))
     check("lg1_footer_attributions", ft is not None and ft["attr"] == T["bg"]["legalAttr"]
           and all(s in ft["attr"] for s in ("TMDB", "OMDb", "DeepL (deepl.com)")), repr((ft or {}).get("attr"))[:80])
     links = (ft or {}).get("links") or []
@@ -16697,7 +16704,7 @@ def wave_lg2(browser):
                 # links: siblings, the other language, the app; anchors on the page
                 for raw, absu in d["links"]:
                     if raw.startswith("mailto:"):
-                        if raw != "mailto:kzld@cpdp.bg":       # the supervisory authority's; the site gives none
+                        if raw not in ("mailto:kzld@cpdp.bg", f"mailto:{OWNER_EMAIL}"):   # the authority's, the owner's
                             bad_links.append(f"{rel}: unexpected email link {raw}")
                     elif absu.startswith(base):
                         url = absu.split("#", 1)[0]
@@ -16729,18 +16736,20 @@ def wave_lg2(browser):
             leftover = sorted(set(re.findall(r"\{[A-Z_]+\}", d["html"])))
             check(f"lg2_{tag}_no_placeholders", not leftover, str(leftover))
             gh = [absu for _, absu in d["links"] if re.match(r"https?://(www\.)?github\.com(/|$)", absu)]
-            check(f"lg2_{tag}_no_contact_channel",
-                  not gh and "@" not in re.sub(r"kzld@cpdp\.bg", "", d["text"])
+            check(f"lg2_{tag}_only_contact_is_email",
+                  not gh and "@" not in d["text"].replace("kzld@cpdp.bg", "").replace(OWNER_EMAIL, "")
                   and not re.search(r"Проектът в GitHub|project on GitHub|/issues", d["html"]),
-                  f"no GitHub page or issues link ({gh}), and no email address but the supervisory authority's")
+                  f"no GitHub page or issues link ({gh}), and no email address but the owner's and the authority's")
+            who = OWNER_NAME["en" if "/en/" in rel else "bg"]
+            check(f"lg2_{tag}_names_owner", who in d["text"] and OWNER_EMAIL in d["text"], who)
             if "/en/" in rel:
                 proper = {"Sofia", "Gleda", "TMDB", "OMDb", "DeepL", "GitHub", "Google", "EU", "GDPR", "AI", "IMDb", "YouTube",
-                          "Analytics"}
+                          "Analytics", "I"}
                 caps = [h for h in d["headings"] for wd in re.sub(r"^\d+\.\s*", "", h).split()[1:]
                         if wd[:1].isupper() and wd.strip("(),.") not in proper]
                 check(f"lg2_{tag}_sentence_case", not caps, str(caps[:3]))
         required = {
-            "legal/terms/": ["агрегатор", "Не сме свързани с никое кино", "създаден с помощта на изкуствен интелект",
+            "legal/terms/": ["агрегатор", "Сайтът не е свързан с никое кино", "създаден с помощта на изкуствен интелект",
                              "може да има грешки", "по техните условия", "умисъл и груба небрежност",
                              "проверете датата, часа и мястото при организатора", TMDB_NOTICE,
                              "българското право"],
@@ -16757,19 +16766,21 @@ def wave_lg2(browser):
             check(f"lg2_{rel.strip('/').replace('/', '_')}_lists_storage",
                   all(s in html_ for s in ("<code>sofia-screen-v2</code>", "<code>sofia-consent</code>", "sofia-gleda-v")),
                   "")
-        # 2026-10-22: no contact channel, said plainly; the privacy policy explains how to clear the
-        # site's data (the way to exercise the rights) and keeps the hosting disclosure
-        for rel, says in (("legal/terms/", ["няма канал за връзка"]), ("legal/en/terms/", ["has no contact channel"]),
-                          ("legal/privacy/", ["няма канал за връзка", "Как да изчистите данните на сайта",
+        # 2026-12-29: the owner is named as a natural person, creator and administrator; the privacy
+        # policy says how to send a request and how to clear the site's data, and keeps the hosting
+        # disclosure
+        for rel, says in (("legal/terms/", ["Създател и администратор", "физическо лице"]),
+                          ("legal/en/terms/", ["creator and administrator", "natural person"]),
+                          ("legal/privacy/", ["физическо лице", "до един месец", "Как да изчистите данните на сайта",
                                               "Safari", "Firefox", "Chrome", "GitHub Pages"]),
-                          ("legal/en/privacy/", ["has no contact channel", "How to clear the site's data",
+                          ("legal/en/privacy/", ["natural person", "within one month", "How to clear the site's data",
                                                  "Safari", "Firefox", "Chrome", "GitHub Pages"])):
             missing = [w for w in says if w not in texts.get(rel, {}).get("text", "")]
-            check(f"lg2_{rel.strip('/').replace('/', '_')}_states_no_contact_channel", not missing, str(missing))
-        for rel, rights in (("legal/privacy/", ["Не пазим лични данни на сървър, който управляваме",
+            check(f"lg2_{rel.strip('/').replace('/', '_')}_states_who_and_how", not missing, str(missing))
+        for rel, rights in (("legal/privacy/", ["Не пазя лични данни на сървър, който управлявам",
                                                  "декларацията за поверителност на GitHub", "техните политики",
                                                  "Комисията за защита на личните данни", "kzld@cpdp.bg"]),
-                            ("legal/en/privacy/", ["We keep no personal data on any server we control",
+                            ("legal/en/privacy/", ["I keep no personal data on any server I control",
                                                    "GitHub's privacy statement", "their own policies",
                                                    "Commission for Personal Data Protection", "kzld@cpdp.bg"])):
             missing = [r_ for r_ in rights if r_ not in texts.get(rel, {}).get("text", "")]
