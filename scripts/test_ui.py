@@ -8379,17 +8379,19 @@ def wave_n(browser):
     # browser ignores ("java\tscript:"); relative same-site links (the footer's legal/terms/)
     # and #anchors carry no scheme and are safe.
     print("\n=== N-2: no unsafe hrefs in rendered DOM ===")
-    bad_hrefs = page.evaluate("""() => {
+    bad_hrefs = page.evaluate("""(ownerMail) => {
         const bad = [];
         for (const a of document.querySelectorAll('a[href]')) {
             const h = a.getAttribute('href');
+            // the footer's contact address: the one mailto: allowed, exactly as written
+            if (a.closest('.legal-owner') && h === ownerMail) continue;
             const n = (h || '').replace(/[\\u0000-\\u0020\\u007f]/g, '').toLowerCase();
             if (/^[a-z][a-z0-9+.-]*:/.test(n) && !/^(https?|blob):/.test(n)) {
                 bad.push(h.slice(0, 80));
             }
         }
         return bad;
-    }""")
+    }""", f"mailto:{OWNER_EMAIL}")
     check("n2_no_unsafe_hrefs", len(bad_hrefs) == 0,
           f"{len(bad_hrefs)} unsafe href(s) in DOM: {bad_hrefs[:3]}" if bad_hrefs else "")
 
