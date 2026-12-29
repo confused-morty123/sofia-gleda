@@ -17222,16 +17222,18 @@ def wave_tr2(browser):
                 r = page.evaluate("""(ids) => {
                   const vis = () => visibleFilms().map(f => f.id);
                   S.day = 'all'; S.fGenres = []; const all = new Set(vis());
-                  const pick = ids.bare.find(i => all.has(i)) || null;
+                  // one on this week when there is one: only the unfiltered week has the "По жанр" rails
+                  S.day = 'week'; const wk = new Set(vis()); S.day = 'all';
+                  const pick = ids.bare.find(i => wk.has(i)) || ids.bare.find(i => all.has(i)) || null;
                   const ven = ids.venue.find(i => all.has(i)) || null;
                   S.fGenres = ['horror']; const horror = new Set(vis());
                   S.fGenres = ['comedy']; const comedy = new Set(vis());
                   S.fGenres = ['horror']; render();
                   const inGrid = !!(pick && document.querySelector('[data-film="' + pick + '"]'));
-                  S.fGenres = []; S.secGenres = true; render(); window.scrollTo(0, 0);
+                  S.day = 'week'; S.fGenres = []; S.secGenres = true; render(); window.scrollTo(0, 0);
                   const bucket = GENRES.find(g => g.id === 'horror');
                   return {pick, ven, pickGenres: pick && filmById[pick].genres, venGenres: ven && filmById[ven].genres,
-                    inHorror: pick && horror.has(pick), venInComedy: ven && comedy.has(ven), inGrid,
+                    inWeek: wk.has(pick), inHorror: pick && horror.has(pick), venInComedy: ven && comedy.has(ven), inGrid,
                     railTitle: S.lang === 'bg' ? bucket.bg : bucket.en}; }""", ids)
                 # the "По жанр" section streams in as the page scrolls: scroll until it is mounted
                 for _ in range(40):
@@ -17250,8 +17252,11 @@ def wave_tr2(browser):
                 else:
                     check(f"tr2_tmdb_genres_fill_{lang}", r["pickGenres"] == ["Хорър"], f"{r['pick']}: {r['pickGenres']}")
                     check(f"tr2_tmdb_genre_counts_for_filter_{lang}", r["inHorror"] and r["inGrid"], f"{r['pick']} grid={r['inGrid']}")
-                    check(f"tr2_tmdb_genre_in_genre_rail_{lang}", r["inRail"] and r["railShown"],
-                          f"{r['pick']} under {r['railTitle']!r}: rail shown={r['railShown']} card={r['inRail']}")
+                    if r["inWeek"]:
+                        check(f"tr2_tmdb_genre_in_genre_rail_{lang}", r["inRail"] and r["railShown"],
+                              f"{r['pick']} under {r['railTitle']!r}: rail shown={r['railShown']} card={r['inRail']}")
+                    else:
+                        skip(f"tr2_tmdb_genre_in_genre_rail_{lang}", "no genre-less film with TMDB data is on this week")
                 if not r["ven"]:
                     skip(f"tr2_venue_genres_win_{lang}", "no film with venue genres is showing")
                 else:
@@ -21276,7 +21281,10 @@ def _ga1_on(browser, base, src, page_csp, legal, ver, ga_id, webkit):
     filt = _ga_click_date_filter(page)
     # a film with a trailer and a showing (the sheet has pills): trailer, share, the screening sheet
     tr = page.evaluate("""() => { const ids = [...document.querySelectorAll('[data-film]')].map(e => e.getAttribute('data-film'));
-        return ids.find(i => typeof TMDBART === 'object' && TMDBART[i] && TMDBART[i].v) || null; }""")
+        const tr = ids.filter(i => typeof TMDBART === 'object' && TMDBART[i] && TMDBART[i].v);
+        // the ticket click needs a film sold online: a box-office-only cinema has no ticket link
+        const online = i => { const r = filmTimesAll(i); return r.length && r.every(x => !(BOOKING[x[1]] || {}).inPerson && filmTixUrl(i, x[1], x[2], x[3][0])); };
+        return tr.find(online) || tr[0] || null; }""")
     fid = _ga_open_film(page, tr)
     if page.query_selector(".scrim .sheet [data-trailer]"):
         page.click(".scrim .sheet [data-trailer]")
