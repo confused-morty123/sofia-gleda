@@ -2243,29 +2243,18 @@ def wave_c1(browser):
         for _ in range(6):
             page.mouse.wheel(0, 2000)
             page.wait_for_timeout(300)
+        # a filtered page is one list of its matches (owner, 29 Dec 2026)
         doc_check = page.evaluate("""() => {
-            const genreContent = document.getElementById('sec-Genres-content');
-            if (!genreContent) return { err: 'no sec-Genres-content' };
-            const rails = Array.from(genreContent.querySelectorAll('.rhead h2')).map(h=>h.textContent.trim());
-            // Check Жестокият path in this section if in period
-            const jestokInDoc = Array.from(genreContent.querySelectorAll('[data-film]')).some(c =>
-                typeof FILMS !== 'undefined' && (() => {
-                    const f = FILMS.find(x => x.id === c.dataset.film);
-                    return f && (f.bg || '').includes('Жестокият');
-                })()
-            );
-            // No Музика rail
-            const noMusic = !rails.some(r => r.includes('Музика'));
-            return { rails, jestokInDoc, noMusic };
+            const title = (document.querySelector('.phead-title') || {}).textContent || '';
+            const shown = [...document.querySelectorAll('#app > main .flist [data-film]')].map(c => filmById[c.dataset.film]);
+            return { title, n: shown.length, other: shown.filter(f => !f.genres.includes('Документален')).map(f => f.id),
+                     none: !visibleFilms().length };
         }""")
-        doc_rails = doc_check.get("rails", [])
-        check("c1_doc_rail_exists", any("Документал" in r for r in doc_rails),
-              f"no Документално rail found: {doc_rails}")
-        check("c1_no_music_rail_with_doc_filter", doc_check.get("noMusic", False),
-              f"Музика rail present with doc-only filter: {doc_rails}")
+        check("c1_doc_filter_named", "Документал" in doc_check["title"], f"{doc_check}")
+        check("c1_doc_filter_only_documentaries", not doc_check["other"] and (doc_check["n"] > 0 or doc_check["none"]), f"{doc_check}")
     else:
-        check("c1_doc_rail_exists", False, "could not click doc chip")
-        check("c1_no_music_rail_with_doc_filter", False, "skipped")
+        check("c1_doc_filter_named", False, "could not click doc chip")
+        check("c1_doc_filter_only_documentaries", False, "skipped")
     ctx.close()
 
     # ── Check C1-5: Taxonomy: GENRES ids, m arrays, chip presence ──
@@ -23247,14 +23236,17 @@ def _op2_hero_lede(browser, base, eng):
         sz = "desk" if w > 760 else "phone"
         ctx, page, errs, phone = _op_open(browser, base, "/home/opera/" + OP_Q, w, h, mode="opera")
         for i, (sub, want) in enumerate(OP2_LEDE_SUBS):
-            for day, badge in (("week", True), (d[0], False)):
-                r = page.evaluate(OP2_LEDE_JS, [sub, day])
-                vis = " ".join(r.get("words") or [])
-                ok = (r.get("show") == "op2-aida" and r.get("badge") == badge and r.get("text") == want
-                      and "ПРЕМИЕРА" not in (r.get("text") or "").split() and r.get("lines") == (1 if phone else 2)
-                      and not any(x.startswith("ПРЕМИЕР") and x not in ("ПРЕМИЕРАТА",) for x in (r.get("words") or [])))
-                check(f"{tag}_{sz}_{i}_{'week' if badge else 'today'}", ok,
-                      f"hero {r.get('show')} badge={r.get('badge')} lede {r.get('text')!r} on {r.get('lines')} line(s); visible words: {vis!r}")
+            r = page.evaluate(OP2_LEDE_JS, [sub, "week"])
+            vis = " ".join(r.get("words") or [])
+            ok = (r.get("show") == "op2-aida" and r.get("badge") is True and r.get("text") == want
+                  and "ПРЕМИЕРА" not in (r.get("text") or "").split() and r.get("lines") == (1 if phone else 2)
+                  and not any(x.startswith("ПРЕМИЕР") and x not in ("ПРЕМИЕРАТА",) for x in (r.get("words") or [])))
+            check(f"{tag}_{sz}_{i}_week", ok,
+                  f"hero {r.get('show')} badge={r.get('badge')} lede {r.get('text')!r} on {r.get('lines')} line(s); visible words: {vis!r}")
+            # a picked day is a filter: no hero (owner, 29 Dec 2026), the agenda row carries the line
+            r = page.evaluate(OP2_LEDE_JS, [sub, d[0]])
+            row = page.evaluate("() => (document.querySelector('#app main .agrow [data-show=\"op2-aida\"] .ag-sub') || {}).textContent || null")
+            check(f"{tag}_{sz}_{i}_today", r.get("hero") is False and row == want, f"hero={r.get('hero')} agenda line {row!r}")
             if phone and i == 0:
                 page.evaluate(OP2_LEDE_JS, [sub, "week"])
                 save_shot(page, "OP2", f"{eng}_hero_lede_phone")
@@ -24185,6 +24177,108 @@ def wave_op2(browser):
                 pass
 
 
+# ── FL1: a filtered page shows only what is filtered ──────────────────────────
+# Owner, 29 Dec 2026: with any filter on, the common rails ("Тази вечер в София", "Популярни",
+# "На фокус" ...) go, and the page shows only what the visitor filtered for.
+FL1_READ_JS = r"""() => { const m = document.querySelector('#app > main'), q = s => [...m.querySelectorAll(s)];
+  return {title: ((m.querySelector('.phead-title') || {}).firstChild || {}).textContent.trim(),
+    hero: q('.hero').length, secs: q('[data-sectoggle]').length, heads: q('.rhead h2').map(e => e.textContent.trim()),
+    rails: q('.rail .rtrack .card').length, clear: q('[data-clearf]').length,
+    films: q('.flist .card[data-film]').map(e => e.dataset.film), shows: q('.flist .card[data-show]').map(e => e.dataset.show),
+    meta: q('.flist .card[data-film]').map(e => [e.dataset.film, e.querySelector('.cf2').textContent]),
+    events: q('.ecard[data-event]').map(e => e.dataset.event)}; }"""
+FL1_RESET = "S.mode='cinema';S.day='week';S.rFrom=S.rTo=null;S.fGenres=[];S.fVenues=[];S.fStrands=[];S.onlyFav=false;S.fav.venues=[];S.limit=999;"
+
+
+def wave_fl1(browser):
+    """Every filter, on every page: no hero, no common rail, only the matching titles."""
+    kinds = """(want) => { const ids = new Set(); for (const r of upcomingRows(SHOWTIMES.filter(r => inRange(r[2]))))
+      if (((cinById[r[1]] || {}).kind === 'independent') === want) ids.add(r[0]);
+      return FILMS.filter(f => ids.has(f.id)).map(f => f.id); }"""
+    for w, h, lang in ((*PHONE, "bg"), (1280, 900, "en")):
+        tag = f"fl1_{w}_{lang}"
+        L = {"bg": ("Артхаус", "Комерсиални"), "en": ("Arthouse", "Commercial")}[lang]
+        ctx, page, errs = open_page(browser, w, h, lang=lang, mode="cinema")
+
+        def view(setup):
+            page.evaluate("() => { " + FL1_RESET + setup + "; render(); }")
+            return page.evaluate(FL1_READ_JS)
+
+        def only(name, v, want, key="films"):
+            check(f"{tag}_{name}_no_common_rails", v["hero"] == 0 and v["secs"] == 0 and v["rails"] == 0 and not v["heads"],
+                  f"hero={v['hero']} sections={v['secs']} rail cards={v['rails']} heads={v['heads']}")
+            check(f"{tag}_{name}_only_matches", bool(want) and sorted(v[key]) == sorted(want),
+                  f"shown {len(v[key])}, expected {len(want)}; extra={sorted(set(v[key]) - set(want))[:4]} missing={sorted(set(want) - set(v[key]))[:4]}")
+
+        v = view("")
+        check(f"{tag}_unfiltered_keeps_the_rails", v["hero"] == 1 and len(v["heads"]) >= 3 and not v["films"], f"{v['heads']}")
+
+        # the cinema type, tapped in the drawer as a visitor does
+        for strand, indie, word in (("arthouse", True, L[0]), ("commercial", False, L[1])):
+            view("")
+            page.click(".fab")
+            page.wait_for_timeout(500)
+            page.click(f".drawer [data-strand='{strand}']")
+            page.wait_for_timeout(500)
+            page.click(".drawer .dclose")
+            page.wait_for_timeout(400)
+            page.evaluate("() => { S.limit = 999; render(); }")  # every page of "Покажи още"
+            v = page.evaluate(FL1_READ_JS)
+            only(strand, v, page.evaluate(kinds, indie))
+            check(f"{tag}_{strand}_named_in_the_title", v["title"].startswith(word), v["title"])
+            # a film on at both kinds counts only the screenings of the filtered kind
+            want = page.evaluate("""([ids, ind]) => ids.map(id => [id, plural(filmTimes(id).filter(r =>
+                (cinById[r[1]].kind === 'independent') === ind).reduce((n, r) => n + r[3].length, 0), t().plScreening)])""", [v["films"], indie])
+            got = dict(v["meta"])
+            bad = [(i, got[i], s) for i, s in want if s not in got[i].split(" · ")]
+            check(f"{tag}_{strand}_counts_only_its_screenings", not bad, f"{bad[:3]}")
+        page.evaluate("() => { " + FL1_RESET + "S.fStrands=['arthouse'];render(); }")
+        if page.evaluate("() => !!document.querySelector('#app > main [data-clearf]')"):
+            page.click("#app > main [data-clearf]")
+            page.wait_for_timeout(300)
+        v = page.evaluate(FL1_READ_JS)
+        check(f"{tag}_clear_brings_the_rails_back", v["hero"] == 1 and len(v["heads"]) >= 3 and not v["films"], f"{v['heads']}")
+        v = view("S.fStrands=['arthouse','commercial']")
+        check(f"{tag}_both_types_is_no_filter", v["hero"] == 1 and len(v["heads"]) >= 3 and not v["films"], f"{v['heads']}")
+
+        v = view("S.fGenres=['comedy']")
+        only("genre", v, page.evaluate("() => FILMS.filter(f => filmTimes(f.id).length && genreHit(f.genres)).map(f => f.id)"))
+        v = view("S.fGenres=['comedy'];S.fStrands=['commercial']")
+        both = page.evaluate(kinds, False)
+        only("genre_and_type", v, page.evaluate("(ids) => ids.filter(id => genreHit(filmById[id].genres))", both))
+        v = view("S.fav.venues=[CINEMAS.map(c=>[c.id,filmsAtCinema(c.id).length]).filter(x=>x[1]).sort((a,b)=>a[1]-b[1])[0][0]];S.onlyFav=true")
+        only("favourites", v, page.evaluate("() => filmsAtCinema(S.fav.venues[0]).map(f => f.id)"))
+        page.evaluate("() => { " + FL1_RESET + "save(); }")
+
+        # a period: its films, then (owner, 15 Oct 2026) the festivals that run in it
+        v = view("S.day=addDays(TODAY,1)")
+        want = page.evaluate("() => FILMS.filter(f => _frows(f.id).some(r => r[2] === S.day)).map(f => f.id)")
+        evs = page.evaluate("() => EVENTS.filter(e => (e.scope==='both'||e.scope==='cinema') && e.from<=S.day && e.to>=S.day).map(e => e.id)")
+        check(f"{tag}_day_only_that_day", sorted(v["films"]) == sorted(want) and v["hero"] == 0 and v["secs"] == 0 and v["rails"] == 0
+              and sorted(v["events"]) == sorted(evs), f"films {len(v['films'])}/{len(want)} hero={v['hero']} heads={v['heads']} events={v['events']} want {evs}")
+
+        # nothing matches: says so and offers the way out
+        v = view("S.fGenres=['comedy'];S.day='2020-01-01'")
+        check(f"{tag}_empty_offers_clear", not v["films"] and v["clear"] >= 1 and v["hero"] == 0, f"{v}")
+
+        # theatre
+        view("S.mode='theatre'")
+        v = view("S.mode='theatre';S.fGenres=['comedy'];S.day='all'")
+        only("theatre_genre", v, page.evaluate("() => SHOWS.filter(s => inSurf(s) && showPerfs(s.id).length && genreHit(s.genres)).map(s => s.id)"), "shows")
+        v = view("S.mode='theatre';S.day='all';S.fav.venues=[SHOWS.find(s=>inSurf(s)&&showPerfs(s.id).length).theatre];S.onlyFav=true")
+        only("theatre_favourites", v, page.evaluate("() => SHOWS.filter(s => s.theatre === S.fav.venues[0] && showPerfs(s.id).length).map(s => s.id)"), "shows")
+        # opera: the agenda of the filter and, for a genre, all its productions; no hero, no other rail
+        for g in ("ballet", "kids"):
+            v = view(f"S.mode='opera';S.day='all';S.fGenres=['{g}']")
+            r = page.evaluate("""() => ({n: document.querySelectorAll('#app > main .rail').length, grid: !!document.getElementById('op-grid'),
+              ids: [...document.querySelectorAll('#app > main [data-show]')].map(e => opGenreOf(showById[e.dataset.show]))})""")
+            check(f"{tag}_opera_{g}", v["hero"] == 0 and v["rails"] == 0 and r["n"] == 2 and r["grid"] and set(r["ids"]) == {g}, f"hero={v['hero']} {r['n']} {set(r['ids'])}")
+        v = view("S.mode='opera';S.day='all'")
+        check(f"{tag}_opera_period_agenda_alone", v["hero"] == 0 and len(v["heads"]) == 1, f"hero={v['hero']} heads={v['heads']}")
+        check(f"{tag}_no_js_errors", not errs, f"{errs[:3]}")
+        ctx.close()
+
+
 WAVES = {
     "A1": wave_a1,
     "B1": wave_b1,
@@ -24229,6 +24323,7 @@ WAVES = {
     "NOW1": wave_now1,
     "OP1": wave_op1,
     "OP2": wave_op2,
+    "FL1": wave_fl1,
 }
 
 # Chromium on Linux (GitHub's runners) hints glyph outlines to whole pixels by default, so
