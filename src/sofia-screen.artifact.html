@@ -706,6 +706,9 @@ footer .srcs{display:flex; flex-wrap:wrap; gap:5px 13px; margin-top:7px}
 [data-surface="theatre"] .sec-subhead{font-family:var(--f-display); letter-spacing:0;
   font-size:clamp(20px,2vw,22px); font-weight:700; color:var(--theatre-group); padding-top:20px}
 /* venue-mode summary row */
+.fl-head{display:flex; align-items:center; justify-content:space-between; gap:12px; margin-bottom:12px}
+.fl-n{font-size:14px; color:var(--fg-2); font-variant-numeric:tabular-nums}
+.fl-head .fclear{min-height:44px; padding:0 4px; font-size:14px}
 .venue-mode-head{padding-bottom:18px; margin-bottom:4px}
 .venue-chips{display:flex; gap:8px; flex-wrap:wrap; margin-top:10px; align-items:center}
 .venue-chip-rm{display:inline-flex; align-items:center; gap:5px; padding:5px 12px; border-radius:999px;
@@ -3209,18 +3212,39 @@ const toggleArr=(arr,v)=>arr.includes(v)?arr.filter(x=>x!==v):arr.concat([v]);
 /* venueOk: no venue filter OR the cinema/theatre id is selected */
 const venueOk=vid=>!S.fVenues.length||S.fVenues.includes(vid);
 function genreHit(genres){/* OR across selected genres */ return S.fGenres.some(gid=>{const g=GENRES.find(x=>x.id===gid);return g&&g.m.some(m=>genres.includes(m));});}
+/* the one cinema type picked ("" for none; both together are every cinema, so no filter) */
+const strandOn=()=>S.mode==="cinema"&&S.fStrands.length===1?S.fStrands[0]:"";
+/* "Само любимите": the favourite venues of this page, [] when it is off or none is here (опера has
+   one venue). Picked venues win over it. */
+function favHere(){
+  if(!S.onlyFav||S.fVenues.length||S.mode==="opera")return[];
+  return S.fav.venues.filter(id=>S.mode==="cinema"?cinById[id]:surfTheatres().some(th=>th.id===id));}
+/* rowsOn: the screenings the venue, type and favourites filters leave */
+function rowsOn(rows){
+  const st=strandOn(),fav=favHere();
+  if(!st&&!fav.length&&!S.fVenues.length)return rows;
+  return rows.filter(r=>venueOk(r[1])&&(!fav.length||fav.includes(r[1]))
+    &&(!st||((cinById[r[1]]||{}).kind==="independent")===(st==="arthouse")));}
+/* what the visitor filtered for, in words: the page title says it ("Артхаус · Комедия") */
+function filterLabels(){
+  const L=t(),st=strandOn(),out=[];
+  if(st)out.push(st==="arthouse"?L.subArthouse:L.subCommercial);
+  genresFor(S.mode).filter(g=>S.fGenres.includes(g.id)).forEach(g=>out.push(S.lang==="bg"?g.bg:g.en));
+  if(favHere().length)out.push(L.favOnlyFav);
+  return out;}
+/* Any filter on, the period included (owner, 29 Dec 2026): the page drops the hero and the common
+   rails and shows only what was filtered for. Picked venues have a page of their own (venueModeBody). */
+const filterActive=()=>S.day!=="week"||S.fGenres.length>0||!!strandOn()||favHere().length>0;
 function visibleFilms(){const day=dayOrAll();
   return FILMS.filter(f=>{
-    let rows=filmTimes(f.id,day); if(!rows.length)return false;
-    if(S.fVenues.length&&!rows.some(r=>venueOk(r[1])))return false;
+    if(!rowsOn(filmTimes(f.id,day)).length)return false;
     if(S.fGenres.length&&!genreHit(f.genres))return false;
-    if(S.fStrands.length&&!S.fStrands.some(s=>filmInStrand(f,s)))return false;
     return true;});}
-function visibleShows(){const day=dayOrAll();
+function visibleShows(){const day=dayOrAll(),fav=favHere();
   return SHOWS.filter(s=>{
     if(!inSurf(s))return false;
     if(!showPerfs(s.id,day).length)return false;
-    if(S.fVenues.length&&!venueOk(s.theatre))return false;
+    if(!venueOk(s.theatre)||(fav.length&&!fav.includes(s.theatre)))return false;
     /* opera: the "Детски" rule (opGenreOk) */
     if(S.mode==="opera"?!opGenreOk(s):(S.fGenres.length&&!genreHit(s.genres)))return false;
     return true;});}
@@ -3450,6 +3474,8 @@ function periodBanner(){
     dateStr=fmtRange(TODAY,WEEK_END);
     showStrip=true;
   }
+  const fl=filterLabels();
+  if(fl.length&&!S.fVenues.length)mainTitle=fl.slice(0,3).join("\u00a0· ")+(fl.length>3?` +${fl.length-3}`:"");
   const rDays=opRangeDays();
   const strip=rDays?opRangeStrip(rDays):showStrip?buildDayStrip():"";
   /* P3A item 7: "Only my favourites" toggle near period header, shown when fav venues exist */
@@ -3526,7 +3552,7 @@ function showPremBadge(sid){
   return`<span class="badge prem">${esc(label)}</span>`;}
 function filmCard(f,all,rowsOverride){
   const rawRows=rowsOverride||(all?filmTimesAll(f.id):filmTimes(f.id));
-  const rows=rowsOverride?rawRows:(S.fVenues.length?rawRows.filter(r=>venueOk(r[1])):rawRows);
+  const rows=rowsOverride?rawRows:all?rawRows.filter(r=>venueOk(r[1])):rowsOn(rawRows);
   const n=rows.reduce((a,r)=>a+r[3].length,0),v=new Set(rows.map(r=>r[1])).size;
   const lim=["oasis","2001","terminator-2","palestina-36"].includes(f.id);
   /* runtime is empty for synthesised arthouse entries (TMDB had none) — omit it
@@ -3591,7 +3617,7 @@ function lastCinemaDay(){
   let last=""; CINEMAS.forEach(c=>c.coverage.forEach(d=>{if(d>last)last=d;})); return last;}
 function emptyState(){
   const L=t();
-  if(S.fGenres.length||S.fVenues.length) return `<div class="empty">${esc(L.noFilter)}
+  if(S.fGenres.length||S.fVenues.length||strandOn()||favHere().length) return `<div class="empty">${esc(L.noFilter)}
     <div style="margin-top:12px"><button class="btn sm" data-clearf>${esc(L.clear)}</button></div></div>`;
   const last=lastCinemaDay();
   if(S.mode==="cinema"&&S.day!=="all"&&S.day>last){
@@ -3672,6 +3698,7 @@ if(document.fonts){
 function hero(){
   const L=t(),day=dayOrAll();
   if(S.mode==="opera")return opHeroSlot();
+  if(filterActive())return"";
   if(S.mode==="cinema"){
     const rk=focusFilms();
     if(!rk.length)return"";
@@ -3892,6 +3919,7 @@ function opThumb(sh){
 function opHeroSlot(){
   const L=t(),O=opT(),rows=opRows();
   if(!rows.some(p=>opStatus(p)==="buy"))return opLateCard(rows);
+  if(filterActive())return"";
   /* focusShows unchanged; its first production with a bookable row in the period. No "Или …":
      every other production of the period is one tap away in the agenda below */
   const rk=focusShows().filter(x=>rows.some(p=>p[0]===x.s.id&&opStatus(p)==="buy"));
@@ -3994,7 +4022,8 @@ function opRails(){
   }).filter(Boolean);}
 function opBody(){
   const rows=opRows();
-  return finishBody([{html:()=>opAgenda(rows)},...opRails()]);}
+  /* a genre keeps its grid of all its productions; a period alone is its agenda */
+  return finishBody([{html:()=>opAgenda(rows)},...(filterActive()&&!S.fGenres.length?[]:opRails())]);}
 /* the drawer's opera chips: genres with a row in the look-ahead, plus the pressed one; no counts */
 function opChipIds(){const present=new Set(opAhead().map(p=>opGenreOf(showById[p[0]]||{})));
   return OP_GORDER.filter(k=>present.has(k)||S.fGenres.includes(k));}
@@ -4110,9 +4139,6 @@ function secToggleHTML(key,label,count,open){
 function _cinemaVenueRails(visSet,day){
   const L=t(),groups={com:[],art:[]};
   CINEMAS.forEach(c=>{
-    if(S.fStrands.length){const arty=S.fStrands.includes("arthouse"),comm=S.fStrands.includes("commercial");
-      if(arty&&!comm&&c.kind!=="independent")return;
-      if(comm&&!arty&&c.kind==="independent")return;}
     const fs=filmsAtCinema(c.id).filter(f=>visSet.has(f.id));
     if(!fs.length)return;
     groups[c.kind==="multiplex"?"com":"art"].push(rail(cinName(c),c.area,fs.map(f=>{
@@ -4198,28 +4224,28 @@ function body(){
   /* push a rail descriptor only if it has content — emptiness is known from the
      item count, so no card HTML is built for empty or not-yet-visible rails */
   const pushRail=(title,sub,items,fn)=>{ if(items&&items.length) out.push({t:title,s:sub,items,fn}); };
+  /* FILTERED: only the matching titles, no common rail */
+  if(filterActive()){
+    const cin=S.mode==="cinema",vis=cin?visibleFilms():visibleShows();
+    const todayLeft=cin?upcomingRows(SHOWTIMES.filter(r=>r[2]===NOW_DATE)).length
+      :upcomingPerfs(PERFORMANCES.filter(p=>p[1]===NOW_DATE&&inSurf(showById[p[0]]))).length;
+    if((S.day===TODAY||S.day==="week")&&!vis.length&&!todayLeft)return finishBody([lateDayCard(L)]);
+    out.push({html:()=>filteredList(vis,day)});
+    /* the period alone: the festivals that run in it match it too, under its titles */
+    if(!filterLabels().length)pushRail(L.railLimited,actSub,act,eventCard);
+    return finishBody(out);
+  }
   if(S.mode==="cinema"){
     const vis=visibleFilms();
-    /* P3A item 7: when onlyFav active, restrict rows to favourite venues */
-    const favIds=new Set(S.onlyFav&&S.fav.venues.length?S.fav.venues:[]);
-    const venueOkFav=vid=>favIds.size===0||favIds.has(vid);
-    /* filmRowsInPeriod: screenings for a film within the selected period, filtered by venue */
-    const filmRowsInPeriod=fid=>{
-      let rows=_frows(fid).filter(r=>inRange(r[2])&&venueOkFav(r[1]));
-      return upcomingRows(rows);};
+    /* filmRowsInPeriod: screenings for a film within the selected period */
+    const filmRowsInPeriod=filmTimes;
     /* "За теб днес" = films with a screening still to come TODAY. Decoupled from
        the selected-day filter (scoreFilm returns -1 off the selected day, which
-       would wrongly empty the rail on any day but today); the drawer filters
-       (venue chain, genre, strand) still apply. Ranked by how many screenings
+       would wrongly empty the rail on any day but today); with a drawer
+       filter on this rail is not drawn at all. Ranked by how many screenings
        remain today, then IMDb. Each card shows only today's remaining times. */
     const todayItems=FILMS.map(f=>{
-        /* P3A item 7: when onlyFav, restrict today rows to fav venues */
-        let rows=upcomingRows(_frows(f.id).filter(r=>r[2]===NOW_DATE&&venueOkFav(r[1])));
-        return{f,rows};}).filter(o=>o.rows.length)
-      .filter(o=>{
-        if(S.fGenres.length&&!genreHit(o.f.genres))return false;
-        if(S.fStrands.length&&!S.fStrands.some(s=>filmInStrand(o.f,s)))return false;
-        return true;})
+        return{f,rows:filmTimesToday(f.id)};}).filter(o=>o.rows.length)
       .sort((a,b)=>{const na=a.rows.reduce((n,r)=>n+r[3].length,0),nb=b.rows.reduce((n,r)=>n+r[3].length,0);
         return nb-na||((ratingOf(b.f)||0)-(ratingOf(a.f)||0));}).slice(0,14);
     /* P3A item 6: detect late-day state — today selected AND nothing left today */
@@ -4238,18 +4264,12 @@ function body(){
         const tomorrowItems=FILMS.map(f=>{
             let rows=filmTimesTomorrow(f.id);
             return{f,rows};}).filter(o=>o.rows.length)
-          .filter(o=>{
-            if(S.fGenres.length&&!genreHit(o.f.genres))return false;
-            if(S.fStrands.length&&!S.fStrands.some(s=>filmInStrand(o.f,s)))return false;
-            return true;})
           .sort((a,b)=>{const na=a.rows.reduce((n,r)=>n+r[3].length,0),nb=b.rows.reduce((n,r)=>n+r[3].length,0);
             return nb-na||((ratingOf(b.f)||0)-(ratingOf(a.f)||0));}).slice(0,14);
         pushRail(L.railTomorrow||"За теб утре",fmtDay(TOMORROW,true),tomorrowItems,x=>filmCard(x.f,false,x.rows));
       }
     }
-    /* Event rails hidden when any genre filter is active */
-    if(!S.fGenres.length){
-      pushRail(L.railLimited,actSub,act,eventCard);}
+    pushRail(L.railLimited,actSub,act,eventCard);
     /* P3A item 1: cinema premieres — from official CC data.
        PREMIERES maps "film:<filmId>" to an array of YYYY-MM-DD release dates.
        Show films released in the last 7 days (recent) and upcoming.
@@ -4286,8 +4306,7 @@ function body(){
       }).sort((a,b)=>(ratingOf(b)||0)-(ratingOf(a)||0)).slice(0,14);
     if(gemsItems.length>=3){
       pushRail(L.railGems||"Нишово кино",L.railGemsSub||"силни оценки, малко прожекции",gemsItems,f=>filmCard(f,day));}
-    if(!S.fGenres.length){
-      pushRail(L.railSoon,soonSub,soon,eventCard);}
+    pushRail(L.railSoon,soonSub,soon,eventCard);
     /* late in the day with only today selected the period holds nothing, so the
        collapsible sections would all be empty ("По жанр 0"): the card stands alone */
     if(isLateDayEmpty&&!vis.length)return finishBody(out);
@@ -4295,7 +4314,6 @@ function body(){
     const visSet=new Set(vis.map(f=>f.id));
     const genreRails=[];
     genresFor("cinema").forEach(g=>{
-      if(S.fGenres.length&&!S.fGenres.includes(g.id))return;
       const fs=vis.filter(f=>f.genres.some(x=>g.m.includes(x)));
       if(fs.length)genreRails.push({t:S.lang==="bg"?g.bg:g.en,s:`${fs.length}`,items:fs,fn:f=>filmCard(f,day)});});
     out.push({html:()=>{
@@ -4335,9 +4353,7 @@ function body(){
        scoreShow uses showPerfs(sid) which already respects inRange. */
     const rk=vis.map(s=>({s,v:scoreShow(s,day)})).sort((a,b)=>b.v-a.v).slice(0,14);
     pushRail(L.railRecommended||"Препоръчани",periodLabel(),rk,x=>showCard(x.s,day));
-    /* Event rails hidden when any venue or genre filter is active */
-    if(!S.fGenres.length){
-      pushRail(L.railLimited,actSub,act,eventCard);}
+    pushRail(L.railLimited,actSub,act,eventCard);
     /* P3A item 9: theatre premiere rail — from official data only.
        PREMIERES maps "show:<showId>" to an array of YYYY-MM-DD premiere dates.
        Only shows with an upcoming premiere date (>= today) appear in the rail.
@@ -4423,8 +4439,7 @@ function body(){
       const wkSub=fmtRange(actualFri,actualSun);
       pushRail(L.railWeekend||"Този уикенд",wkSub,wkItems,x=>showCard(x.s,day));
     })();
-    if(!S.fGenres.length){
-      pushRail(L.railSoon,soonSub,soon,eventCard);}
+    pushRail(L.railSoon,soonSub,soon,eventCard);
     if(isLateDayEmptyT)return finishBody(out);
     const visSet=new Set(vis.map(s=>s.id));
     /* Section A: По жанр — collapsible, CLOSED by default. */
@@ -4470,6 +4485,14 @@ function body(){
   }
   return finishBody(out);
 }
+/* The filtered page: how many titles match, the way out, and all of them as a grid */
+function filteredList(vis,day){
+  const L=t(),cin=S.mode==="cinema",card=cin?f=>filmCard(f,day):s=>showCard(s,day);
+  if(!vis.length)return emptyState();
+  return`<section class="rail flist"><div class="fl-head"><span class="fl-n">${esc(plural(vis.length,cin?L.plFilm:L.plShow))}</span>
+    <button class="fclear" data-clearf>${esc(L.clearAll||L.clear)}</button></div>
+    <div class="grid">${vis.slice(0,S.limit).map(card).join("")}</div>
+    ${vis.length>S.limit?`<div style="text-align:center;margin-top:18px"><button class="btn sm" data-more>${esc(L.more)} (${vis.length-S.limit})</button></div>`:""}</section>`;}
 /* Hand body()'s blocks to the progressive loader: the first few now, the rest on scroll. */
 function finishBody(out){
   RAILS=out; railIdx=Math.min(RAIL_FIRST,out.length);
@@ -5563,7 +5586,7 @@ function drawerHTML(){
         </div>`;}).join("")}
     </div>`;
   }
-  const hasActive=S.fGenres.length||S.fVenues.length||S.fStrands.length||S.day!=="week";
+  const hasActive=S.fGenres.length||S.fVenues.length||S.fStrands.length||favHere().length||S.day!=="week";
   return `<div class="drawer-scrim" data-dclose></div>
   <div class="drawer" role="dialog" aria-modal="true" aria-labelledby="sg-drawer-title">
     <div class="drawer-top"><h2 class="drawer-title" id="sg-drawer-title">${esc(L.filters)}</h2>
@@ -5823,7 +5846,7 @@ function mainHTML(sr){
 function fabHTML(){
   if(S.drawer||S.q)return "";
   const L=t();
-  const activeFilterCount=S.fGenres.length+S.fVenues.length+S.fStrands.length+(S.day!=="week"?1:0);
+  const activeFilterCount=S.fGenres.length+S.fVenues.length+S.fStrands.length+(favHere().length?1:0)+(S.day!=="week"?1:0);
   return `<button class="fab" data-drawer aria-label="${esc((L.fabFilters||L.filters)+(activeFilterCount?", "+L.fabActive.replace("{n}",activeFilterCount):""))}">
     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="4" y1="6" x2="20" y2="6"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="18" x2="20" y2="18"/><circle cx="16" cy="6" r="2" fill="currentColor" stroke="none"/><circle cx="8" cy="12" r="2" fill="currentColor" stroke="none"/><circle cx="16" cy="18" r="2" fill="currentColor" stroke="none"/></svg>
     <span>${esc(L.fabFilters||L.filters)}</span>
@@ -5976,8 +5999,14 @@ function refreshPage(opts){
     const mr=main.getBoundingClientRect();
     probe.style.left=mr.left+"px";probe.style.width=mr.width+"px";
     probe.appendChild(fresh);document.body.appendChild(probe);heroSynFit(fresh);
-    const top=mainY-(toY!==null?toY:y0);  /* where the content will start on screen */
+    let top=mainY-(toY!==null?toY:y0);  /* where the content will start on screen */
     _fillRails(fresh,top);
+    /* a listing shorter than the scroll position (a filter with few titles) moves the page up
+       to its end: the posters that brings into view are the ones to decode */
+    if(now!=="search"){
+      const below=document.documentElement.scrollHeight-mainY-mr.height;
+      top=Math.max(top,Math.min(mainY,innerHeight-below-fresh.getBoundingClientRect().height));
+    }
     /* posters the page shows loaded will be moved over (in document order, as the swap
        does); the rest that will be in view are loaded and decoded first */
     const have=new Map();
@@ -7962,7 +7991,7 @@ document.addEventListener("click",e=>{
   if(fvs){const v=fvs.dataset.favVenue;S.fav.venues=toggleArr(S.fav.venues,v);save();(S.drawer?renderKeepDrawer():render());return;}
   const ofv=q("[data-only-fav]");
   if(ofv){S.onlyFav=!S.onlyFav;S.fVenues=[];save();(S.drawer?renderKeepDrawer():render());return;}
-  if(q("[data-clearf]")){S.fGenres=[];S.fVenues=[];S.fStrands=[];S.day="week";S.rFrom=S.rTo=null;(S.drawer?renderKeepDrawer():render());return;}
+  if(q("[data-clearf]")){S.fGenres=[];S.fVenues=[];S.fStrands=[];S.day="week";S.rFrom=S.rTo=null;if(S.onlyFav){S.onlyFav=false;save();}(S.drawer?renderKeepDrawer():render());return;}
   if(q("[data-lang]")){
     /* the header is rebuilt: focus goes back to the new language button, not to <body> */
     const hadFocus=e.detail===0||document.activeElement===q("[data-lang]");
