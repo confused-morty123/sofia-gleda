@@ -1143,6 +1143,8 @@ _LG_CSP = ('<meta http-equiv="Content-Security-Policy" content="default-src \'se
 
 
 import gen_legal_pages as _GLP  # noqa: E402
+from site_config import GA_POLICY_DATE as _GLP_POLICY_DATE, OWNER_EMAIL, OWNER_NAME  # noqa: E402
+_LG_JS += f' const OWNER_EMAIL="{OWNER_EMAIL}"; /* {OWNER_NAME["bg"]} {OWNER_NAME["en"]} */'
 
 
 def _lg_write_legal(root, ga_id=""):
@@ -1159,7 +1161,6 @@ def _lg_write_legal(root, ga_id=""):
             target.write_text(_csp.stamp(text, kind=_csp.kind_of(target)), encoding="utf-8")
 
 
-from site_config import GA_POLICY_DATE as _GLP_POLICY_DATE  # noqa: E402
 
 
 def _lg_root(logo=True, edit=None, ga_id=""):
@@ -1200,10 +1201,15 @@ check("a leftover placeholder fails even with SOFIA_OWNER_PENDING_OK=1", _rc != 
 _gh = lambda r, t: (t.replace("</footer>", '<a href="https://github.com/someone/sofia-gleda/issues">GitHub</a></footer>')
                     if r == "legal/en/cookies/index.html" else t)
 _rc, _out = _lg_run(_lg_page, _lg_root(edit=_gh))
-check("a GitHub issues link on a legal page fails (no contact channel)", _rc != 0 and "no contact channel" in _out)
+check("a GitHub issues link on a legal page fails (the contact is the email alone)", _rc != 0 and "the contact is the email alone" in _out)
 _rc, _out = _lg_run(_lg_page.replace("</body>", '<a href="https://github.com/someone/sofia-gleda">GitHub</a></body>'),
                     _lg_root())
-check("a GitHub project link in the app fails", _rc != 0 and "no contact channel" in _out)
+check("a GitHub project link in the app fails", _rc != 0 and "the contact is the email alone" in _out)
+_rc, _out = _lg_run(_lg_page, _lg_root(edit=lambda r, t: t.replace(OWNER_NAME["en"], "")
+                                       if r == "legal/en/privacy/index.html" else t))
+check("a legal page that does not name the owner fails", _rc != 0 and "legal/en/privacy/: does not name the owner" in _out)
+_rc, _out = _lg_run(_lg_page.replace(OWNER_EMAIL, "x@example.com"), _lg_root())
+check("an app footer with another contact email fails", _rc != 0 and "app's footer does not name the owner" in _out)
 _rc, _out = _lg_run(_lg_page, _lg_root(logo=False))
 check("a missing TMDB logo fails the gate", _rc != 0 and "owner input pending" in _out and "TMDB's logo is missing" in _out)
 check("SOFIA_OWNER_PENDING_OK=1 turns the missing TMDB logo into a note",

@@ -149,6 +149,14 @@ clicks, site search, form interactions, video, file downloads) are not in the pr
 policy's list. Keep Admin > Data collection > "User-provided data collection" off.
 The four settings the privacy policy relies on (Admin, property column, "Data collection and modification"): Data streams > the stream > Enhanced measurement: OFF; Data collection > User-provided data collection: OFF; Data retention > Event data retention: 2 months (Save); Data collection > Google signals data collection: OFF.
 
+### Who runs the site (legal pages)
+
+`OWNER_NAME` and `OWNER_EMAIL` in `scripts/site_config.py` name the creator, administrator
+and data controller in the legal pages; the app's footer repeats them (`legalOwner` and
+`OWNER_EMAIL` in `src/sofia-screen.artifact.html`) and `verify_build.py` fails when they
+differ. After a change, rebuild as above; bump `TERMS_UPDATED` (`scripts/gen_legal_pages.py`)
+and `CONSENT_VERSION` (the app) so the pages show the new date and the cookie notice asks again.
+
 ### Running it on your own Mac (optional)
 
 ```bash

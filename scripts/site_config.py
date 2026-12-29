@@ -11,6 +11,12 @@ From the repo root:
 """
 SITE_URL = "https://sofiagleda.com"
 
+# The natural person who creates and runs the site, and the public contact email: named in the
+# legal pages (gen_legal_pages.py) and the app's footer (legalOwner in src/, OWNER_EMAIL there).
+# The owner's decision of 2026-12-29. verify_build.py fails while a page and these disagree.
+OWNER_NAME = {"bg": "Георги Христов", "en": "Georgi Hristov"}
+OWNER_EMAIL = "georgi.ivov.hristov@gmail.com"
+
 # ------------------------------------------------------------------ Google Analytics 4
 # The GA4 web stream's Measurement ID ("G-" and letters/digits, from Google Analytics:
 # Admin > Data streams > the site's stream; the owner's, given 2026-10-29). Empty =

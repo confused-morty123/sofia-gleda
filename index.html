@@ -2,7 +2,7 @@
 <html lang="bg">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'sha256-6Bkr9JogpxQx0dtIJ717tGYbs+AjRjKDySFpVIKUm3Q=' 'sha256-ARmKzLc/KaSdtE5q38W9fry+2chXD0lFjFVccMZ1Ink=' 'sha256-CiduGdT6JB+vA0iFmltzd6bcWONkYNPRIICgvTtjHoo=' 'sha256-F8sqyFk5qPopzlzHnDW30SjgzUsMQrRU7sQ2iNcDlBo=' 'sha256-Gw214tNMfMsuD6lNQAOc8ZGO22XLQUCvu6ld5JulAnU=' 'sha256-sP8EoYCbHm5yysYchHfDYs99jemt5wJJKk91ffZTCxU=' 'sha256-ye0fQJ5G2fIhbjJoSoNe61PfdHUt8cnbFI/PC7Y0BJA=' https://www.googletagmanager.com; style-src 'self' 'unsafe-inline'; img-src 'self' https: data: blob: https://*.google-analytics.com https://www.googletagmanager.com; font-src 'self'; connect-src 'self' https://*.google-analytics.com https://*.analytics.google.com https://www.googletagmanager.com; frame-src https://www.youtube-nocookie.com; manifest-src 'self'; worker-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'; upgrade-insecure-requests">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'sha256-6Bkr9JogpxQx0dtIJ717tGYbs+AjRjKDySFpVIKUm3Q=' 'sha256-ARmKzLc/KaSdtE5q38W9fry+2chXD0lFjFVccMZ1Ink=' 'sha256-CiduGdT6JB+vA0iFmltzd6bcWONkYNPRIICgvTtjHoo=' 'sha256-DyPth949rcrxb/cqC3p1AT/xbuA0RtNDGqZRLoQID4s=' 'sha256-F8sqyFk5qPopzlzHnDW30SjgzUsMQrRU7sQ2iNcDlBo=' 'sha256-Gw214tNMfMsuD6lNQAOc8ZGO22XLQUCvu6ld5JulAnU=' 'sha256-ye0fQJ5G2fIhbjJoSoNe61PfdHUt8cnbFI/PC7Y0BJA=' https://www.googletagmanager.com; style-src 'self' 'unsafe-inline'; img-src 'self' https: data: blob: https://*.google-analytics.com https://www.googletagmanager.com; font-src 'self'; connect-src 'self' https://*.google-analytics.com https://*.analytics.google.com https://www.googletagmanager.com; frame-src https://www.youtube-nocookie.com; manifest-src 'self'; worker-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'; upgrade-insecure-requests">
 <!-- The site is at the domain root, and the app's own addresses are /home/, /home/theatre/,
      /home/opera/ and, with a card open, /film/<id>/ (or /show/, /event/): relative URLs (posters/,
      icons/, sw.js, the manifest) resolve from "/" whatever the path, through <base href="/">,
@@ -1216,7 +1216,8 @@ footer{padding-bottom:calc(80px + env(safe-area-inset-bottom,0px))}
    22 Oct 2026). Each is a sentence or two, so even at 1920 px it stays a line or two.
    Phones: the links sit in two even columns instead of wrapping three and one. */
 footer .legal-line{margin:14px 0 0; color:var(--fg-2)}
-footer .legal-attr{margin:6px 0 0}
+footer .legal-attr,footer .legal-owner{margin:6px 0 0}
+footer .legal-owner{color:var(--fg-2)}
 footer .legal-nav{display:flex; flex-wrap:wrap; align-items:center; gap:2px 18px; margin-top:10px}
 @media(max-width:760px){
   footer .legal-nav{display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:2px 16px}
@@ -2282,7 +2283,7 @@ bg:{tagline:"кино и театър в софия",
  months:["януари","февруари","март","април","май","юни","юли","август","септември","октомври","ноември","декември"],
  monthsShort:["яну","фев","мар","апр","май","юни","юли","авг","сеп","окт","ное","дек"],
  premBadgeOn:"Премиера",premBadgePre:"Премиера на",
- onbT:"Здравей. Какво ти се гледа?",onbL:"Пет въпроса и малко вкус. После ти показваме само това, което си струва вечерта.",
+ onbT:"Здравей. Какво ти се гледа?",onbL:"Пет въпроса и малко вкус. После виждаш само това, което си струва вечерта.",
  start:"Покажи ми програмата",skip:"Пропусни",back:"Назад",next:"Напред",step:"Стъпка",of:"от",
  railToday:"За теб днес",railLimited:"Лимитирано и ексклузивно",railSoon:"Предстои скоро",
  railTop:"Най-високо оценени",
@@ -2377,13 +2378,14 @@ lblClose:"Затвори",closeFilters:"Затвори филтрите",clearSe
  ssCalGoogle:"Google Календар",
  ssCalOutlook:"Outlook",
  /* cookie notice and the footer's legal lines */
- consentTitle:"Използваме само необходимото",
- consentText:"Не поставяме бисквитки и не следим посещенията. В браузъра ти пазим само това, без което сайтът не може да работи, например езика и любимите ти места. Някои плакати се зареждат от сайтовете на кината, които могат да поставят свои бисквитки. Трейлърите се зареждат от YouTube само ако ги пуснеш.",
+ consentTitle:"Само необходимото",
+ consentText:"Сайтът не поставя бисквитки и не следи посещенията. В браузъра ти остава само това, без което сайтът не може да работи, например езика и любимите ти места. Някои плакати се зареждат от сайтовете на кината, които могат да поставят свои бисквитки. Трейлърите се зареждат от YouTube само ако ги пуснеш.",
  consentTitleOpt:"Бисквитки и настройки",
  consentTextOpt:"Необходимото за работата на сайта е винаги включено. Останалото се включва само ако искаш.",
  consentNecessary:"Необходими",consentNecessaryNote:"винаги включени",
  consentOk:"Разбрах",consentMore:"Научи повече",consentAll:"Приемам всички",consentNone:"Само необходимите",consentSave:"Запази избора",
  consentSettings:"Настройки за бисквитки",
+ legalOwner:"Създател и администратор на сайта: Георги Христов",
  legalLine:"Sofia Gleda е агрегатор: събира програмите автоматично от сайтовете на кината, театрите и фестивалите и не е свързан с тях. Сайтът е създаден с помощта на изкуствен интелект и може да греши. Преди да купиш билет или да тръгнеш, провери часа при организатора.",
  legalAttr:"Този сайт използва TMDB и TMDB API, но не е подкрепен, сертифициран или по друг начин одобрен от TMDB. Оценки: OMDb API (CC BY-NC 4.0). Машинен превод: DeepL (deepl.com).",
  legalNav:"Правна информация",legalTerms:"Общи условия",legalPrivacy:"Поверителност",legalCookies:"Бисквитки"},
@@ -2396,7 +2398,7 @@ en:{tagline:"cinema & theatre in sofia",
  months:["January","February","March","April","May","June","July","August","September","October","November","December"],
  monthsShort:["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"],
  premBadgeOn:"Premiere",premBadgePre:"Premieres",
- onbT:"Hello. What are you in the mood for?",onbL:"Five questions and a taste test. Then we show you only what's worth the evening.",
+ onbT:"Hello. What are you in the mood for?",onbL:"Five questions and a taste test. Then you see only what's worth the evening.",
  start:"Show me the programme",skip:"Skip",back:"Back",next:"Next",step:"Step",of:"of",
  railToday:"For you today",railLimited:"Limited & exclusive",railSoon:"Coming soon",
  railTop:"Highest rated",
@@ -2492,13 +2494,14 @@ lblClose:"Close",closeFilters:"Close filters",clearSearch:"Clear search",prevMon
  ssCalGoogle:"Google Calendar",
  ssCalOutlook:"Outlook",
  /* cookie notice and the footer's legal lines */
- consentTitle:"We only use what's needed",
- consentText:"We set no cookies and do not track visits. Your browser keeps only what the site needs to work, such as your language and favourite venues. Some posters load from cinema websites, which may set their own cookies. Trailers load from YouTube only if you play them.",
+ consentTitle:"Only what's needed",
+ consentText:"The site sets no cookies and does not track visits. Your browser keeps only what the site needs to work, such as your language and favourite venues. Some posters load from cinema websites, which may set their own cookies. Trailers load from YouTube only if you play them.",
  consentTitleOpt:"Cookies and settings",
  consentTextOpt:"What the site needs is always on. Everything else is switched on only if you want it.",
  consentNecessary:"Necessary",consentNecessaryNote:"always on",
  consentOk:"Got it",consentMore:"Learn more",consentAll:"Accept all",consentNone:"Necessary only",consentSave:"Save my choice",
  consentSettings:"Cookie settings",
+ legalOwner:"Created and run by Georgi Hristov",
  legalLine:"Sofia Gleda is an aggregator: it collects listings automatically from cinema, theatre and festival websites and is not affiliated with any of them. It is built with the help of AI and can make mistakes. Check the time with the venue before you buy a ticket or set off.",
  legalAttr:"This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB. Ratings: OMDb API (CC BY-NC 4.0). Machine translation: DeepL (deepl.com).",
  legalNav:"Legal",legalTerms:"Terms of use",legalPrivacy:"Privacy",legalCookies:"Cookies"}};
@@ -8364,8 +8367,9 @@ try{
    необходимите" look the same: refusing is as easy as accepting. */
 const CONSENT_KEY="sofia-consent";
 /* 2026-10-22: the policies name no contact channel any more (the GitHub page is gone);
-   2026-10-23: the privacy and cookie policies describe the YouTube trailer */
-const CONSENT_VERSION="2026-10-29";
+   2026-10-23: the privacy and cookie policies describe the YouTube trailer;
+   2026-12-29: the policies name the owner as controller and give a contact email */
+const CONSENT_VERSION="2026-12-29";
 const CONSENT_OPTIONAL=[];
 let _cRec=null,_cWait={},_cRan={},_cBack=null,_cLang=null;
 function _consentLoad(){
@@ -8651,11 +8655,13 @@ function gaBoot(){
   if(!GA_ID)return;
   if(!consentRun("stats",gaStart))_gaClearCookies();
 }
-/* The footer's legal lines: what Sofia Gleda is, the attributions the data sources require,
+/* The footer's legal lines: what Sofia Gleda is, who runs it, the attributions the data sources require,
    the three policies and the cookie notice. */
+const OWNER_EMAIL="georgi.ivov.hristov@gmail.com";   /* = OWNER_EMAIL in scripts/site_config.py */
 function legalFootHTML(){
   const L=t(),p=S.lang==="en"?"legal/en/":"legal/";
   return`<p class="legal-line">${esc(L.legalLine)}</p>
+  <p class="legal-owner">${esc(L.legalOwner)}, <a href="mailto:${OWNER_EMAIL}">${OWNER_EMAIL}</a></p>
   <p class="legal-attr">${esc(L.legalAttr)}</p>
   <nav class="legal-nav" aria-label="${esc(L.legalNav)}"><a href="${p}terms/">${esc(L.legalTerms)}</a><a href="${p}privacy/">${esc(L.legalPrivacy)}</a><a href="${p}cookies/">${esc(L.legalCookies)}</a><button type="button" data-consent-open>${esc(L.consentSettings)}</button></nav>`;
 }
