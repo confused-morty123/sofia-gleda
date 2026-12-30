@@ -1,9 +1,9 @@
-# Poster health, 2026-12-29
+# Poster health, 2026-12-30
 
-- Films: 119/125 (95.2 %) show their own poster.
-- Plays: 427/451 (94.7 %) show their own poster or a production photo from their own page (447 display some image).
+- Films: 119/124 (96.0 %) show their own poster.
+- Plays: 430/455 (94.5 %) show their own poster or a production photo from their own page (451 display some image).
 - Opera (Софийска опера и балет, its own count): 25/28 (89.3 %) show their own poster or a production photo.
-- Target: 95 % each. This run attached: film already has a poster 3, film nothing 1, film poster 1, film replacement held for review 3, poster fix: film nothing 1, poster fix: show nothing 25, show kept (page has nothing now) 5, show key 5, show nothing 2, show poster 7, show replacement held for review 18.
+- Target: 95 % each. This run attached: film already has a poster 3, film poster 2, poster fix: film nothing 1, poster fix: show kept (page has nothing now) 3, poster fix: show nothing 26, show kept (page has nothing now) 5, show key 12, show nothing 1, show photo 1, show poster 6, show replaced on recheck 1, show replacement held for review 13.
 
 ## Plays per theatre
 
@@ -13,25 +13,26 @@
 | atelie313 | 13/13 | 0 |
 | citymark | 11/11 | 0 |
 | iam | 9/9 | 0 |
-| kuklen | 18/18 | 0 |
+| kuklen | 19/19 | 0 |
 | mladezhki | 37/45 | 8 |
-| national | 63/63 | 0 |
-| salzaismyah | 30/30 | 0 |
+| national | 64/64 | 0 |
+| salzaismyah | 33/34 | 1 |
 | satira | 36/37 | 1 |
 | sfumato | 24/25 | 1 |
 | sofia-th | 15/15 | 0 |
 | tba | 28/41 | 13 |
 | th199 | 37/37 | 0 |
-| toplo | 35/36 | 1 |
-| vazrazhdane | 26/26 | 0 |
+| toplo | 34/35 | 1 |
+| vazrazhdane | 25/25 | 0 |
 | zad-kanala | 23/23 | 0 |
 
 ## Plays without their own image
 
-### unverified: no record of the page this file came from (20)
+### unverified: no record of the page this file came from (21)
 - `az-foyerbah`: tried https://theatre.art.bg/x_5097_4_20 (mlt.bg not read (Cloudflare challenge): the same production on theatre.art.bg)
 - `bai-ganyo`: tried https://theatre.art.bg/x_5509_4_20 (mlt.bg not read (Cloudflare challenge): the same production on theatre.art.bg; https://theatre.peakview.bg/theatre/photos/BIG1576240600178985808_10159064354069: 800x304, not usable as a key image)
 - `danceperimental-your-story-moves-us-na-angliyski-ezik`: tried https://toplocentrala.bg/program/performance/danceperimental-define-your-story (no usable image on the page)
+- `darvo-bez-koren`: tried https://www.salzaismyah.bg/site/play/601 (page not read: https://www.salzaismyah.bg/site/play/601)
 - `ekaterina-karavelova-vik-ot-istoriyata`: tried https://www.tba.art.bg/екатерина-каравелова-вик-от-историята___8076 (no usable image on the page)
 - `gnyav-po-stivan-king`: tried https://www.tba.art.bg/гняв-по-стивън-кинг___8075 (no usable image on the page)
 - `lektsiya-2-za-vseobshtata-prosveta`: tried https://www.tba.art.bg/лекция-№-2-за-всеобщата-просвета___1751 (no usable image on the page)
@@ -69,9 +70,8 @@
 
 ## Films without their own image
 
-### no image: the generated art shows (5)
+### no image: the generated art shows (4)
 - `menar-2027-imayte-milost`: tried no own page linked (embed.urboapp.com is a ticket page, not the title's page)
-- `menar-2027-pusta-zemya-visoko-nebe`: tried no own page linked (embed.urboapp.com is a ticket page, not the title's page)
 - `ulitsa-targovska-3-sabitie-beseda-ot-poreditsata-sofiya-razk`: tried no own page linked (embed.urboapp.com is a ticket page, not the title's page)
 - `vchera-den-na-balgarskoto-kino`: tried no own page linked (embed.urboapp.com is a ticket page, not the title's page)
 - `vecher-na-maroko-sobstveni-zakoni`: tried https://domnakinoto.com/vecher-na-maroko-sobstveni-zakoni-movie7655.html?a= (no usable image on the page)
@@ -82,8 +82,8 @@
 ## Diagnostic and fix pass
 
 - Triggered by: shows under 95 %.
-- Coverage before -> after: shows 94.7 % -> 94.7 %; films 95.2 % -> 95.2 %.
-- Read 26 title(s), attached 0, retried 0; 36 request(s), 0 refused by robots.txt, 41.4 s.
+- Coverage before -> after: shows 94.5 % -> 94.5 %; films 96.0 % -> 96.0 %.
+- Read 30 title(s), attached 0, retried 0; 38 request(s), 4 refused by robots.txt, 49.2 s.
 - Network: ok.
 
 ### Missing titles by cause
@@ -92,10 +92,11 @@
 |---|---|---|
 | own page has no usable image | 14 | 1 |
 | own page blocked (robots.txt or a bot challenge; not bypassed) | 7 | 0 |
-| only a ticket page linked, not the title's page | 0 | 4 |
+| only a ticket page linked, not the title's page | 0 | 3 |
 | no own page linked | 2 | 0 |
-| own page's images rejected by the poster policy | 1 | 0 |
 | only an aggregator's image (the film does not link that page) | 0 | 1 |
+| robots.txt unreachable (5xx or no answer): the host is not read this run | 1 | 0 |
+| own page's images rejected by the poster policy | 1 | 0 |
 
 - `show:za-narodnoto-tvorchestvoto-spektakal-na-kamen-donev`: no own page linked (the programme links no page for this title)
 - `show:za-vseobshtata-prosvetata-spektakal-na-kamen-donev`: no own page linked (the programme links no page for this title)
@@ -121,8 +122,8 @@
 - `show:v-polite-na-vitosha`: own page has no usable image (no usable image on the page)
 - `show:zaveshtanieto-na-negovo-blagorodie`: own page has no usable image (no usable image on the page)
 - `show:bai-ganyo`: own page's images rejected by the poster policy (https://theatre.peakview.bg/theatre/photos/BIG1576240600178985808_10159064354069: 800x304, not usable as a key image)
+- `show:darvo-bez-koren`: robots.txt unreachable (5xx or no answer): the host is not read this run (https://www.salzaismyah.bg/site/play/601: robots: robots.txt unreachable (HTTPSConnectionPool(host='www.salzaismyah.bg', port=443): Ma))
 - `film:menar-2027-imayte-milost`: only a ticket page linked, not the title's page (embed.urboapp.com is a ticket page, not the title's page)
-- `film:menar-2027-pusta-zemya-visoko-nebe`: only a ticket page linked, not the title's page (embed.urboapp.com is a ticket page, not the title's page)
 - `film:ulitsa-targovska-3-sabitie-beseda-ot-poreditsata-sofiya-razk`: only a ticket page linked, not the title's page (embed.urboapp.com is a ticket page, not the title's page)
 - `film:vchera-den-na-balgarskoto-kino`: only a ticket page linked, not the title's page (embed.urboapp.com is a ticket page, not the title's page)
 - `film:hroniki-za-neudobnata-istina-istinata-za-balgarskiyat-cherno`: only an aggregator's image (the film does not link that page) (unverified: an aggregator's image, and the film does not link its page)

@@ -1,39 +1,39 @@
 {
  "before": {
-  "films": 94.4,
-  "shows": 94.7
+  "films": 96.0,
+  "shows": 94.3
  },
  "below_target": [
   "shows"
  ],
- "date": "2026-12-29",
+ "date": "2026-12-30",
  "errors": [],
  "films": {
   "how": {
-   "TMDB poster": 94,
+   "TMDB poster": 95,
    "own page: key": 1,
    "own page: poster": 17,
-   "the film's programme page": 7
+   "the film's programme page": 6
   },
-  "pct": 95.2,
-  "upcoming": 125,
+  "pct": 96.0,
+  "upcoming": 124,
   "with": 119
  },
  "fix": {
   "after": {
-   "films": 95.2,
-   "shows": 94.7
+   "films": 96.0,
+   "shows": 94.5
   },
   "attached": 0,
-  "attempted": 26,
+  "attempted": 30,
   "before": {
-   "films": 95.2,
-   "shows": 94.7
+   "films": 96.0,
+   "shows": 94.5
   },
   "broken_parsers": [],
   "causes": {
    "films": {
-    "only a ticket page linked, not the title's page": 4,
+    "only a ticket page linked, not the title's page": 3,
     "only an aggregator's image (the film does not link that page)": 1,
     "own page has no usable image": 1
    },
@@ -41,12 +41,13 @@
     "no own page linked": 2,
     "own page blocked (robots.txt or a bot challenge; not bypassed)": 7,
     "own page has no usable image": 14,
-    "own page's images rejected by the poster policy": 1
+    "own page's images rejected by the poster policy": 1,
+    "robots.txt unreachable (5xx or no answer): the host is not read this run": 1
    }
   },
   "causes_before": {
    "films": {
-    "only a ticket page linked, not the title's page": 4,
+    "only a ticket page linked, not the title's page": 3,
     "only an aggregator's image (the film does not link that page)": 1,
     "own page has no usable image": 1
    },
@@ -54,29 +55,31 @@
     "no own page linked": 2,
     "own page blocked (robots.txt or a bot challenge; not bypassed)": 7,
     "own page has no usable image": 14,
+    "own page or its image could not be fetched": 1,
     "own page's images rejected by the poster policy": 1
    }
   },
   "counts": {
    "films": {
-    "after": "119/125",
-    "before": "119/125"
+    "after": "119/124",
+    "before": "119/124"
    },
    "shows": {
-    "after": "427/451",
-    "before": "427/451"
+    "after": "430/455",
+    "before": "430/455"
    }
   },
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "errors": [],
   "network": "ok",
-  "refused": 0,
-  "requests": 36,
+  "refused": 4,
+  "requests": 38,
   "retried": [],
-  "seconds": 41.4,
+  "seconds": 49.2,
   "summary": {
    "film nothing": 1,
-   "show nothing": 25
+   "show kept (page has nothing now)": 3,
+   "show nothing": 26
   },
   "titles": {
    "films": {
@@ -85,10 +88,6 @@
      "unverified: an aggregator's image, and the film does not link its page"
     ],
     "menar-2027-imayte-milost": [
-     "only a ticket page linked, not the title's page",
-     "embed.urboapp.com is a ticket page, not the title's page"
-    ],
-    "menar-2027-pusta-zemya-visoko-nebe": [
      "only a ticket page linked, not the title's page",
      "embed.urboapp.com is a ticket page, not the title's page"
     ],
@@ -121,6 +120,10 @@
     "danceperimental-your-story-moves-us-na-angliyski-ezik": [
      "own page has no usable image",
      "no usable image on the page"
+    ],
+    "darvo-bez-koren": [
+     "robots.txt unreachable (5xx or no answer): the host is not read this run",
+     "https://www.salzaismyah.bg/site/play/601: robots: robots.txt unreachable (HTTPSConnectionPool(host='www.salzaismyah.bg', port=443): Ma)"
     ],
     "ekaterina-karavelova-vik-ot-istoriyata": [
      "own page has no usable image",
@@ -211,22 +214,22 @@
  },
  "fixed_this_run": {
   "film already has a poster": 3,
-  "film nothing": 1,
-  "film poster": 1,
-  "film replacement held for review": 3,
+  "film poster": 2,
   "poster fix: film nothing": 1,
-  "poster fix: show nothing": 25,
+  "poster fix: show kept (page has nothing now)": 3,
+  "poster fix: show nothing": 26,
   "show kept (page has nothing now)": 5,
-  "show key": 5,
-  "show nothing": 2,
-  "show poster": 7,
-  "show replacement held for review": 18
+  "show key": 12,
+  "show nothing": 1,
+  "show photo": 1,
+  "show poster": 6,
+  "show replaced on recheck": 1,
+  "show replacement held for review": 13
  },
  "missing": {
   "films": {
    "hroniki-za-neudobnata-istina-istinata-za-balgarskiyat-cherno": "unverified: an aggregator's image, and the film does not link its page",
    "menar-2027-imayte-milost": "no image: the generated art shows",
-   "menar-2027-pusta-zemya-visoko-nebe": "no image: the generated art shows",
    "ulitsa-targovska-3-sabitie-beseda-ot-poreditsata-sofiya-razk": "no image: the generated art shows",
    "vchera-den-na-balgarskoto-kino": "no image: the generated art shows",
    "vecher-na-maroko-sobstveni-zakoni": "no image: the generated art shows"
@@ -241,6 +244,7 @@
    "bai-ganyo": "unverified: no record of the page this file came from",
    "da-piem-chay-ili-da-se-obesim-komediya-v-2-deystviya": "no image: the generated art shows",
    "danceperimental-your-story-moves-us-na-angliyski-ezik": "unverified: no record of the page this file came from",
+   "darvo-bez-koren": "unverified: no record of the page this file came from",
    "ekaterina-karavelova-vik-ot-istoriyata": "unverified: no record of the page this file came from",
    "gnyav-po-stivan-king": "unverified: no record of the page this file came from",
    "lektsiya-2-za-vseobshtata-prosveta": "unverified: no record of the page this file came from",
@@ -276,17 +280,17 @@
   "atelie313": "13/13",
   "citymark": "11/11",
   "iam": "9/9",
-  "kuklen": "18/18",
+  "kuklen": "19/19",
   "mladezhki": "37/45",
-  "national": "63/63",
-  "salzaismyah": "30/30",
+  "national": "64/64",
+  "salzaismyah": "33/34",
   "satira": "36/37",
   "sfumato": "24/25",
   "sofia-th": "15/15",
   "tba": "28/41",
   "th199": "37/37",
-  "toplo": "35/36",
-  "vazrazhdane": "26/26",
+  "toplo": "34/35",
+  "vazrazhdane": "25/25",
   "zad-kanala": "23/23"
  },
  "shows": {
@@ -294,12 +298,12 @@
    "TMDB poster": 2,
    "own page: key": 179,
    "own page: photo": 4,
-   "own page: poster": 242
+   "own page: poster": 245
   },
-  "pct": 94.7,
-  "upcoming": 451,
-  "with": 427
+  "pct": 94.5,
+  "upcoming": 455,
+  "with": 430
  },
- "shows_displayed": 447,
+ "shows_displayed": 451,
  "target": 95.0
 }

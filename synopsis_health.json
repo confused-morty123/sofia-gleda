@@ -1,12 +1,12 @@
 {
- "date": "2026-12-29",
+ "date": "2026-12-30",
  "threshold": 280,
  "shows": {
-  "titles": 451,
-  "thin": 85,
-  "empty": 54,
-  "thin_en": 109,
-  "linked": 78,
+  "titles": 455,
+  "thin": 86,
+  "empty": 55,
+  "thin_en": 110,
+  "linked": 79,
   "by_theatre": {
    "artvent": {
     "titles": 22,
@@ -41,11 +41,11 @@
     "name": "I AM Studio"
    },
    "kuklen": {
-    "titles": 18,
-    "thin": 2,
-    "empty": 1,
-    "thin_en": 4,
-    "linked": 2,
+    "titles": 19,
+    "thin": 3,
+    "empty": 2,
+    "thin_en": 5,
+    "linked": 3,
     "name": "Столичен куклен театър"
    },
    "mladezhki": {
@@ -57,7 +57,7 @@
     "name": "Младежки театър „Николай Бинев“"
    },
    "national": {
-    "titles": 63,
+    "titles": 64,
     "thin": 9,
     "empty": 1,
     "thin_en": 17,
@@ -65,11 +65,11 @@
     "name": "Народен театър „Иван Вазов“"
    },
    "salzaismyah": {
-    "titles": 30,
-    "thin": 10,
-    "empty": 6,
-    "thin_en": 7,
-    "linked": 10,
+    "titles": 34,
+    "thin": 11,
+    "empty": 7,
+    "thin_en": 8,
+    "linked": 11,
     "name": "Театър „Сълза и смях“"
    },
    "satira": {
@@ -113,7 +113,7 @@
     "name": "Театър 199 „Валентин Стойчев“"
    },
    "toplo": {
-    "titles": 36,
+    "titles": 35,
     "thin": 0,
     "empty": 0,
     "thin_en": 0,
@@ -121,11 +121,11 @@
     "name": "Топлоцентрала"
    },
    "vazrazhdane": {
-    "titles": 26,
-    "thin": 6,
-    "empty": 4,
-    "thin_en": 7,
-    "linked": 6,
+    "titles": 25,
+    "thin": 5,
+    "empty": 3,
+    "thin_en": 6,
+    "linked": 5,
     "name": "Театър „Възраждане“"
    },
    "zad-kanala": {
@@ -146,20 +146,20 @@
   "linked": 16
  },
  "films": {
-  "titles": 125,
-  "thin": 59,
-  "empty": 24,
-  "thin_en": 70
+  "titles": 124,
+  "thin": 56,
+  "empty": 22,
+  "thin_en": 67
  },
  "routes": {
   "overrides": 0,
   "theatre_art_fills": 99,
-  "own_page_fills": 308,
-  "link_to_theatre": 78,
+  "own_page_fills": 311,
+  "link_to_theatre": 79,
   "own_page_misses": {
-   "cast / credits / practical lines only": 23,
+   "cast / credits / practical lines only": 24,
    "biography / interview / reviews, no description before it": 7,
-   "the page's headings do not name the play": 7,
+   "the page's headings do not name the play": 6,
    "no description paragraph": 5,
    "the text is about another listed production": 5,
    "description under 120 characters": 4,

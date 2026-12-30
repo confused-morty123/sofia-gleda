@@ -9161,14 +9161,7 @@
   "subtitle": "Балет от Лудвиг Минкус /Спектакъл за възрастни/",
   "subtitleEn": "Ballet by Ludwig Minkus /Performance for adults/",
   "facts": {
-   "duration": "- 2:30 Антракти - 1",
-   "prices_url": "https://www.operasofia.bg/buy-tickets/3659",
-   "prices_read": "2026-12-23",
-   "prices_eur": [
-    "40",
-    "20",
-    "22"
-   ]
+   "duration": "- 2:30 Антракти - 1"
   }
  },
  "matilda": {
@@ -9237,13 +9230,10 @@
    "conductor": "Леонардо Сини",
    "director": "Пламен Карталов",
    "prices_url": "https://www.operasofia.bg/buy-tickets/3658",
-   "prices_read": "2026-12-23",
+   "prices_read": "2026-12-30",
    "prices_eur": [
-    "70",
-    "120",
-    "100",
     "60",
-    "90",
+    "70",
     "50"
    ]
   }
@@ -9344,14 +9334,14 @@
   "subtitleEn": "Ballet by Mikis Theodorakis",
   "facts": {
    "prices_url": "https://www.operasofia.bg/buy-tickets/3710",
-   "prices_read": "2026-12-23",
+   "prices_read": "2026-12-30",
    "prices_eur": [
     "35",
-    "40",
     "30",
     "25",
     "22",
-    "20"
+    "20",
+    "40"
    ]
   }
  },
@@ -10851,5 +10841,41 @@
   "source_id": "1128",
   "subtitle": "Хореографи – Джордж Баланчин, Иржи Килиан и Гарет Смит /ПРЕМИЕРА/",
   "subtitleEn": "Choreographers – George Balanchine, Jiří Kylián, and Garrett Smith /PREMIERE/"
+ },
+ "badi-mi-priyatel": {
+  "id": "badi-mi-priyatel",
+  "title": "Бъди ми приятел",
+  "titleEn": "",
+  "theatre": "kuklen",
+  "author": "",
+  "director": "",
+  "cast": "",
+  "genres": [],
+  "g": [
+   "#332A1B",
+   "#5F4527"
+  ],
+  "duration": null,
+  "synBg": "",
+  "synEn": "",
+  "source": "kuklen"
+ },
+ "darvo-bez-koren": {
+  "id": "darvo-bez-koren",
+  "title": "ДЪРВО БЕЗ КОРЕН",
+  "titleEn": "",
+  "theatre": "salzaismyah",
+  "author": "",
+  "director": "",
+  "cast": "",
+  "genres": [],
+  "g": [
+   "#332A1B",
+   "#5F4527"
+  ],
+  "duration": null,
+  "synBg": "",
+  "synEn": "",
+  "source": "salzaismyah"
  }
 }

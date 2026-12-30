@@ -12,27 +12,32 @@
  {
   "level": "warning",
   "venue": "odeon",
-  "message": "official source unreachable (Одеон: no programme rows parsed); last read 2026-12-24, 5 days ago — 19 screenings kept and shown as preliminary (removed after 14 days)"
+  "message": "official source unreachable (Одеон: no programme rows parsed); last read 2026-12-24, 6 days ago — 19 screenings kept and shown as preliminary (removed after 14 days)"
  },
  {
   "level": "warning",
   "venue": "g8",
-  "message": "official source unreachable (G8 week 2026-12-25..2026-12-31: no screenings parsed); last read 2026-12-13, 16 days ago — kept listings removed after 14 days, 158 screenings from programata.bg shown as preliminary"
+  "message": "official source unreachable (G8 week 2026-12-25..2026-12-31: no screenings parsed); last read 2026-12-13, 17 days ago — kept listings removed after 14 days, 141 screenings from programata.bg shown as preliminary"
+ },
+ {
+  "level": "warning",
+  "venue": "sofia-th",
+  "message": "official source unreachable (no performances parsed (implausibly empty)); last read 2026-12-29, 1 day ago — 50 performances kept and shown as preliminary (removed after 14 days)"
  },
  {
   "level": "warning",
   "venue": "th199",
-  "message": "official source unreachable (th199: unreadable schedule card); last read 2026-12-19, 10 days ago — 46 performances kept and shown as preliminary (removed after 14 days)"
+  "message": "official source unreachable (th199: unreadable schedule card); last read 2026-12-19, 11 days ago — 45 performances kept and shown as preliminary (removed after 14 days)"
  },
  {
   "level": "warning",
   "venue": "satira",
-  "message": "official source unreachable (no performances parsed (implausibly empty)); last read 2026-12-23, 6 days ago — 47 performances kept and shown as preliminary (removed after 14 days)"
+  "message": "official source unreachable (no performances parsed (implausibly empty)); last read 2026-12-23, 7 days ago — 47 performances kept and shown as preliminary (removed after 14 days)"
  },
  {
   "level": "warning",
   "venue": "natfiz",
-  "message": "official source unreachable (natfiz: unreadable event card); last read 2026-12-22, 7 days ago — 0 performances kept and shown as preliminary (removed after 14 days)"
+  "message": "official source unreachable (natfiz: unreadable event card); last read 2026-12-22, 8 days ago — 0 performances kept and shown as preliminary (removed after 14 days)"
  },
  {
   "level": "warning",
@@ -46,38 +51,28 @@
  },
  {
   "level": "warning",
-  "venue": "iam",
-  "message": "official source unreachable (unreachable: https://iamstudio.bg/programa/); last read 2026-12-28, 1 day ago — 13 performances kept and shown as preliminary (removed after 14 days)"
- },
- {
-  "level": "warning",
   "venue": "atelie313",
   "message": "no official programme: all 15 performances are preliminary, from theatre.art.bg"
  },
  {
-  "level": "warning",
-  "venue": "artvent",
-  "message": "official source unreachable (unreachable: https://artvent.bg/teatar/artvent/programa); last read 2026-12-28, 1 day ago — 41 performances kept and shown as preliminary (removed after 14 days)"
- },
- {
   "level": "warn",
   "venue": "omdb",
-  "message": "OMDb: 285/373 films with an IMDb rating (88 have none, mostly new films without votes yet); 194 call(s), 193 cached, 2 OMDb error(s) with nothing cached"
+  "message": "OMDb: 290/374 films with an IMDb rating (84 have none, mostly new films without votes yet); 352 call(s), 36 cached, 2 OMDb error(s) with nothing cached"
  },
  {
   "level": "warning",
   "venue": "theatre-posters",
-  "message": "theatre posters: 473/479 upcoming shows have a poster; missing for more than 7 days: da-piem-chay-ili-da-se-obesim-komediya-v-2-deystviya (26 days), punctum-atelie-spektakal (31 days), za-narodnoto-tvorchestvoto-spektakal-na-kamen-donev (12 days), za-vseobshtata-prosvetata-spektakal-na-kamen-donev (12 days)"
+  "message": "theatre posters: 477/483 upcoming shows have a poster; missing for more than 7 days: da-piem-chay-ili-da-se-obesim-komediya-v-2-deystviya (27 days), punctum-atelie-spektakal (32 days), za-narodnoto-tvorchestvoto-spektakal-na-kamen-donev (13 days), za-vseobshtata-prosvetata-spektakal-na-kamen-donev (13 days)"
  },
  {
   "level": "warning",
   "venue": "poster-fix",
-  "message": "poster diagnostic and fix pass (own-image coverage under 95 %): plays 94.7 % -> 94.7 %, films 95.2 % -> 95.2 %; attached 0; causes: own page has no usable image 15, own page blocked (robots.txt or a bot challenge; not bypassed) 7, only a ticket page linked, not the title's page 4, no own page linked 2 (poster_health.md)"
+  "message": "poster diagnostic and fix pass (own-image coverage under 95 %): plays 94.5 % -> 94.5 %, films 96.0 % -> 96.0 %; attached 0; causes: own page has no usable image 15, own page blocked (robots.txt or a bot challenge; not bypassed) 7, only a ticket page linked, not the title's page 3, no own page linked 2 (poster_health.md)"
  },
  {
   "level": "warning",
   "venue": "publish-gate",
-  "message": "5c2 poster coverage (plays, own image): 427/451 (94.7 %); missing: az-foyerbah, bai-ganyo, da-piem-chay-ili-da-se-obesim-komediya-v-2-deystviya, danceperimental-your-story-moves-us-na-angliyski-ezik, ekaterina-karavelova-vik-ot-istoriyata, gnyav-po-stivan-king, lektsiya-2-za-vseobshtata-prosveta, malkata-rusalka, maystora-i-margarita, pepelyashka, po-italianski, predi-da-otletim; 473/479 display some image — below 95 %: a poster source has probably stopped working (poster_health.md lists every title and its cause)"
+  "message": "5c2 poster coverage (plays, own image): 430/455 (94.5 %); missing: az-foyerbah, bai-ganyo, da-piem-chay-ili-da-se-obesim-komediya-v-2-deystviya, danceperimental-your-story-moves-us-na-angliyski-ezik, darvo-bez-koren, ekaterina-karavelova-vik-ot-istoriyata, gnyav-po-stivan-king, lektsiya-2-za-vseobshtata-prosveta, malkata-rusalka, maystora-i-margarita, pepelyashka, po-italianski; 477/483 display some image — below 95 %: a poster source has probably stopped working (poster_health.md lists every title and its cause)"
  },
  {
   "level": "warning",
