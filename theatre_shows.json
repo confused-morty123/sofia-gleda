@@ -9126,7 +9126,7 @@
    "language": "Изпълнява се на италиански език, с български и английски субтитри",
    "director": "Уго Де Ана",
    "prices_url": "https://www.operasofia.bg/buy-tickets/3677",
-   "prices_read": "2026-12-24",
+   "prices_read": "2026-12-31",
    "prices_eur": [
     "50",
     "60",
@@ -9192,7 +9192,7 @@
    "conductor": "Светослав Лазаров",
    "director": "Юлия Кръстева",
    "prices_url": "https://www.operasofia.bg/buy-tickets/3661",
-   "prices_read": "2026-12-24",
+   "prices_read": "2026-12-31",
    "prices_eur": [
     "35",
     "40",
@@ -9884,7 +9884,7 @@
   "subtitleEn": "Chamber concert",
   "facts": {
    "prices_url": "https://www.operasofia.bg/buy-tickets/3746",
-   "prices_read": "2026-12-24",
+   "prices_read": "2026-12-31",
    "prices_eur": [
     "15"
    ]
@@ -10877,5 +10877,23 @@
   "synBg": "",
   "synEn": "",
   "source": "salzaismyah"
+ },
+ "moyata-vecher-tvoyata-nosht": {
+  "id": "moyata-vecher-tvoyata-nosht",
+  "title": "МОЯТА ВЕЧЕР, ТВОЯТА НОЩ",
+  "titleEn": "",
+  "theatre": "citymark",
+  "author": "",
+  "director": "",
+  "cast": "",
+  "genres": [],
+  "g": [
+   "#2A331B",
+   "#4A5F27"
+  ],
+  "duration": null,
+  "synBg": "",
+  "synEn": "",
+  "source": "citymark"
  }
 }

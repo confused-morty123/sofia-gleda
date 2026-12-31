@@ -1,51 +1,37 @@
 {
  "before": {
-  "films": 96.0,
+  "films": 95.9,
   "shows": 94.3
  },
  "below_target": [
   "shows"
  ],
- "date": "2026-12-30",
+ "date": "2026-12-31",
  "errors": [],
  "films": {
   "how": {
-   "TMDB poster": 95,
+   "TMDB poster": 92,
    "own page: key": 1,
    "own page: poster": 17,
    "the film's programme page": 6
   },
-  "pct": 96.0,
-  "upcoming": 124,
-  "with": 119
+  "pct": 95.9,
+  "upcoming": 121,
+  "with": 116
  },
  "fix": {
   "after": {
-   "films": 96.0,
+   "films": 95.9,
    "shows": 94.5
   },
-  "attached": 0,
-  "attempted": 30,
+  "attached": 4,
+  "attempted": 31,
   "before": {
-   "films": 96.0,
-   "shows": 94.5
+   "films": 95.9,
+   "shows": 94.3
   },
   "broken_parsers": [],
   "causes": {
-   "films": {
-    "only a ticket page linked, not the title's page": 3,
-    "only an aggregator's image (the film does not link that page)": 1,
-    "own page has no usable image": 1
-   },
-   "shows": {
-    "no own page linked": 2,
-    "own page blocked (robots.txt or a bot challenge; not bypassed)": 7,
-    "own page has no usable image": 14,
-    "own page's images rejected by the poster policy": 1,
-    "robots.txt unreachable (5xx or no answer): the host is not read this run": 1
-   }
-  },
-  "causes_before": {
    "films": {
     "only a ticket page linked, not the title's page": 3,
     "only an aggregator's image (the film does not link that page)": 1,
@@ -59,27 +45,41 @@
     "own page's images rejected by the poster policy": 1
    }
   },
-  "counts": {
+  "causes_before": {
    "films": {
-    "after": "119/124",
-    "before": "119/124"
+    "only a ticket page linked, not the title's page": 3,
+    "only an aggregator's image (the film does not link that page)": 1,
+    "own page has no usable image": 1
    },
    "shows": {
-    "after": "430/455",
-    "before": "430/455"
+    "no own page linked": 2,
+    "own page blocked (robots.txt or a bot challenge; not bypassed)": 7,
+    "own page has no usable image": 14,
+    "own page or its image could not be fetched": 2,
+    "own page's images rejected by the poster policy": 1
    }
   },
-  "date": "2026-12-30",
+  "counts": {
+   "films": {
+    "after": "116/121",
+    "before": "116/121"
+   },
+   "shows": {
+    "after": "431/456",
+    "before": "430/456"
+   }
+  },
+  "date": "2026-12-31",
   "errors": [],
   "network": "ok",
-  "refused": 4,
-  "requests": 38,
+  "refused": 0,
+  "requests": 44,
   "retried": [],
-  "seconds": 49.2,
+  "seconds": 45.8,
   "summary": {
    "film nothing": 1,
-   "show kept (page has nothing now)": 3,
-   "show nothing": 26
+   "show nothing": 26,
+   "show poster": 4
   },
   "titles": {
    "films": {
@@ -121,10 +121,6 @@
      "own page has no usable image",
      "no usable image on the page"
     ],
-    "darvo-bez-koren": [
-     "robots.txt unreachable (5xx or no answer): the host is not read this run",
-     "https://www.salzaismyah.bg/site/play/601: robots: robots.txt unreachable (HTTPSConnectionPool(host='www.salzaismyah.bg', port=443): Ma)"
-    ],
     "ekaterina-karavelova-vik-ot-istoriyata": [
      "own page has no usable image",
      "no usable image on the page"
@@ -144,6 +140,10 @@
     "maystora-i-margarita": [
      "own page blocked (robots.txt or a bot challenge; not bypassed)",
      "mlt.bg not read (Cloudflare challenge): the same production on theatre.art.bg; that page has no usable image"
+    ],
+    "moyata-vecher-tvoyata-nosht": [
+     "own page or its image could not be fetched",
+     "https://theatre.peakview.bg/theatre/photos/BIG17986468611Moyata_vecher_tvoyata_n: not fetched (gone: HTTP 404)"
     ],
     "pepelyashka": [
      "own page blocked (robots.txt or a bot challenge; not bypassed)",
@@ -214,17 +214,18 @@
  },
  "fixed_this_run": {
   "film already has a poster": 3,
-  "film poster": 2,
+  "film nothing": 3,
   "poster fix: film nothing": 1,
-  "poster fix: show kept (page has nothing now)": 3,
   "poster fix: show nothing": 26,
-  "show kept (page has nothing now)": 5,
-  "show key": 12,
+  "poster fix: show poster": 4,
+  "show kept (page has nothing now)": 1,
+  "show kept (recheck found only a key)": 1,
+  "show key": 9,
   "show nothing": 1,
   "show photo": 1,
-  "show poster": 6,
-  "show replaced on recheck": 1,
-  "show replacement held for review": 13
+  "show poster": 12,
+  "show replaced on recheck": 4,
+  "show replacement held for review": 14
  },
  "missing": {
   "films": {
@@ -244,12 +245,12 @@
    "bai-ganyo": "unverified: no record of the page this file came from",
    "da-piem-chay-ili-da-se-obesim-komediya-v-2-deystviya": "no image: the generated art shows",
    "danceperimental-your-story-moves-us-na-angliyski-ezik": "unverified: no record of the page this file came from",
-   "darvo-bez-koren": "unverified: no record of the page this file came from",
    "ekaterina-karavelova-vik-ot-istoriyata": "unverified: no record of the page this file came from",
    "gnyav-po-stivan-king": "unverified: no record of the page this file came from",
    "lektsiya-2-za-vseobshtata-prosveta": "unverified: no record of the page this file came from",
    "malkata-rusalka": "unverified: no record of the page this file came from",
    "maystora-i-margarita": "unverified: no record of the page this file came from",
+   "moyata-vecher-tvoyata-nosht": "unverified: no record of the page this file came from",
    "pepelyashka": "unverified: no record of the page this file came from",
    "po-italianski": "unverified: no record of the page this file came from",
    "predi-da-otletim": "unverified: no record of the page this file came from",
@@ -269,27 +270,27 @@
  },
  "opera": {
   "how": {
-   "own page: key": 25
+   "own page: key": 24
   },
-  "pct": 89.3,
-  "upcoming": 28,
-  "with": 25
+  "pct": 88.9,
+  "upcoming": 27,
+  "with": 24
  },
  "per_theatre": {
   "artvent": "22/22",
   "atelie313": "13/13",
-  "citymark": "11/11",
+  "citymark": "11/12",
   "iam": "9/9",
   "kuklen": "19/19",
   "mladezhki": "37/45",
-  "national": "64/64",
-  "salzaismyah": "33/34",
+  "national": "65/65",
+  "salzaismyah": "32/32",
   "satira": "36/37",
-  "sfumato": "24/25",
+  "sfumato": "23/24",
   "sofia-th": "15/15",
-  "tba": "28/41",
+  "tba": "29/42",
   "th199": "37/37",
-  "toplo": "34/35",
+  "toplo": "35/36",
   "vazrazhdane": "25/25",
   "zad-kanala": "23/23"
  },
@@ -298,12 +299,12 @@
    "TMDB poster": 2,
    "own page: key": 179,
    "own page: photo": 4,
-   "own page: poster": 245
+   "own page: poster": 246
   },
   "pct": 94.5,
-  "upcoming": 455,
-  "with": 430
+  "upcoming": 456,
+  "with": 431
  },
- "shows_displayed": 451,
+ "shows_displayed": 452,
  "target": 95.0
 }
