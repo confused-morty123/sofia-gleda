@@ -1,12 +1,12 @@
 {
  "before": {
   "films": 95.9,
-  "shows": 94.3
+  "shows": 94.5
  },
  "below_target": [
   "shows"
  ],
- "date": "2026-12-31",
+ "date": "2027-01-01",
  "errors": [],
  "films": {
   "how": {
@@ -22,16 +22,30 @@
  "fix": {
   "after": {
    "films": 95.9,
-   "shows": 94.5
+   "shows": 94.7
   },
-  "attached": 4,
-  "attempted": 31,
+  "attached": 1,
+  "attempted": 35,
   "before": {
    "films": 95.9,
-   "shows": 94.3
+   "shows": 94.5
   },
   "broken_parsers": [],
   "causes": {
+   "films": {
+    "only a ticket page linked, not the title's page": 3,
+    "only an aggregator's image (the film does not link that page)": 1,
+    "own page has no usable image": 1
+   },
+   "shows": {
+    "no own page linked": 2,
+    "own page blocked (robots.txt or a bot challenge; not bypassed)": 7,
+    "own page has no usable image": 12,
+    "own page's images rejected by the poster policy": 1,
+    "the linked page is not the title's (redirect, home page or another title)": 2
+   }
+  },
+  "causes_before": {
    "films": {
     "only a ticket page linked, not the title's page": 3,
     "only an aggregator's image (the film does not link that page)": 1,
@@ -45,41 +59,28 @@
     "own page's images rejected by the poster policy": 1
    }
   },
-  "causes_before": {
-   "films": {
-    "only a ticket page linked, not the title's page": 3,
-    "only an aggregator's image (the film does not link that page)": 1,
-    "own page has no usable image": 1
-   },
-   "shows": {
-    "no own page linked": 2,
-    "own page blocked (robots.txt or a bot challenge; not bypassed)": 7,
-    "own page has no usable image": 14,
-    "own page or its image could not be fetched": 2,
-    "own page's images rejected by the poster policy": 1
-   }
-  },
   "counts": {
    "films": {
     "after": "116/121",
     "before": "116/121"
    },
    "shows": {
-    "after": "431/456",
-    "before": "430/456"
+    "after": "431/455",
+    "before": "430/455"
    }
   },
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "errors": [],
   "network": "ok",
   "refused": 0,
-  "requests": 44,
+  "requests": 37,
   "retried": [],
-  "seconds": 45.8,
+  "seconds": 41.4,
   "summary": {
    "film nothing": 1,
-   "show nothing": 26,
-   "show poster": 4
+   "show kept (page has nothing now)": 8,
+   "show nothing": 25,
+   "show poster": 1
   },
   "titles": {
    "films": {
@@ -114,12 +115,12 @@
      "https://theatre.peakview.bg/theatre/photos/BIG1576240600178985808_10159064354069: 800x304, not usable as a key image"
     ],
     "da-piem-chay-ili-da-se-obesim-komediya-v-2-deystviya": [
-     "own page has no usable image",
-     "no usable image on the page"
+     "the linked page is not the title's (redirect, home page or another title)",
+     "the page's headings do not name the title: not used (https://satirata.bg/show/da-piem-chai-ili-da-se-obesim)"
     ],
     "danceperimental-your-story-moves-us-na-angliyski-ezik": [
-     "own page has no usable image",
-     "no usable image on the page"
+     "the linked page is not the title's (redirect, home page or another title)",
+     "the page's headings do not name the title: not used (https://toplocentrala.bg/program/performance/danceperimental-define-yo)"
     ],
     "ekaterina-karavelova-vik-ot-istoriyata": [
      "own page has no usable image",
@@ -140,10 +141,6 @@
     "maystora-i-margarita": [
      "own page blocked (robots.txt or a bot challenge; not bypassed)",
      "mlt.bg not read (Cloudflare challenge): the same production on theatre.art.bg; that page has no usable image"
-    ],
-    "moyata-vecher-tvoyata-nosht": [
-     "own page or its image could not be fetched",
-     "https://theatre.peakview.bg/theatre/photos/BIG17986468611Moyata_vecher_tvoyata_n: not fetched (gone: HTTP 404)"
     ],
     "pepelyashka": [
      "own page blocked (robots.txt or a bot challenge; not bypassed)",
@@ -214,18 +211,17 @@
  },
  "fixed_this_run": {
   "film already has a poster": 3,
-  "film nothing": 3,
+  "film poster": 3,
   "poster fix: film nothing": 1,
-  "poster fix: show nothing": 26,
-  "poster fix: show poster": 4,
-  "show kept (page has nothing now)": 1,
+  "poster fix: show kept (page has nothing now)": 8,
+  "poster fix: show nothing": 25,
+  "poster fix: show poster": 1,
+  "show kept (page has nothing now)": 12,
   "show kept (recheck found only a key)": 1,
-  "show key": 9,
-  "show nothing": 1,
-  "show photo": 1,
-  "show poster": 12,
-  "show replaced on recheck": 4,
-  "show replacement held for review": 14
+  "show key": 7,
+  "show nothing": 2,
+  "show poster": 3,
+  "show replacement held for review": 12
  },
  "missing": {
   "films": {
@@ -250,7 +246,6 @@
    "lektsiya-2-za-vseobshtata-prosveta": "unverified: no record of the page this file came from",
    "malkata-rusalka": "unverified: no record of the page this file came from",
    "maystora-i-margarita": "unverified: no record of the page this file came from",
-   "moyata-vecher-tvoyata-nosht": "unverified: no record of the page this file came from",
    "pepelyashka": "unverified: no record of the page this file came from",
    "po-italianski": "unverified: no record of the page this file came from",
    "predi-da-otletim": "unverified: no record of the page this file came from",
@@ -270,16 +265,16 @@
  },
  "opera": {
   "how": {
-   "own page: key": 24
+   "own page: key": 22
   },
-  "pct": 88.9,
-  "upcoming": 27,
-  "with": 24
+  "pct": 88.0,
+  "upcoming": 25,
+  "with": 22
  },
  "per_theatre": {
   "artvent": "22/22",
-  "atelie313": "13/13",
-  "citymark": "11/12",
+  "atelie313": "12/12",
+  "citymark": "12/12",
   "iam": "9/9",
   "kuklen": "19/19",
   "mladezhki": "37/45",
@@ -297,14 +292,14 @@
  "shows": {
   "how": {
    "TMDB poster": 2,
-   "own page: key": 179,
+   "own page: key": 178,
    "own page: photo": 4,
-   "own page: poster": 246
+   "own page: poster": 247
   },
-  "pct": 94.5,
-  "upcoming": 456,
+  "pct": 94.7,
+  "upcoming": 455,
   "with": 431
  },
- "shows_displayed": 452,
+ "shows_displayed": 451,
  "target": 95.0
 }

@@ -1,17 +1,17 @@
-# Synopsis health — 2026-12-31
+# Synopsis health — 2027-01-01
 
 Thin = Bulgarian synopsis shorter than 280 characters (or none).
 
-- Plays: 84 of 456 thin (53 with none); 77 of them link the theatre's own page under the text.
-- Opera (Софийска опера и балет, its own count): 16 of 27 thin (8 with none).
+- Plays: 84 of 455 thin (53 with none); 77 of them link the theatre's own page under the text.
+- Opera (Софийска опера и балет, its own count): 14 of 25 thin (7 with none).
 - Films: 56 of 121 thin (22 with none).
-- Routes: 0 owner override(s) (scripts/synopsis_overrides.json), 312 fill(s) from the plays' own production pages, 100 fill(s) from theatre.art.bg production pages.
-- Own pages read that gave no text: 54 (24 cast / credits / practical lines only; 7 biography / interview / reviews, no description before it; 5 no description paragraph; 5 the text is about another listed production; 4 description under 120 characters; 4 the page's headings do not name the play; 3 reviews / interview only; 2 no description block on the page).
+- Routes: 0 owner override(s) (scripts/synopsis_overrides.json), 311 fill(s) from the plays' own production pages, 99 fill(s) from theatre.art.bg production pages.
+- Own pages read that gave no text: 53 (20 cast / credits / practical lines only; 13 the page's headings do not name the play; 5 biography / interview / reviews, no description before it; 4 the text is about another listed production; 3 description under 120 characters; 3 no description paragraph; 3 reviews / interview only; 2 no description block on the page).
 
 | Theatre | Plays | Thin | None | Own-page link |
 |---|---:|---:|---:|---:|
 | Театър ARTVENT | 22 | 3 | 1 | 3 |
-| Театър „Ателие 313“ | 13 | 5 | 4 | 0 |
+| Театър „Ателие 313“ | 12 | 5 | 4 | 0 |
 | Артцентър Сити Марк | 12 | 3 | 2 | 3 |
 | I AM Studio | 9 | 2 | 1 | 2 |
 | Столичен куклен театър | 19 | 3 | 2 | 3 |
@@ -70,7 +70,7 @@ Thin = Bulgarian synopsis shorter than 280 characters (or none).
 - `kapan-za-samoten-mazh` (zad-kanala) Капан за самотен мъж — 0 chars — https://zadkanala.bg/spektakli/kapan-za-samoten-myzh-0
 - `kazhi-si-dumata` (salzaismyah) Кажи си Думата! — 270 chars — https://www.salzaismyah.bg/site/play/177
 - `kolko-e-vazhno` (national) Колко е важно да бъдеш сериозен (Години по-късно) — 40 chars — https://www.nationaltheatre.bg/bg/predstavlenie/kolko-e-vazhno-da-bdesh-seriozen-godini-po-ksno
-- `kose-bose-2` (citymark) КОСЕ БОСЕ — 0 chars — https://theatre.art.bg/косе-босе_8123_173_20
+- `kose-bose-2` (citymark) Косе Босе — 0 chars — https://theatre.art.bg/косе-босе_8123_173_20
 - `kuche-na-ime-kote` (mladezhki) Куче на име Коте — 242 chars — https://mlt.bg/куче-на-име-коте___8098
 - `l-po-lolita` (atelie313) "L" ПО ЛОЛИТА — 0 chars
 - `leche-buboleche` (atelie313) ЛЕЧЕ - БУБОЛЕЧЕ — 210 chars
@@ -125,8 +125,6 @@ Thin = Bulgarian synopsis shorter than 280 characters (or none).
 - `matilda` (opera) МАТИЛДА — 159 chars — https://www.operasofia.bg/repertoire/1114
 - `mecho-puh` (opera) МЕЧО ПУХ — 177 chars — https://www.operasofia.bg/repertoire/1092
 - `medeya-2` (opera) МЕДЕЯ — 0 chars — https://www.operasofia.bg/repertoire/1112
-- `novogodishen-gala-kontsert` (opera) Новогодишен гала концерт — 0 chars — https://www.operasofia.bg/repertoire/1110
-- `novogodishna-banitsa-s-kontsert-2` (opera) НОВОГОДИШНА БАНИЦА С КОНЦЕРТ — 162 chars — https://www.operasofia.bg/repertoire/1143
 - `siyaniya-otvad-tishinata` (opera) СИЯНИЯ ОТВЪД ТИШИНАТА — 0 chars — https://www.operasofia.bg/repertoire/1139
 - `tri-litsa` (opera) ТРИ ЛИЦА — 137 chars — https://www.operasofia.bg/repertoire/1128
 - `zabranenata-melodiya` (opera) ЗАБРАНЕНАТА МЕЛОДИЯ — 0 chars — https://www.operasofia.bg/repertoire/1136

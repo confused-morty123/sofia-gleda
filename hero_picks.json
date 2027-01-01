@@ -4,8 +4,7 @@
   "from": "2026-12-28",
   "to": "2027-01-03",
   "cinema": "royal-ballet-leshnikotroshachkata",
-  "theatre": "ariya-na-sapernicata",
-  "opera": "novogodishna-banitsa-s-kontsert-2"
+  "theatre": "bokluk"
  },
  "weeks": [
   {
@@ -103,14 +102,10 @@
     ],
     "theatre": [
      "most screenings"
-    ],
-    "opera": [
-     "seasonal:christmas"
     ]
    },
    "cinema": "royal-ballet-leshnikotroshachkata",
-   "theatre": "ariya-na-sapernicata",
-   "opera": "novogodishna-banitsa-s-kontsert-2"
+   "theatre": "bokluk"
   }
  ]
 }
