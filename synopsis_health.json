@@ -1,12 +1,12 @@
 {
- "date": "2027-01-01",
+ "date": "2027-01-02",
  "threshold": 280,
  "shows": {
-  "titles": 455,
-  "thin": 84,
-  "empty": 53,
-  "thin_en": 108,
-  "linked": 77,
+  "titles": 456,
+  "thin": 81,
+  "empty": 50,
+  "thin_en": 105,
+  "linked": 73,
   "by_theatre": {
    "artvent": {
     "titles": 22,
@@ -106,14 +106,14 @@
    },
    "th199": {
     "titles": 37,
-    "thin": 4,
-    "empty": 3,
-    "thin_en": 9,
-    "linked": 4,
+    "thin": 1,
+    "empty": 0,
+    "thin_en": 6,
+    "linked": 0,
     "name": "Театър 199 „Валентин Стойчев“"
    },
    "toplo": {
-    "titles": 36,
+    "titles": 37,
     "thin": 0,
     "empty": 0,
     "thin_en": 0,
@@ -146,23 +146,23 @@
   "linked": 14
  },
  "films": {
-  "titles": 121,
-  "thin": 56,
-  "empty": 22,
-  "thin_en": 67
+  "titles": 125,
+  "thin": 58,
+  "empty": 24,
+  "thin_en": 68
  },
  "routes": {
   "overrides": 0,
   "theatre_art_fills": 99,
-  "own_page_fills": 311,
-  "link_to_theatre": 77,
+  "own_page_fills": 315,
+  "link_to_theatre": 73,
   "own_page_misses": {
-   "cast / credits / practical lines only": 20,
-   "the page's headings do not name the play": 13,
+   "cast / credits / practical lines only": 22,
+   "the page's headings do not name the play": 10,
    "biography / interview / reviews, no description before it": 5,
+   "no description paragraph": 4,
    "the text is about another listed production": 4,
    "description under 120 characters": 3,
-   "no description paragraph": 3,
    "reviews / interview only": 3,
    "no description block on the page": 2
   }

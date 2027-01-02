@@ -1,9 +1,9 @@
-# Poster health, 2027-01-01
+# Poster health, 2027-01-02
 
-- Films: 116/121 (95.9 %) show their own poster.
-- Plays: 431/455 (94.7 %) show their own poster or a production photo from their own page (451 display some image).
+- Films: 120/125 (96.0 %) show their own poster.
+- Plays: 432/456 (94.7 %) show their own poster or a production photo from their own page (452 display some image).
 - Opera (Софийска опера и балет, its own count): 22/25 (88.0 %) show their own poster or a production photo.
-- Target: 95 % each. This run attached: film already has a poster 3, film poster 3, poster fix: film nothing 1, poster fix: show kept (page has nothing now) 8, poster fix: show nothing 25, poster fix: show poster 1, show kept (page has nothing now) 12, show kept (recheck found only a key) 1, show key 7, show nothing 2, show poster 3, show replacement held for review 12.
+- Target: 95 % each. This run attached: film already has a poster 3, film replacement held for review 6, poster fix: film nothing 1, poster fix: show kept (page has nothing now) 1, poster fix: show key 5, poster fix: show nothing 25, poster fix: show poster 3, poster fix: show replaced on recheck 1, show kept (page has nothing now) 3, show key 10, show poster 3, show replaced on recheck 1, show replacement held for review 16.
 
 ## Plays per theatre
 
@@ -22,7 +22,7 @@
 | sofia-th | 15/15 | 0 |
 | tba | 29/42 | 13 |
 | th199 | 37/37 | 0 |
-| toplo | 35/36 | 1 |
+| toplo | 36/37 | 1 |
 | vazrazhdane | 25/25 | 0 |
 | zad-kanala | 23/23 | 0 |
 
@@ -31,7 +31,7 @@
 ### unverified: no record of the page this file came from (20)
 - `az-foyerbah`: tried https://theatre.art.bg/x_5097_4_20 (mlt.bg not read (Cloudflare challenge): the same production on theatre.art.bg)
 - `bai-ganyo`: tried https://theatre.art.bg/x_5509_4_20 (mlt.bg not read (Cloudflare challenge): the same production on theatre.art.bg; https://theatre.peakview.bg/theatre/photos/BIG1576240600178985808_10159064354069: 800x304, not usable as a key image)
-- `danceperimental-your-story-moves-us-na-angliyski-ezik`: tried https://toplocentrala.bg/program/performance/danceperimental-define-your-story (the page's headings do not name the title: not used (https://toplocentrala.bg/program/performance/danceperimental-define-yo))
+- `danceperimental-your-story-moves-us-na-angliyski-ezik`: tried https://toplocentrala.bg/program/performance/danceperimental-define-your-story (no usable image on the page)
 - `ekaterina-karavelova-vik-ot-istoriyata`: tried https://www.tba.art.bg/екатерина-каравелова-вик-от-историята___8076 (no usable image on the page)
 - `gnyav-po-stivan-king`: tried https://www.tba.art.bg/гняв-по-стивън-кинг___8075 (no usable image on the page)
 - `lektsiya-2-za-vseobshtata-prosveta`: tried https://www.tba.art.bg/лекция-№-2-за-всеобщата-просвета___1751 (no usable image on the page)
@@ -51,7 +51,7 @@
 - `zaveshtanieto-na-negovo-blagorodie`: tried https://www.tba.art.bg/завещанието-на-негово-благородие-гостува-дт-габрово___8121 (no usable image on the page)
 
 ### no image: the generated art shows (4)
-- `da-piem-chay-ili-da-se-obesim-komediya-v-2-deystviya`: tried https://satirata.bg/show/da-piem-chai-ili-da-se-obesim (the page's headings do not name the title: not used (https://satirata.bg/show/da-piem-chai-ili-da-se-obesim))
+- `da-piem-chay-ili-da-se-obesim-komediya-v-2-deystviya`: tried https://satirata.bg/show/da-piem-chai-ili-da-se-obesim (no usable image on the page)
 - `punctum-atelie-spektakal`: tried http://sfumato.info/punctum-ателие-спектакъл-премиера___8110 (no usable image on the page)
 - `za-narodnoto-tvorchestvoto-spektakal-na-kamen-donev`: tried no own page linked (no own page linked)
 - `za-vseobshtata-prosvetata-spektakal-na-kamen-donev`: tried no own page linked (no own page linked)
@@ -81,21 +81,20 @@
 ## Diagnostic and fix pass
 
 - Triggered by: shows under 95 %.
-- Coverage before -> after: shows 94.5 % -> 94.7 %; films 95.9 % -> 95.9 %.
-- Read 35 title(s), attached 1, retried 0; 37 request(s), 0 refused by robots.txt, 41.4 s.
+- Coverage before -> after: shows 94.7 % -> 94.7 %; films 96.0 % -> 96.0 %.
+- Read 35 title(s), attached 9, retried 0; 54 request(s), 0 refused by robots.txt, 62.9 s.
 - Network: ok.
 
 ### Missing titles by cause
 
 | cause | plays | films |
 |---|---|---|
-| own page has no usable image | 12 | 1 |
+| own page has no usable image | 14 | 1 |
 | own page blocked (robots.txt or a bot challenge; not bypassed) | 7 | 0 |
 | only a ticket page linked, not the title's page | 0 | 3 |
-| the linked page is not the title's (redirect, home page or another title) | 2 | 0 |
 | no own page linked | 2 | 0 |
-| only an aggregator's image (the film does not link that page) | 0 | 1 |
 | own page's images rejected by the poster policy | 1 | 0 |
+| only an aggregator's image (the film does not link that page) | 0 | 1 |
 
 - `show:za-narodnoto-tvorchestvoto-spektakal-na-kamen-donev`: no own page linked (the programme links no page for this title)
 - `show:za-vseobshtata-prosvetata-spektakal-na-kamen-donev`: no own page linked (the programme links no page for this title)
@@ -106,6 +105,8 @@
 - `show:razdelyam-dvoyki-po-domovete`: own page blocked (robots.txt or a bot challenge; not bypassed) (mlt.bg not read (Cloudflare challenge): the same production on theatre.art.bg; that page has no usable image)
 - `show:sablechi-se-za-vecherya`: own page blocked (robots.txt or a bot challenge; not bypassed) (mlt.bg not read (Cloudflare challenge): the same production on theatre.art.bg; that page has no usable image)
 - `show:spetsialni-povodi`: own page blocked (robots.txt or a bot challenge; not bypassed) (mlt.bg not read (Cloudflare challenge): the same production on theatre.art.bg; that page has no usable image)
+- `show:da-piem-chay-ili-da-se-obesim-komediya-v-2-deystviya`: own page has no usable image (no usable image on the page)
+- `show:danceperimental-your-story-moves-us-na-angliyski-ezik`: own page has no usable image (no usable image on the page)
 - `show:ekaterina-karavelova-vik-ot-istoriyata`: own page has no usable image (no usable image on the page)
 - `show:gnyav-po-stivan-king`: own page has no usable image (no usable image on the page)
 - `show:lektsiya-2-za-vseobshtata-prosveta`: own page has no usable image (no usable image on the page)
@@ -119,8 +120,6 @@
 - `show:v-polite-na-vitosha`: own page has no usable image (no usable image on the page)
 - `show:zaveshtanieto-na-negovo-blagorodie`: own page has no usable image (no usable image on the page)
 - `show:bai-ganyo`: own page's images rejected by the poster policy (https://theatre.peakview.bg/theatre/photos/BIG1576240600178985808_10159064354069: 800x304, not usable as a key image)
-- `show:da-piem-chay-ili-da-se-obesim-komediya-v-2-deystviya`: the linked page is not the title's (redirect, home page or another title) (the page's headings do not name the title: not used (https://satirata.bg/show/da-piem-chai-ili-da-se-obesim))
-- `show:danceperimental-your-story-moves-us-na-angliyski-ezik`: the linked page is not the title's (redirect, home page or another title) (the page's headings do not name the title: not used (https://toplocentrala.bg/program/performance/danceperimental-define-yo))
 - `film:menar-2027-imayte-milost`: only a ticket page linked, not the title's page (embed.urboapp.com is a ticket page, not the title's page)
 - `film:ulitsa-targovska-3-sabitie-beseda-ot-poreditsata-sofiya-razk`: only a ticket page linked, not the title's page (embed.urboapp.com is a ticket page, not the title's page)
 - `film:vchera-den-na-balgarskoto-kino`: only a ticket page linked, not the title's page (embed.urboapp.com is a ticket page, not the title's page)

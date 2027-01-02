@@ -1,37 +1,50 @@
 {
  "before": {
-  "films": 95.9,
-  "shows": 94.5
+  "films": 96.0,
+  "shows": 94.7
  },
  "below_target": [
   "shows"
  ],
- "date": "2027-01-01",
+ "date": "2027-01-02",
  "errors": [],
  "films": {
   "how": {
-   "TMDB poster": 92,
+   "TMDB poster": 96,
    "own page: key": 1,
    "own page: poster": 17,
    "the film's programme page": 6
   },
-  "pct": 95.9,
-  "upcoming": 121,
-  "with": 116
+  "pct": 96.0,
+  "upcoming": 125,
+  "with": 120
  },
  "fix": {
   "after": {
-   "films": 95.9,
+   "films": 96.0,
    "shows": 94.7
   },
-  "attached": 1,
+  "attached": 9,
   "attempted": 35,
   "before": {
-   "films": 95.9,
-   "shows": 94.5
+   "films": 96.0,
+   "shows": 94.7
   },
   "broken_parsers": [],
   "causes": {
+   "films": {
+    "only a ticket page linked, not the title's page": 3,
+    "only an aggregator's image (the film does not link that page)": 1,
+    "own page has no usable image": 1
+   },
+   "shows": {
+    "no own page linked": 2,
+    "own page blocked (robots.txt or a bot challenge; not bypassed)": 7,
+    "own page has no usable image": 14,
+    "own page's images rejected by the poster policy": 1
+   }
+  },
+  "causes_before": {
    "films": {
     "only a ticket page linked, not the title's page": 3,
     "only an aggregator's image (the film does not link that page)": 1,
@@ -45,42 +58,30 @@
     "the linked page is not the title's (redirect, home page or another title)": 2
    }
   },
-  "causes_before": {
-   "films": {
-    "only a ticket page linked, not the title's page": 3,
-    "only an aggregator's image (the film does not link that page)": 1,
-    "own page has no usable image": 1
-   },
-   "shows": {
-    "no own page linked": 2,
-    "own page blocked (robots.txt or a bot challenge; not bypassed)": 7,
-    "own page has no usable image": 14,
-    "own page or its image could not be fetched": 1,
-    "own page's images rejected by the poster policy": 1
-   }
-  },
   "counts": {
    "films": {
-    "after": "116/121",
-    "before": "116/121"
+    "after": "120/125",
+    "before": "120/125"
    },
    "shows": {
-    "after": "431/455",
-    "before": "430/455"
+    "after": "432/456",
+    "before": "432/456"
    }
   },
-  "date": "2027-01-01",
+  "date": "2027-01-02",
   "errors": [],
   "network": "ok",
   "refused": 0,
-  "requests": 37,
+  "requests": 54,
   "retried": [],
-  "seconds": 41.4,
+  "seconds": 62.9,
   "summary": {
    "film nothing": 1,
-   "show kept (page has nothing now)": 8,
+   "show kept (page has nothing now)": 1,
+   "show key": 5,
    "show nothing": 25,
-   "show poster": 1
+   "show poster": 3,
+   "show replaced on recheck": 1
   },
   "titles": {
    "films": {
@@ -115,12 +116,12 @@
      "https://theatre.peakview.bg/theatre/photos/BIG1576240600178985808_10159064354069: 800x304, not usable as a key image"
     ],
     "da-piem-chay-ili-da-se-obesim-komediya-v-2-deystviya": [
-     "the linked page is not the title's (redirect, home page or another title)",
-     "the page's headings do not name the title: not used (https://satirata.bg/show/da-piem-chai-ili-da-se-obesim)"
+     "own page has no usable image",
+     "no usable image on the page"
     ],
     "danceperimental-your-story-moves-us-na-angliyski-ezik": [
-     "the linked page is not the title's (redirect, home page or another title)",
-     "the page's headings do not name the title: not used (https://toplocentrala.bg/program/performance/danceperimental-define-yo)"
+     "own page has no usable image",
+     "no usable image on the page"
     ],
     "ekaterina-karavelova-vik-ot-istoriyata": [
      "own page has no usable image",
@@ -211,17 +212,18 @@
  },
  "fixed_this_run": {
   "film already has a poster": 3,
-  "film poster": 3,
+  "film replacement held for review": 6,
   "poster fix: film nothing": 1,
-  "poster fix: show kept (page has nothing now)": 8,
+  "poster fix: show kept (page has nothing now)": 1,
+  "poster fix: show key": 5,
   "poster fix: show nothing": 25,
-  "poster fix: show poster": 1,
-  "show kept (page has nothing now)": 12,
-  "show kept (recheck found only a key)": 1,
-  "show key": 7,
-  "show nothing": 2,
+  "poster fix: show poster": 3,
+  "poster fix: show replaced on recheck": 1,
+  "show kept (page has nothing now)": 3,
+  "show key": 10,
   "show poster": 3,
-  "show replacement held for review": 12
+  "show replaced on recheck": 1,
+  "show replacement held for review": 16
  },
  "missing": {
   "films": {
@@ -285,21 +287,21 @@
   "sofia-th": "15/15",
   "tba": "29/42",
   "th199": "37/37",
-  "toplo": "35/36",
+  "toplo": "36/37",
   "vazrazhdane": "25/25",
   "zad-kanala": "23/23"
  },
  "shows": {
   "how": {
    "TMDB poster": 2,
-   "own page: key": 178,
+   "own page: key": 179,
    "own page: photo": 4,
    "own page: poster": 247
   },
   "pct": 94.7,
-  "upcoming": 455,
-  "with": 431
+  "upcoming": 456,
+  "with": 432
  },
- "shows_displayed": 451,
+ "shows_displayed": 452,
  "target": 95.0
 }

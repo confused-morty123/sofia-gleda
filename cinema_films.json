@@ -6502,5 +6502,47 @@
    "#5F2745"
   ],
   "source": "vlaikova"
+ },
+ "tuin-piyks-ogan-sledvay-me": {
+  "id": "tuin-piyks-ogan-sledvay-me",
+  "bg": "Туин Пийкс: Огън, следвай ме",
+  "en": "",
+  "genres": [],
+  "g": [
+   "#1B3330",
+   "#275F57"
+  ],
+  "source": "lumiere",
+  "runtime": 135,
+  "year": 1992,
+  "originalTitle": "Twin Peaks: Fire Walk With Me"
+ },
+ "romantichnite-pirati": {
+  "id": "romantichnite-pirati",
+  "bg": "Романтичните пирати",
+  "en": "",
+  "genres": [
+   "Документален"
+  ],
+  "g": [
+   "#2B1B33",
+   "#50275F"
+  ],
+  "source": "dom-kino",
+  "runtime": 84
+ },
+ "erin-brokovich": {
+  "id": "erin-brokovich",
+  "bg": "Ерин Брокович",
+  "en": "",
+  "genres": [
+   "Биографичен"
+  ],
+  "g": [
+   "#241B33",
+   "#45275F"
+  ],
+  "source": "dom-kino",
+  "runtime": 131
  }
 }

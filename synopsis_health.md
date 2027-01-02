@@ -1,12 +1,12 @@
-# Synopsis health — 2027-01-01
+# Synopsis health — 2027-01-02
 
 Thin = Bulgarian synopsis shorter than 280 characters (or none).
 
-- Plays: 84 of 455 thin (53 with none); 77 of them link the theatre's own page under the text.
+- Plays: 81 of 456 thin (50 with none); 73 of them link the theatre's own page under the text.
 - Opera (Софийска опера и балет, its own count): 14 of 25 thin (7 with none).
-- Films: 56 of 121 thin (22 with none).
-- Routes: 0 owner override(s) (scripts/synopsis_overrides.json), 311 fill(s) from the plays' own production pages, 99 fill(s) from theatre.art.bg production pages.
-- Own pages read that gave no text: 53 (20 cast / credits / practical lines only; 13 the page's headings do not name the play; 5 biography / interview / reviews, no description before it; 4 the text is about another listed production; 3 description under 120 characters; 3 no description paragraph; 3 reviews / interview only; 2 no description block on the page).
+- Films: 58 of 125 thin (24 with none).
+- Routes: 0 owner override(s) (scripts/synopsis_overrides.json), 315 fill(s) from the plays' own production pages, 99 fill(s) from theatre.art.bg production pages.
+- Own pages read that gave no text: 53 (22 cast / credits / practical lines only; 10 the page's headings do not name the play; 5 biography / interview / reviews, no description before it; 4 no description paragraph; 4 the text is about another listed production; 3 description under 120 characters; 3 reviews / interview only; 2 no description block on the page).
 
 | Theatre | Plays | Thin | None | Own-page link |
 |---|---:|---:|---:|---:|
@@ -22,8 +22,8 @@ Thin = Bulgarian synopsis shorter than 280 characters (or none).
 | Театрална работилница „Сфумато“ | 24 | 4 | 3 | 4 |
 | Театър „София“ | 15 | 3 | 1 | 3 |
 | Театър „Българска армия“ | 42 | 7 | 7 | 5 |
-| Театър 199 „Валентин Стойчев“ | 37 | 4 | 3 | 4 |
-| Топлоцентрала | 36 | 0 | 0 | 0 |
+| Театър 199 „Валентин Стойчев“ | 37 | 1 | 0 | 0 |
+| Топлоцентрала | 37 | 0 | 0 | 0 |
 | Театър „Възраждане“ | 25 | 4 | 2 | 4 |
 | МГТ „Зад канала“ | 23 | 7 | 6 | 7 |
 
@@ -45,17 +45,15 @@ Thin = Bulgarian synopsis shorter than 280 characters (or none).
 - `botevata-lyubov` (salzaismyah) БОТЕВАТА ЛЮБОВ — 0 chars — https://www.salzaismyah.bg/site/play/745
 - `bradatata-grafinya` (satira) Брадатата графиня — 0 chars — https://satirata.bg/show/bradata-grafinia
 - `bul-terier` (national) БУЛ ТЕРИЕР — 25 chars — https://www.nationaltheatre.bg/bg/predstavlenie/bul-terier
-- `buratino` (th199) БУРАТИНО — 120 chars — https://theatre.art.bg/буратино_5015_8_20
+- `buratino` (th199) БУРАТИНО — 120 chars
 - `chamokria` (artvent) Чамкория — 0 chars — https://artvent.bg/event/chamokria
 - `chastici-zhena` (national) Частици жена — 219 chars — https://www.nationaltheatre.bg/bg/predstavlenie/chastici-zhena
 - `chervenata-shapchica` (vazrazhdane) Червената шапчица — 0 chars — https://theatrevazrajdane.bg/portfolio/%d1%87%d0%b5%d1%80%d0%b2%d0%b5%d0%bd%d0%b0%d1%82%d0%b0-%d1%88%d0%b0%d0%bf%d1%87%d0%b8%d1%86%d0%b0/
-- `cherveno` (th199) ЧЕРВЕНО — 0 chars — https://theatre.art.bg/червено_2393_8_20
 - `da-piem-chay-ili-da-se-obesim-komediya-v-2-deystviya` (satira) Да пием чай или да се обесим (комедия в 2 действия) — 0 chars — https://satirata.bg/show/da-piem-chai-ili-da-se-obesim
 - `dostoevski` (sfumato) Програма Достоевски: Изгонването на бесовете. Бесове — 111 chars — http://sfumato.info/програма-достоевски-изгонването-на-бесовете-бесове___4202
 - `edna-ispanska-piesa` (zad-kanala) ЕДНА ИСПАНСКА ПИЕСА — 0 chars — https://zadkanala.bg/spektakli/edna-ispanska-piesa
 - `ee` (mladezhki) E.E. — 30 chars — https://mlt.bg/ee___8013
 - `fitsroy` (zad-kanala) ФИЦРОЙ — 0 chars — https://zadkanala.bg/spektakli/fitzroy
-- `gospodin-nosht` (th199) ГОСПОДИН НОЩ — 0 chars — https://theatre.art.bg/господин-нощ_6124_8_20
 - `henzel-i-gretel-2` (mladezhki) Хензел и Гретел — 0 chars — https://mlt.bg/xензел-и-гретел___4206
 - `hitranka` (citymark) Хитранка Лисанка — 69 chars — https://theatre.art.bg/хитранка-лисанка-спектакъл-по-народни-приказки_6176_173_20
 - `hrabriyat-oloven-voynik` (mladezhki) Храбрият оловен войник — 174 chars — https://mlt.bg/храбрият-оловен-войник___7403
@@ -90,7 +88,6 @@ Thin = Bulgarian synopsis shorter than 280 characters (or none).
 - `predi-da-otletim` (tba) Преди да отлетим — 0 chars — https://www.tba.art.bg/преди-да-отлетим___8116
 - `programa-nezabrava-nostalgichno-divertimento` (sfumato) програма "Незабрава" Носталгично дивертименто — 0 chars — http://sfumato.info/програма-незабрава-носталгично-дивертименто___7725
 - `programa-noev-kovcheg-luda-treva` (sfumato) програма "Ноев ковчег" Луда трева — 0 chars — http://sfumato.info/програма-ноев-ковчег-луда-трева___4796
-- `razgovori-s-mama` (th199) РАЗГОВОРИ С МАМА — 0 chars — https://theatre.art.bg/разговори-с-мама_3550_8_20
 - `revnost` (salzaismyah) РЕВНОСТ — 0 chars — https://www.salzaismyah.bg/site/play/495
 - `rozenkranc` (national) Розенкранц и Гилденстерн са мъртви — 87 chars — https://www.nationaltheatre.bg/bg/predstavlenie/rozenkranc-i-gildenstern-sa-mrvti
 - `sama-zhena` (satira) Сама жена — 0 chars — https://satirata.bg/show/sama-zhena
@@ -167,6 +164,7 @@ Thin = Bulgarian synopsis shorter than 280 characters (or none).
 - `menar-tezi-koito-si-podsvirkvat-v-mraka` Менар: Тези, които си подсвиркват в мрака — 0 chars
 - `minotavar` Минотавър — 242 chars
 - `nay-bogatata-zhena` Най-богатата жена на света — 100 chars
+- `nevidimo-v-kutiya` Невидимо в кутия — 0 chars
 - `otklonenie` Отклонение — 207 chars
 - `partenopa` Партенопа — 131 chars
 - `pastir` ПАСТИР — 121 chars
@@ -175,6 +173,7 @@ Thin = Bulgarian synopsis shorter than 280 characters (or none).
 - `pol-bouls-i-dzheyn-v-tanzher` Пол Боулс и Джейн в Танжер — 0 chars
 - `praznenstvoto` Празненството — 100 chars
 - `predi-kafeto-da-izstine` Преди кафето да изстине — 179 chars
+- `romantichnite-pirati` Романтичните пирати — 0 chars
 - `sedmiyat-pechat` Седмият печат — 33 chars
 - `shopen` Шопен — соната в Париж — 58 chars
 - `sinelibri-2026-svetovno-neizvestna` Синелибри 2026: СВЕТОВНО НЕИЗВЕСТНА — 261 chars
